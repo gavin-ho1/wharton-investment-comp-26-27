@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+.cache/
+data/*.pkl
+data/*.bak.pkl
+data/prices_adj_close_usd.csv
