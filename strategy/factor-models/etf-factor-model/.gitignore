@@ -1,0 +1,16 @@
+# Disk caches (prices, Fama-French factors) — regenerate on demand
+.cache/
+
+# Generated output
+*.png
+validation_detail.csv
+test_50_results.json
+test_50_run.log
+
+# Python
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Breadth sweep output
+breadth_sweep.log
