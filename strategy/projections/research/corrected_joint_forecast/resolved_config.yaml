@@ -1,0 +1,81 @@
+base_config: configs/verified_original.yaml
+output_dir: outputs/corrected_joint_forecast
+archive_dir: research/corrected_joint_forecast
+weights_file: research/joint_allocation_comparison/weights.csv
+benchmark_file: data/external/yahoo_cache/SPY.csv
+benchmark_date_column: Date
+benchmark_price_column: Close
+benchmark_ticker: SPY
+risk_free_column: RF
+rf_forecast_recent_months: 12
+sharpe_risk_free_annual: 0.035
+seed: 20261106100
+mean:
+  minimum_asset_months: 60
+  factor_lookback_months: null
+  hac_lags: 12
+  eb_optimizer_tolerance: 1.0e-12
+  covariance_eigenvalue_floor: 1.0e-12
+models:
+- ms_t_factor
+- gaussian
+- bates
+policies:
+- annual
+- buy_and_hold
+transaction_cost_bps:
+- 0.0
+- 10.0
+terminal_liquidation_cost: true
+central_paths: 30000
+batch_size: 1000
+targets:
+- 800000.0
+- 850000.0
+- 890000.0
+- 900000.0
+validation:
+  start: 2000-01
+  selection_end: 2018-12
+  evaluation_start: 2019-01
+  origin_step_months: 3
+  mean_origin_step_months: 12
+  refit_every_months: 36
+  paths: 2000
+  horizons_months:
+  - 1
+  - 12
+  coverage90_min: 0.82
+  coverage90_max: 0.98
+  var_levels:
+  - 0.95
+  - 0.99
+  interval_levels:
+  - 0.5
+  - 0.9
+uncertainty:
+  outer_draws: 48
+  inner_paths: 1500
+  calibration_bootstrap_block_months: 12.0
+  workers: 2
+  maximum_failure_fraction: 0.1
+  probability_quantiles:
+  - 0.05
+  - 0.5
+  - 0.95
+bates:
+  ode_rtol: 1.0e-10
+  ode_atol: 1.0e-12
+  derivative_step: 0.001
+  quadrature_points: 128
+  headline_substeps_per_day: 4
+  audit_substeps_per_day:
+  - 1
+  - 4
+  - 16
+  audit_paths: 30000
+  audit_months: 1
+  sigma_tolerance: 5.0
+  absolute_monthly_mean_tolerance: 0.0003
+  relative_vol_grid_tolerance: 0.05
+  risk_parameter_draws: 24

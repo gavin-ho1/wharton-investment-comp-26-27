@@ -1,0 +1,1323 @@
+{
+ "AAPL": {
+  "downloaded_at": "2026-12-04T03:22:05+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "ACN": {
+  "downloaded_at": "2026-12-04T03:22:05+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "ADBE": {
+  "downloaded_at": "2026-12-04T03:22:05+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "ADI": {
+  "downloaded_at": "2026-12-04T03:22:05+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "AEE": {
+  "downloaded_at": "2026-12-04T03:22:05+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "AEIS": {
+  "downloaded_at": "2026-12-04T03:22:05+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "AES": {
+  "downloaded_at": "2026-12-04T03:22:05+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "AIT": {
+  "downloaded_at": "2026-12-04T03:22:05+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "AJG": {
+  "downloaded_at": "2026-12-04T03:22:05+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "AKAM": {
+  "downloaded_at": "2026-12-04T03:22:05+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "ALGN": {
+  "downloaded_at": "2026-12-04T03:22:05+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "ALK": {
+  "downloaded_at": "2026-12-04T03:22:05+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "AM": {
+  "downloaded_at": "2026-12-04T03:22:05+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "AMAT": {
+  "downloaded_at": "2026-12-04T03:22:05+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "AMBA": {
+  "downloaded_at": "2026-12-04T03:22:05+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "AMD": {
+  "downloaded_at": "2026-12-04T03:22:05+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "AME": {
+  "downloaded_at": "2026-12-04T03:22:05+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "AMED": {
+  "downloaded_at": "2026-12-04T03:22:05+00:00",
+  "failed": true,
+  "source": "yfinance"
+ },
+ "AMSC": {
+  "downloaded_at": "2026-12-04T03:22:05+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "AMZN": {
+  "downloaded_at": "2026-12-04T03:22:05+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "ANET": {
+  "downloaded_at": "2026-12-04T03:22:05+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "AOS": {
+  "downloaded_at": "2026-12-04T03:22:05+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "AOSL": {
+  "downloaded_at": "2026-12-04T03:22:05+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "APD": {
+  "downloaded_at": "2026-12-04T03:22:05+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "APH": {
+  "downloaded_at": "2026-12-04T03:22:05+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "APPF": {
+  "downloaded_at": "2026-12-04T03:22:05+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "ATGE": {
+  "downloaded_at": "2026-12-04T03:22:05+00:00",
+  "failed": true,
+  "source": "yfinance"
+ },
+ "ATKR": {
+  "downloaded_at": "2026-12-04T03:22:05+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "ATO": {
+  "downloaded_at": "2026-12-04T03:22:05+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "ATVI": {
+  "downloaded_at": "2026-12-04T03:22:05+00:00",
+  "failed": true,
+  "source": "yfinance"
+ },
+ "AVGO": {
+  "downloaded_at": "2026-12-04T03:22:05+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "AVLR": {
+  "downloaded_at": "2026-12-04T03:22:05+00:00",
+  "failed": true,
+  "source": "yfinance"
+ },
+ "AVT": {
+  "downloaded_at": "2026-12-04T03:22:05+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "AWK": {
+  "downloaded_at": "2026-12-04T03:22:05+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "AYI": {
+  "downloaded_at": "2026-12-04T03:22:05+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "AZZ": {
+  "downloaded_at": "2026-12-04T03:22:05+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "BDC": {
+  "downloaded_at": "2026-12-04T03:22:05+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "BDX": {
+  "downloaded_at": "2026-12-04T03:22:05+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "BEL": {
+  "downloaded_at": "2026-12-04T03:22:05+00:00",
+  "failed": true,
+  "source": "yfinance"
+ },
+ "BIIB": {
+  "downloaded_at": "2026-12-04T03:23:14+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "BIL": {
+  "downloaded_at": "2026-12-04T03:22:22+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "BIN": {
+  "downloaded_at": "2026-12-04T03:22:05+00:00",
+  "failed": true,
+  "source": "yfinance"
+ },
+ "BMY": {
+  "downloaded_at": "2026-12-04T03:22:08+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "BR": {
+  "downloaded_at": "2026-12-04T03:22:08+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "BRO": {
+  "downloaded_at": "2026-12-04T03:22:08+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "BSX": {
+  "downloaded_at": "2026-12-04T03:22:08+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "CACI": {
+  "downloaded_at": "2026-12-04T03:22:08+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "CAVM": {
+  "downloaded_at": "2026-12-04T03:22:08+00:00",
+  "failed": true,
+  "source": "yfinance"
+ },
+ "CBOE": {
+  "downloaded_at": "2026-12-04T03:22:08+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "CDN": {
+  "downloaded_at": "2026-12-04T03:22:08+00:00",
+  "failed": true,
+  "source": "yfinance"
+ },
+ "CDNS": {
+  "downloaded_at": "2026-12-04T03:22:08+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "CERN": {
+  "downloaded_at": "2026-12-04T03:22:08+00:00",
+  "failed": true,
+  "source": "yfinance"
+ },
+ "CHD": {
+  "downloaded_at": "2026-12-04T03:22:08+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "CHE": {
+  "downloaded_at": "2026-12-04T03:22:08+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "CHV": {
+  "downloaded_at": "2026-12-04T03:22:08+00:00",
+  "failed": true,
+  "source": "yfinance"
+ },
+ "CMB": {
+  "downloaded_at": "2026-12-04T03:22:08+00:00",
+  "failed": true,
+  "source": "yfinance"
+ },
+ "CMCSA": {
+  "downloaded_at": "2026-12-04T03:22:08+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "CMG": {
+  "downloaded_at": "2026-12-04T03:22:08+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "CMS": {
+  "downloaded_at": "2026-12-04T03:22:08+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "COH": {
+  "downloaded_at": "2026-12-04T03:22:08+00:00",
+  "failed": true,
+  "source": "yfinance"
+ },
+ "COL": {
+  "downloaded_at": "2026-12-04T03:22:08+00:00",
+  "failed": true,
+  "source": "yfinance"
+ },
+ "COLM": {
+  "downloaded_at": "2026-12-04T03:22:08+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "COO": {
+  "downloaded_at": "2026-12-04T03:22:08+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "COP": {
+  "downloaded_at": "2026-12-04T03:22:08+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "COUP": {
+  "downloaded_at": "2026-12-04T03:22:08+00:00",
+  "failed": true,
+  "source": "yfinance"
+ },
+ "CPAY": {
+  "downloaded_at": "2026-12-04T03:23:14+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "CPRT": {
+  "downloaded_at": "2026-12-04T03:22:08+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "CRL": {
+  "downloaded_at": "2026-12-04T03:22:08+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "CRM": {
+  "downloaded_at": "2026-12-04T03:22:08+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "CROX": {
+  "downloaded_at": "2026-12-04T03:22:08+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "CRUS": {
+  "downloaded_at": "2026-12-04T03:22:08+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "CRVL": {
+  "downloaded_at": "2026-12-04T03:22:08+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "CSCO": {
+  "downloaded_at": "2026-12-04T03:22:08+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "CSL": {
+  "downloaded_at": "2026-12-04T03:22:08+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "CTAS": {
+  "downloaded_at": "2026-12-04T03:22:08+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "CTRA": {
+  "downloaded_at": "2026-12-04T03:23:13+00:00",
+  "failed": true,
+  "source": "yfinance"
+ },
+ "CTRL": {
+  "downloaded_at": "2026-12-04T03:22:08+00:00",
+  "failed": true,
+  "source": "yfinance"
+ },
+ "CVSA": {
+  "downloaded_at": "2026-12-04T03:23:14+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "CVX": {
+  "downloaded_at": "2026-12-04T03:22:08+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "CW": {
+  "downloaded_at": "2026-12-04T03:22:08+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "CY": {
+  "downloaded_at": "2026-12-04T03:22:08+00:00",
+  "failed": true,
+  "source": "yfinance"
+ },
+ "DCI": {
+  "downloaded_at": "2026-12-04T03:22:08+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "DGX": {
+  "downloaded_at": "2026-12-04T03:22:08+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "DHR": {
+  "downloaded_at": "2026-12-04T03:22:08+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "DIO": {
+  "downloaded_at": "2026-12-04T03:22:10+00:00",
+  "failed": true,
+  "source": "yfinance"
+ },
+ "DIOD": {
+  "downloaded_at": "2026-12-04T03:22:10+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "DIS": {
+  "downloaded_at": "2026-12-04T03:22:10+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "DKS": {
+  "downloaded_at": "2026-12-04T03:22:10+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "DOCU": {
+  "downloaded_at": "2026-12-04T03:22:10+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "DTE": {
+  "downloaded_at": "2026-12-04T03:22:10+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "DVN": {
+  "downloaded_at": "2026-12-04T03:22:10+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "EB": {
+  "downloaded_at": "2026-12-04T03:22:10+00:00",
+  "failed": true,
+  "source": "yfinance"
+ },
+ "EEFT": {
+  "downloaded_at": "2026-12-04T03:22:10+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "EFX": {
+  "downloaded_at": "2026-12-04T03:22:10+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "EGG": {
+  "downloaded_at": "2026-12-04T03:22:10+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "EGP": {
+  "downloaded_at": "2026-12-04T03:22:10+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "EL": {
+  "downloaded_at": "2026-12-04T03:22:10+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "EME": {
+  "downloaded_at": "2026-12-04T03:22:10+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "ENS": {
+  "downloaded_at": "2026-12-04T03:22:10+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "EOG": {
+  "downloaded_at": "2026-12-04T03:22:10+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "EPD": {
+  "downloaded_at": "2026-12-04T03:22:10+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "ESE": {
+  "downloaded_at": "2026-12-04T03:22:10+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "ESTC": {
+  "downloaded_at": "2026-12-04T03:22:10+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "EVBG": {
+  "downloaded_at": "2026-12-04T03:22:10+00:00",
+  "failed": true,
+  "source": "yfinance"
+ },
+ "EVRG": {
+  "downloaded_at": "2026-12-04T03:22:10+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "EW": {
+  "downloaded_at": "2026-12-04T03:22:10+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "EXLS": {
+  "downloaded_at": "2026-12-04T03:22:10+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "EXPD": {
+  "downloaded_at": "2026-12-04T03:22:10+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "EXR": {
+  "downloaded_at": "2026-12-04T03:22:10+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "FAST": {
+  "downloaded_at": "2026-12-04T03:22:10+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "FCN": {
+  "downloaded_at": "2026-12-04T03:22:10+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "FDS": {
+  "downloaded_at": "2026-12-04T03:22:10+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "FE": {
+  "downloaded_at": "2026-12-04T03:22:10+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "FFIV": {
+  "downloaded_at": "2026-12-04T03:22:10+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "FIX": {
+  "downloaded_at": "2026-12-04T03:22:10+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "FLT": {
+  "downloaded_at": "2026-12-04T03:22:10+00:00",
+  "failed": true,
+  "source": "yfinance"
+ },
+ "FRT": {
+  "downloaded_at": "2026-12-04T03:22:10+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "FSLR": {
+  "downloaded_at": "2026-12-04T03:22:10+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "FSS": {
+  "downloaded_at": "2026-12-04T03:22:10+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "FTNT": {
+  "downloaded_at": "2026-12-04T03:22:10+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "GGG": {
+  "downloaded_at": "2026-12-04T03:22:10+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "GILD": {
+  "downloaded_at": "2026-12-04T03:22:10+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "GLD": {
+  "downloaded_at": "2026-12-04T03:22:22+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "GMED": {
+  "downloaded_at": "2026-12-04T03:22:10+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "GNRC": {
+  "downloaded_at": "2026-12-04T03:22:10+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "GOOG": {
+  "downloaded_at": "2026-12-04T03:22:13+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "GWW": {
+  "downloaded_at": "2026-12-04T03:22:13+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "HAS": {
+  "downloaded_at": "2026-12-04T03:22:13+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "HEI": {
+  "downloaded_at": "2026-12-04T03:22:13+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "HELE": {
+  "downloaded_at": "2026-12-04T03:22:13+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "HLI": {
+  "downloaded_at": "2026-12-04T03:22:13+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "HLNE": {
+  "downloaded_at": "2026-12-04T03:22:13+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "HOLX": {
+  "downloaded_at": "2026-12-04T03:22:13+00:00",
+  "failed": true,
+  "source": "yfinance"
+ },
+ "HOU": {
+  "downloaded_at": "2026-12-04T03:22:13+00:00",
+  "failed": true,
+  "source": "yfinance"
+ },
+ "HRS": {
+  "downloaded_at": "2026-12-04T03:22:13+00:00",
+  "failed": true,
+  "source": "yfinance"
+ },
+ "HUBS": {
+  "downloaded_at": "2026-12-04T03:22:13+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "HXL": {
+  "downloaded_at": "2026-12-04T03:22:13+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "IDCC": {
+  "downloaded_at": "2026-12-04T03:22:13+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "IDPH": {
+  "downloaded_at": "2026-12-04T03:22:13+00:00",
+  "failed": true,
+  "source": "yfinance"
+ },
+ "IEF": {
+  "downloaded_at": "2026-12-04T03:22:22+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "IEX": {
+  "downloaded_at": "2026-12-04T03:22:13+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "INCY": {
+  "downloaded_at": "2026-12-04T03:22:13+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "INTC": {
+  "downloaded_at": "2026-12-04T03:22:13+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "INTU": {
+  "downloaded_at": "2026-12-04T03:22:13+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "IPHI": {
+  "downloaded_at": "2026-12-04T03:22:13+00:00",
+  "failed": true,
+  "source": "yfinance"
+ },
+ "IR": {
+  "downloaded_at": "2026-12-04T03:22:13+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "ITRI": {
+  "downloaded_at": "2026-12-04T03:22:13+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "ITT": {
+  "downloaded_at": "2026-12-04T03:22:13+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "JBIL": {
+  "downloaded_at": "2026-12-04T03:22:13+00:00",
+  "failed": true,
+  "source": "yfinance"
+ },
+ "JBL": {
+  "downloaded_at": "2026-12-04T03:22:13+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "JFAX": {
+  "downloaded_at": "2026-12-04T03:22:13+00:00",
+  "failed": true,
+  "source": "yfinance"
+ },
+ "JKHY": {
+  "downloaded_at": "2026-12-04T03:22:13+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "JNJ": {
+  "downloaded_at": "2026-12-04T03:22:13+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "JPM": {
+  "downloaded_at": "2026-12-04T03:22:13+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "KLAC": {
+  "downloaded_at": "2026-12-04T03:22:13+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "KOPN": {
+  "downloaded_at": "2026-12-04T03:22:13+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "LH": {
+  "downloaded_at": "2026-12-04T03:22:13+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "LHX": {
+  "downloaded_at": "2026-12-04T03:23:14+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "LIN": {
+  "downloaded_at": "2026-12-04T03:22:13+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "LITEV": {
+  "downloaded_at": "2026-12-04T03:22:13+00:00",
+  "failed": true,
+  "source": "yfinance"
+ },
+ "LKQ": {
+  "downloaded_at": "2026-12-04T03:22:13+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "LLY": {
+  "downloaded_at": "2026-12-04T03:22:13+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "LMT": {
+  "downloaded_at": "2026-12-04T03:22:13+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "LOGI": {
+  "downloaded_at": "2026-12-04T03:23:14+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "LOGIY": {
+  "downloaded_at": "2026-12-04T03:22:13+00:00",
+  "failed": true,
+  "source": "yfinance"
+ },
+ "LPX": {
+  "downloaded_at": "2026-12-04T03:22:13+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "LRCX": {
+  "downloaded_at": "2026-12-04T03:22:13+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "LSCC": {
+  "downloaded_at": "2026-12-04T03:22:13+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "LSTR": {
+  "downloaded_at": "2026-12-04T03:22:15+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "LULU": {
+  "downloaded_at": "2026-12-04T03:22:15+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "LYB": {
+  "downloaded_at": "2026-12-04T03:22:15+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "MA": {
+  "downloaded_at": "2026-12-04T03:22:15+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "MANH": {
+  "downloaded_at": "2026-12-04T03:22:15+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "MEDP": {
+  "downloaded_at": "2026-12-04T03:22:15+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "MELI": {
+  "downloaded_at": "2026-12-04T03:22:15+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "META": {
+  "downloaded_at": "2026-12-04T03:22:15+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "MIDD": {
+  "downloaded_at": "2026-12-04T03:22:15+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "MKSI": {
+  "downloaded_at": "2026-12-04T03:22:15+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "MLM": {
+  "downloaded_at": "2026-12-04T03:22:15+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "MMS": {
+  "downloaded_at": "2026-12-04T03:22:15+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "MON": {
+  "downloaded_at": "2026-12-04T03:22:15+00:00",
+  "failed": true,
+  "source": "yfinance"
+ },
+ "MORN": {
+  "downloaded_at": "2026-12-04T03:22:15+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "MPLX": {
+  "downloaded_at": "2026-12-04T03:22:15+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "MPWR": {
+  "downloaded_at": "2026-12-04T03:22:15+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "MRK": {
+  "downloaded_at": "2026-12-04T03:22:15+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "MSCC": {
+  "downloaded_at": "2026-12-04T03:22:15+00:00",
+  "failed": true,
+  "source": "yfinance"
+ },
+ "MSFT": {
+  "downloaded_at": "2026-12-04T03:22:15+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "MSM": {
+  "downloaded_at": "2026-12-04T03:22:15+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "MTN": {
+  "downloaded_at": "2026-12-04T03:22:15+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "MTZ": {
+  "downloaded_at": "2026-12-04T03:22:15+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "MU": {
+  "downloaded_at": "2026-12-04T03:22:15+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "MXB": {
+  "downloaded_at": "2026-12-04T03:22:15+00:00",
+  "failed": true,
+  "source": "yfinance"
+ },
+ "MXL": {
+  "downloaded_at": "2026-12-04T03:22:15+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "MYRG": {
+  "downloaded_at": "2026-12-04T03:22:15+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "NDSN": {
+  "downloaded_at": "2026-12-04T03:22:15+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "NFLX": {
+  "downloaded_at": "2026-12-04T03:22:15+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "NOB": {
+  "downloaded_at": "2026-12-04T03:22:15+00:00",
+  "failed": true,
+  "source": "yfinance"
+ },
+ "NOC": {
+  "downloaded_at": "2026-12-04T03:22:15+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "NOW": {
+  "downloaded_at": "2026-12-04T03:22:15+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "NTCT": {
+  "downloaded_at": "2026-12-04T03:22:15+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "NUE": {
+  "downloaded_at": "2026-12-04T03:22:15+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "NVDA": {
+  "downloaded_at": "2026-12-04T03:22:15+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "NVEC": {
+  "downloaded_at": "2026-12-04T03:22:15+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "NVR": {
+  "downloaded_at": "2026-12-04T03:22:15+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "OC": {
+  "downloaded_at": "2026-12-04T03:22:15+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "ODFL": {
+  "downloaded_at": "2026-12-04T03:22:15+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "OLED": {
+  "downloaded_at": "2026-12-04T03:22:15+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "OLLI": {
+  "downloaded_at": "2026-12-04T03:22:15+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "ON": {
+  "downloaded_at": "2026-12-04T03:22:18+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "ONNN": {
+  "downloaded_at": "2026-12-04T03:22:18+00:00",
+  "failed": true,
+  "source": "yfinance"
+ },
+ "ORCL": {
+  "downloaded_at": "2026-12-04T03:22:18+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "OTEX": {
+  "downloaded_at": "2026-12-04T03:23:14+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "OTEXF": {
+  "downloaded_at": "2026-12-04T03:22:18+00:00",
+  "failed": true,
+  "source": "yfinance"
+ },
+ "PANL": {
+  "downloaded_at": "2026-12-04T03:22:18+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "PBR": {
+  "downloaded_at": "2026-12-04T03:22:18+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "PCLN": {
+  "downloaded_at": "2026-12-04T03:22:18+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "PDX": {
+  "downloaded_at": "2026-12-04T03:22:18+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "PENG": {
+  "downloaded_at": "2026-12-04T03:22:18+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "PFE": {
+  "downloaded_at": "2026-12-04T03:22:18+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "PFPT": {
+  "downloaded_at": "2026-12-04T03:22:18+00:00",
+  "failed": true,
+  "source": "yfinance"
+ },
+ "PG": {
+  "downloaded_at": "2026-12-04T03:22:18+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "PHM": {
+  "downloaded_at": "2026-12-04T03:22:18+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "PI": {
+  "downloaded_at": "2026-12-04T03:22:18+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "PKI": {
+  "downloaded_at": "2026-12-04T03:22:18+00:00",
+  "failed": true,
+  "source": "yfinance"
+ },
+ "PLPC": {
+  "downloaded_at": "2026-12-04T03:22:18+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "POOL": {
+  "downloaded_at": "2026-12-04T03:22:18+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "PPL": {
+  "downloaded_at": "2026-12-04T03:22:18+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "PR": {
+  "downloaded_at": "2026-12-04T03:22:18+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "PRGO": {
+  "downloaded_at": "2026-12-04T03:22:18+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "PSA": {
+  "downloaded_at": "2026-12-04T03:22:18+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "PSTG": {
+  "downloaded_at": "2026-12-04T03:23:13+00:00",
+  "failed": true,
+  "source": "yfinance"
+ },
+ "PTC": {
+  "downloaded_at": "2026-12-04T03:22:18+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "PX": {
+  "downloaded_at": "2026-12-04T03:22:18+00:00",
+  "failed": true,
+  "source": "yfinance"
+ },
+ "PXD": {
+  "downloaded_at": "2026-12-04T03:22:18+00:00",
+  "failed": true,
+  "source": "yfinance"
+ },
+ "QCOM": {
+  "downloaded_at": "2026-12-04T03:22:18+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "QLYS": {
+  "downloaded_at": "2026-12-04T03:22:18+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "RBA": {
+  "downloaded_at": "2026-12-04T03:22:18+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "RESM": {
+  "downloaded_at": "2026-12-04T03:22:18+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "RHAT": {
+  "downloaded_at": "2026-12-04T03:22:18+00:00",
+  "failed": true,
+  "source": "yfinance"
+ },
+ "RHI": {
+  "downloaded_at": "2026-12-04T03:22:18+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "RMBS": {
+  "downloaded_at": "2026-12-04T03:22:18+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "RMD": {
+  "downloaded_at": "2026-12-04T03:22:18+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "ROL": {
+  "downloaded_at": "2026-12-04T03:22:18+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "ROP": {
+  "downloaded_at": "2026-12-04T03:22:18+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "ROST": {
+  "downloaded_at": "2026-12-04T03:22:18+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "RP": {
+  "downloaded_at": "2026-12-04T03:22:18+00:00",
+  "failed": true,
+  "source": "yfinance"
+ },
+ "RSG": {
+  "downloaded_at": "2026-12-04T03:22:18+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "RTNB": {
+  "downloaded_at": "2026-12-04T03:22:18+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "RVTY": {
+  "downloaded_at": "2026-12-04T03:23:14+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "SBC": {
+  "downloaded_at": "2026-12-04T03:22:18+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "SBUX": {
+  "downloaded_at": "2026-12-04T03:22:20+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "SEDG": {
+  "downloaded_at": "2026-12-04T03:22:20+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "SITM": {
+  "downloaded_at": "2026-12-04T03:22:20+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "SLAB": {
+  "downloaded_at": "2026-12-04T03:22:20+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "SMAR": {
+  "downloaded_at": "2026-12-04T03:22:20+00:00",
+  "failed": true,
+  "source": "yfinance"
+ },
+ "SMCI": {
+  "downloaded_at": "2026-12-04T03:22:20+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "SMTC": {
+  "downloaded_at": "2026-12-04T03:22:20+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "SNA": {
+  "downloaded_at": "2026-12-04T03:22:20+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "SNI": {
+  "downloaded_at": "2026-12-04T03:22:20+00:00",
+  "failed": true,
+  "source": "yfinance"
+ },
+ "SNPS": {
+  "downloaded_at": "2026-12-04T03:22:20+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "SNX": {
+  "downloaded_at": "2026-12-04T03:22:20+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "SPGI": {
+  "downloaded_at": "2026-12-04T03:22:20+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "SPWR": {
+  "downloaded_at": "2026-12-04T03:22:20+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "SPY": {
+  "downloaded_at": "2026-12-04T03:22:20+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "SSD": {
+  "downloaded_at": "2026-12-04T03:22:20+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "ST": {
+  "downloaded_at": "2026-12-04T03:22:20+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "STLD": {
+  "downloaded_at": "2026-12-04T03:22:20+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "STRL": {
+  "downloaded_at": "2026-12-04T03:22:20+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "SYK": {
+  "downloaded_at": "2026-12-04T03:22:20+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "TDSC": {
+  "downloaded_at": "2026-12-04T03:22:20+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "TDY": {
+  "downloaded_at": "2026-12-04T03:22:20+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "TJX": {
+  "downloaded_at": "2026-12-04T03:22:20+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "TLT": {
+  "downloaded_at": "2026-12-04T03:22:22+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "TMO": {
+  "downloaded_at": "2026-12-04T03:22:20+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "TOL": {
+  "downloaded_at": "2026-12-04T03:22:20+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "TPR": {
+  "downloaded_at": "2026-12-04T03:23:14+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "TRL": {
+  "downloaded_at": "2026-12-04T03:22:20+00:00",
+  "failed": true,
+  "source": "yfinance"
+ },
+ "TSCO": {
+  "downloaded_at": "2026-12-04T03:22:20+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "TSLA": {
+  "downloaded_at": "2026-12-04T03:22:20+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "TSS": {
+  "downloaded_at": "2026-12-04T03:22:20+00:00",
+  "failed": true,
+  "source": "yfinance"
+ },
+ "TTC": {
+  "downloaded_at": "2026-12-04T03:22:20+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "TTD": {
+  "downloaded_at": "2026-12-04T03:22:20+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "TTWO": {
+  "downloaded_at": "2026-12-04T03:22:20+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "TYL": {
+  "downloaded_at": "2026-12-04T03:22:20+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "UBNT": {
+  "downloaded_at": "2026-12-04T03:22:20+00:00",
+  "failed": true,
+  "source": "yfinance"
+ },
+ "UGI": {
+  "downloaded_at": "2026-12-04T03:22:20+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "UHS": {
+  "downloaded_at": "2026-12-04T03:22:20+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "UI": {
+  "downloaded_at": "2026-12-04T03:23:14+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "ULTA": {
+  "downloaded_at": "2026-12-04T03:22:20+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "UNH": {
+  "downloaded_at": "2026-12-04T03:22:20+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "V": {
+  "downloaded_at": "2026-12-04T03:22:20+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "VMW": {
+  "downloaded_at": "2026-12-04T03:22:20+00:00",
+  "failed": true,
+  "source": "yfinance"
+ },
+ "VSAT": {
+  "downloaded_at": "2026-12-04T03:22:20+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "WAB": {
+  "downloaded_at": "2026-12-04T03:22:22+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "WCC": {
+  "downloaded_at": "2026-12-04T03:22:22+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "WCN": {
+  "downloaded_at": "2026-12-04T03:22:22+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "WDAY": {
+  "downloaded_at": "2026-12-04T03:22:22+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "WDC": {
+  "downloaded_at": "2026-12-04T03:22:22+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "WEC": {
+  "downloaded_at": "2026-12-04T03:22:22+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "WLDN": {
+  "downloaded_at": "2026-12-04T03:22:22+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "WLK": {
+  "downloaded_at": "2026-12-04T03:22:22+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "WMS": {
+  "downloaded_at": "2026-12-04T03:22:22+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "WMT": {
+  "downloaded_at": "2026-12-04T03:22:22+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "WPH": {
+  "downloaded_at": "2026-12-04T03:22:22+00:00",
+  "failed": true,
+  "source": "yfinance"
+ },
+ "WR": {
+  "downloaded_at": "2026-12-04T03:22:22+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "WSGC": {
+  "downloaded_at": "2026-12-04T03:22:22+00:00",
+  "failed": true,
+  "source": "yfinance"
+ },
+ "WSM": {
+  "downloaded_at": "2026-12-04T03:22:22+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "WSO": {
+  "downloaded_at": "2026-12-04T03:22:22+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "WST": {
+  "downloaded_at": "2026-12-04T03:22:22+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "WTS": {
+  "downloaded_at": "2026-12-04T03:22:22+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "WWFE": {
+  "downloaded_at": "2026-12-04T03:22:22+00:00",
+  "failed": true,
+  "source": "yfinance"
+ },
+ "XOM": {
+  "downloaded_at": "2026-12-04T03:22:22+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "XYL": {
+  "downloaded_at": "2026-12-04T03:22:22+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "ZBH": {
+  "downloaded_at": "2026-12-04T03:23:14+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "ZD": {
+  "downloaded_at": "2026-12-04T03:23:14+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "ZMH": {
+  "downloaded_at": "2026-12-04T03:22:22+00:00",
+  "failed": true,
+  "source": "yfinance"
+ },
+ "ZS": {
+  "downloaded_at": "2026-12-04T03:22:22+00:00",
+  "source": "yfinance auto_adjust=True"
+ }
+}

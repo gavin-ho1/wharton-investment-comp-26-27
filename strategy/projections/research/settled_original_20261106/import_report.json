@@ -1,0 +1,42 @@
+{
+  "bayes_stein_dir": "allocation-and-forecasting/research/settled_original_20261106/source_outputs",
+  "n_assets": 72,
+  "weight_sum": 1.000000000000012,
+  "n_etf": 10,
+  "n_stock": 62,
+  "expected_return_convention": "compound_simple (E[annual gross]-1; verified in bayes_stein.py)",
+  "covariance_min_eigenvalue": 0.020973346076145313,
+  "portfolio_bs_expected_return": 0.1474673432010232,
+  "warnings": [
+    "Bayes-Stein sector budgets (SECTOR_ALLOCATION in bayes_stein.py) do not match the current Entropy Pooling tangency sector weights: sleeves only in EP ['Aerospace & Defense', 'Multi-Sector ETF']; only in Bayes-Stein ['Broad Equity (ETF)']; budget differences (BS - EP) > 0.5pp: {'Communication Services': 0.0758, 'Consumer Staples': 0.063, 'Financials': -0.1859, 'Health Care': 0.0575, 'Industrials': 0.01, 'Information Technology': 0.0342, 'Materials': -0.0155, 'Real Estate': -0.0226}. Which stage is authoritative is a user decision; the Monte Carlo evaluates the Bayes-Stein weights as given."
+  ],
+  "bayes_stein_sector_targets": {
+    "Broad Equity (ETF)": 0.3,
+    "Information Technology": 0.2095,
+    "Health Care": 0.0975,
+    "Materials": 0.025,
+    "Energy": 0.035,
+    "Financials": 0.0529,
+    "Industrials": 0.045,
+    "Communication Services": 0.1158,
+    "Consumer Staples": 0.083,
+    "Consumer Discretionary": 0.025,
+    "Real Estate": 0.0113
+  },
+  "entropy_pooling_sector_weights": {
+    "Multi-Sector ETF": 0.3,
+    "Financials": 0.2388,
+    "Information Technology": 0.1753,
+    "Materials": 0.0405,
+    "Health Care": 0.04,
+    "Communication Services": 0.04,
+    "Energy": 0.0394,
+    "Industrials": 0.035,
+    "Real Estate": 0.0339,
+    "Consumer Discretionary": 0.025,
+    "Consumer Staples": 0.02,
+    "Aerospace & Defense": 0.0122
+  },
+  "entropy_pooling_effective_scenarios": 4311.974451041786,
+  "entropy_pooling_note": "posterior probabilities found but the scenario return matrix is not saved, so EP posterior returns cannot be used here; they also should not be: the views already shaped the sector weights, and re-using them as return forecasts would apply them twice."
+}

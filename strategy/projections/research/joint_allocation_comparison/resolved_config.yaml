@@ -1,0 +1,10 @@
+original_script: research/settled_original_20261106/source_outputs/bayes_stein.py
+returns_file: research/settled_original_20261106/source_outputs/bayes_stein_returns.csv
+covariance_file: research/settled_original_20261106/source_outputs/bayes_stein_covariance.csv
+budgets_file: research/settled_original_20261106/sector_targets_bayes_stein.csv
+output_dir: research/joint_allocation_comparison
+objective: max_sharpe
+risk_free_rate: 0.0415
+risk_aversion: 2.5
+max_weight: 0.05
+min_weight: 0.007

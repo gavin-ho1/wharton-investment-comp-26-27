@@ -1,0 +1,15 @@
+forecast_config: configs/corrected_joint_forecast.yaml
+output_dir: outputs/corrected_joint_validation
+archive_dir: research/corrected_joint_validation
+models:
+- ms_t_factor
+- gaussian
+- bates
+paths: 1500
+horizons_months:
+- 1
+- 12
+primary_horizon_months: 12
+variogram_power: 0.5
+covariance_floor: 1.0e-12
+score_difference_confidence_z: 1.96

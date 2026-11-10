@@ -1,0 +1,15 @@
+{
+  "complete": true,
+  "completed_models": [
+    "gaussian",
+    "ms_t_factor",
+    "bates"
+  ],
+  "horizon_months": 72,
+  "paths_per_model": 10000,
+  "requested_models": [
+    "gaussian",
+    "ms_t_factor",
+    "bates"
+  ]
+}

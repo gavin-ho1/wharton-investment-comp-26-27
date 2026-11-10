@@ -1,0 +1,73 @@
+ticker,yf_ticker,name,sleeve,list_source
+MU,MU,Micron Technology,Information Technology,factor_model
+NVDA,NVDA,NVIDIA,Information Technology,factor_model
+EXEL,EXEL,Exelixis,Health Care,factor_model
+AU,AU,AngloGold Ashanti,Materials,factor_model
+OGC,OGC,OceanaGold,Materials,factor_model
+KGC,KGC,Kinross Gold,Materials,factor_model
+THC,THC,Tenet Healthcare,Health Care,factor_model
+B,B,Barrick Mining,Materials,factor_model
+INCY,INCY,Incyte,Health Care,factor_model
+AEM,AEM,Agnico Eagle Mines,Materials,factor_model
+PR,PR,Permian Resources,Energy,factor_model
+SU,SU,Suncor Energy,Energy,factor_model
+VLO,VLO,Valero Energy,Energy,factor_model
+APPF,APPF,AppFolio,Information Technology,factor_model
+VCTR,VCTR,Victory Capital,Financials,factor_model
+SEIC,SEIC,SEI Investments,Financials,factor_model
+NBIX,NBIX,Neurocrine Biosciences,Health Care,factor_model
+EOG,EOG,EOG Resources,Energy,factor_model
+GRMN,GRMN,Garmin,Consumer Discretionary,factor_model
+MLI,MLI,Mueller Industries,Industrials,factor_model
+ADBE,ADBE,Adobe,Information Technology,factor_model
+NYT,NYT,New York Times,Communication Services,factor_model
+WDC,WDC,Western Digital,Information Technology,factor_model
+VRTX,VRTX,Vertex Pharmaceuticals,Health Care,factor_model
+FAST,FAST,Fastenal,Industrials,factor_model
+MNST,MNST,Monster Beverage,Consumer Staples,factor_model
+CHRD,CHRD,Chord Energy,Energy,factor_model
+EW,EW,Edwards Lifesciences,Health Care,factor_model
+FIX,FIX,Comfort Systems USA,Industrials,factor_model
+PODD,PODD,Insulet,Health Care,factor_model
+CNQ,CNQ,Canadian Natural Resources,Energy,factor_model
+WTS,WTS,Watts Water Technologies,Industrials,factor_model
+TTD,TTD,The Trade Desk,Communication Services,factor_model
+RL,RL,Ralph Lauren,Consumer Discretionary,factor_model
+OHI,OHI,Omega Healthcare Investors,Real Estate,factor_model
+META,META,Meta Platforms,Communication Services,factor_model
+RMD,RMD,ResMed,Health Care,factor_model
+ROST,ROST,Ross Stores,Consumer Discretionary,factor_model
+MGY,MGY,Magnolia Oil & Gas,Energy,factor_model
+GOOG,GOOG,Alphabet Class C,Communication Services,factor_model
+LMT,LMT,Lockheed Martin,Industrials,manual
+RTX,RTX,RTX Corp,Industrials,manual
+ASML,ASML,ASML Holding ADR,Information Technology,manual
+TSM,TSM,Taiwan Semiconductor ADR,Information Technology,manual
+INOD,INOD,Innodata,Industrials,manual
+ANET,ANET,Arista Networks,Information Technology,manual
+AVGO,AVGO,Broadcom,Information Technology,manual
+VRT,VRT,Vertiv,Industrials,manual
+CLS,CLS,Celestica,Information Technology,manual
+NVT,NVT,nVent Electric,Industrials,manual
+AMKR,AMKR,Amkor Technology,Information Technology,manual
+CAMT,CAMT,Camtek,Information Technology,manual
+KLAC,KLAC,KLA Corp,Information Technology,manual
+PSON,PSO,Pearson ADR,Consumer Discretionary,client
+SCHL,SCHL,Scholastic,Communication Services,client
+DIS,DIS,Walt Disney,Communication Services,client
+NFLX,NFLX,Netflix,Communication Services,client
+SPOT,SPOT,Spotify,Communication Services,client
+COST,COST,Costco,Consumer Staples,client
+TGT,TGT,Target,Consumer Staples,client
+SBUX,SBUX,Starbucks,Consumer Discretionary,client
+EL,EL,Estee Lauder,Consumer Staples,client
+STXF,STXF,Strive 500 ETF,Multi-Sector ETF,etf
+GARP,GARP,iShares MSCI USA Quality GARP ETF,Multi-Sector ETF,etf
+USNZ,USNZ,Xtrackers Net Zero Pathway Paris Aligned US Equity ETF,Multi-Sector ETF,etf
+QLC,QLC,FlexShares US Quality Large Cap Index Fund,Multi-Sector ETF,etf
+LRGF,LRGF,iShares US Equity Factor ETF,Multi-Sector ETF,etf
+OEF,OEF,iShares S&P 100 ETF,Multi-Sector ETF,etf
+SFY,SFY,SoFi Select 500 ETF,Multi-Sector ETF,etf
+IUS,IUS,Invesco RAFI Strategic US ETF,Multi-Sector ETF,etf
+FLQL,FLQL,Franklin US Large Cap Multifactor Index ETF,Multi-Sector ETF,etf
+EFIV,EFIV,SPDR S&P 500 ESG ETF,Multi-Sector ETF,etf

@@ -1,0 +1,117 @@
+{
+  "aic": -14695.517803653718,
+  "all_start_logliks": [
+    7370.76,
+    7370.76,
+    7370.76,
+    7370.76,
+    7370.76,
+    7370.76,
+    7370.76,
+    7370.76,
+    7370.76,
+    7370.76,
+    7370.76,
+    7370.76
+  ],
+  "bic": -14578.3886081863,
+  "converged": true,
+  "current_filtered_probs": [
+    0.9869,
+    0.0131
+  ],
+  "emission": "student_t (Student-t HMM fitted by ECM)",
+  "estimation_months": "1926-07..2026-09 (1203)",
+  "expected_durations_months": [
+    98.73,
+    30.96
+  ],
+  "factor_corr_by_regime": [
+    [
+      [
+        1.0,
+        0.262,
+        -0.124
+      ],
+      [
+        0.262,
+        1.0,
+        -0.056
+      ],
+      [
+        -0.124,
+        -0.056,
+        1.0
+      ]
+    ],
+    [
+      [
+        1.0,
+        0.333,
+        0.285
+      ],
+      [
+        0.333,
+        1.0,
+        0.176
+      ],
+      [
+        0.285,
+        0.176,
+        1.0
+      ]
+    ]
+  ],
+  "identification_spread_market_vol_monthly": 3.473095666586823e-05,
+  "identification_spread_p_diag": 0.0001137019081005608,
+  "loglik": 7370.758901826859,
+  "market_mean_annual_log": [
+    0.1486,
+    0.0151
+  ],
+  "market_vol_annual": [
+    0.1319,
+    0.2815
+  ],
+  "n_iter": 63,
+  "n_params": 23,
+  "n_states": 2,
+  "nu": [
+    7.2,
+    5.12
+  ],
+  "residual_nu": 5.352727806707558,
+  "starts_succeeded": 12,
+  "starts_total": 12,
+  "starts_within_2_loglik_of_best": 12,
+  "stationary_distribution": [
+    0.7612,
+    0.2388
+  ],
+  "transition_matrix": [
+    [
+      0.9899,
+      0.0101
+    ],
+    [
+      0.0323,
+      0.9677
+    ]
+  ],
+  "truncation": [
+    {
+      "dim": 3,
+      "max_sd": 12.0,
+      "nu": 7.203569735652792,
+      "prob_mass_removed": 1.3080086884720288e-05,
+      "variance_rescale_factor": 1.000866530202797
+    },
+    {
+      "dim": 3,
+      "max_sd": 12.0,
+      "nu": 5.121297063007055,
+      "prob_mass_removed": 0.00010588776393094523,
+      "variance_rescale_factor": 1.0083846963158056
+    }
+  ]
+}

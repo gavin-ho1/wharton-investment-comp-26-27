@@ -1,0 +1,11 @@
+{
+  "config": "allocation/configs/allocation.yaml",
+  "price_mode": "cache",
+  "price_dir": "data/external/yahoo_cache",
+  "last_price_date": "2026-11-05",
+  "script_sha256": "a6f99e63ec9dbe8011c6e24adbff8ac29660c9f428ad372fc317a51b7c21dce5",
+  "sector_budgets_equal_script": true,
+  "identical_to_submitted": false,
+  "max_abs_weight_difference": 0.005183739563670391,
+  "mean_abs_weight_difference": 0.0007974036859877212
+}

@@ -1,0 +1,8 @@
+{
+  "failed_forecast_rows": 0,
+  "fingerprint": "94d90aa1fec834d7ce798028074ec5aadcc29f7f555b739ce83e2e3d49399024",
+  "future_goal_probability_used_in_selection": false,
+  "new_allocation": false,
+  "note": "Conditional forecasts of current chosen universe; not an unbiased stock-selection backtest. Failed models/origins disclosed; paired scores use matched origins only.",
+  "status": "complete"
+}

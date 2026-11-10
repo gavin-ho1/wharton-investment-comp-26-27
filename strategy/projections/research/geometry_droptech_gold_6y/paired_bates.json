@@ -1,0 +1,98 @@
+[
+  {
+    "case": "annual_control",
+    "mean_terminal_difference": 0.0,
+    "paired_mean_difference_mc_se": 0.0,
+    "paired_probability_difference_mc_se": 0.0,
+    "target_probability_difference": 0.0,
+    "target_wealth": 900000.0
+  },
+  {
+    "case": "cut35_bil",
+    "mean_terminal_difference": -145415.83131641938,
+    "paired_mean_difference_mc_se": 2130.8462173470803,
+    "paired_probability_difference_mc_se": 0.003649716707253362,
+    "target_probability_difference": -0.103,
+    "target_wealth": 900000.0
+  },
+  {
+    "case": "droptech35_bil",
+    "mean_terminal_difference": -151264.48641352085,
+    "paired_mean_difference_mc_se": 2205.6377444666073,
+    "paired_probability_difference_mc_se": 0.0037248036748588004,
+    "target_probability_difference": -0.1085,
+    "target_wealth": 900000.0
+  },
+  {
+    "case": "cut35_bil_gold3pct_50_50",
+    "mean_terminal_difference": -144793.81659955636,
+    "paired_mean_difference_mc_se": 2102.8382631584072,
+    "paired_probability_difference_mc_se": 0.0036997848370931086,
+    "target_probability_difference": -0.1031,
+    "target_wealth": 900000.0
+  },
+  {
+    "case": "cut35_gold3pct",
+    "mean_terminal_difference": -144206.25167509817,
+    "paired_mean_difference_mc_se": 2283.1140438611674,
+    "paired_probability_difference_mc_se": 0.00391229876264081,
+    "target_probability_difference": -0.1107,
+    "target_wealth": 900000.0
+  },
+  {
+    "case": "droptech35_bil_gold3pct_50_50",
+    "mean_terminal_difference": -150647.9416843378,
+    "paired_mean_difference_mc_se": 2174.6972053760906,
+    "paired_probability_difference_mc_se": 0.0037566244452596365,
+    "target_probability_difference": -0.1072,
+    "target_wealth": 900000.0
+  },
+  {
+    "case": "droptech35_gold3pct",
+    "mean_terminal_difference": -150066.0601640442,
+    "paired_mean_difference_mc_se": 2343.508310538304,
+    "paired_probability_difference_mc_se": 0.003970727977092716,
+    "target_probability_difference": -0.1164,
+    "target_wealth": 900000.0
+  },
+  {
+    "case": "cut35_bil_gold10y_50_50",
+    "mean_terminal_difference": -102975.4135246143,
+    "paired_mean_difference_mc_se": 2037.8907249600927,
+    "paired_probability_difference_mc_se": 0.003512323681234999,
+    "target_probability_difference": -0.0604,
+    "target_wealth": 900000.0
+  },
+  {
+    "case": "cut35_gold10y",
+    "mean_terminal_difference": -58992.3620516458,
+    "paired_mean_difference_mc_se": 2234.863358783646,
+    "paired_probability_difference_mc_se": 0.003727555293600175,
+    "target_probability_difference": -0.0311,
+    "target_wealth": 900000.0
+  },
+  {
+    "case": "droptech35_bil_gold10y_50_50",
+    "mean_terminal_difference": -109046.4426599617,
+    "paired_mean_difference_mc_se": 2111.5609149728857,
+    "paired_probability_difference_mc_se": 0.0035797151333651685,
+    "target_probability_difference": -0.0661,
+    "target_wealth": 900000.0
+  },
+  {
+    "case": "droptech35_gold10y",
+    "mean_terminal_difference": -65293.20942621859,
+    "paired_mean_difference_mc_se": 2294.293362699577,
+    "paired_probability_difference_mc_se": 0.003758564045000169,
+    "target_probability_difference": -0.0353,
+    "target_wealth": 900000.0
+  },
+  {
+    "case": "SPY_buy_and_hold",
+    "mean_terminal_difference": -242439.63256190842,
+    "paired_mean_difference_mc_se": 2313.4729007267238,
+    "paired_probability_difference_mc_se": 0.004214832438098592,
+    "target_probability_difference": -0.2158,
+    "target_wealth": 900000.0
+  }
+]

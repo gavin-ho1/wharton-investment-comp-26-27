@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "portfolio-mc"
+version = "0.1.0"
+description = "Portfolio Monte Carlo projections and historical forecast validation"
+requires-python = ">=3.11"
+dependencies = [
+  "portfolio-regime>=0.1.0",
+  "numpy>=2.0",
+  "pandas>=2.2",
+  "scipy>=1.12",
+  "statsmodels>=0.14",
+  "arch>=7.0",          # univariate GARCH(1,1)-t first stage only (no DCC / MS-GARCH in arch)
+  "threadpoolctl>=3.0", # limit BLAS threads inside parallel workers
+  "scikit-learn>=1.4",  # Ledoit-Wolf shrinkage
+  "matplotlib>=3.8",
+  "pyyaml>=6.0",
+  "numba>=0.59",        # JIT for HMM forward-backward, MS-GARCH Hamilton filter, DCC likelihood
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+parquet = ["pyarrow>=15"]
+
+[project.scripts]
+portfolio-mc = "portfolio_mc.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

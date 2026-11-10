@@ -1,0 +1,75 @@
+base_forecast_config: configs/corrected_joint_forecast.yaml
+output_dir: outputs/raw_geometry_forecast_funded_6y_20261106
+asof_date: '2026-11-06'
+estimation_month: 2026-09
+initial_review_date: '2026-10-30'
+initial_risk_off: false
+horizon_months: 72
+initial_wealth: 300000.0
+contributions:
+- month: 12
+  amount: 150000.0
+models:
+- gaussian
+- ms_t_factor
+- bates
+paths: 10000
+batch_size: 250
+seed: 2026120401
+days_per_month: 21
+save_raw_paths: true
+cash_buffer: 0.02
+cash_annual_return: 0.0
+parking_annual_return: 0.0415
+parking_assumption: constant_net_Treasury_bill_yield_proxy_not_actual_BIL_paths
+bridge_method: joint_empirical_centered_daily_blocks_preserve_model_month_totals
+fee_bps: 5.0
+slippage_bps: 5.0
+terminal_liquidation_cost: true
+cost_solver_tolerance: 1.0e-12
+cost_solver_iterations: 100
+bates_audit_file: outputs/corrected_joint_forecast/bates_audit.json
+geometry:
+  window: 60
+  reference_windows: 252
+  enter_quantile: 0.15
+  exit_quantile: 0.35
+  eigenvalue_floor: 1.0e-08
+bridge_history_end: '2026-11-05'
+extra_parking_assets: []
+cases:
+- name: annual_control
+  kind: control
+  retention: 1.0
+  parking:
+  - asset: BIL
+    weight: 1.0
+  drop_sectors: []
+- name: raw_geometry_35
+  kind: geometry
+  retention: 0.35
+  parking:
+  - asset: BIL
+    weight: 1.0
+  drop_sectors: []
+- name: raw_geometry_50
+  kind: geometry
+  retention: 0.5
+  parking:
+  - asset: BIL
+    weight: 1.0
+  drop_sectors: []
+- name: fixed_bil_84
+  kind: fixed
+  retention: 0.84
+  parking:
+  - asset: BIL
+    weight: 1.0
+  drop_sectors: []
+- name: SPY_buy_and_hold
+  kind: benchmark
+  retention: 1.0
+  parking:
+  - asset: BIL
+    weight: 1.0
+  drop_sectors: []

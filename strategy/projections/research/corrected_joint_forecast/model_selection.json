@@ -1,0 +1,6 @@
+{
+  "criterion": "selection-through-2018 one-month CRPS among moment/coverage-qualified models",
+  "not_terminal_probability_validation": true,
+  "post2019_is_diagnostic_not_newly_unseen": true,
+  "selected": "bates"
+}

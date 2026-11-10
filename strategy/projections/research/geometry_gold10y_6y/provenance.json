@@ -1,0 +1,358 @@
+{
+  "asof": "2026-11-06",
+  "assets": [
+    "FNDX",
+    "GRMN",
+    "VYM",
+    "FDVV",
+    "RECS",
+    "MNST",
+    "SEIC",
+    "COST",
+    "LRGF",
+    "ADBE",
+    "APPF",
+    "SPMO",
+    "OEF",
+    "DIS",
+    "EL",
+    "GOOG",
+    "VCTR",
+    "RMD",
+    "EW",
+    "GARP",
+    "AVGO",
+    "SPYG",
+    "SCHG",
+    "WDC",
+    "SCHL",
+    "NYT",
+    "VRTX",
+    "THC",
+    "PSO",
+    "OHI",
+    "ASML",
+    "META",
+    "CLS",
+    "NBIX",
+    "EXEL",
+    "FAST",
+    "SBUX",
+    "PODD",
+    "CNQ",
+    "SPOT",
+    "CAMT",
+    "MU",
+    "KLAC",
+    "INOD",
+    "AMKR",
+    "ANET",
+    "INCY",
+    "NFLX",
+    "NVDA",
+    "TSM",
+    "TTD",
+    "ROST",
+    "B",
+    "WTS",
+    "RL",
+    "TGT",
+    "MLI",
+    "VLO",
+    "RTX",
+    "FIX",
+    "LMT",
+    "NVT",
+    "VRT",
+    "KGC",
+    "OGC",
+    "SU",
+    "MGY",
+    "EOG",
+    "AEM",
+    "AU",
+    "CHRD",
+    "PR",
+    "SPY"
+  ],
+  "bates_audit_sha256": "e96320b4937022f4d12fde7e76aa5ec7a77b3590b633316937646cf9ca50cec0",
+  "bridge_rows": 1489,
+  "daily_data_hash": "b8f091e91aea1efb871846c1be453d2cbc7310ecdc72580949873b9d71344f09",
+  "daily_joint_history_end": "2026-11-05",
+  "daily_joint_history_start": "2020-12-02",
+  "extra_parking_assets": [
+    {
+      "alpha_source": "historical 2016-11-04..2026-11-05 Yahoo GLD vs SPY daily log regression (beta 0.103; total about 11.7%/yr)",
+      "beta_to_benchmark": 0.1837319579237881,
+      "bridge_rows": 1489,
+      "configured_annual_log_alpha": 0.0962,
+      "historical_annual_log_alpha": 0.10982427465664749,
+      "name": "GLD_10y"
+    }
+  ],
+  "funding": {
+    "contribution_timing": "after month returns, invested at current active target weights before next month returns",
+    "contributions": [
+      {
+        "amount": 150000.0,
+        "month": 12
+      }
+    ],
+    "initial_wealth": 300000.0,
+    "performance_measure": "time-weighted returns exclude deposits and include investment costs",
+    "total_contributed": 450000.0
+  },
+  "geometry_forecast_config": {
+    "asof_date": "2026-11-06",
+    "base_forecast_config": "configs/corrected_joint_forecast.yaml",
+    "batch_size": 250,
+    "bates_audit_file": "outputs/corrected_joint_forecast/bates_audit.json",
+    "bridge_history_end": "2026-11-05",
+    "bridge_method": "joint_empirical_centered_daily_blocks_preserve_model_month_totals",
+    "cases": [
+      {
+        "drop_sectors": [],
+        "kind": "control",
+        "name": "annual_control",
+        "parking": [
+          {
+            "asset": "BIL",
+            "weight": 1.0
+          }
+        ],
+        "retention": 1.0
+      },
+      {
+        "drop_sectors": [],
+        "kind": "geometry",
+        "name": "raw_geometry_35",
+        "parking": [
+          {
+            "asset": "BIL",
+            "weight": 1.0
+          }
+        ],
+        "retention": 0.35
+      },
+      {
+        "drop_sectors": [],
+        "kind": "geometry",
+        "name": "raw_geometry_35_bil_gold_10y",
+        "parking": [
+          {
+            "asset": "BIL",
+            "weight": 0.5
+          },
+          {
+            "asset": "GLD_10y",
+            "weight": 0.5
+          }
+        ],
+        "retention": 0.35
+      },
+      {
+        "drop_sectors": [],
+        "kind": "geometry",
+        "name": "raw_geometry_35_gold_10y",
+        "parking": [
+          {
+            "asset": "GLD_10y",
+            "weight": 1.0
+          }
+        ],
+        "retention": 0.35
+      },
+      {
+        "drop_sectors": [],
+        "kind": "benchmark",
+        "name": "SPY_buy_and_hold",
+        "parking": [
+          {
+            "asset": "BIL",
+            "weight": 1.0
+          }
+        ],
+        "retention": 1.0
+      }
+    ],
+    "cash_annual_return": 0.0,
+    "cash_buffer": 0.02,
+    "contributions": [
+      {
+        "amount": 150000.0,
+        "month": 12
+      }
+    ],
+    "cost_solver_iterations": 100,
+    "cost_solver_tolerance": 1e-12,
+    "days_per_month": 21,
+    "estimation_month": "2026-09",
+    "extra_parking_assets": [
+      {
+        "alpha_source": "historical 2016-11-04..2026-11-05 Yahoo GLD vs SPY daily log regression (beta 0.103; total about 11.7%/yr)",
+        "annual_log_alpha": 0.0962,
+        "date_column": "Date",
+        "name": "GLD_10y",
+        "price_column": "Close",
+        "price_file": "data/external/yahoo_cache/GLD.csv"
+      }
+    ],
+    "fee_bps": 5.0,
+    "geometry": {
+      "eigenvalue_floor": 1e-08,
+      "enter_quantile": 0.15,
+      "exit_quantile": 0.35,
+      "reference_windows": 252,
+      "window": 60
+    },
+    "horizon_months": 72,
+    "initial_review_date": "2026-10-30",
+    "initial_risk_off": false,
+    "initial_wealth": 300000.0,
+    "models": [
+      "gaussian",
+      "ms_t_factor",
+      "bates"
+    ],
+    "output_dir": "outputs/geometry_gold10y_6y_20261106",
+    "parking_annual_return": 0.0415,
+    "parking_assumption": "constant_net_Treasury_bill_yield_proxy_not_actual_BIL_paths",
+    "paths": 10000,
+    "save_raw_paths": true,
+    "seed": 2026120401,
+    "slippage_bps": 5.0,
+    "terminal_liquidation_cost": true
+  },
+  "geometry_source": "unscaled current target-weight sector sleeves",
+  "initial_review_excludes_date": "2026-10-30",
+  "initial_risk_off": false,
+  "joint_daily_rows": 1489,
+  "limitations": [
+    "Retrospective overlay selected after viewing historical results; not independent validation.",
+    "Monthly return-model state uses the last available cached factor month; daily geometry has a later price-history cutoff.",
+    "Daily bridges add empirical joint within-month variation, not native daily HMM/Bates dynamics.",
+    "Daily adjusted-return geometry differs from price-only QC signals.",
+    "21-session model months and next-month first daily close approximate calendar-month/hourly execution.",
+    "Constant Treasury-bill yield is a parking proxy, not a forecast of actual BIL price/yield paths.",
+    "Current constituents/sector labels/annual target weights remain fixed; future stock selection is not simulated.",
+    "Conditional Monte Carlo intervals exclude parameter, model and daily-bridge uncertainty."
+  ],
+  "math_source_hash": "97d3b8c670dd8ae3e9e2c136fbb5d6c5b802b8c4f8f9b0daeaca26065f06aa20",
+  "model_config": {
+    "archive_dir": "research/corrected_joint_forecast",
+    "base_config": "configs/verified_original.yaml",
+    "batch_size": 1000,
+    "bates": {
+      "absolute_monthly_mean_tolerance": 0.0003,
+      "audit_months": 1,
+      "audit_paths": 30000,
+      "audit_substeps_per_day": [
+        1,
+        4,
+        16
+      ],
+      "derivative_step": 0.001,
+      "headline_substeps_per_day": 4,
+      "ode_atol": 1e-12,
+      "ode_rtol": 1e-10,
+      "quadrature_points": 128,
+      "relative_vol_grid_tolerance": 0.05,
+      "risk_parameter_draws": 24,
+      "sigma_tolerance": 5.0
+    },
+    "benchmark_date_column": "Date",
+    "benchmark_file": "data/external/yahoo_cache/SPY.csv",
+    "benchmark_price_column": "Close",
+    "benchmark_ticker": "SPY",
+    "central_paths": 30000,
+    "mean": {
+      "covariance_eigenvalue_floor": 1e-12,
+      "eb_optimizer_tolerance": 1e-12,
+      "factor_lookback_months": null,
+      "hac_lags": 12,
+      "minimum_asset_months": 60
+    },
+    "models": [
+      "ms_t_factor",
+      "gaussian",
+      "bates"
+    ],
+    "output_dir": "outputs/corrected_joint_forecast",
+    "policies": [
+      "annual",
+      "buy_and_hold"
+    ],
+    "rf_forecast_recent_months": 12,
+    "risk_free_column": "RF",
+    "seed": 20261106100,
+    "sharpe_risk_free_annual": 0.035,
+    "targets": [
+      800000.0,
+      850000.0,
+      890000.0,
+      900000.0
+    ],
+    "terminal_liquidation_cost": true,
+    "transaction_cost_bps": [
+      0.0,
+      10.0
+    ],
+    "uncertainty": {
+      "calibration_bootstrap_block_months": 12.0,
+      "inner_paths": 1500,
+      "maximum_failure_fraction": 0.1,
+      "outer_draws": 48,
+      "probability_quantiles": [
+        0.05,
+        0.5,
+        0.95
+      ],
+      "workers": 2
+    },
+    "validation": {
+      "coverage90_max": 0.98,
+      "coverage90_min": 0.82,
+      "evaluation_start": "2019-01",
+      "horizons_months": [
+        1,
+        12
+      ],
+      "interval_levels": [
+        0.5,
+        0.9
+      ],
+      "mean_origin_step_months": 12,
+      "origin_step_months": 3,
+      "paths": 2000,
+      "refit_every_months": 36,
+      "selection_end": "2018-12",
+      "start": "2000-01",
+      "var_levels": [
+        0.95,
+        0.99
+      ]
+    },
+    "weights_file": "research/joint_allocation_comparison/weights.csv"
+  },
+  "monthly_fit_ends": "2026-09",
+  "sectors": [
+    "Broad Equity (ETF)",
+    "Communication Services",
+    "Consumer Discretionary",
+    "Consumer Staples",
+    "Energy",
+    "Financials",
+    "Health Care",
+    "Industrials",
+    "Information Technology",
+    "Materials",
+    "Real Estate"
+  ],
+  "source_hashes": {
+    "projections/configs/corrected_joint_forecast.yaml": "201051b6361b3c07650e2163fd9c8759e1604236f38a02916492b4ef242c316e",
+    "projections/configs/geometry_gold10y_6y.yaml": "ea3712bb1fb999d4ee699b45734b109e8117455ac3c1c7dc1c12f781d677f869",
+    "projections/src/portfolio_mc/research/geometry_forecast.py": "1a0ef6b4107065fa3109d5d580fa0a8e25ea3dba5d8723dbc6964e121f60719d",
+    "regime-detection/src/portfolio_regime/geometry.py": "1cc15dff6b3a930a319f266e2b5f46972a213a28de35dd94e0498d77ec847933"
+  },
+  "weights_hash": "50385df713e7e919fcbe27c315d12a60bf3bfadf319c5e85d63ebad1bfe9f031"
+}

@@ -1,0 +1,73 @@
+ticker,weight,sector,type
+FNDX,0.04999999999999989,Broad Equity (ETF),ETF
+GRMN,0.05,Information Technology,Stock
+VYM,0.05,Broad Equity (ETF),ETF
+FDVV,0.05,Broad Equity (ETF),ETF
+RECS,0.04999999999999999,Broad Equity (ETF),ETF
+MNST,0.04999999999999997,Consumer Staples,Stock
+SEIC,0.04589999999999996,Financials,Stock
+COST,0.015469367320900491,Consumer Staples,Stock
+LRGF,0.028690052639123442,Broad Equity (ETF),ETF
+ADBE,0.007,Information Technology,Stock
+APPF,0.027970865175554204,Information Technology,Stock
+SPMO,0.03161542697939717,Broad Equity (ETF),ETF
+OEF,0.01869452038147957,Broad Equity (ETF),ETF
+DIS,0.02045895288544491,Communication Services,Stock
+EL,0.01753063267909956,Consumer Staples,Stock
+GOOG,0.007000000000000014,Communication Services,Stock
+VCTR,0.0070000000000000505,Financials,Stock
+RMD,0.01368732111552682,Health Care,Stock
+EW,0.010180573199815803,Health Care,Stock
+GARP,0.007,Broad Equity (ETF),ETF
+AVGO,0.029560576934492388,Information Technology,Stock
+SPYG,0.007,Broad Equity (ETF),ETF
+SCHG,0.007,Broad Equity (ETF),ETF
+WDC,0.009563832943437545,Information Technology,Stock
+SCHL,0.02166183972540846,Communication Services,Stock
+NYT,0.019156332359103575,Communication Services,Stock
+VRTX,0.022611960342425904,Health Care,Stock
+THC,0.01061712162196157,Health Care,Stock
+PSO,0.017845824378486058,Communication Services,Stock
+OHI,0.011300000000000001,Real Estate,Stock
+ASML,0.007,Information Technology,Stock
+META,0.007000000000000027,Communication Services,Stock
+CLS,0.009117883143579936,Information Technology,Stock
+NBIX,0.012655753710151178,Health Care,Stock
+EXEL,0.013747270010118742,Health Care,Stock
+FAST,0.005062500000000001,Industrials,Stock
+SBUX,0.007393799252798119,Consumer Discretionary,Stock
+PODD,0.007,Health Care,Stock
+CNQ,0.004500000000000057,Energy,Stock
+SPOT,0.007,Communication Services,Stock
+CAMT,0.00749857914313682,Information Technology,Stock
+MU,0.007000000000000029,Information Technology,Stock
+KLAC,0.007000000000000012,Information Technology,Stock
+INOD,0.011746784094527906,Information Technology,Stock
+AMKR,0.007,Information Technology,Stock
+ANET,0.007916414558110714,Information Technology,Stock
+INCY,0.007,Health Care,Stock
+NFLX,0.007,Communication Services,Stock
+NVDA,0.007,Information Technology,Stock
+TSM,0.014125064007160517,Information Technology,Stock
+TTD,0.008677050651557064,Communication Services,Stock
+ROST,0.006356200747201835,Consumer Discretionary,Stock
+B,0.004500000000000052,Materials,Stock
+WTS,0.005062500000000001,Industrials,Stock
+RL,0.005625000000000025,Consumer Discretionary,Stock
+TGT,0.005625000000000024,Consumer Discretionary,Stock
+MLI,0.005062500000000001,Industrials,Stock
+VLO,0.004500000000000001,Energy,Stock
+RTX,0.008794697968720374,Industrials,Stock
+FIX,0.005062500000000021,Industrials,Stock
+LMT,0.005062500000000001,Industrials,Stock
+NVT,0.005062500000000055,Industrials,Stock
+VRT,0.005830302031279675,Industrials,Stock
+KGC,0.004500000000000096,Materials,Stock
+OGC,0.004500000000000005,Materials,Stock
+SU,0.004500000000000008,Energy,Stock
+MGY,0.004500000000000001,Energy,Stock
+EOG,0.004500000000000001,Energy,Stock
+AEM,0.004500000000000023,Materials,Stock
+AU,0.006999999999999832,Materials,Stock
+CHRD,0.008000000000000012,Energy,Stock
+PR,0.004500000000000013,Energy,Stock

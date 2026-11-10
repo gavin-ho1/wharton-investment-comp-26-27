@@ -1,0 +1,342 @@
+{
+ "ADBE": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "AEM": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "AMKR": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "ANET": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "APPF": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "ASML": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "AU": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "AVGO": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "B": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "CAMT": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "CHRD": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "CLS": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "CNQ": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "COST": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "DIS": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "EFIV": {
+  "downloaded_at": "2026-11-06T06:28:10+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "EL": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "EOG": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "EW": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "EXEL": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "FAST": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "FDVV": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "FIX": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "FLQL": {
+  "downloaded_at": "2026-11-06T06:28:10+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "FNDX": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "GARP": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "GC=F": {
+  "downloaded_at": "2026-11-06T06:48:25+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "GLD": {
+  "downloaded_at": "2026-11-06T06:48:25+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "GOOG": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "GRMN": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "INCY": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "INOD": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "IUS": {
+  "downloaded_at": "2026-11-06T06:28:10+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "KGC": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "KLAC": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "LMT": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "LRGF": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "META": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "MGY": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "MLI": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "MNST": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "MU": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "NBIX": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "NFLX": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "NVDA": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "NVT": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "NYT": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "OEF": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "OGC": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "OHI": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "PODD": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "PR": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "PSO": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "QLC": {
+  "downloaded_at": "2026-11-06T06:28:10+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "RECS": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "RL": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "RMD": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "ROST": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "RTX": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "SBUX": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "SCHG": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "SCHL": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "SEIC": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "SFY": {
+  "downloaded_at": "2026-11-06T06:28:10+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "SPMO": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "SPOT": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "SPY": {
+  "downloaded_at": "2026-11-06T06:23:36+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "SPYG": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "STXF": {
+  "downloaded_at": "2026-11-06T06:28:10+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "SU": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "TGT": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "THC": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "TSM": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "TTD": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "USNZ": {
+  "downloaded_at": "2026-11-06T06:28:10+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "VCTR": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "VLO": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "VRT": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "VRTX": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "VYM": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "WDC": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "WTS": {
+  "downloaded_at": "2026-11-06T00:30:00+00:00",
+  "source": "yfinance auto_adjust=True (start 1995-01-01)"
+ },
+ "^FVX": {
+  "downloaded_at": "2026-11-06T06:48:25+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "^IRX": {
+  "downloaded_at": "2026-11-06T06:23:36+00:00",
+  "source": "yfinance auto_adjust=True"
+ },
+ "^TYX": {
+  "downloaded_at": "2026-11-06T06:48:25+00:00",
+  "source": "yfinance auto_adjust=True"
+ }
+}

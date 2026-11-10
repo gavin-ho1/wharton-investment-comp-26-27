@@ -1,0 +1,22 @@
+{
+  "canonical_file": "data/wharton/weights.csv",
+  "frozen_file": "research/settled_original_20261106/weights.csv",
+  "canonical_sha256": "655ab1b3dd7e7a5cab726953de7461bbed8e9345e3a956f9219fe8e15d73204a",
+  "frozen_sha256": "655ab1b3dd7e7a5cab726953de7461bbed8e9345e3a956f9219fe8e15d73204a",
+  "source_optimizer_sha256": "a6f99e63ec9dbe8011c6e24adbff8ac29660c9f428ad372fc317a51b7c21dce5",
+  "reimport_weights_byte_identical": true,
+  "reimport_max_weight_difference": 0.0,
+  "constraints": {
+    "meaningful_holdings": 72,
+    "material_weight": 0.004,
+    "deletions_or_immaterial": [],
+    "max_weight": 0.05
+  },
+  "stocks": 62,
+  "etfs": 10,
+  "weight_sum": 1.000000000000012,
+  "top10_weight": 0.3693629778920443,
+  "source_commit_before_freeze": "26fea9ed25a1a257f626af1760769a11819fa119",
+  "full_optimizer_reexecution_verified": false,
+  "note": "Exact delivered outputs frozen; deterministic import independently reproduced. Current price cache fingerprints are not proof of identity with the inputs at original optimization time."
+}

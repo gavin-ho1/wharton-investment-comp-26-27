@@ -1,0 +1,42 @@
+[
+  {
+    "case": "annual_control",
+    "mean_terminal_difference": 0.0,
+    "paired_mean_difference_mc_se": 0.0,
+    "paired_probability_difference_mc_se": 0.0,
+    "target_probability_difference": 0.0,
+    "target_wealth": 900000.0
+  },
+  {
+    "case": "raw_geometry_35",
+    "mean_terminal_difference": -145415.83131641938,
+    "paired_mean_difference_mc_se": 2130.8462173470803,
+    "paired_probability_difference_mc_se": 0.003649716707253362,
+    "target_probability_difference": -0.103,
+    "target_wealth": 900000.0
+  },
+  {
+    "case": "raw_geometry_50",
+    "mean_terminal_difference": -114743.41983810565,
+    "paired_mean_difference_mc_se": 1710.80195226218,
+    "paired_probability_difference_mc_se": 0.003157691102896249,
+    "target_probability_difference": -0.0728,
+    "target_wealth": 900000.0
+  },
+  {
+    "case": "fixed_bil_84",
+    "mean_terminal_difference": -107487.23200485416,
+    "paired_mean_difference_mc_se": 1218.1032207351666,
+    "paired_probability_difference_mc_se": 0.0024759396252135813,
+    "target_probability_difference": -0.0656,
+    "target_wealth": 900000.0
+  },
+  {
+    "case": "SPY_buy_and_hold",
+    "mean_terminal_difference": -242439.63256190842,
+    "paired_mean_difference_mc_se": 2313.4729007267238,
+    "paired_probability_difference_mc_se": 0.004214832438098592,
+    "target_probability_difference": -0.2158,
+    "target_wealth": 900000.0
+  }
+]

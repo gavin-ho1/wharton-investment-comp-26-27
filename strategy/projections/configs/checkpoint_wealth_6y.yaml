@@ -1,0 +1,4 @@
+forecast_config: configs/geometry_checkpoint_6y.yaml
+checkpoint_months: [48, 72]
+verify_against: research/geometry_droptech_gold_6y/terminal_wealth/terminal_wealth_bates.csv
+output_file: research/geometry_droptech_gold_6y/checkpoint_wealth_bates.csv

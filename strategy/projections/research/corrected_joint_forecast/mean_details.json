@@ -1,0 +1,11 @@
+{
+  "alpha_prior_center": 0.0,
+  "alpha_prior_variance_estimated": 3.47233622533497e-05,
+  "factor_window": [
+    "1926-07",
+    "2026-09"
+  ],
+  "method": "OLS factor excess returns; joint HAC uncertainty; zero-centered empirical-Bayes alpha prior",
+  "numerically_regularized_alpha_eigenvalues": 0,
+  "rf_forecast_monthly_from_data": 0.0031469277243197555
+}

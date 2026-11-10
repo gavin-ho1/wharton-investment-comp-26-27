@@ -1,0 +1,33 @@
+{
+  "interpretation": "Same saved BS returns, covariance, budgets and bounds; no new MC fit. Estimated input-based metrics, not realized returns or forward validation.",
+  "independent_reproduction_max_error": 2.9091312692131055e-15,
+  "submitted": {
+    "estimated_annual_return": 0.1474673432010232,
+    "estimated_annual_volatility": 0.17172526386976683,
+    "estimated_sharpe": 0.6170748602336509,
+    "effective_holdings": 43.42227820692008,
+    "max_weight": 0.05,
+    "weight_sum": 1.000000000000012,
+    "max_sector_budget_error": 9.18709552877317e-15
+  },
+  "joint": {
+    "estimated_annual_return": 0.14642700524516297,
+    "estimated_annual_volatility": 0.16873283574415135,
+    "estimated_sharpe": 0.6218529119267763,
+    "effective_holdings": 37.48669723866231,
+    "max_weight": 0.05,
+    "weight_sum": 1.0000000000000004,
+    "max_sector_budget_error": 1.249000902703301e-16
+  },
+  "one_way_reallocation": 0.14146334102973054,
+  "max_abs_change_pp": 1.8108832640799983,
+  "mean_abs_change_pp": 0.3929537250825848,
+  "holdings_changed_over_0_1pp": 40,
+  "input_sha256": {
+    "original_script": "a6f99e63ec9dbe8011c6e24adbff8ac29660c9f428ad372fc317a51b7c21dce5",
+    "returns_file": "cf82c562909cc4266c2c4dfce25cbcf8df1a5238775ed4545932ad2fa14ac54e",
+    "covariance_file": "b86704236b0257a03ea5689b8f33996b634ab913a3be0b973118dbd7c34b94d5",
+    "budgets_file": "a2bc1bd2c7f82e7c8fd326c8b3eb8a8c98415258d4c3fab7b06b34eb822b2cfb"
+  },
+  "joint_optimizer_sha256": "e1d2d54f17347f1f035d8b97951151f25947b74fb1800cef62179cd71f841b59"
+}

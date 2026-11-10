@@ -1,0 +1,7 @@
+split,method,n_asset_forecasts,mean_squared_error
+evaluation,empirical_bayes,452,0.0010207147956758438
+evaluation,raw_alpha,452,0.0009387979182216063
+evaluation,zero_alpha,452,0.0010380574629317186
+selection,empirical_bayes,904,0.0012758751777856951
+selection,raw_alpha,904,0.001414764336658836
+selection,zero_alpha,904,0.0012823239984094796
