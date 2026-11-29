@@ -1,0 +1,154 @@
+{
+  "retrieved_on": "2026-11-10",
+  "funds": [
+    {
+      "ticker": "FNDX",
+      "file": "inputs/raw/FNDX.json",
+      "url": "https://tickerinside.com/api/v1/fund/fndx.json",
+      "holdings_as_of": "2026-08-31",
+      "sha256": "dc7c224e124f1d258201c3c11dc689802210d5bd48aa3bc0f46228f9dabf79ab",
+      "source_layer": "sec_nport",
+      "citation": "TickerInside, Schwab Fundamental U.S. Large Company ETF (FNDX), holdings from SEC Form N-PORT for the period ended 2026-08-31, filed 2026-10-27, https://tickerinside.com/etf/fndx/, CC BY 4.0"
+    },
+    {
+      "ticker": "VYM",
+      "file": "inputs/raw/VYM.json",
+      "url": "https://tickerinside.com/api/v1/fund/vym.json",
+      "holdings_as_of": "2026-07-31",
+      "sha256": "1019f6f41d57bf9ded5e02fdbf4c6714a0b49d39df9c3414f45a30b8f9661e39",
+      "source_layer": "sec_nport",
+      "citation": "TickerInside, Vanguard High Dividend Yield ETF (VYM), holdings from SEC Form N-PORT for the period ended 2026-07-31, filed 2026-09-28, https://tickerinside.com/etf/vym/, CC BY 4.0"
+    },
+    {
+      "ticker": "FDVV",
+      "file": "inputs/raw/FDVV.json",
+      "url": "https://tickerinside.com/api/v1/fund/fdvv.json",
+      "holdings_as_of": "2026-07-31",
+      "sha256": "deb2b1a5e6f76a5bd984af3fdab63a24aa69bf03af00874f14381a6a24595965",
+      "source_layer": "sec_nport",
+      "citation": "TickerInside, Fidelity High Dividend ETF (FDVV), holdings from SEC Form N-PORT for the period ended 2026-07-31, filed 2026-09-23, https://tickerinside.com/etf/fdvv/, CC BY 4.0"
+    },
+    {
+      "ticker": "RECS",
+      "file": "inputs/raw/RECS.json",
+      "url": "https://tickerinside.com/api/v1/fund/recs.json",
+      "holdings_as_of": "2026-07-31",
+      "sha256": "01a92dfe337c958dba692727437b81ba11151d3eddc05a042da0dd4a53e43885",
+      "source_layer": "sec_nport",
+      "citation": "TickerInside, Columbia Research Enhanced Core ETF (RECS), holdings from SEC Form N-PORT for the period ended 2026-07-31, filed 2026-09-28, https://tickerinside.com/api/v1/fund/recs.json, CC BY 4.0"
+    },
+    {
+      "ticker": "LRGF",
+      "file": "inputs/raw/LRGF.json",
+      "url": "https://tickerinside.com/api/v1/fund/lrgf.json",
+      "holdings_as_of": "2026-11-09",
+      "sha256": "498df00a9e69b7c9d19afa45e49a7b68c28f942d722ea8291c4e503a74e32e1a",
+      "source_layer": "issuer",
+      "citation": "TickerInside, iShares U.S. Equity Factor ETF (LRGF), holdings from the issuer's file of 2026-11-09, https://tickerinside.com/etf/lrgf/, CC BY 4.0"
+    },
+    {
+      "ticker": "SPMO",
+      "file": "inputs/raw/SPMO.json",
+      "url": "https://tickerinside.com/api/v1/fund/spmo.json",
+      "holdings_as_of": "2026-08-31",
+      "sha256": "870410ae909db47e429a3c67d2d5c5a303c76ae13178d7f8b9abf1778ce56474",
+      "source_layer": "sec_nport",
+      "citation": "TickerInside, Invesco S&P 500 Momentum ETF (SPMO), holdings from SEC Form N-PORT for the period ended 2026-08-31, filed 2026-10-30, https://tickerinside.com/etf/spmo/, CC BY 4.0"
+    },
+    {
+      "ticker": "OEF",
+      "file": "inputs/raw/OEF.json",
+      "url": "https://tickerinside.com/api/v1/fund/oef.json",
+      "holdings_as_of": "2026-11-09",
+      "sha256": "96300eb7dbc99c4ec07eda88629120740b322e23d4595729788252f0abc61bee",
+      "source_layer": "issuer",
+      "citation": "TickerInside, iShares S&P 100 ETF (OEF), holdings from the issuer's file of 2026-11-09, https://tickerinside.com/etf/oef/, CC BY 4.0"
+    },
+    {
+      "ticker": "GARP",
+      "file": "inputs/raw/GARP.json",
+      "url": "https://tickerinside.com/api/v1/fund/garp.json",
+      "holdings_as_of": "2026-11-09",
+      "sha256": "4f2e744f5d3a612c1ad9e6b818dae7d2b9088f8a4f70a12fa9b56861eebf5825",
+      "source_layer": "issuer",
+      "citation": "TickerInside, iShares MSCI USA Quality GARP ETF (GARP), holdings from the issuer's file of 2026-11-09, https://tickerinside.com/etf/garp/, CC BY 4.0"
+    },
+    {
+      "ticker": "SPYG",
+      "file": "inputs/raw/SPYG.json",
+      "url": "https://tickerinside.com/api/v1/fund/spyg.json",
+      "holdings_as_of": "2026-11-09",
+      "sha256": "e33e5ac973e661dfa5570aecb825a54f8edb77d212fe98e9fd664c3c49841cbc",
+      "source_layer": "issuer",
+      "citation": "TickerInside, SPDR Portfolio S&P 500 Growth ETF (SPYG), holdings from the issuer's file of 2026-11-09, https://tickerinside.com/etf/spyg/, CC BY 4.0"
+    },
+    {
+      "ticker": "SCHG",
+      "file": "inputs/raw/SCHG.json",
+      "url": "https://tickerinside.com/api/v1/fund/schg.json",
+      "holdings_as_of": "2026-08-31",
+      "sha256": "f3c9e5993d4a27672ef3dca3c5a8f1f19703fc7cc09b5dabe0ae9d7b7b329a59",
+      "source_layer": "sec_nport",
+      "citation": "TickerInside, Schwab U.S. Large-Cap Growth ETF (SCHG), holdings from SEC Form N-PORT for the period ended 2026-08-31, filed 2026-10-27, https://tickerinside.com/etf/schg/, CC BY 4.0"
+    },
+    {
+      "ticker": "XLC",
+      "file": "inputs/raw/XLC.json",
+      "url": "https://tickerinside.com/api/v1/fund/xlc.json",
+      "holdings_as_of": "2026-11-09",
+      "sha256": "f91f9c69c04e0b173d15bdfe53209b86f1c6b1ecbecead4d00e2aacf2357c874",
+      "source_layer": "issuer",
+      "citation": "TickerInside, Communication Services Select Sector SPDR Fund (XLC), holdings from the issuer's file of 2026-11-09, https://tickerinside.com/etf/xlc/, CC BY 4.0"
+    },
+    {
+      "ticker": "VOX",
+      "file": "inputs/raw/VOX.json",
+      "url": "https://tickerinside.com/api/v1/fund/vox.json",
+      "holdings_as_of": "2026-08-31",
+      "sha256": "20aa30cc4bc4315c82bf25e85cf3804b748d405149a234e25b7a907efb6bfa43",
+      "source_layer": "sec_nport",
+      "citation": "TickerInside, Vanguard Communication Services ETF (VOX), holdings from SEC Form N-PORT for the period ended 2026-08-31, filed 2026-10-29, https://tickerinside.com/etf/vox/, CC BY 4.0"
+    },
+    {
+      "ticker": "FCOM",
+      "file": "inputs/raw/FCOM.json",
+      "url": "https://tickerinside.com/api/v1/fund/fcom.json",
+      "holdings_as_of": "2026-07-31",
+      "sha256": "466d736623b5c1c0930d589a59790450110042b96e4fcae9e18d478dbfe81f8b",
+      "source_layer": "sec_nport",
+      "citation": "TickerInside, Fidelity MSCI Communication Services Index ETF (FCOM), holdings from SEC Form N-PORT for the period ended 2026-07-31, filed 2026-09-23, https://tickerinside.com/api/v1/fund/fcom.json, CC BY 4.0"
+    }
+  ],
+  "sector_references": [
+    {
+      "file": "inputs/raw/IWB.csv",
+      "sha256": "89ee1fd3e9eb3cc84b3e9a5582779f0c07633b21598b5b1bab1714428e21217e",
+      "url": "https://www.ishares.com/us/products/239707/ishares-russell-1000-etf/latest-holdings.csv"
+    },
+    {
+      "file": "inputs/raw/IWM.csv",
+      "sha256": "9be2a014c3a6585a281cb1d30ae47a088f18b3f34a4f6029b5c3dfde1334a330",
+      "url": "https://www.ishares.com/us/products/239710/ishares-russell-2000-etf/latest-holdings.csv"
+    },
+    {
+      "file": "inputs/raw/EFA.csv",
+      "sha256": "6bcefe0d29839e6ec40d47064f929664f367ca8d73d176fd91c0a2caa17076a6",
+      "url": "https://www.ishares.com/us/products/239623/ishares-msci-eafe-etf/latest-holdings.csv"
+    },
+    {
+      "file": "inputs/raw/OEF-sectors.csv",
+      "sha256": "875ab275f3f82fa78a9a82c68592833913573e73e3aef693cf607824a3c04079",
+      "url": "https://www.ishares.com/us/products/239723/ishares-s-p-100-etf/latest-holdings.csv"
+    },
+    {
+      "file": "inputs/raw/LRGF-sectors.csv",
+      "sha256": "70ff009ccf6696bc3a3d257415afd9cb49dfe2543d384649b67943e8380ca5a2",
+      "url": "https://www.ishares.com/us/products/272824/ishares-u-s-equity-factor-etf/latest-holdings.csv"
+    },
+    {
+      "file": "inputs/raw/GARP-sectors.csv",
+      "sha256": "d664dce73aa6f2e6f2760f950c17fb6714c8ebb3b7e4c571679e261aad36b0aa",
+      "url": "https://www.ishares.com/us/products/312212/ishares-msci-usa-quality-garp-etf/latest-holdings.csv"
+    }
+  ]
+}

@@ -1,97 +1,31 @@
 #!/usr/bin/env python3
-# portfolio/bayes_stein.py
-#
-# Bayes-Stein shrinkage of expected returns, with the return vector and the covariance
-# coming from a Monte Carlo simulation instead of the historical sample averages.
-#
-# Why this exists: sample (or simulated-from-history) mean returns are estimated so badly
-# that mean-variance optimization piles into whichever names happened to look good. Jorion's
-# Bayes-Stein estimator shrinks every expected return toward the return of the minimum-
-# variance portfolio, with a data-driven shrinkage intensity (phi). Here the thing being
-# shrunk is NOT a historical average: it is the expected return implied by a forward-looking
-# Monte Carlo (Bates = Heston stochastic volatility + Merton jumps), whose drift is the
-# market-implied equilibrium return rf + delta * Sigma * w_prior (plus optional views).
-#
-# Two ways to run it (ALLOCATION_MODE):
-#
-#   forward      the expected returns are forward-looking: equilibrium drift, Bates Monte
-#                Carlo, then Bayes-Stein shrinkage of the simulated means.
-#   historical   "pure" Bayes-Stein: sample means and the covariance estimator on the same
-#                window, then Jorion's shrinkage. No equilibrium, no views, no simulation in
-#                the estimate (paths are still drawn for the 7-year outcome distribution).
-#
-# Both modes share the same risk model, shrinkage and optimizer, and either can be run with
-# industry/sector sleeves first:
-#
-#   stage 1  sector budgets: either supplied by you (SECTOR_ALLOCATION dict) or solved from
-#            equal-weight sector portfolios. Each sleeve's total weight is fixed here.
-#   stage 2  within each sleeve, assets are optimized subject to that exact budget.
-#
-# Pipeline:
-#   1. download prices and clean them (bad prints and unadjusted splits are the single
-#      biggest source of nonsense numbers: one 25,000% day turns into a 3,900% volatility
-#      and a 76,000% expected return)
-#   2. estimate the correlation: Ledoit-Wolf (default), RMT Marchenko-Pastur clipping, or raw
-#   3. calibrate a Bates (Heston vol + jumps) or GARCH(1,1) model per asset from the
-#      return history (risk dynamics only; the expected return is always passed in)
-#   4. expected returns: equilibrium + Monte Carlo (forward) or sample means (historical)
-#   5. Jorion (1986) Bayes-Stein shrinkage toward the minimum-variance return
-#   6. stage 1 sector budgets, then stage 2 asset weights inside each sector
-#   7. report weights, shrinkage diagnostics, Monte Carlo outcomes, and the same statistics
-#      for the S&P 500 so the Sharpe ratio has a real reference point
-#
-# Setup (Terminal):
-#   python3 -m venv venv && source venv/bin/activate
-#   pip install numpy pandas scipy matplotlib seaborn yfinance
-# Run:
-#   python3 portfolio/bayes_stein.py                  # forward mode, OBJECTIVE below
-#   python3 portfolio/bayes_stein.py utility          # return minus risk penalty
-#   python3 portfolio/bayes_stein.py min_variance     # ignore returns entirely
-#   python3 portfolio/bayes_stein.py pure             # pure Bayes-Stein (historical)
-#   python3 portfolio/bayes_stein.py pure sectors     # ... sector budgets solved first
-#   python3 portfolio/bayes_stein.py --sectors        # forward mode, sector budgets first
-#   python3 portfolio/bayes_stein.py --cov rmt --bs jorion
-#   python3 portfolio/bayes_stein.py --cov sample --bs classic
-#   python3 portfolio/bayes_stein.py garch             # GARCH(1,1) Monte Carlo instead of Bates
-#   python3 portfolio/bayes_stein.py pure garch sectors
-#   python3 portfolio/bayes_stein.py garch --cov rmt --sectors
-#   python3 portfolio/bayes_stein.py garch --no-sectors      # ignore SECTOR_ALLOCATION
-#   python3 portfolio/bayes_stein.py garch --sectors=optimize  # solve budgets, replacing it
-#
-# The Monte Carlo engine is carried in this file (it is the same Bates model the repo used in
-# bates_mc.py), so this folder stays a single self-contained script.
+# Bayes-Stein shrinkage of simulated returns, with sector budgets and holding caps.
 
 import logging
 import sys
 import numpy as np
 import pandas as pd
 import matplotlib
-matplotlib.use("Agg")                      # save figures to file; no window needed
+matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import seaborn as sns
 from scipy.optimize import minimize
 from scipy.signal import lfilter
 from scipy.special import gammaln
 
-logging.getLogger("yfinance").setLevel(logging.CRITICAL)   # keep Yahoo's noise out of the report
+logging.getLogger("yfinance").setLevel(logging.CRITICAL)
 
-# ============================== EDIT THESE ==============================
+# EDIT THESE
 # ETFs. Any fund goes here: sector SPDRs, dividend/quality funds, bond funds, etc.
 ETF_TICKERS = [
     "GARP", "LRGF", "OEF", "RECS", "FNDX", "FDVV", "SCHG", "SPYG", "SPMO", "VYM",
 ]
 
-# Individual stocks.
 STOCK_TICKERS = [
     "MU", "NVDA", "EXEL", "AU", "OGC", "KGC", "THC", "B", "INCY", "AEM", "PR", "SU", "VLO", "APPF", "VCTR", "SEIC", "NBIX", "EOG", "GRMN", "MLI", "ADBE", "NYT", "WDC", "VRTX", "FAST", "MNST", "CHRD", "EW", "FIX", "PODD", "CNQ", "WTS", "TTD", "RL", "OHI", "META", "RMD", "ROST", "MGY", "GOOG", "LMT", "RTX", "ASML", "TSM", "INOD", "ANET", "AVGO", "VRT", "CLS", "NVT", "AMKR", "CAMT", "KLAC", "PSO", "SCHL", "DIS", "NFLX", "SPOT", "COST", "TGT", "SBUX", "EL",
 ]
 
-# ---- Sector / industry sleeves ----
-# Stage 1 allocates to these groups; stage 2 splits each group's budget across its assets.
-# Labels are arbitrary strings: the 11 GICS sectors below, or your own industry names
-# (e.g. "Semiconductors", "Software - Infrastructure") - only the string matters. Tickers
-# missing here are looked up on Yahoo and cached; anything still unknown goes to
-# "Unclassified" and receives no budget, so add new tickers here when you want control.
+# Stage 1 fixes sector budgets; stage 2 allocates within those constraints.
 SECTOR_MAP = {
     # Broad funds span every sector, so they get one sleeve of their own rather than an
     # invented look-through split.
@@ -100,7 +34,6 @@ SECTOR_MAP = {
     "FNDX": "Broad Equity (ETF)", "FDVV": "Broad Equity (ETF)",
     "SCHG": "Broad Equity (ETF)", "SPYG": "Broad Equity (ETF)",
     "SPMO": "Broad Equity (ETF)", "VYM": "Broad Equity (ETF)",
-    # Information Technology
     "MU": "Information Technology", "NVDA": "Information Technology",
     "APPF": "Information Technology", "GRMN": "Information Technology",
     "ADBE": "Information Technology", "WDC": "Information Technology",
@@ -109,38 +42,28 @@ SECTOR_MAP = {
     "AVGO": "Information Technology", "CLS": "Information Technology",
     "AMKR": "Information Technology", "CAMT": "Information Technology",
     "KLAC": "Information Technology",
-    # Health Care
     "EXEL": "Health Care", "THC": "Health Care", "INCY": "Health Care",
     "NBIX": "Health Care", "VRTX": "Health Care", "EW": "Health Care",
     "PODD": "Health Care", "RMD": "Health Care",
-    # Materials
     "AU": "Materials", "OGC": "Materials", "KGC": "Materials",
     "B": "Materials", "AEM": "Materials",
-    # Energy
     "PR": "Energy", "SU": "Energy", "VLO": "Energy", "EOG": "Energy",
     "CHRD": "Energy", "CNQ": "Energy", "MGY": "Energy",
-    # Financials
     "VCTR": "Financials", "SEIC": "Financials",
-    # Industrials
     "MLI": "Industrials", "FAST": "Industrials", "FIX": "Industrials",
     "WTS": "Industrials", "LMT": "Industrials", "RTX": "Industrials",
     "VRT": "Industrials", "NVT": "Industrials",
-    # Communication Services
     "NYT": "Communication Services", "TTD": "Communication Services",
     "META": "Communication Services", "GOOG": "Communication Services",
     "PSO": "Communication Services", "SCHL": "Communication Services",
     "DIS": "Communication Services", "NFLX": "Communication Services",
     "SPOT": "Communication Services",
-    # Consumer Discretionary
     "RL": "Consumer Discretionary", "ROST": "Consumer Discretionary",
     "TGT": "Consumer Discretionary", "SBUX": "Consumer Discretionary",
-    # Consumer Staples
     "MNST": "Consumer Staples", "COST": "Consumer Staples", "EL": "Consumer Staples",
-    # Real Estate
     "OHI": "Real Estate",
 }
 
-# Yahoo's sector labels -> the names used above (only needed for tickers not in SECTOR_MAP).
 YAHOO_TO_GICS = {
     "Technology": "Information Technology",
     "Healthcare": "Health Care",
@@ -155,8 +78,7 @@ YAHOO_TO_GICS = {
     "Real Estate": "Real Estate",
 }
 
-# ---- Data ----
-LOOKBACK_YEARS = 7          # estimation window for the risk model
+LOOKBACK_YEARS = 6          # estimation window for the risk model
 FREQ = "daily"              # 'daily' or 'weekly'
 MIN_COVERAGE = 0.95         # drop tickers with less history than this share of the window
 RISK_FREE_RATE = 0.0415     # annual, used for Sharpe and for the equilibrium drift
@@ -164,12 +86,12 @@ RET_CLIP = 0.50             # single-period move beyond +/-50% is treated as a b
 MAX_ANN_VOL = 1.50          # drop assets whose cleaned volatility still exceeds this (annual)
 MAX_EXPECTED_RETURN = 0.35  # guard rail: equilibrium drift is clipped into this band
 MAX_EXPECTED_LOSS = -0.10
-BENCHMARK = "SPY"           # S&P 500 proxy used for the Sharpe comparison
+BENCHMARK = "SPY"
 
-# ---- Monte Carlo (Bates: Heston volatility + Merton jumps) ----
+# Monte Carlo (Bates: Heston volatility + Merton jumps)
 MC_PATHS = 2000             # simulated futures
-MC_YEARS = 7                # how far ahead each path runs (also the horizon behind every CAGR)
-MC_SEED = 42                # same seed = reproducible weights
+MC_YEARS = 6                # how far ahead each path runs (also the horizon behind every CAGR)
+MC_SEED = 42
 JUMP_Z = 4.0                # a move this many typical-sizes big counts as a jump
 
 # Volatility engine used for every simulation (estimation, outcomes, S&P projection):
@@ -179,7 +101,7 @@ JUMP_Z = 4.0                # a move this many typical-sizes big counts as a jum
 SIM_ENGINE = "bates"
 GARCH_NU_GRID = (4.0, 6.0, 9.0, 15.0, np.inf)   # innovation dof tried (one shared, pooled MLE)
 
-# ---- Forward-looking drift (this is what replaces historical average returns) ----
+# Forward-looking drift (this is what replaces historical average returns)
 # Equilibrium (reverse-optimized) returns: mu = rf + RISK_AVERSION * Sigma * w_prior.
 # Nothing here looks at how well a ticker did over the lookback window.
 PRIOR_WEIGHTS = "equal"     # 'equal', or a dict {ticker: weight} for a custom prior portfolio
@@ -191,17 +113,12 @@ FORWARD_VIEWS = {
     # "HDV": 0.06,
 }
 
-# ---- Bayes-Stein shrinkage ----
-# T = how many independent observations the expected-return estimate is effectively based on.
-#   None -> historical mode uses the monthly-equivalent count (T * 12 / periods, e.g. 81 for
-#           seven years of daily data: daily means are not 1,710 independent draws).
-#           Forward mode uses the full window: the simulated means are model outputs, so
-#           shrinking them as if T were small would discard the model's information (they
-#           still carry roughly 0.3-0.4% Monte Carlo noise on 2,000 paths).
-# Set a number to override both. Lower T = stronger shrinkage toward the min-variance return.
+# Historical mode uses a monthly-equivalent observation count; forward mode uses the full
+# window.
+# Lower T increases shrinkage toward the minimum-variance return.
 BS_EFFECTIVE_OBS = None
 
-# ---- Allocation architecture ----
+# Allocation architecture
 # 'forward'    : equilibrium drift -> Bates Monte Carlo -> Bayes-Stein (original pipeline)
 # 'historical' : sample means + the covariance estimator -> Bayes-Stein ("pure" BS)
 ALLOCATION_MODE = "forward"
@@ -211,7 +128,7 @@ ALLOCATION_MODE = "forward"
 #   'classic' the previous version (Sigma as estimated); kept for comparison
 BS_METHOD = "jorion"
 
-# Correlation estimator, applied BEFORE the shrinkage:
+# Correlation estimator, applied before the shrinkage:
 #   'ledoit_wolf' constant-correlation shrinkage (default)
 #   'rmt'         Marchenko-Pastur eigenvalue clipping (same cleaner as src/covariance_cleaning.py)
 #   'sample'      raw sample matrix
@@ -232,25 +149,21 @@ SECTOR_LOOKUP = True        # look up sectors on Yahoo for tickers missing from 
 MAX_SECTOR_WEIGHT = 0.35    # cap on one sleeve when stage 1 solves the budgets
 MIN_SECTOR_WEIGHT = 0.01    # floor used only when stage 1 solves the budgets
 
-# ---- Optimizer ----
+# Optimizer
 OBJECTIVE = "max_sharpe"    # 'max_sharpe', 'utility' or 'min_variance'
 MAX_WEIGHT = 0.05           # cap per position (0.05 = 5%)
 MIN_WEIGHT = 0.007          # floor per position; 0 lets some tickers be dropped to 0%
 OUTPUT_PREFIX = "bayes_stein"
 SHOW_HISTORICAL_REFERENCE = True    # print/keep in-sample averages next to the forward ones
 
-# ---- Contributions (dollars, not returns) ----
+# Contributions (dollars, not returns)
 # Money added at the START of the given year, 1 = today. {1: 300_000, 2: 150_000} means
 # 300k invested now and 150k twelve months from now. None or {} skips the money section.
 CONTRIBUTIONS = {1: 300_000, 2: 150_000}
-# ========================================================================
 
 PARAM_COLS = ["v0", "theta", "kappa", "xi", "rho", "lam", "mu_j", "sig_j"]
 
 
-# ----------------------------------------------------------------------
-# Small numerical helpers
-# ----------------------------------------------------------------------
 
 def _make_psd(matrix, floor=1e-10):
     """Symmetrizes a matrix and clips negative eigenvalues so it is usable in Cholesky."""
@@ -299,19 +212,9 @@ def _normalize(weights, max_w=None, min_w=None, total=1.0):
     return pd.Series(_fit_bounds(w.values, lo, hi, total), index=w.index)
 
 
-# ----------------------------------------------------------------------
-# Data
-# ----------------------------------------------------------------------
 
 def download_prices(tickers, years, chunk_size=20):
-    """
-    Daily adjusted closes from Yahoo Finance, one column per ticker.
-
-    Downloaded in small batches, because one bad symbol makes the whole yfinance request
-    fail (a 70-name list came back with 9 empty columns that way). Failed batches are
-    retried ticker by ticker; symbols Yahoo cannot serve land in
-    prices.attrs["failed_downloads"] instead of disappearing silently.
-    """
+    """Daily adjusted closes from Yahoo Finance, one column per ticker."""
     import yfinance as yf
     period = f"{years + 1}y"
     uniq = list(dict.fromkeys(tickers))
@@ -361,20 +264,7 @@ def download_prices(tickers, years, chunk_size=20):
 
 
 def prepare_returns(prices, tickers, years, min_coverage, freq):
-    """
-    Simple returns over the last `years`, cleaned of data errors.
-
-    Two things quietly produce impossible numbers if left alone:
-      * bad prints and unadjusted splits. CHRD's Yahoo history jumps from $0.07 to $18.84
-        in one day (a reverse split that was never back-adjusted). That single observation
-        gives the asset a 3,915% annualized volatility, which the equilibrium drift turns
-        into a 76,250% expected return and a Sharpe ratio of 19. Single-period moves beyond
-        +/-RET_CLIP are treated as errors: replaced with a zero return and reported.
-      * series that are broken rather than merely volatile: anything still above
-        MAX_ANN_VOL after cleaning is dropped with a reason.
-
-    Returns (returns, report), report = {"dropped": {ticker: reason}, "repaired": {ticker: n}}.
-    """
+    """Simple returns over the last `years`, cleaned of data errors."""
     periods = 252 if freq == "daily" else 52
     report = {"dropped": {}, "repaired": {}}
     uniq = list(dict.fromkeys(tickers))
@@ -436,12 +326,12 @@ def ledoit_wolf_correlation(returns):
     """
     X = returns.values.astype(float)
     T, N = X.shape
-    if N < 2:                                   # nothing to shrink with one asset
+    if N < 2:
         return pd.DataFrame(np.eye(N), index=returns.columns, columns=returns.columns), 0.0
     sd = X.std(axis=0, ddof=1)
     sd = np.where(sd <= 0, 1.0, sd)
     Z = (X - X.mean(axis=0)) / sd
-    S = (Z.T @ Z) / T                                   # sample correlation
+    S = (Z.T @ Z) / T
 
     rbar = (S.sum() - np.trace(S)) / (N * (N - 1))
     F = np.full((N, N), rbar)
@@ -463,13 +353,8 @@ def ledoit_wolf_correlation(returns):
 
 
 def rmt_clean_correlation(returns):
-    """
-    Marchenko-Pastur cleaning of the sample correlation matrix, ported from
+    """Marchenko-Pastur cleaning of the sample correlation matrix, ported from
     src/covariance_cleaning.py (detone=False, fit_sigma2=True, clip_noise=True).
-
-    Eigenvalues above the noise band's upper edge are kept (market mode, sectors, factors).
-    Eigenvalues inside the band are replaced by their average, preserving the trace. The
-    matrix is rebuilt from the original eigenvectors and rescaled to a unit diagonal.
     """
     T, N = returns.shape
     X = (returns - returns.mean()) / returns.std()
@@ -519,10 +404,8 @@ def covariance_from_correlation(corr, vols):
     return pd.DataFrame(corr.values * np.outer(v, v), index=corr.index, columns=corr.columns)
 
 
-# ----------------------------------------------------------------------
 # Monte Carlo engine (Bates: Heston stochastic volatility + Merton jumps)
 # Calibration uses history only for the RISK dynamics; the expected return is passed in.
-# ----------------------------------------------------------------------
 
 def _calibrate_one(x, periods, jump_z, rv_window, ewma_lambda):
     """x = array of log returns for one asset."""
@@ -598,21 +481,7 @@ def calibrate_bates(returns_df, periods, jump_z=4.0, ewma_lambda=0.94):
 
 def simulate_bates(params, corr, drift, periods, years, n_paths, seed=42, weight_sets=None,
                    return_cov=True, return_cagr=True):
-    """
-    Simulates n_paths futures for all assets at once.
-
-    drift        length-N expected ANNUAL simple return per asset (supplied, never estimated here)
-    weight_sets  optional {name: length-N weights}, each held constant (rebalanced each step)
-    return_cov / return_cagr
-                 switch off the per-asset statistics a caller does not need (the covariance
-                 accumulation dominates the loop cost)
-
-    Returns {"cov": annualized covariance of simulated returns,
-             "mean_annual": per-asset expected annual simple return (from log moments),
-             "cagr_annual": per-asset mean CAGR of each path, i.e. geometric growth,
-             "cagr_median": per-asset median CAGR of each path,
-             "portfolios": {name: array (n_paths, steps) of simple portfolio returns}}
-    """
+    """Simulates n_paths futures for all assets at once."""
     N = len(params)
     steps = int(round(years * periods))
     dt = 1.0 / periods
@@ -640,20 +509,20 @@ def simulate_bates(params, corr, drift, periods, years, n_paths, seed=42, weight
     for t in range(steps):
         vp = np.maximum(v, 0.0)                          # full-truncation Euler scheme
         sv = np.sqrt(vp)
-        Z = rng.standard_normal((n_paths, N)) @ L.T      # correlated price shocks
+        Z = rng.standard_normal((n_paths, N)) @ L.T
         Zv = rho * Z + srho * rng.standard_normal((n_paths, N))
         nj = rng.poisson(lam * dt, size=(n_paths, N))
         J = nj * mu_j + np.sqrt(nj) * sig_j * rng.standard_normal((n_paths, N))
-        x = (comp - 0.5 * vp) * dt + sv * sq * Z + J     # log return
+        x = (comp - 0.5 * vp) * dt + sv * sq * Z + J
         v = v + kappa * (theta - vp) * dt + xi * sv * sq * Zv
-        R = np.expm1(x)                                  # simple return
+        R = np.expm1(x)
         if return_cov:
             sum_r += R.sum(axis=0)
             sum_rr += R.T @ R
             sum_x += x.sum(axis=0)
             sum_xx += (x * x).sum(axis=0)
         if return_cagr:
-            log_growth += np.log1p(R)                    # per-path, per-asset cumulative growth
+            log_growth += np.log1p(R)
         for name, wv in W.items():
             port[name][:, t] = R @ wv
 
@@ -669,28 +538,20 @@ def simulate_bates(params, corr, drift, periods, years, n_paths, seed=42, weight
         out["mean_annual"] = np.exp(periods * m1 + 0.5 * periods * v1) - 1.0
         out["cov"] = (sum_rr / M - np.outer(mean, mean)) * periods
     if return_cagr:
-        cagr = np.exp(log_growth / years) - 1.0          # path CAGR over the full horizon
+        cagr = np.exp(log_growth / years) - 1.0
         out["cagr_annual"] = cagr.mean(axis=0)
         out["cagr_median"] = np.median(cagr, axis=0)
     return out
 
 
-# ----------------------------------------------------------------------
 # GARCH engine: GARCH(1,1) variance with Student-t innovations
 # Same inputs and outputs as simulate_bates, so SIM_ENGINE can swap them freely.
-# ----------------------------------------------------------------------
 
 GARCH_COLS = ["omega", "alpha", "beta", "nu", "v0", "uncond", "persistence"]
 
 
 def _fit_garch_ab(x, nu):
-    """MLE of (alpha, beta) for one demeaned log-return series at a fixed innovation dof.
-
-    Variance targeting: omega = unconditional variance * (1 - alpha - beta), so the fitted
-    process has exactly the sample's unconditional variance and only two free parameters.
-    The recursion is run with scipy.signal.lfilter (an AR(1) filter on alpha*x^2), which
-    keeps a full-sample likelihood cheap enough to fit every asset.
-    """
+    """MLE of (alpha, beta) for one demeaned log-return series at a fixed innovation dof."""
     x = np.asarray(x, dtype=float)
     x = x - x.mean()
     x2 = x ** 2
@@ -722,14 +583,7 @@ def _fit_garch_ab(x, nu):
 
 
 def calibrate_garch(returns_df, periods, nu_grid=None):
-    """
-    Per-asset GARCH(1,1) parameters from a DataFrame of simple returns.
-
-    One innovation dof is shared by every asset: alpha/beta are fitted for each candidate
-    dof, the pooled log-likelihood picks the dof, and the per-asset fits at that dof are kept.
-    A shared dof is what makes the simulated shocks a multivariate Student-t (common tail
-    events), and it keeps the simulation to one chi-square draw per path per step.
-    """
+    """Per-asset GARCH(1,1) parameters from a DataFrame of simple returns."""
     nu_grid = GARCH_NU_GRID if nu_grid is None else nu_grid
     logs = {c: np.log1p(returns_df[c].dropna().values) for c in returns_df.columns}
     fits, pooled = {}, {nu: 0.0 for nu in nu_grid}
@@ -760,16 +614,7 @@ def calibrate_garch(returns_df, periods, nu_grid=None):
 
 def simulate_garch(params, corr, drift, periods, years, n_paths, seed=42, weight_sets=None,
                    return_cov=True, return_cagr=True):
-    """
-    Simulates GARCH(1,1) paths with constant conditional correlation.
-
-    Each asset follows its own variance recursion,
-        v_{t+1} = omega + alpha * v_t * eps_t^2 + beta * v_t,
-    and the standardized shocks eps are correlated through `corr` (the cleaned matrix).
-    Innovations are Student-t with the shared fitted dof (Gaussian if it is infinite), so
-    the unconditional variance is preserved and joint tail events are possible. Same
-    arguments and return keys as simulate_bates.
-    """
+    """Simulates GARCH(1,1) paths with constant conditional correlation."""
     N = len(params)
     steps = int(round(years * periods))
     dt = 1.0 / periods
@@ -879,16 +724,16 @@ def wealth_paths(R, contributions, periods):
     R = np.asarray(R, dtype=float)
     paths, steps = R.shape
     contrib = {int(k): float(v) for k, v in (contributions or {}).items()}
-    if 0 in contrib:                       # accept {0: ...} as "today" as well
+    if 0 in contrib:
         contrib[1] = contrib.get(1, 0.0) + contrib.pop(0)
     w = np.full(paths, contrib.get(1, 0.0))
     out = np.empty((paths, steps + 1))
     out[:, 0] = w
     for t in range(steps):
         w = w * (1.0 + R[:, t])
-        if (t + 1) % periods == 0:         # start of the next year
+        if (t + 1) % periods == 0:
             year = (t + 1) // periods + 1
-            if year <= steps // periods:   # money after the horizon is never invested
+            if year <= steps // periods:
                 w = w + contrib.get(year, 0.0)
         out[:, t + 1] = w
     return out, contrib
@@ -910,9 +755,6 @@ def wealth_metrics(path, contrib, periods, years):
     }
 
 
-# ----------------------------------------------------------------------
-# Forward-looking expected returns
-# ----------------------------------------------------------------------
 
 def prior_weights(index):
     """The portfolio used to back out equilibrium returns."""
@@ -952,26 +794,10 @@ def forward_drift(cov_forward, w_prior):
     return mu
 
 
-# ----------------------------------------------------------------------
 # Bayes-Stein shrinkage (Jorion 1986)
-# ----------------------------------------------------------------------
 
 def bayes_stein(mu, cov, n_obs, method="jorion"):
-    """
-    Jorion (1986) Bayes-Stein shrinkage toward the minimum-variance portfolio return.
-
-        Sigma_hat = T / (T - N - 2) * Sigma        (unbiased, Jorion's estimator)
-        mu0       = (1' Sigma_hat^-1 mu) / (1' Sigma_hat^-1 1)
-        phi       = (N + 2) / ((N + 2) + T * (mu - mu0)' Sigma_hat^-1 (mu - mu0))
-        mu_bs     = (1 - phi) * mu + phi * mu0
-
-    phi is the weight given to the shrinkage target: 0 = trust the estimates completely,
-    1 = ignore them. The quadratic form is how far the estimates sit from the target in risk
-    units, so widely dispersed or aggressively optimistic returns get pulled in harder.
-
-    method 'jorion' applies the unbiased covariance scaling; 'classic' uses Sigma as given
-    (the previous behaviour, kept so the two can be compared).
-    """
+    """Jorion (1986) Bayes-Stein shrinkage toward the minimum-variance portfolio return."""
     names = list(cov.index)
     m = mu.reindex(names).values.astype(float)
     N = len(names)
@@ -997,18 +823,11 @@ def bayes_stein(mu, cov, n_obs, method="jorion"):
     return pd.Series(mu_bs, index=names), mu0, phi
 
 
-# ----------------------------------------------------------------------
 # Optimization
-# ----------------------------------------------------------------------
 
 def optimize_weights(mu, cov, max_w, min_w, objective, risk_aversion, rf,
                      total=1.0, bounds=None):
-    """
-    Long-only weights that maximize Sharpe (or utility), or minimize variance.
-
-    total   what the weights must add up to: 1.0 for the whole book, or a sleeve's budget
-    bounds  optional per-asset (lo, hi) list; defaults to [(min_w, max_w)] * N
-    """
+    """Long-only weights that maximize Sharpe (or utility), or minimize variance."""
     n = len(mu)
     if bounds is None:
         if max_w * n < total - 1e-9:
@@ -1051,9 +870,7 @@ def optimize_weights(mu, cov, max_w, min_w, objective, risk_aversion, rf,
     return pd.Series(_fit_bounds(w.values, lo, hi, total), index=cov.index)
 
 
-# ----------------------------------------------------------------------
 # Sector / industry sleeves
-# ----------------------------------------------------------------------
 
 def resolve_sectors(tickers, asset_type):
     """
@@ -1110,7 +927,6 @@ def resolve_sectors(tickers, asset_type):
 
 
 def _canonical_sleeve(label, names):
-    """Maps a budget key onto a sleeve label: exact, Yahoo/GICS alias, or case-insensitive."""
     key = str(label).strip()
     if key in names:
         return key, True
@@ -1189,36 +1005,12 @@ def sector_budgets(returns, sectors, n_obs, periods, forward):
 
 def optimize_by_sector(mu, cov, sectors, budgets, max_w, min_w, objective,
                        risk_aversion, rf):
-    """Stage 2: optimize each sleeve inside its fixed budget; returns (weights, notes)."""
-    w = pd.Series(0.0, index=mu.index)
-    notes = []
-    for sector, budget in budgets.items():
-        names = [t for t in mu.index if sectors.get(t) == sector]
-        if not names:
-            continue
-        n = len(names)
-        budget = float(budget)
-        if budget <= 1e-12:
-            notes.append((sector, n, 0.0, 0.0, "zero"))
-            continue
-        if budget > n * max_w + 1e-9:
-            raise ValueError(
-                f"Sleeve '{sector}' is {budget:.1%} of the book but its {n} name(s) can hold "
-                f"at most {n * max_w:.1%} at MAX_WEIGHT={max_w:.0%}. Raise MAX_WEIGHT or cut "
-                f"that budget.")
-        lo = min(min_w, 0.90 * budget / n)
-        hi = max(min(max_w, budget), budget / n)
-        lo = min(lo, hi)
-        ww = optimize_weights(mu[names], cov.loc[names, names], hi, lo, objective,
-                              risk_aversion, rf, total=budget, bounds=[(lo, hi)] * n)
-        w[names] = ww.values
-        notes.append((sector, n, lo, hi, "scaled" if lo < min_w - 1e-12 else ""))
-    return w, notes
+    """Joint allocation across all assets, constrained to exact sector budgets."""
+    from joint_optimizer import optimize_with_sector_budgets
+    return optimize_with_sector_budgets(mu, cov, sectors, budgets, max_w, min_w,
+                                       objective, risk_aversion, rf)
 
 
-# ----------------------------------------------------------------------
-# Main
-# ----------------------------------------------------------------------
 
 def _section(title, width=80):
     print(f"\n{'=' * width}\n {title.upper()}\n{'=' * width}")
@@ -1378,7 +1170,6 @@ def main(prices=None):
     if returns.shape[1] < 3:
         raise ValueError("Fewer than 3 usable tickers; widen the window or add tickers.")
 
-    # ---------------------------------------------------------------- data quality
     _section("Data")
     print(f"  window       {returns.index[0].date()} to {returns.index[-1].date()} "
           f"| {len(returns)} {FREQ} observations | common history within {LOOKBACK_YEARS}y")
@@ -1396,7 +1187,6 @@ def main(prices=None):
     print(f"  volatility   {vol0.min():.0%} to {vol0.max():.0%} annualized "
           f"(median {vol0.median():.0%})")
 
-    # ---------------------------------------------------------------- risk model
     _section("Risk model")
     corr, cov_info = estimate_correlation(returns, COV_ESTIMATOR)
     if COV_ESTIMATOR == "ledoit_wolf":
@@ -1431,7 +1221,6 @@ def main(prices=None):
               f"jump component on for {jumped}/{len(params)} assets")
     hist_vol = returns.std() * np.sqrt(periods)
 
-    # ---------------------------------------------------------------- expected returns
     _section("Expected returns")
     if forward:
         proxy_cov = covariance_from_correlation(corr, hist_vol)
@@ -1479,7 +1268,6 @@ def main(prices=None):
             print("  note         phi is low even at the monthly-equivalent T; lower "
                   "BS_EFFECTIVE_OBS (but above N+2) to shrink harder")
 
-    # ---------------------------------------------------------------- stage 1 sectors
     sectors = resolve_sectors(returns.columns, asset_type) if sectors_on else None
     budgets = None
     if sectors_on:
@@ -1490,9 +1278,8 @@ def main(prices=None):
             n = int((sectors == sector).sum())
             print(f"    {sector:<30}{b:>7.1%}   {n} name(s)")
 
-    # ---------------------------------------------------------------- stage 2 weights
     _section("Weights (stage 2)" if sectors_on else "Weights")
-    print(f"  optimizing   {OBJECTIVE}...")
+    print(f"  optimizing   {OBJECTIVE} jointly across all holdings...")
     if sectors_on:
         w, sleeve_notes = optimize_by_sector(mu_bs, cov_est, sectors, budgets,
                                              MAX_WEIGHT, MIN_WEIGHT, OBJECTIVE,
@@ -1527,8 +1314,6 @@ def main(prices=None):
         "AnnVol": ann_vol.reindex(w.index),
         "RiskShare": risk_share,
     })
-    # Capped/floor weights tie exactly; order by ticker first and keep the sort stable so
-    # repeat runs on the same data write byte-identical files.
     table = table.reindex(sorted(table.index)).sort_values("Weight", ascending=False,
                                                            kind="mergesort")
     if SHOW_HISTORICAL_REFERENCE:
@@ -1543,7 +1328,6 @@ def main(prices=None):
         _allocation_block(table, "ETF", raw_label, cagr_label)
         _allocation_block(table, "Stock", raw_label, cagr_label)
 
-    # ---------------------------------------------------------------- portfolio summary
     port_ret = float(w @ mu_bs[w.index])
     port_vol = float(np.sqrt(w.values @ cov_est.loc[w.index, w.index].values @ w.values))
     port_cagr = port_ret - 0.5 * port_vol ** 2
@@ -1558,7 +1342,6 @@ def main(prices=None):
           f"{int((w > 0).sum())} holdings"
           + (f" | {len(budgets[budgets > 0])} sector sleeves" if sectors_on else ""))
 
-    # ---------------------------------------------------------------- simulated outcomes
     cols = list(returns.columns)
     ew = pd.Series(1.0 / len(cols), index=cols)
     sets = {"Optimized": w.reindex(cols).fillna(0.0).values, "Equal-weight": ew.values}
@@ -1578,7 +1361,6 @@ def main(prices=None):
               f"95th {m['p95_cagr']:.1%}   max drawdown (median) {m['median_maxdd']:.0%}   "
               f"chance of loss {m['p_loss']:.0%}")
 
-    # ---------------------------------------------------------------- money
     active_contrib = ({y: v for y, v in CONTRIBUTIONS.items() if y <= MC_YEARS}
                       if CONTRIBUTIONS else {})
     late_contrib = sorted(y for y in (CONTRIBUTIONS or {}) if y > MC_YEARS)
@@ -1603,7 +1385,6 @@ def main(prices=None):
                               for y, v in list(enumerate(wm["years"], start=1))[i:i + 4])
             print(f"  {'median path  ' if i == 0 else '               '}{chunk}")
 
-    # ---------------------------------------------------------------- benchmark
     _section("Versus the S&P 500")
     bench = (returns[BENCHMARK] if BENCHMARK in returns.columns
              else benchmark_series(LOOKBACK_YEARS, FREQ, returns.index))
@@ -1680,7 +1461,6 @@ def main(prices=None):
         print("  Last row: simulation on the shrunk returns used for sizing.")
     print("  Sharpe is annualized excess return over the risk-free rate in every row.")
 
-    # ---------------------------------------------------------------- save outputs
     table.to_csv(f"{OUTPUT_PREFIX}_returns.csv")
     table[["Type", "Sector", "Weight", "RiskShare", "AnnVol", "BS_Return"]].to_csv(
         f"{OUTPUT_PREFIX}_weights.csv")
@@ -1777,7 +1557,6 @@ def cli(argv):
         if arg.startswith("--"):
             key, sep, val = arg[2:].partition("=")
             key = key.lower().replace("-", "_")
-            # `--sectors` / `--no-sectors` are flags: never consume the next keyword as a value.
             if not sep and key not in ("sectors", "sector", "no_sectors", "nosectors"):
                 i += 1
                 val = args[i] if i < len(args) else ""
@@ -1800,7 +1579,6 @@ def cli(argv):
                 elif val in ("optimize", "solve", "on", "yes", "true"):
                     SECTOR_ALLOCATION = "optimize"
                 elif SECTOR_ALLOCATION is None:
-                    # Never replace your own budgets: bare --sectors only opts into stage 1.
                     SECTOR_ALLOCATION = "optimize"
             elif key in ("no_sectors", "nosectors"):
                 SECTOR_ALLOCATION = None
@@ -1826,7 +1604,6 @@ def cli(argv):
             elif token in ("forward", "equilibrium"):
                 ALLOCATION_MODE = "forward"
             elif token in ("sectors", "sector"):
-                # Keeps a configured dict; only opens stage 1 when nothing is set.
                 SECTOR_ALLOCATION = SECTOR_ALLOCATION or "optimize"
             elif token in ("nosectors", "no_sectors"):
                 SECTOR_ALLOCATION = None

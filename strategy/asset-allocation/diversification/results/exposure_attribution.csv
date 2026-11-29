@@ -1,0 +1,2937 @@
+ticker,weight,source_position,source_type,company,sector,kind
+A,3.61e-05,FNDX,ETF,A,Health Care,equity
+AA,2.47e-05,FNDX,ETF,AA,Materials,equity
+AAP,1.3e-05,FNDX,ETF,AAP,Consumer Discretionary,equity
+AAPL,0.0022279,FNDX,ETF,AAPL,Information Technology,equity
+ABBV,0.00031865,FNDX,ETF,ABBV,Health Care,equity
+ABG,1.4950000000000001e-05,FNDX,ETF,ABG,Consumer Discretionary,equity
+ABM,1.0100000000000002e-05,FNDX,ETF,ABM,Industrials,equity
+ABNB,8.9e-06,FNDX,ETF,ABNB,Consumer Discretionary,equity
+ABT,0.0001759,FNDX,ETF,ABT,Health Care,equity
+ACGL,1.675e-05,FNDX,ETF,ACGL,Financials,equity
+ACI,2.285e-05,FNDX,ETF,ACI,Consumer Staples,equity
+ACM,1.2e-05,FNDX,ETF,ACM,Industrials,equity
+ACN,0.0001575,FNDX,ETF,ACN,Information Technology,equity
+ADBE,0.00011615,FNDX,ETF,ADBE,Information Technology,equity
+ADI,9.220000000000002e-05,FNDX,ETF,ADI,Information Technology,equity
+ADIG,3.0500000000000004e-06,FNDX,ETF,ADIG,Information Technology,equity
+ADM,0.00014605000000000003,FNDX,ETF,ADM,Consumer Staples,equity
+ADNT,9.3e-06,FNDX,ETF,ADNT,Consumer Discretionary,equity
+ADP,7.425e-05,FNDX,ETF,ADP,Industrials,equity
+ADSK,1.675e-05,FNDX,ETF,ADSK,Information Technology,equity
+ADT,1.0850000000000001e-05,FNDX,ETF,ADT,Consumer Discretionary,equity
+AEE,2.85e-05,FNDX,ETF,AEE,Utilities,equity
+AEO,9e-06,FNDX,ETF,AEO,Consumer Discretionary,equity
+AEP,7.025000000000001e-05,FNDX,ETF,AEP,Utilities,equity
+AER,1.2749999999999998e-05,FNDX,ETF,AER,Industrials,equity
+AES,2.8550000000000003e-05,FNDX,ETF,AES,Utilities,equity
+AFG,2.205e-05,FNDX,ETF,AFG,Financials,equity
+AFL,7.520000000000001e-05,FNDX,ETF,AFL,Financials,equity
+AGCO,2.0750000000000003e-05,FNDX,ETF,AGCO,Industrials,equity
+AGNC,1.045e-05,FNDX,ETF,AGNC,Financials,equity
+AIG,0.0001146,FNDX,ETF,AIG,Financials,equity
+AIZ,1.475e-05,FNDX,ETF,AIZ,Financials,equity
+AJG,2.9100000000000003e-05,FNDX,ETF,AJG,Financials,equity
+AKAM,1.8650000000000003e-05,FNDX,ETF,AKAM,Information Technology,equity
+ALB,1.83e-05,FNDX,ETF,ALB,Materials,equity
+ALGN,1.57e-05,FNDX,ETF,ALGN,Health Care,equity
+ALK,8.9e-06,FNDX,ETF,ALK,Industrials,equity
+ALL,9.29e-05,FNDX,ETF,ALL,Financials,equity
+ALLE,5.9e-06,FNDX,ETF,ALLE,Industrials,equity
+ALLY,4.1099999999999996e-05,FNDX,ETF,ALLY,Financials,equity
+ALSN,1.4800000000000002e-05,FNDX,ETF,ALSN,Industrials,equity
+AMAT,0.00019595000000000005,FNDX,ETF,AMAT,Information Technology,equity
+AMCR,3.36e-05,FNDX,ETF,AMCR,Materials,equity
+AMD,0.000134,FNDX,ETF,AMD,Information Technology,equity
+AME,2.57e-05,FNDX,ETF,AME,Industrials,equity
+AMG,1.66e-05,FNDX,ETF,AMG,Financials,equity
+AMGN,0.00021695000000000002,FNDX,ETF,AMGN,Health Care,equity
+AMN,1.4050000000000001e-05,FNDX,ETF,AMN,Health Care,equity
+AMP,5.270000000000001e-05,FNDX,ETF,AMP,Financials,equity
+AMR,1.3850000000000001e-05,FNDX,ETF,AMR,Materials,equity
+AMT,5.4000000000000005e-05,FNDX,ETF,AMT,Real Estate,equity
+AMZN,0.0008978500000000001,FNDX,ETF,AMZN,Consumer Discretionary,equity
+AN,2.49e-05,FNDX,ETF,AN,Consumer Discretionary,equity
+ANDE,1.185e-05,FNDX,ETF,ANDE,Consumer Staples,equity
+ANET,2.515e-05,FNDX,ETF,ANET,Information Technology,equity
+AON,5.415e-05,FNDX,ETF,AON,Financials,equity
+AOS,9.75e-06,FNDX,ETF,AOS,Industrials,equity
+APA,6.145e-05,FNDX,ETF,APA,Energy,equity
+APD,5.585e-05,FNDX,ETF,APD,Materials,equity
+APH,4.47e-05,FNDX,ETF,APH,Information Technology,equity
+APO,1.97e-05,FNDX,ETF,APO,Financials,equity
+APTV,1.265e-05,FNDX,ETF,APTV,Consumer Discretionary,equity
+AR,2.15e-05,FNDX,ETF,AR,Energy,equity
+ARE,1.8350000000000002e-05,FNDX,ETF,ARE,Real Estate,equity
+ARES,5.5e-06,FNDX,ETF,ARES,Financials,equity
+ARMK,1.685e-05,FNDX,ETF,ARMK,Consumer Discretionary,equity
+ARW,4.830000000000001e-05,FNDX,ETF,ARW,Information Technology,equity
+ASH,1.2749999999999998e-05,FNDX,ETF,ASH,Materials,equity
+ASO,1.11e-05,FNDX,ETF,ASO,Consumer Discretionary,equity
+ATKR,1.4000000000000001e-05,FNDX,ETF,ATKR,Unclassified equity,equity
+ATO,1.7000000000000003e-05,FNDX,ETF,ATO,Utilities,equity
+ATR,9.7e-06,FNDX,ETF,ATR,Materials,equity
+AVGO,0.0002407,FNDX,ETF,AVGO,Information Technology,equity
+AVT,4.6399999999999996e-05,FNDX,ETF,AVT,Information Technology,equity
+AVTR,2.3500000000000002e-05,FNDX,ETF,AVTR,Health Care,equity
+AVY,1.805e-05,FNDX,ETF,AVY,Materials,equity
+AWK,2.165e-05,FNDX,ETF,AWK,Utilities,equity
+AXP,0.00011255,FNDX,ETF,AXP,Financials,equity
+AXTA,1.1400000000000001e-05,FNDX,ETF,AXTA,Materials,equity
+AYI,1.3200000000000002e-05,FNDX,ETF,AYI,Industrials,equity
+AZO,1.91e-05,FNDX,ETF,AZO,Consumer Discretionary,equity
+BA,9.350000000000002e-06,FNDX,ETF,BA,Industrials,equity
+BAC,0.00050655,FNDX,ETF,BAC,Financials,equity
+BAH,1.435e-05,FNDX,ETF,BAH,Industrials,equity
+BALL,3.145e-05,FNDX,ETF,BALL,Materials,equity
+BAX,4.455e-05,FNDX,ETF,BAX,Health Care,equity
+BBWI,1.125e-05,FNDX,ETF,BBWI,Consumer Discretionary,equity
+BBY,7.075e-05,FNDX,ETF,BBY,Consumer Discretionary,equity
+BC,1.5900000000000004e-05,FNDX,ETF,BC,Consumer Discretionary,equity
+BCC,1.4650000000000002e-05,FNDX,ETF,BCC,Industrials,equity
+BDX,6.080000000000001e-05,FNDX,ETF,BDX,Health Care,equity
+BEN,2.345e-05,FNDX,ETF,BEN,Financials,equity
+BF.B,1.1650000000000002e-05,FNDX,ETF,BF.B,Consumer Staples,equity
+BFH,1.7500000000000002e-05,FNDX,ETF,BFH,Financials,equity
+BG,8.33e-05,FNDX,ETF,BG,Consumer Staples,equity
+BIIB,5.905e-05,FNDX,ETF,BIIB,Health Care,equity
+BJ,1.6049999999999997e-05,FNDX,ETF,BJ,Consumer Staples,equity
+BKNG,8.355e-05,FNDX,ETF,BKNG,Consumer Discretionary,equity
+BKR,6.825e-05,FNDX,ETF,BKR,Energy,equity
+BLDR,3.145e-05,FNDX,ETF,BLDR,Industrials,equity
+BLK,9.405e-05,FNDX,ETF,BLK,Financials,equity
+BMY,0.00029445000000000003,FNDX,ETF,BMY,Health Care,equity
+BNY,0.00011200000000000001,FNDX,ETF,BNY,Financials,equity
+BPOP,7.499999999999999e-06,FNDX,ETF,BPOP,Financials,equity
+BR,1.3650000000000001e-05,FNDX,ETF,BR,Industrials,equity
+BRK.B,0.0008022,FNDX,ETF,BRK.B,Financials,equity
+BRO,1.075e-05,FNDX,ETF,BRO,Financials,equity
+BSX,2.61e-05,FNDX,ETF,BSX,Health Care,equity
+BTU,1.5300000000000003e-05,FNDX,ETF,BTU,Energy,equity
+BURL,8.45e-06,FNDX,ETF,BURL,Consumer Discretionary,equity
+BWA,3.345e-05,FNDX,ETF,BWA,Consumer Discretionary,equity
+BX,4.455e-05,FNDX,ETF,BX,Financials,equity
+BXP,1.91e-05,FNDX,ETF,BXP,Real Estate,equity
+BYD,4.400000000000001e-06,FNDX,ETF,BYD,Consumer Discretionary,equity
+C,0.00038805,FNDX,ETF,C,Financials,equity
+CACI,1.6049999999999997e-05,FNDX,ETF,CACI,Industrials,equity
+CAG,3.15e-05,FNDX,ETF,CAG,Consumer Staples,equity
+CAH,3.7900000000000006e-05,FNDX,ETF,CAH,Health Care,equity
+CAR,1.845e-05,FNDX,ETF,CAR,Industrials,equity
+CARR,3.89e-05,FNDX,ETF,CARR,Industrials,equity
+CASY,2.5900000000000003e-05,FNDX,ETF,CASY,Consumer Staples,equity
+CAT,0.00022295000000000003,FNDX,ETF,CAT,Industrials,equity
+CB,9.685000000000001e-05,FNDX,ETF,CB,Financials,equity
+CBOE,7.3e-06,FNDX,ETF,CBOE,Financials,equity
+CBRE,4.660000000000001e-05,FNDX,ETF,CBRE,Real Estate,equity
+CC,9.800000000000001e-06,FNDX,ETF,CC,Materials,equity
+CCI,3.53e-05,FNDX,ETF,CCI,Real Estate,equity
+CCK,2.1600000000000003e-05,FNDX,ETF,CCK,Materials,equity
+CCL,7.45e-06,FNDX,ETF,CCL,Consumer Discretionary,equity
+CDNS,1.8800000000000003e-05,FNDX,ETF,CDNS,Information Technology,equity
+CDW,3.34e-05,FNDX,ETF,CDW,Information Technology,equity
+CE,2.3000000000000003e-05,FNDX,ETF,CE,Materials,equity
+CEG,3.32e-05,FNDX,ETF,CEG,Utilities,equity
+CF,4.9250000000000004e-05,FNDX,ETF,CF,Materials,equity
+CFG,4.215e-05,FNDX,ETF,CFG,Financials,equity
+CG,1.1900000000000001e-05,FNDX,ETF,CG,Financials,equity
+CHD,2.05e-05,FNDX,ETF,CHD,Consumer Staples,equity
+CHRD,2.4350000000000002e-05,FNDX,ETF,CHRD,Energy,equity
+CHRW,2.69e-05,FNDX,ETF,CHRW,Industrials,equity
+CHTR,9.329999999999999e-05,FNDX,ETF,CHTR,Communication Services,equity
+CI,0.0002161,FNDX,ETF,CI,Health Care,equity
+CIEN,2.205e-05,FNDX,ETF,CIEN,Information Technology,equity
+CINF,2.915e-05,FNDX,ETF,CINF,Financials,equity
+CL,5.860000000000001e-05,FNDX,ETF,CL,Consumer Staples,equity
+CLF,3.545e-05,FNDX,ETF,CLF,Materials,equity
+CLH,5.5e-06,FNDX,ETF,CLH,Industrials,equity
+CLX,1.305e-05,FNDX,ETF,CLX,Consumer Staples,equity
+CMC,2.0200000000000003e-05,FNDX,ETF,CMC,Materials,equity
+CMCSA,0.00030180000000000007,FNDX,ETF,CMCSA,Communication Services,equity
+CME,4.830000000000001e-05,FNDX,ETF,CME,Financials,equity
+CMG,2.4050000000000002e-05,FNDX,ETF,CMG,Consumer Discretionary,equity
+CMI,6.405e-05,FNDX,ETF,CMI,Industrials,equity
+CMS,2.29e-05,FNDX,ETF,CMS,Utilities,equity
+CNC,0.00022215,FNDX,ETF,CNC,Health Care,equity
+CNH,2.805e-05,FNDX,ETF,CNH,Industrials,equity
+CNO,1.245e-05,FNDX,ETF,CNO,Financials,equity
+CNP,2.7500000000000004e-05,FNDX,ETF,CNP,Utilities,equity
+CNX,1.125e-05,FNDX,ETF,CNX,Energy,equity
+CNXC,9.900000000000002e-06,FNDX,ETF,CNXC,Industrials,equity
+COF,0.00019805000000000002,FNDX,ETF,COF,Financials,equity
+COKE,5.7999999999999995e-06,FNDX,ETF,COKE,Consumer Staples,equity
+COO,1.2550000000000002e-05,FNDX,ETF,COO,Health Care,equity
+COP,0.0003731,FNDX,ETF,COP,Energy,equity
+COR,3.36e-05,FNDX,ETF,COR,Health Care,equity
+COST,0.00027855,FNDX,ETF,COST,Consumer Staples,equity
+CPAY,2.675e-05,FNDX,ETF,CPAY,Financials,equity
+CPB,1.3150000000000001e-05,FNDX,ETF,CPB,Consumer Staples,equity
+CPNG,7.650000000000001e-06,FNDX,ETF,CPNG,Consumer Discretionary,equity
+CPRI,8.85e-06,FNDX,ETF,CPRI,Consumer Discretionary,equity
+CPRT,1.25e-05,FNDX,ETF,CPRT,Industrials,equity
+CPT,1.04e-05,FNDX,ETF,CPT,Real Estate,equity
+CRBG,2.5100000000000004e-05,FNDX,ETF,CRBG,Financials,equity
+CRC,9.55e-06,FNDX,ETF,CRC,Energy,equity
+CRH,7.095e-05,FNDX,ETF,CRH,Materials,equity
+CRI,8.099999999999999e-06,FNDX,ETF,CRI,Consumer Discretionary,equity
+CRL,1.715e-05,FNDX,ETF,CRL,Health Care,equity
+CRM,0.00012785,FNDX,ETF,CRM,Information Technology,equity
+CROX,1.45e-05,FNDX,ETF,CROX,Consumer Discretionary,equity
+CSCO,0.00036300000000000004,FNDX,ETF,CSCO,Information Technology,equity
+CSL,1.8500000000000002e-05,FNDX,ETF,CSL,Industrials,equity
+CSX,0.0001202,FNDX,ETF,CSX,Industrials,equity
+CTAS,3.3900000000000004e-05,FNDX,ETF,CTAS,Industrials,equity
+CTSH,7.72e-05,FNDX,ETF,CTSH,Information Technology,equity
+CTVA,6.22e-05,FNDX,ETF,CTVA,Materials,equity
+CVS,0.00039585000000000005,FNDX,ETF,CVS,Health Care,equity
+CVX,0.0008042000000000001,FNDX,ETF,CVX,Energy,equity
+CWK,9.900000000000002e-06,FNDX,ETF,CWK,Real Estate,equity
+CYH,5.050000000000001e-06,FNDX,ETF,CYH,Health Care,equity
+CZR,2.47e-05,FNDX,ETF,CZR,Consumer Discretionary,equity
+D,8.300000000000001e-05,FNDX,ETF,D,Utilities,equity
+DAL,1.25e-05,FNDX,ETF,DAL,Industrials,equity
+DAN,1.1599999999999999e-05,FNDX,ETF,DAN,Consumer Discretionary,equity
+DAR,1.8950000000000003e-05,FNDX,ETF,DAR,Consumer Staples,equity
+DCI,9.800000000000001e-06,FNDX,ETF,DCI,Industrials,equity
+DD,3.27e-05,FNDX,ETF,DD,Industrials,equity
+DE,0.0001684,FNDX,ETF,DE,Industrials,equity
+DECK,1.265e-05,FNDX,ETF,DECK,Consumer Discretionary,equity
+DELL,0.00010065000000000001,FNDX,ETF,DELL,Information Technology,equity
+DG,7.030000000000001e-05,FNDX,ETF,DG,Consumer Staples,equity
+DGX,3.635e-05,FNDX,ETF,DGX,Health Care,equity
+DHI,8.400000000000001e-05,FNDX,ETF,DHI,Consumer Discretionary,equity
+DHR,9.24e-05,FNDX,ETF,DHR,Health Care,equity
+DINO,8.12e-05,FNDX,ETF,DINO,Energy,equity
+DIS,0.0001891,FNDX,ETF,DIS,Communication Services,equity
+DKS,1.2400000000000002e-05,FNDX,ETF,DKS,Consumer Discretionary,equity
+DLR,3.745e-05,FNDX,ETF,DLR,Real Estate,equity
+DLTR,4.8e-05,FNDX,ETF,DLTR,Consumer Staples,equity
+DOC,1.785e-05,FNDX,ETF,DOC,Real Estate,equity
+DOV,2.3800000000000003e-05,FNDX,ETF,DOV,Industrials,equity
+DOW,0.0001305,FNDX,ETF,DOW,Materials,equity
+DOX,1.595e-05,FNDX,ETF,DOX,Information Technology,equity
+DPZ,1.0350000000000001e-05,FNDX,ETF,DPZ,Consumer Discretionary,equity
+DRI,2.6150000000000002e-05,FNDX,ETF,DRI,Consumer Discretionary,equity
+DTE,3.125e-05,FNDX,ETF,DTE,Utilities,equity
+DUK,0.0001244,FNDX,ETF,DUK,Utilities,equity
+DVA,1.785e-05,FNDX,ETF,DVA,Health Care,equity
+DVN,0.00012670000000000002,FNDX,ETF,DVN,Energy,equity
+DXC,1.5300000000000003e-05,FNDX,ETF,DXC,Information Technology,equity
+EBAY,6.795e-05,FNDX,ETF,EBAY,Consumer Discretionary,equity
+ECL,3.7500000000000003e-05,FNDX,ETF,ECL,Materials,equity
+ED,5.275e-05,FNDX,ETF,ED,Utilities,equity
+EFOR,7.100000000000001e-06,FNDX,ETF,EFOR,Information Technology,equity
+EFX,1.4800000000000002e-05,FNDX,ETF,EFX,Industrials,equity
+EG,1.2050000000000002e-05,FNDX,ETF,EG,Financials,equity
+EHC,1.0200000000000002e-05,FNDX,ETF,EHC,Health Care,equity
+EIX,4.5650000000000005e-05,FNDX,ETF,EIX,Utilities,equity
+EL,3.1950000000000004e-05,FNDX,ETF,EL,Consumer Staples,equity
+ELAN,1.18e-05,FNDX,ETF,ELAN,Health Care,equity
+ELV,0.0002511,FNDX,ETF,ELV,Health Care,equity
+EME,1.8500000000000002e-05,FNDX,ETF,EME,Industrials,equity
+EMN,3.105e-05,FNDX,ETF,EMN,Materials,equity
+EMR,7.26e-05,FNDX,ETF,EMR,Industrials,equity
+EOG,0.00016265,FNDX,ETF,EOG,Energy,equity
+EPAM,1.0200000000000002e-05,FNDX,ETF,EPAM,Information Technology,equity
+EQH,1.8650000000000003e-05,FNDX,ETF,EQH,Financials,equity
+EQIX,3.740000000000001e-05,FNDX,ETF,EQIX,Real Estate,equity
+EQT,3.155e-05,FNDX,ETF,EQT,Energy,equity
+ES,3.7550000000000005e-05,FNDX,ETF,ES,Utilities,equity
+ESS,1.4400000000000001e-05,FNDX,ETF,ESS,Real Estate,equity
+ETN,7.255e-05,FNDX,ETF,ETN,Industrials,equity
+ETR,4.685e-05,FNDX,ETF,ETR,Utilities,equity
+EVR,1.115e-05,FNDX,ETF,EVR,Financials,equity
+EVRG,2.68e-05,FNDX,ETF,EVRG,Utilities,equity
+EW,3.285e-05,FNDX,ETF,EW,Health Care,equity
+EWBC,1.4300000000000002e-05,FNDX,ETF,EWBC,Financials,equity
+EXC,6.77e-05,FNDX,ETF,EXC,Utilities,equity
+EXE,4.2550000000000004e-05,FNDX,ETF,EXE,Energy,equity
+EXP,8.65e-06,FNDX,ETF,EXP,Materials,equity
+EXPD,4.9250000000000004e-05,FNDX,ETF,EXPD,Industrials,equity
+EXPE,2.3050000000000005e-05,FNDX,ETF,EXPE,Consumer Discretionary,equity
+EXR,1.505e-05,FNDX,ETF,EXR,Real Estate,equity
+F,0.00023569999999999998,FNDX,ETF,F,Consumer Discretionary,equity
+FAF,1.755e-05,FNDX,ETF,FAF,Financials,equity
+FANG,3.9e-05,FNDX,ETF,FANG,Energy,equity
+FAST,3.4250000000000006e-05,FNDX,ETF,FAST,Industrials,equity
+FBIN,1.345e-05,FNDX,ETF,FBIN,Industrials,equity
+FCNCA,1.715e-05,FNDX,ETF,FCNCA,Financials,equity
+FCX,0.00011215000000000002,FNDX,ETF,FCX,Materials,equity
+FDX,0.00015755,FNDX,ETF,FDX,Industrials,equity
+FDXF,3.2099999999999994e-05,FNDX,ETF,FDXF,Industrials,equity
+FE,3.61e-05,FNDX,ETF,FE,Utilities,equity
+FERG,4.7000000000000004e-05,FNDX,ETF,FERG,Industrials,equity
+FFIV,1.5100000000000001e-05,FNDX,ETF,FFIV,Information Technology,equity
+FG,3e-07,FNDX,ETF,FG,Financials,equity
+FHN,1.3100000000000002e-05,FNDX,ETF,FHN,Financials,equity
+FIS,4.600000000000001e-05,FNDX,ETF,FIS,Financials,equity
+FISV,6.090000000000001e-05,FNDX,ETF,FISV,Financials,equity
+FITB,5.855e-05,FNDX,ETF,FITB,Financials,equity
+FLEX,3.885e-05,FNDX,ETF,FLEX,Information Technology,equity
+FLG,4.5500000000000005e-06,FNDX,ETF,FLG,Financials,equity
+FLO,6.0500000000000005e-06,FNDX,ETF,FLO,Consumer Staples,equity
+FLR,1.78e-05,FNDX,ETF,FLR,Industrials,equity
+FLUT,1.06e-05,FNDX,ETF,FLUT,Consumer Discretionary,equity
+FMC,1.17e-05,FNDX,ETF,FMC,Materials,equity
+FNF,1.915e-05,FNDX,ETF,FNF,Financials,equity
+FOXA,4.25e-05,FNDX,ETF,FOXA,Communication Services,equity
+FSLR,8.750000000000001e-06,FNDX,ETF,FSLR,Information Technology,equity
+FTI,1.95e-05,FNDX,ETF,FTI,Energy,equity
+FTNT,3.0650000000000006e-05,FNDX,ETF,FTNT,Information Technology,equity
+FTV,1.5450000000000003e-05,FNDX,ETF,FTV,Industrials,equity
+G,1.2050000000000002e-05,FNDX,ETF,G,Industrials,equity
+GAP,1.18e-05,FNDX,ETF,GAP,Consumer Discretionary,equity
+GD,9.5e-05,FNDX,ETF,GD,Industrials,equity
+GDDY,1.235e-05,FNDX,ETF,GDDY,Information Technology,equity
+GE,8.094999999999999e-05,FNDX,ETF,GE,Industrials,equity
+GEHC,3.4000000000000007e-05,FNDX,ETF,GEHC,Health Care,equity
+GEN,2.0400000000000005e-05,FNDX,ETF,GEN,Information Technology,equity
+GEV,2.34e-05,FNDX,ETF,GEV,Industrials,equity
+GGG,9.100000000000001e-06,FNDX,ETF,GGG,Industrials,equity
+GILD,0.00016695000000000002,FNDX,ETF,GILD,Health Care,equity
+GIS,5.9300000000000005e-05,FNDX,ETF,GIS,Consumer Staples,equity
+GL,1.3700000000000001e-05,FNDX,ETF,GL,Financials,equity
+GLPI,8.3e-06,FNDX,ETF,GLPI,Real Estate,equity
+GLW,6.0700000000000005e-05,FNDX,ETF,GLW,Information Technology,equity
+GM,0.00031775,FNDX,ETF,GM,Consumer Discretionary,equity
+GNRC,9.3e-06,FNDX,ETF,GNRC,Industrials,equity
+GNTX,1.0500000000000001e-05,FNDX,ETF,GNTX,Consumer Discretionary,equity
+GNW,1.1e-05,FNDX,ETF,GNW,Financials,equity
+GOOG,0.0007064,FNDX,ETF,GOOGL,Communication Services,equity
+GOOGL,0.0008892000000000001,FNDX,ETF,GOOGL,Communication Services,equity
+GPC,3.37e-05,FNDX,ETF,GPC,Consumer Discretionary,equity
+GPI,1.435e-05,FNDX,ETF,GPI,Consumer Discretionary,equity
+GPK,1.3299999999999998e-05,FNDX,ETF,GPK,Materials,equity
+GPN,5.7600000000000004e-05,FNDX,ETF,GPN,Financials,equity
+GS,0.00026695,FNDX,ETF,GS,Financials,equity
+GT,1.47e-05,FNDX,ETF,GT,Consumer Discretionary,equity
+GTES,9.250000000000001e-06,FNDX,ETF,GTES,Industrials,equity
+GWW,4.4850000000000006e-05,FNDX,ETF,GWW,Industrials,equity
+GXO,9.250000000000001e-06,FNDX,ETF,GXO,Industrials,equity
+HAL,5.6550000000000006e-05,FNDX,ETF,HAL,Energy,equity
+HAS,1.685e-05,FNDX,ETF,HAS,Consumer Discretionary,equity
+HBAN,3.05e-05,FNDX,ETF,HBAN,Financials,equity
+HCA,8.31e-05,FNDX,ETF,HCA,Health Care,equity
+HD,0.00028805,FNDX,ETF,HD,Consumer Discretionary,equity
+HIG,4.4200000000000004e-05,FNDX,ETF,HIG,Financials,equity
+HII,1.665e-05,FNDX,ETF,HII,Industrials,equity
+HLT,2.2400000000000002e-05,FNDX,ETF,HLT,Consumer Discretionary,equity
+HOG,1.185e-05,FNDX,ETF,HOG,Consumer Discretionary,equity
+HON,6.365e-05,FNDX,ETF,HON,Industrials,equity
+HONA,4.715e-05,FNDX,ETF,HONA,Industrials,equity
+HP,1.3350000000000003e-05,FNDX,ETF,HP,Energy,equity
+HPE,0.0001518,FNDX,ETF,HPE,Information Technology,equity
+HPQ,0.000104,FNDX,ETF,HPQ,Information Technology,equity
+HRI,4.9000000000000005e-06,FNDX,ETF,HRI,Industrials,equity
+HRL,1.57e-05,FNDX,ETF,HRL,Consumer Staples,equity
+HSIC,2.4e-05,FNDX,ETF,HSIC,Health Care,equity
+HST,1.8500000000000002e-05,FNDX,ETF,HST,Real Estate,equity
+HSY,2.34e-05,FNDX,ETF,HSY,Consumer Staples,equity
+HTZ,3.6000000000000003e-06,FNDX,ETF,HTZ,Industrials,equity
+HUBB,1.38e-05,FNDX,ETF,HUBB,Industrials,equity
+HUBG,9.350000000000002e-06,FNDX,ETF,HUBG,Industrials,equity
+HUM,0.00020169999999999997,FNDX,ETF,HUM,Health Care,equity
+HUN,1.4449999999999999e-05,FNDX,ETF,HUN,Materials,equity
+HWM,2.01e-05,FNDX,ETF,HWM,Industrials,equity
+IBM,0.0001554,FNDX,ETF,IBM,Information Technology,equity
+ICE,4.745e-05,FNDX,ETF,ICE,Financials,equity
+ICLR,1.4950000000000001e-05,FNDX,ETF,ICLR,Unclassified equity,equity
+IDXX,1.29e-05,FNDX,ETF,IDXX,Health Care,equity
+IEX,1.4400000000000001e-05,FNDX,ETF,IEX,Industrials,equity
+IFF,3.435e-05,FNDX,ETF,IFF,Materials,equity
+ILMN,1.955e-05,FNDX,ETF,ILMN,Health Care,equity
+INCY,7.150000000000001e-06,FNDX,ETF,INCY,Health Care,equity
+INGR,1.6100000000000002e-05,FNDX,ETF,INGR,Consumer Staples,equity
+INTC,0.0007094000000000001,FNDX,ETF,INTC,Information Technology,equity
+INTU,4.125e-05,FNDX,ETF,INTU,Information Technology,equity
+INVH,1.4000000000000001e-05,FNDX,ETF,INVH,Real Estate,equity
+IP,4.3950000000000004e-05,FNDX,ETF,IP,Materials,equity
+IQV,4.77e-05,FNDX,ETF,IQV,Health Care,equity
+IR,1.8500000000000002e-05,FNDX,ETF,IR,Industrials,equity
+IRM,2.0400000000000005e-05,FNDX,ETF,IRM,Real Estate,equity
+ISRG,2.4350000000000002e-05,FNDX,ETF,ISRG,Health Care,equity
+IT,1.74e-05,FNDX,ETF,IT,Information Technology,equity
+ITT,1.1350000000000001e-05,FNDX,ETF,ITT,Industrials,equity
+ITW,6.29e-05,FNDX,ETF,ITW,Industrials,equity
+IVZ,2.2800000000000002e-05,FNDX,ETF,IVZ,Financials,equity
+J,2.5499999999999996e-05,FNDX,ETF,J,Industrials,equity
+JAZZ,1.7600000000000004e-05,FNDX,ETF,JAZZ,Health Care,equity
+JBHT,3.34e-05,FNDX,ETF,JBHT,Industrials,equity
+JBL,3.6400000000000004e-05,FNDX,ETF,JBL,Information Technology,equity
+JCI,5.935e-05,FNDX,ETF,JCI,Industrials,equity
+JEF,1.235e-05,FNDX,ETF,JEF,Financials,equity
+JHX,8.9e-06,FNDX,ETF,JHX,Materials,equity
+JKHY,1.06e-05,FNDX,ETF,JKHY,Financials,equity
+JLL,3.0650000000000006e-05,FNDX,ETF,JLL,Real Estate,equity
+JNJ,0.0005303500000000001,FNDX,ETF,JNJ,Health Care,equity
+JPM,0.0008157500000000001,FNDX,ETF,JPM,Financials,equity
+JXN,2.01e-05,FNDX,ETF,JXN,Financials,equity
+KBH,1.1200000000000001e-05,FNDX,ETF,KBH,Consumer Discretionary,equity
+KBR,9.3e-06,FNDX,ETF,KBR,Industrials,equity
+KD,1.005e-05,FNDX,ETF,KD,Information Technology,equity
+KDP,5.165000000000001e-05,FNDX,ETF,KDP,Consumer Staples,equity
+KEY,2.9650000000000002e-05,FNDX,ETF,KEY,Financials,equity
+KEYS,3.2099999999999994e-05,FNDX,ETF,KEYS,Information Technology,equity
+KHC,7.375e-05,FNDX,ETF,KHC,Consumer Staples,equity
+KIM,1.225e-05,FNDX,ETF,KIM,Real Estate,equity
+KKR,2.3550000000000003e-05,FNDX,ETF,KKR,Financials,equity
+KLAC,6.63e-05,FNDX,ETF,KLAC,Information Technology,equity
+KMB,4.5600000000000004e-05,FNDX,ETF,KMB,Consumer Staples,equity
+KMI,8.185000000000001e-05,FNDX,ETF,KMI,Energy,equity
+KMX,3.35e-05,FNDX,ETF,KMX,Consumer Discretionary,equity
+KNX,2.605e-05,FNDX,ETF,KNX,Industrials,equity
+KO,0.0001896,FNDX,ETF,KO,Consumer Staples,equity
+KR,0.00010590000000000001,FNDX,ETF,KR,Consumer Staples,equity
+KSS,2.7750000000000004e-05,FNDX,ETF,KSS,Consumer Discretionary,equity
+KVUE,4.7600000000000005e-05,FNDX,ETF,KVUE,Unclassified equity,equity
+L,2.045e-05,FNDX,ETF,L,Financials,equity
+LAD,3.675e-05,FNDX,ETF,LAD,Consumer Discretionary,equity
+LAMR,1.0200000000000002e-05,FNDX,ETF,LAMR,Real Estate,equity
+LBRT,3.5000000000000004e-06,FNDX,ETF,LBRT,Energy,equity
+LBTYK,1.2950000000000001e-05,FNDX,ETF,LBTYK,Communication Services,equity
+LDOS,2.3800000000000003e-05,FNDX,ETF,LDOS,Industrials,equity
+LEA,3.15e-05,FNDX,ETF,LEA,Consumer Discretionary,equity
+LECO,1.185e-05,FNDX,ETF,LECO,Industrials,equity
+LEN,5.9749999999999995e-05,FNDX,ETF,LEN,Consumer Discretionary,equity
+LH,6.525e-05,FNDX,ETF,LH,Health Care,equity
+LHX,6.130000000000001e-05,FNDX,ETF,LHX,Industrials,equity
+LII,3.7499999999999997e-06,FNDX,ETF,LII,Industrials,equity
+LILAK,6.45e-06,FNDX,ETF,LILAK,Communication Services,equity
+LIN,0.00014425,FNDX,ETF,LIN,Materials,equity
+LKQ,2.4100000000000003e-05,FNDX,ETF,LKQ,Consumer Discretionary,equity
+LLY,0.0001392,FNDX,ETF,LLY,Health Care,equity
+LMT,0.00018470000000000002,FNDX,ETF,LMT,Industrials,equity
+LNC,1.95e-05,FNDX,ETF,LNC,Financials,equity
+LNG,6.950000000000001e-05,FNDX,ETF,LNG,Energy,equity
+LNT,1.6950000000000002e-05,FNDX,ETF,LNT,Utilities,equity
+LOW,0.00015925,FNDX,ETF,LOW,Consumer Discretionary,equity
+LPLA,1.92e-05,FNDX,ETF,LPLA,Financials,equity
+LPX,9.55e-06,FNDX,ETF,LPX,Industrials,equity
+LRCX,0.00014275,FNDX,ETF,LRCX,Information Technology,equity
+LSTR,1.645e-05,FNDX,ETF,LSTR,Industrials,equity
+LUMN,4.965e-05,FNDX,ETF,LUMN,Communication Services,equity
+LVS,8.000000000000001e-06,FNDX,ETF,LVS,Consumer Discretionary,equity
+LW,1.3549999999999999e-05,FNDX,ETF,LW,Consumer Staples,equity
+LYB,9.080000000000001e-05,FNDX,ETF,LYB,Materials,equity
+M,3.8e-05,FNDX,ETF,M,Consumer Discretionary,equity
+MA,0.00014230000000000002,FNDX,ETF,MA,Financials,equity
+MAA,1.425e-05,FNDX,ETF,MAA,Real Estate,equity
+MAN,3.2399999999999995e-05,FNDX,ETF,MAN,Industrials,equity
+MAR,2.5950000000000004e-05,FNDX,ETF,MAR,Consumer Discretionary,equity
+MAS,2.0400000000000005e-05,FNDX,ETF,MAS,Industrials,equity
+MAT,8.949999999999999e-06,FNDX,ETF,MAT,Consumer Discretionary,equity
+MATX,2.03e-05,FNDX,ETF,MATX,Industrials,equity
+MBGL,3.45e-06,FNDX,ETF,MBGL,Industrials,equity
+MCD,0.00012280000000000003,FNDX,ETF,MCD,Consumer Discretionary,equity
+MCHP,3.710000000000001e-05,FNDX,ETF,MCHP,Information Technology,equity
+MCK,6.610000000000001e-05,FNDX,ETF,MCK,Health Care,equity
+MCO,3.1650000000000004e-05,FNDX,ETF,MCO,Financials,equity
+MDLZ,0.0001116,FNDX,ETF,MDLZ,Consumer Staples,equity
+MDT,8.724999999999999e-05,FNDX,ETF,MDT,Health Care,equity
+MET,9.565000000000001e-05,FNDX,ETF,MET,Financials,equity
+META,0.0006044500000000001,FNDX,ETF,META,Communication Services,equity
+MFP,3.1500000000000003e-06,FNDX,ETF,MFP,Industrials,equity
+MGM,2.235e-05,FNDX,ETF,MGM,Consumer Discretionary,equity
+MHK,2.5549999999999998e-05,FNDX,ETF,MHK,Consumer Discretionary,equity
+MHO,1.03e-05,FNDX,ETF,MHO,Consumer Discretionary,equity
+MIDD,7.45e-06,FNDX,ETF,MIDD,Industrials,equity
+MKC,1.5900000000000004e-05,FNDX,ETF,MKC,Consumer Staples,equity
+MKL,2.3000000000000003e-05,FNDX,ETF,MKL,Financials,equity
+MLI,1.325e-05,FNDX,ETF,MLI,Industrials,equity
+MLM,1.785e-05,FNDX,ETF,MLM,Materials,equity
+MMM,0.00010045,FNDX,ETF,MMM,Industrials,equity
+MMS,7.100000000000001e-06,FNDX,ETF,MMS,Industrials,equity
+MNST,2.2550000000000003e-05,FNDX,ETF,MNST,Consumer Staples,equity
+MO,0.00013995,FNDX,ETF,MO,Consumer Staples,equity
+MOH,4.4800000000000005e-05,FNDX,ETF,MOH,Health Care,equity
+MOS,4.215e-05,FNDX,ETF,MOS,Materials,equity
+MPC,0.00039965000000000004,FNDX,ETF,MPC,Energy,equity
+MPWR,4.65e-06,FNDX,ETF,MPWR,Information Technology,equity
+MRK,0.0003963,FNDX,ETF,MRK,Health Care,equity
+MRNA,0.00019185,FNDX,ETF,MRNA,Health Care,equity
+MRSH,7.12e-05,FNDX,ETF,MRSH,Financials,equity
+MRVL,4.025e-05,FNDX,ETF,MRVL,Information Technology,equity
+MS,0.00021015,FNDX,ETF,MS,Financials,equity
+MSCI,1.345e-05,FNDX,ETF,MSCI,Financials,equity
+MSFT,0.0014097500000000002,FNDX,ETF,MSFT,Information Technology,equity
+MSI,3.155e-05,FNDX,ETF,MSI,Information Technology,equity
+MSM,1.11e-05,FNDX,ETF,MSM,Industrials,equity
+MTB,3.7500000000000003e-05,FNDX,ETF,MTB,Financials,equity
+MTD,1.7899999999999998e-05,FNDX,ETF,MTD,Health Care,equity
+MTDR,1.185e-05,FNDX,ETF,MTDR,Energy,equity
+MTG,1.1e-05,FNDX,ETF,MTG,Financials,equity
+MTH,1.6400000000000002e-05,FNDX,ETF,MTH,Consumer Discretionary,equity
+MTN,9.2e-06,FNDX,ETF,MTN,Consumer Discretionary,equity
+MTZ,9.950000000000001e-06,FNDX,ETF,MTZ,Industrials,equity
+MU,0.00048505,FNDX,ETF,MU,Information Technology,equity
+MUR,1.8200000000000002e-05,FNDX,ETF,MUR,Energy,equity
+MUSA,2.045e-05,FNDX,ETF,MUSA,Consumer Discretionary,equity
+NDAQ,2.1550000000000002e-05,FNDX,ETF,NDAQ,Financials,equity
+NDSN,1.1750000000000001e-05,FNDX,ETF,NDSN,Industrials,equity
+NEE,0.0001114,FNDX,ETF,NEE,Utilities,equity
+NEM,7.925e-05,FNDX,ETF,NEM,Materials,equity
+NFG,9.3e-06,FNDX,ETF,NFG,Utilities,equity
+NFLX,0.00012995000000000001,FNDX,ETF,NFLX,Communication Services,equity
+NI,1.845e-05,FNDX,ETF,NI,Utilities,equity
+NKE,7.61e-05,FNDX,ETF,NKE,Consumer Discretionary,equity
+NLY,2.165e-05,FNDX,ETF,NLY,Financials,equity
+NOC,8.520000000000001e-05,FNDX,ETF,NOC,Industrials,equity
+NOV,1.8750000000000002e-05,FNDX,ETF,NOV,Energy,equity
+NOW,1.8550000000000004e-05,FNDX,ETF,NOW,Information Technology,equity
+NRG,1.755e-05,FNDX,ETF,NRG,Utilities,equity
+NSC,8.72e-05,FNDX,ETF,NSC,Industrials,equity
+NSIT,1.765e-05,FNDX,ETF,NSIT,Information Technology,equity
+NTAP,3.7500000000000003e-05,FNDX,ETF,NTAP,Information Technology,equity
+NTRS,3.365e-05,FNDX,ETF,NTRS,Financials,equity
+NUE,0.00017045,FNDX,ETF,NUE,Materials,equity
+NVDA,0.00031335,FNDX,ETF,NVDA,Information Technology,equity
+NVR,3.2300000000000006e-05,FNDX,ETF,NVR,Consumer Discretionary,equity
+NVT,1.2100000000000001e-05,FNDX,ETF,NVT,Industrials,equity
+NWL,2.05e-05,FNDX,ETF,NWL,Consumer Discretionary,equity
+NWSA,2.4050000000000002e-05,FNDX,ETF,NWSA,Communication Services,equity
+NXST,1.73e-05,FNDX,ETF,NXST,Communication Services,equity
+O,2.3550000000000003e-05,FNDX,ETF,O,Real Estate,equity
+OC,3.2349999999999994e-05,FNDX,ETF,OC,Industrials,equity
+ODFL,3.3050000000000004e-05,FNDX,ETF,ODFL,Industrials,equity
+OGE,1.2600000000000001e-05,FNDX,ETF,OGE,Utilities,equity
+OGN,2.5350000000000006e-05,FNDX,ETF,OGN,Health Care,equity
+OI,4.9000000000000005e-06,FNDX,ETF,OI,Materials,equity
+OKE,6.655e-05,FNDX,ETF,OKE,Energy,equity
+OLN,1.675e-05,FNDX,ETF,OLN,Materials,equity
+OMC,4.9600000000000006e-05,FNDX,ETF,OMC,Communication Services,equity
+OMF,2.8899999999999998e-05,FNDX,ETF,OMF,Financials,equity
+ON,3.275e-05,FNDX,ETF,ON,Information Technology,equity
+OPTU,4.2e-06,FNDX,ETF,OPTU,Communication Services,equity
+ORCL,0.00011985,FNDX,ETF,ORCL,Information Technology,equity
+ORI,1.92e-05,FNDX,ETF,ORI,Financials,equity
+ORLY,4.185e-05,FNDX,ETF,ORLY,Consumer Discretionary,equity
+OSK,1.74e-05,FNDX,ETF,OSK,Industrials,equity
+OTIS,2.125e-05,FNDX,ETF,OTIS,Industrials,equity
+OVV,6.94e-05,FNDX,ETF,OVV,Energy,equity
+OXY,0.00010960000000000001,FNDX,ETF,OXY,Energy,equity
+PAG,1.2100000000000001e-05,FNDX,ETF,PAG,Consumer Discretionary,equity
+PANW,2.6150000000000002e-05,FNDX,ETF,PANW,Information Technology,equity
+PAYX,3.29e-05,FNDX,ETF,PAYX,Industrials,equity
+PBF,7.815e-05,FNDX,ETF,PBF,Energy,equity
+PCAR,8.2e-05,FNDX,ETF,PCAR,Industrials,equity
+PCG,4.335e-05,FNDX,ETF,PCG,Utilities,equity
+PEG,3.8100000000000005e-05,FNDX,ETF,PEG,Utilities,equity
+PENN,1.115e-05,FNDX,ETF,PENN,Consumer Discretionary,equity
+PEP,0.00019765,FNDX,ETF,PEP,Consumer Staples,equity
+PFE,0.00037319999999999996,FNDX,ETF,PFE,Health Care,equity
+PFG,4.21e-05,FNDX,ETF,PFG,Financials,equity
+PFGC,3.66e-05,FNDX,ETF,PFGC,Consumer Staples,equity
+PG,0.00034995,FNDX,ETF,PG,Consumer Staples,equity
+PGR,8.649999999999999e-05,FNDX,ETF,PGR,Financials,equity
+PH,5.1450000000000004e-05,FNDX,ETF,PH,Industrials,equity
+PHM,5.330000000000001e-05,FNDX,ETF,PHM,Consumer Discretionary,equity
+PII,1.3650000000000001e-05,FNDX,ETF,PII,Consumer Discretionary,equity
+PKG,2.765e-05,FNDX,ETF,PKG,Materials,equity
+PLD,5.870000000000001e-05,FNDX,ETF,PLD,Real Estate,equity
+PM,0.0001875,FNDX,ETF,PM,Consumer Staples,equity
+PNC,0.00010965000000000001,FNDX,ETF,PNC,Financials,equity
+PNR,7.8e-06,FNDX,ETF,PNR,Industrials,equity
+PNW,1.74e-05,FNDX,ETF,PNW,Utilities,equity
+POOL,8.7e-06,FNDX,ETF,POOL,Consumer Discretionary,equity
+POR,9e-06,FNDX,ETF,POR,Utilities,equity
+POST,7.8e-06,FNDX,ETF,POST,Consumer Staples,equity
+PPG,3.94e-05,FNDX,ETF,PPG,Materials,equity
+PPL,3.3e-05,FNDX,ETF,PPL,Utilities,equity
+PR,7.45e-06,FNDX,ETF,PR,Energy,equity
+PRG,1.06e-05,FNDX,ETF,PRG,Financials,equity
+PRGO,6.0500000000000005e-06,FNDX,ETF,PRGO,Health Care,equity
+PRI,1.005e-05,FNDX,ETF,PRI,Financials,equity
+PRU,6.795e-05,FNDX,ETF,PRU,Financials,equity
+PSA,2.5450000000000002e-05,FNDX,ETF,PSA,Real Estate,equity
+PSKY,2.835e-05,FNDX,ETF,PSKY,Unclassified equity,equity
+PSX,0.00028930000000000004,FNDX,ETF,PSX,Energy,equity
+PTEN,1.69e-05,FNDX,ETF,PTEN,Energy,equity
+PVH,1.9900000000000003e-05,FNDX,ETF,PVH,Consumer Discretionary,equity
+PWR,3.2099999999999994e-05,FNDX,ETF,PWR,Industrials,equity
+PYPL,9.24e-05,FNDX,ETF,PYPL,Financials,equity
+Q,3.960000000000001e-05,FNDX,ETF,Q,Information Technology,equity
+QCOM,0.00017260000000000002,FNDX,ETF,QCOM,Information Technology,equity
+QDEL,6.750000000000001e-06,FNDX,ETF,QDEL,Health Care,equity
+QRVO,2.09e-05,FNDX,ETF,QRVO,Unclassified equity,equity
+R,2.905e-05,FNDX,ETF,R,Industrials,equity
+RCL,9.3e-06,FNDX,ETF,RCL,Consumer Discretionary,equity
+REG,9.6e-06,FNDX,ETF,REG,Real Estate,equity
+REGN,8.295e-05,FNDX,ETF,REGN,Health Care,equity
+RESIDUAL:FNDX,0.00010244999999999838,FNDX,ETF,RESIDUAL:FNDX,Unresolved non-equity or undisclosed exposure,residual
+REZI,5.400000000000001e-06,FNDX,ETF,REZI,Industrials,equity
+RF,3.35e-05,FNDX,ETF,RF,Financials,equity
+RGA,1.6199999999999997e-05,FNDX,ETF,RGA,Financials,equity
+RHI,2.83e-05,FNDX,ETF,RHI,Industrials,equity
+RITM,1.28e-05,FNDX,ETF,RITM,Financials,equity
+RJF,2.45e-05,FNDX,ETF,RJF,Financials,equity
+RKT,4.65e-06,FNDX,ETF,RKT,Financials,equity
+RL,1.1650000000000002e-05,FNDX,ETF,RL,Consumer Discretionary,equity
+RMD,1.5900000000000004e-05,FNDX,ETF,RMD,Health Care,equity
+RNR,7.049999999999999e-06,FNDX,ETF,RNR,Financials,equity
+ROK,2.65e-05,FNDX,ETF,ROK,Industrials,equity
+ROP,2.8000000000000003e-05,FNDX,ETF,ROP,Information Technology,equity
+ROST,4.425e-05,FNDX,ETF,ROST,Consumer Discretionary,equity
+RPM,1.45e-05,FNDX,ETF,RPM,Materials,equity
+RRC,1.5100000000000001e-05,FNDX,ETF,RRC,Energy,equity
+RRX,1.2100000000000001e-05,FNDX,ETF,RRX,Industrials,equity
+RS,5.15e-05,FNDX,ETF,RS,Materials,equity
+RSG,2.7950000000000002e-05,FNDX,ETF,RSG,Industrials,equity
+RTX,0.00020590000000000002,FNDX,ETF,RTX,Industrials,equity
+RUSHA,1.2950000000000001e-05,FNDX,ETF,RUSHA,Industrials,equity
+RVTY,1.945e-05,FNDX,ETF,RVTY,Health Care,equity
+SAIC,1.8800000000000003e-05,FNDX,ETF,SAIC,Industrials,equity
+SANM,1.635e-05,FNDX,ETF,SANM,Information Technology,equity
+SBAC,1.325e-05,FNDX,ETF,SBAC,Real Estate,equity
+SBUX,9.39e-05,FNDX,ETF,SBUX,Consumer Discretionary,equity
+SCHW,7.72e-05,FNDX,ETF,SCHW,Financials,equity
+SCI,1.28e-05,FNDX,ETF,SCI,Consumer Discretionary,equity
+SEIC,1.4950000000000001e-05,FNDX,ETF,SEIC,Financials,equity
+SFM,1.025e-05,FNDX,ETF,SFM,Consumer Staples,equity
+SGI,1.6150000000000003e-05,FNDX,ETF,SGI,Consumer Discretionary,equity
+SHW,3.6150000000000005e-05,FNDX,ETF,SHW,Materials,equity
+SIG,1.0650000000000001e-05,FNDX,ETF,SIG,Consumer Discretionary,equity
+SIRI,2.005e-05,FNDX,ETF,SIRI,Communication Services,equity
+SJM,3.2550000000000005e-05,FNDX,ETF,SJM,Consumer Staples,equity
+SLB,0.00012190000000000001,FNDX,ETF,SLB,Energy,equity
+SLM,1.475e-05,FNDX,ETF,SLM,Financials,equity
+SM,3.0400000000000004e-05,FNDX,ETF,SM,Energy,equity
+SMCI,6.9499999999999995e-06,FNDX,ETF,SMCI,Information Technology,equity
+SNA,2.3050000000000005e-05,FNDX,ETF,SNA,Industrials,equity
+SNDK,1.5200000000000002e-05,FNDX,ETF,SNDK,Information Technology,equity
+SNEX,1.285e-05,FNDX,ETF,SNEX,Financials,equity
+SNPS,1.7899999999999998e-05,FNDX,ETF,SNPS,Information Technology,equity
+SNX,4.795e-05,FNDX,ETF,SNX,Information Technology,equity
+SO,0.00010205,FNDX,ETF,SO,Utilities,equity
+SOLS,1.195e-05,FNDX,ETF,SOLS,Materials,equity
+SOLV,2.905e-05,FNDX,ETF,SOLV,Health Care,equity
+SON,1.4800000000000002e-05,FNDX,ETF,SON,Materials,equity
+SPB,5.3500000000000004e-06,FNDX,ETF,SPB,Consumer Staples,equity
+SPG,3.825e-05,FNDX,ETF,SPG,Real Estate,equity
+SPGI,7.400000000000001e-05,FNDX,ETF,SPGI,Financials,equity
+SRE,5.215000000000001e-05,FNDX,ETF,SRE,Utilities,equity
+SSNC,1.995e-05,FNDX,ETF,SSNC,Industrials,equity
+ST,1.3899999999999999e-05,FNDX,ETF,ST,Industrials,equity
+STE,1.735e-05,FNDX,ETF,STE,Health Care,equity
+STLD,7.815e-05,FNDX,ETF,STLD,Materials,equity
+STT,7.59e-05,FNDX,ETF,STT,Financials,equity
+STWD,9.15e-06,FNDX,ETF,STWD,Financials,equity
+STX,8.205e-05,FNDX,ETF,STX,Information Technology,equity
+STZ,3.2800000000000004e-05,FNDX,ETF,STZ,Consumer Staples,equity
+SUI,1.25e-05,FNDX,ETF,SUI,Real Estate,equity
+SW,1.7899999999999998e-05,FNDX,ETF,SW,Materials,equity
+SWK,4.2250000000000004e-05,FNDX,ETF,SWK,Industrials,equity
+SWKS,2.395e-05,FNDX,ETF,SWKS,Information Technology,equity
+SWX,5.15e-06,FNDX,ETF,SWX,Utilities,equity
+SYF,9.395000000000001e-05,FNDX,ETF,SYF,Financials,equity
+SYK,5.625000000000001e-05,FNDX,ETF,SYK,Health Care,equity
+SYY,5.0849999999999996e-05,FNDX,ETF,SYY,Consumer Staples,equity
+T,0.00040990000000000004,FNDX,ETF,T,Communication Services,equity
+TAP,2.3150000000000004e-05,FNDX,ETF,TAP,Consumer Staples,equity
+TDG,2.4350000000000002e-05,FNDX,ETF,TDG,Industrials,equity
+TDS,7.9e-06,FNDX,ETF,TDS,Communication Services,equity
+TDY,1.555e-05,FNDX,ETF,TDY,Information Technology,equity
+TEL,5.0400000000000005e-05,FNDX,ETF,TEL,Information Technology,equity
+TER,3.095e-05,FNDX,ETF,TER,Information Technology,equity
+TFC,9.555e-05,FNDX,ETF,TFC,Financials,equity
+TFX,1.2600000000000001e-05,FNDX,ETF,TFX,Health Care,equity
+TGT,0.00024520000000000005,FNDX,ETF,TGT,Consumer Staples,equity
+THC,3.435e-05,FNDX,ETF,THC,Health Care,equity
+THO,1.595e-05,FNDX,ETF,THO,Consumer Discretionary,equity
+TJX,8.48e-05,FNDX,ETF,TJX,Consumer Discretionary,equity
+TKR,1.305e-05,FNDX,ETF,TKR,Industrials,equity
+TMO,0.0001853,FNDX,ETF,TMO,Health Care,equity
+TMUS,9.475e-05,FNDX,ETF,TMUS,Communication Services,equity
+TOL,2.375e-05,FNDX,ETF,TOL,Consumer Discretionary,equity
+TPR,2.0850000000000002e-05,FNDX,ETF,TPR,Consumer Discretionary,equity
+TRGP,4.415e-05,FNDX,ETF,TRGP,Energy,equity
+TRMB,1.015e-05,FNDX,ETF,TRMB,Information Technology,equity
+TROW,5.8150000000000004e-05,FNDX,ETF,TROW,Financials,equity
+TRU,1.18e-05,FNDX,ETF,TRU,Industrials,equity
+TRV,9.410000000000001e-05,FNDX,ETF,TRV,Financials,equity
+TSCO,2.1450000000000003e-05,FNDX,ETF,TSCO,Consumer Discretionary,equity
+TSLA,0.00014335000000000001,FNDX,ETF,TSLA,Consumer Discretionary,equity
+TSN,6.790000000000001e-05,FNDX,ETF,TSN,Consumer Staples,equity
+TT,2.0150000000000002e-05,FNDX,ETF,TT,Industrials,equity
+TTC,1.2749999999999998e-05,FNDX,ETF,TTC,Industrials,equity
+TTWO,1.0200000000000002e-05,FNDX,ETF,TTWO,Communication Services,equity
+TXN,0.00016744999999999998,FNDX,ETF,TXN,Information Technology,equity
+TXRH,1.015e-05,FNDX,ETF,TXRH,Consumer Discretionary,equity
+TXT,2.1350000000000004e-05,FNDX,ETF,TXT,Industrials,equity
+UBER,2.29e-05,FNDX,ETF,UBER,Industrials,equity
+UDR,1.13e-05,FNDX,ETF,UDR,Real Estate,equity
+UFPI,1.425e-05,FNDX,ETF,UFPI,Industrials,equity
+UGI,2.0750000000000003e-05,FNDX,ETF,UGI,Utilities,equity
+UHAL.B,1.2050000000000002e-05,FNDX,ETF,UHAL,Industrials,equity
+UHS,2.57e-05,FNDX,ETF,UHS,Health Care,equity
+ULTA,1.9050000000000002e-05,FNDX,ETF,ULTA,Consumer Discretionary,equity
+UNFI,1.95e-05,FNDX,ETF,UNFI,Consumer Staples,equity
+UNH,0.0007225,FNDX,ETF,UNH,Health Care,equity
+UNM,2.3199999999999998e-05,FNDX,ETF,UNM,Financials,equity
+UNP,0.00019415,FNDX,ETF,UNP,Industrials,equity
+UPS,0.0001763,FNDX,ETF,UPS,Industrials,equity
+URI,6.065000000000001e-05,FNDX,ETF,URI,Industrials,equity
+USB,0.0001258,FNDX,ETF,USB,Financials,equity
+USFD,4.445e-05,FNDX,ETF,USFD,Consumer Staples,equity
+UTHR,1.27e-05,FNDX,ETF,UTHR,Health Care,equity
+V,0.0002054,FNDX,ETF,V,Financials,equity
+VAC,1.5100000000000001e-05,FNDX,ETF,VAC,Consumer Discretionary,equity
+VFC,1.7899999999999998e-05,FNDX,ETF,VFC,Consumer Discretionary,equity
+VGNT,1.4000000000000001e-06,FNDX,ETF,VGNT,Consumer Discretionary,equity
+VICI,1.54e-05,FNDX,ETF,VICI,Real Estate,equity
+VLO,0.00045674999999999996,FNDX,ETF,VLO,Energy,equity
+VLTO,1.225e-05,FNDX,ETF,VLTO,Industrials,equity
+VMC,1.9600000000000002e-05,FNDX,ETF,VMC,Materials,equity
+VMRK,4.5e-05,FNDX,ETF,VMRK,Real Estate,equity
+VNO,4.1000000000000006e-06,FNDX,ETF,VNO,Real Estate,equity
+VOYA,1.3750000000000002e-05,FNDX,ETF,VOYA,Financials,equity
+VRSK,1.68e-05,FNDX,ETF,VRSK,Industrials,equity
+VRT,5.100000000000001e-06,FNDX,ETF,VRT,Industrials,equity
+VRTX,5.775e-05,FNDX,ETF,VRTX,Health Care,equity
+VSH,1.38e-05,FNDX,ETF,VSH,Information Technology,equity
+VSNT,8.65e-06,FNDX,ETF,VSNT,Communication Services,equity
+VST,3.05e-05,FNDX,ETF,VST,Utilities,equity
+VTR,2.6400000000000005e-05,FNDX,ETF,VTR,Real Estate,equity
+VTRS,6.845e-05,FNDX,ETF,VTRS,Health Care,equity
+VZ,0.00050485,FNDX,ETF,VZ,Communication Services,equity
+WAB,3.465e-05,FNDX,ETF,WAB,Industrials,equity
+WAT,2.685e-05,FNDX,ETF,WAT,Health Care,equity
+WBD,0.00013665,FNDX,ETF,WBD,Unclassified equity,equity
+WCC,2.9749999999999998e-05,FNDX,ETF,WCC,Industrials,equity
+WDAY,7.9e-06,FNDX,ETF,WDAY,Information Technology,equity
+WDC,6.115000000000001e-05,FNDX,ETF,WDC,Information Technology,equity
+WEC,3.29e-05,FNDX,ETF,WEC,Utilities,equity
+WELL,4.245e-05,FNDX,ETF,WELL,Real Estate,equity
+WFC,0.00037874999999999996,FNDX,ETF,WFC,Financials,equity
+WHR,1.63e-05,FNDX,ETF,WHR,Consumer Discretionary,equity
+WKC,2.495e-05,FNDX,ETF,WKC,Energy,equity
+WLK,8.550000000000001e-06,FNDX,ETF,WLK,Materials,equity
+WM,6.24e-05,FNDX,ETF,WM,Industrials,equity
+WMB,6.795e-05,FNDX,ETF,WMB,Energy,equity
+WMS,4.65e-06,FNDX,ETF,WMS,Industrials,equity
+WMT,0.00044205000000000004,FNDX,ETF,WMT,Consumer Staples,equity
+WPC,1.1350000000000001e-05,FNDX,ETF,WPC,Real Estate,equity
+WRB,1.63e-05,FNDX,ETF,WRB,Financials,equity
+WSC,9.050000000000001e-06,FNDX,ETF,WSC,Industrials,equity
+WSM,2.31e-05,FNDX,ETF,WSM,Consumer Discretionary,equity
+WSO,1.2e-05,FNDX,ETF,WSO,Industrials,equity
+WST,1.55e-05,FNDX,ETF,WST,Health Care,equity
+WTRG,1.095e-05,FNDX,ETF,WTRG,Utilities,equity
+WTW,3.2349999999999994e-05,FNDX,ETF,WTW,Financials,equity
+WU,1.225e-05,FNDX,ETF,WU,Financials,equity
+WY,4.045000000000001e-05,FNDX,ETF,WY,Real Estate,equity
+XEL,4.8400000000000004e-05,FNDX,ETF,XEL,Utilities,equity
+XOM,0.0012083,FNDX,ETF,XOM,Energy,equity
+XRAY,1.1200000000000001e-05,FNDX,ETF,XRAY,Health Care,equity
+XRX,8.750000000000001e-06,FNDX,ETF,XRX,Information Technology,equity
+XYL,1.65e-05,FNDX,ETF,XYL,Industrials,equity
+XYZ,3.57e-05,FNDX,ETF,XYZ,Financials,equity
+YUM,2.9650000000000002e-05,FNDX,ETF,YUM,Consumer Discretionary,equity
+ZBH,3.125e-05,FNDX,ETF,ZBH,Health Care,equity
+ZBRA,1.9900000000000003e-05,FNDX,ETF,ZBRA,Information Technology,equity
+ZION,1.825e-05,FNDX,ETF,ZION,Financials,equity
+ZM,1.4550000000000001e-05,FNDX,ETF,ZM,Information Technology,equity
+ZTS,2.765e-05,FNDX,ETF,ZTS,Health Care,equity
+GRMN,0.05,GRMN,Direct,GRMN,Consumer Discretionary,equity
+AAP,6.089141341288092e-06,VYM,ETF,AAP,Consumer Discretionary,equity
+ABBV,0.0008134190736947365,VYM,ETF,ABBV,Health Care,equity
+ABM,5.006627325059098e-06,VYM,ETF,ABM,Industrials,equity
+ABT,0.00033535382127760716,VYM,ETF,ABT,Health Care,equity
+ACI,7.036341105488462e-06,VYM,ETF,ACI,Consumer Staples,equity
+ACN,0.00018646303929544422,VYM,ETF,ACN,Information Technology,equity
+ACT,2.3454470351628206e-06,VYM,ETF,ACT,Financials,equity
+ADI,0.0003283625849227949,VYM,ETF,ADI,Information Technology,equity
+ADM,6.959663029338907e-05,VYM,ETF,ADM,Consumer Staples,equity
+ADP,0.00019557419893203825,VYM,ETF,ADP,Industrials,equity
+ADT,7.848226617660208e-06,VYM,ETF,ADT,Consumer Discretionary,equity
+AEE,5.5433738581059745e-05,VYM,ETF,AEE,Utilities,equity
+AEO,4.961522574382889e-06,VYM,ETF,AEO,Consumer Discretionary,equity
+AEP,0.00012751113016164027,VYM,ETF,AEP,Utilities,equity
+AES,1.9079309536036022e-05,VYM,ETF,AES,Utilities,equity
+AFG,1.7184910007635283e-05,VYM,ETF,AFG,Financials,equity
+AFL,0.00010626679259314625,VYM,ETF,AFL,Financials,equity
+AGCO,1.1185978167699607e-05,VYM,ETF,AGCO,Industrials,equity
+AGNT,6.765712601431213e-07,VYM,ETF,AGNT,Real Estate,equity
+AGO,6.35976984534534e-06,VYM,ETF,AGO,Financials,equity
+AIG,7.663297139887754e-05,VYM,ETF,AIG,Financials,equity
+AIN,3.879008558153896e-06,VYM,ETF,AIN,Industrials,equity
+AIZ,2.525866037867653e-05,VYM,ETF,AIZ,Financials,equity
+ALB,2.5393974630705154e-05,VYM,ETF,ALB,Materials,equity
+ALL,0.00012403806435957226,VYM,ETF,ALL,Financials,equity
+ALLE,2.45369843678572e-05,VYM,ETF,ALLE,Industrials,equity
+ALLY,2.1875804077960925e-05,VYM,ETF,ALLY,Financials,equity
+ALV,1.6824072002225617e-05,VYM,ETF,ALV,Unclassified equity,equity
+AM,1.3260796698805177e-05,VYM,ETF,AM,Energy,equity
+AMBP,1.1727235175814103e-06,VYM,ETF,AMBP,Materials,equity
+AMCR,3.7933095318691e-05,VYM,ETF,AMCR,Materials,equity
+AMGN,0.0003508247507595465,VYM,ETF,AMGN,Health Care,equity
+AMKR,1.1366397170404439e-05,VYM,ETF,AMKR,Information Technology,equity
+AMP,9.066054885917826e-05,VYM,ETF,AMP,Financials,equity
+AOS,1.22684921839286e-05,VYM,ETF,AOS,Industrials,equity
+APA,2.408593686109512e-05,VYM,ETF,APA,Energy,equity
+APAM,4.510475067620809e-06,VYM,ETF,APAM,Financials,equity
+APD,0.0001182195515223414,VYM,ETF,APD,Materials,equity
+APO,9.652416644708531e-05,VYM,ETF,APO,Financials,equity
+ARES,4.614215994176088e-05,VYM,ETF,ARES,Financials,equity
+AROC,1.1185978167699607e-05,VYM,ETF,AROC,Energy,equity
+ASB,7.98354086968883e-06,VYM,ETF,ASB,Financials,equity
+ASH,6.044036590611884e-06,VYM,ETF,ASH,Materials,equity
+ATKR,4.465370316944601e-06,VYM,ETF,ATKR,Unclassified equity,equity
+ATO,5.218619653237276e-05,VYM,ETF,ATO,Utilities,equity
+ATR,1.5516034232615584e-05,VYM,ETF,ATR,Materials,equity
+AUB,1.0960454414318565e-05,VYM,ETF,AUB,Financials,equity
+AUGO,4.059427560858728e-06,VYM,ETF,AUGO,Materials,equity
+AVA,6.1342460919643e-06,VYM,ETF,AVA,Utilities,equity
+AVGO,0.0033155600127067037,VYM,ETF,AVGO,Information Technology,equity
+AVNT,6.089141341288092e-06,VYM,ETF,AVNT,Materials,equity
+AVT,1.3170587197452762e-05,VYM,ETF,AVT,Information Technology,equity
+AVY,2.3770203606361664e-05,VYM,ETF,AVY,Materials,equity
+AWK,4.790124521813299e-05,VYM,ETF,AWK,Utilities,equity
+AWR,6.089141341288092e-06,VYM,ETF,AWR,Utilities,equity
+AXS,1.4117786961653133e-05,VYM,ETF,AXS,Financials,equity
+BAC,0.0007501822132466929,VYM,ETF,BAC,Financials,equity
+BAH,1.529051047923454e-05,VYM,ETF,BAH,Industrials,equity
+BANF,4.330056064915976e-06,VYM,ETF,BANF,Financials,equity
+BANR,4.284951314239768e-06,VYM,ETF,BANR,Financials,equity
+BAP,4.979564474653373e-05,VYM,ETF,BAP,Unclassified equity,equity
+BAX,2.458208911853341e-05,VYM,ETF,BAX,Health Care,equity
+BBT,4.781103571678058e-06,VYM,ETF,BBT,Financials,equity
+BBWI,7.397179110898127e-06,VYM,ETF,BBWI,Consumer Discretionary,equity
+BBY,3.107717321590738e-05,VYM,ETF,BBY,Consumer Discretionary,equity
+BC,9.291578639298866e-06,VYM,ETF,BC,Consumer Discretionary,equity
+BCC,4.916417823706681e-06,VYM,ETF,BCC,Industrials,equity
+BDX,8.619517854223365e-05,VYM,ETF,BDX,Health Care,equity
+BEN,1.6643652999520785e-05,VYM,ETF,BEN,Financials,equity
+BF.A,1.488456772314867e-06,VYM,ETF,BF.B,Consumer Staples,equity
+BF.B,7.848226617660208e-06,VYM,ETF,BF.B,Consumer Staples,equity
+BFH,7.938436119012625e-06,VYM,ETF,BFH,Financials,equity
+BG,2.579991738679103e-05,VYM,ETF,BG,Consumer Staples,equity
+BHE,5.141941577087722e-06,VYM,ETF,BHE,Information Technology,equity
+BKE,2.525866037867653e-06,VYM,ETF,BKE,Consumer Discretionary,equity
+BKH,9.877940398089571e-06,VYM,ETF,BKH,Utilities,equity
+BKR,0.00010996538214859533,VYM,ETF,BKR,Energy,equity
+BKU,6.314665094669133e-06,VYM,ETF,BKU,Financials,equity
+BLK,0.0003048179050698142,VYM,ETF,BLK,Financials,equity
+BMY,0.00024419712016099057,VYM,ETF,BMY,Health Care,equity
+BNY,0.00019634097969353382,VYM,ETF,BNY,Financials,equity
+BOH,5.728303335878427e-06,VYM,ETF,BOH,Financials,equity
+BOKF,4.871313073030474e-06,VYM,ETF,BOKF,Financials,equity
+BPOP,2.0432452056322263e-05,VYM,ETF,BPOP,Financials,equity
+BR,3.243031573619362e-05,VYM,ETF,BR,Industrials,equity
+BRSL,1.7139805256959074e-06,VYM,ETF,BRSL,Consumer Discretionary,equity
+BTU,4.73599882100185e-06,VYM,ETF,BTU,Energy,equity
+BWA,2.386041310771408e-05,VYM,ETF,BWA,Consumer Discretionary,equity
+BX,0.00017410433761016323,VYM,ETF,BX,Financials,equity
+C,0.0004018382237743379,VYM,ETF,C,Financials,equity
+CAG,1.2629330189338266e-05,VYM,ETF,CAG,Consumer Staples,equity
+CAH,9.859898497819088e-05,VYM,ETF,CAH,Health Care,equity
+CAKE,8.569902628479536e-06,VYM,ETF,CAKE,Consumer Discretionary,equity
+CALM,6.901026853459838e-06,VYM,ETF,CALM,Consumer Staples,equity
+CARR,8.836020657469164e-05,VYM,ETF,CARR,Industrials,equity
+CAT,0.0006776537741593503,VYM,ETF,CAT,Industrials,equity
+CATY,7.442283861574335e-06,VYM,ETF,CATY,Financials,equity
+CB,0.00022592969613712634,VYM,ETF,CB,Financials,equity
+CBSH,1.4704148720443834e-05,VYM,ETF,CBSH,Financials,equity
+CBT,8.209064623069873e-06,VYM,ETF,CBT,Materials,equity
+CBU,6.179350842640508e-06,VYM,ETF,CBU,Financials,equity
+CC,4.555579818297017e-06,VYM,ETF,CC,Materials,equity
+CCL,6.490573622306343e-05,VYM,ETF,CCL,Consumer Discretionary,equity
+CCS,3.112227796658358e-06,VYM,ETF,CCS,Consumer Discretionary,equity
+CDW,3.4550239017975394e-05,VYM,ETF,CDW,Information Technology,equity
+CF,3.51366007767661e-05,VYM,ETF,CF,Materials,equity
+CFG,5.5388633830383536e-05,VYM,ETF,CFG,Financials,equity
+CFR,1.795169076913082e-05,VYM,ETF,CFR,Financials,equity
+CG,2.2326851584723002e-05,VYM,ETF,CG,Financials,equity
+CHCO,3.6534848047728547e-06,VYM,ETF,CHCO,Financials,equity
+CHE,1.271953969069068e-05,VYM,ETF,CHE,Health Care,equity
+CHRD,1.4523729717739006e-05,VYM,ETF,CHRD,Energy,equity
+CHRW,3.17988492267267e-05,VYM,ETF,CHRW,Industrials,equity
+CI,0.00013337474774954733,VYM,ETF,CI,Health Care,equity
+CINF,4.9479911491800276e-05,VYM,ETF,CINF,Financials,equity
+CL,0.00013292370024278524,VYM,ETF,CL,Consumer Staples,equity
+CLX,2.1018813815112973e-05,VYM,ETF,CLX,Consumer Staples,equity
+CMCSA,0.0001554309708302131,VYM,ETF,CMCSA,Communication Services,equity
+CME,0.00017712635590546916,VYM,ETF,CME,Financials,equity
+CMI,0.00016034738865391976,VYM,ETF,CMI,Industrials,equity
+CMS,4.0504066107234863e-05,VYM,ETF,CMS,Utilities,equity
+CNA,2.029713780429364e-06,VYM,ETF,CNA,Financials,equity
+CNH,1.6327919744787328e-05,VYM,ETF,CNH,Industrials,equity
+CNO,9.20136913794645e-06,VYM,ETF,CNO,Financials,equity
+CNP,5.033690175464823e-05,VYM,ETF,CNP,Utilities,equity
+CNS,4.194741812887352e-06,VYM,ETF,CNS,Financials,equity
+CNXC,1.9846090297531563e-06,VYM,ETF,CNXC,Industrials,equity
+COF,0.00023851392157578838,VYM,ETF,COF,Financials,equity
+COLB,1.650833874749216e-05,VYM,ETF,COLB,Financials,equity
+COLM,2.390551785839029e-06,VYM,ETF,COLM,Consumer Discretionary,equity
+COP,0.00026895962828222885,VYM,ETF,COP,Energy,equity
+CPB,7.98354086968883e-06,VYM,ETF,CPB,Consumer Staples,equity
+CPK,5.863617587907051e-06,VYM,ETF,CPK,Utilities,equity
+CRBG,1.4027577460300714e-05,VYM,ETF,CRBG,Financials,equity
+CRC,6.901026853459838e-06,VYM,ETF,CRC,Energy,equity
+CRH,0.00011623494249258823,VYM,ETF,CRH,Materials,equity
+CSCO,0.0008389934673281467,VYM,ETF,CSCO,Information Technology,equity
+CTSH,4.803655947016161e-05,VYM,ETF,CTSH,Information Technology,equity
+CVBF,6.810817352107422e-06,VYM,ETF,CVBF,Financials,equity
+CVS,0.000245369843678572,VYM,ETF,CVS,Health Care,equity
+CVX,0.0006685877192734325,VYM,ETF,CVX,Energy,equity
+CWEN,7.036341105488462e-06,VYM,ETF,CWEN,Utilities,equity
+CWT,5.41257008114497e-06,VYM,ETF,CWT,Utilities,equity
+CXT,4.645789319649433e-06,VYM,ETF,CXT,Information Technology,equity
+D,0.00011140873417023398,VYM,ETF,D,Utilities,equity
+DAN,5.3674653304687625e-06,VYM,ETF,DAN,Consumer Discretionary,equity
+DCI,1.9891195048207765e-05,VYM,ETF,DCI,Industrials,equity
+DD,3.4234505763241933e-05,VYM,ETF,DD,Industrials,equity
+DDS,3.427961051391815e-06,VYM,ETF,DDS,Consumer Discretionary,equity
+DELL,0.00022335872534858244,VYM,ETF,DELL,Information Technology,equity
+DG,5.114878726681997e-05,VYM,ETF,DG,Consumer Staples,equity
+DGX,4.713446445663745e-05,VYM,ETF,DGX,Health Care,equity
+DINO,2.589012688814344e-05,VYM,ETF,DINO,Energy,equity
+DIS,0.0003124406079340934,VYM,ETF,DIS,Communication Services,equity
+DK,7.397179110898127e-06,VYM,ETF,DK,Energy,equity
+DKS,2.268768959013267e-05,VYM,ETF,DKS,Consumer Discretionary,equity
+DLB,6.404874596021549e-06,VYM,ETF,DLB,Information Technology,equity
+DMC,1.7590852763721155e-06,VYM,ETF,DMC,Consumer Staples,equity
+DOW,3.9962809099120366e-05,VYM,ETF,DOW,Materials,equity
+DOX,1.082514016228994e-05,VYM,ETF,DOX,Information Technology,equity
+DPZ,1.89439952840074e-05,VYM,ETF,DPZ,Consumer Discretionary,equity
+DRI,4.2669094139692855e-05,VYM,ETF,DRI,Consumer Discretionary,equity
+DTE,5.390017705806866e-05,VYM,ETF,DTE,Utilities,equity
+DTM,2.56646031347624e-05,VYM,ETF,DTM,Energy,equity
+DUK,0.00017893054593251748,VYM,ETF,DUK,Utilities,equity
+DVN,9.314131014636971e-05,VYM,ETF,DVN,Energy,equity
+EBAY,9.273536739028383e-05,VYM,ETF,EBAY,Consumer Discretionary,equity
+EBC,9.066054885917826e-06,VYM,ETF,EBC,Financials,equity
+ED,7.347563885154297e-05,VYM,ETF,ED,Utilities,equity
+EG,2.710795515640106e-05,VYM,ETF,EG,Financials,equity
+EIX,5.114878726681997e-05,VYM,ETF,EIX,Utilities,equity
+EL,3.78879905680148e-05,VYM,ETF,EL,Consumer Staples,equity
+ELV,0.00014613939219091423,VYM,ETF,ELV,Health Care,equity
+EMN,1.4523729717739006e-05,VYM,ETF,EMN,Materials,equity
+EMR,0.00015412293306060304,VYM,ETF,EMR,Industrials,equity
+ENR,2.390551785839029e-06,VYM,ETF,ENR,Consumer Staples,equity
+EOG,0.00014582365893618074,VYM,ETF,EOG,Energy,equity
+EQH,2.4356565365152367e-05,VYM,ETF,EQH,Financials,equity
+EQT,5.886169963245155e-05,VYM,ETF,EQT,Energy,equity
+ES,4.925438773841924e-05,VYM,ETF,ES,Utilities,equity
+ESNT,1.0734930660937525e-05,VYM,ETF,ESNT,Financials,equity
+ETN,0.0002953910121784868,VYM,ETF,ETN,Industrials,equity
+ETR,9.016439660173996e-05,VYM,ETF,ETR,Utilities,equity
+EVR,2.151496607255126e-05,VYM,ETF,EVR,Financials,equity
+EVRG,3.5001286524737475e-05,VYM,ETF,EVRG,Utilities,equity
+EWBC,3.261073473889845e-05,VYM,ETF,EWBC,Financials,equity
+EXC,8.596965478885262e-05,VYM,ETF,EXC,Utilities,equity
+EXE,3.915092358694862e-05,VYM,ETF,EXE,Energy,equity
+EXPO,5.818512837230843e-06,VYM,ETF,EXPO,Industrials,equity
+F,0.00010500385957421244,VYM,ETF,F,Consumer Discretionary,equity
+FAF,1.3351006200157597e-05,VYM,ETF,FAF,Financials,equity
+FANG,7.113019181638015e-05,VYM,ETF,FANG,Energy,equity
+FAST,0.00010031296550388679,VYM,ETF,FAST,Industrials,equity
+FBIN,1.0464302156880276e-05,VYM,ETF,FBIN,Industrials,equity
+FBP,8.163959872393664e-06,VYM,ETF,FBP,Financials,equity
+FCF,4.01432281018252e-06,VYM,ETF,FCF,Financials,equity
+FCFS,1.4974777224501085e-05,VYM,ETF,FCFS,Financials,equity
+FDS,1.7545748013044946e-05,VYM,ETF,FDS,Financials,equity
+FDX,0.0001231810740967243,VYM,ETF,FDX,Industrials,equity
+FDXF,2.814536442195385e-05,VYM,ETF,FDXF,Industrials,equity
+FE,4.862292122895232e-05,VYM,ETF,FE,Utilities,equity
+FERG,8.209064623069872e-05,VYM,ETF,FERG,Industrials,equity
+FFBC,6.404874596021549e-06,VYM,ETF,FFBC,Financials,equity
+FFIN,8.389483625774704e-06,VYM,ETF,FFIN,Financials,equity
+FG,1.8943995284007396e-06,VYM,ETF,FG,Financials,equity
+FHB,6.269560343992924e-06,VYM,ETF,FHB,Financials,equity
+FHN,2.2236642083370585e-05,VYM,ETF,FHN,Financials,equity
+FIBK,6.224455593316716e-06,VYM,ETF,FIBK,Financials,equity
+FIS,4.23984656356356e-05,VYM,ETF,FIS,Financials,equity
+FITB,9.350214815177938e-05,VYM,ETF,FITB,Financials,equity
+FLNG,1.7590852763721155e-06,VYM,ETF,FLNG,Energy,equity
+FLO,2.390551785839029e-06,VYM,ETF,FLO,Consumer Staples,equity
+FLS,1.768106226507357e-05,VYM,ETF,FLS,Industrials,equity
+FMC,2.435656536515237e-06,VYM,ETF,FMC,Materials,equity
+FNB,1.2088073181223768e-05,VYM,ETF,FNB,Financials,equity
+FNF,2.39957273597427e-05,VYM,ETF,FNF,Financials,equity
+FOX,1.3170587197452762e-05,VYM,ETF,FOXA,Communication Services,equity
+FOXA,2.1018813815112973e-05,VYM,ETF,FOXA,Communication Services,equity
+FRME,4.871313073030474e-06,VYM,ETF,FRME,Financials,equity
+FUL,5.502779582497387e-06,VYM,ETF,FUL,Materials,equity
+FULT,8.479693127127121e-06,VYM,ETF,FULT,Financials,equity
+G,9.968149899441987e-06,VYM,ETF,G,Industrials,equity
+GAP,8.163959872393664e-06,VYM,ETF,GAP,Consumer Discretionary,equity
+GATX,1.1456606671756854e-05,VYM,ETF,GATX,Industrials,equity
+GBCI,1.1682130425137894e-05,VYM,ETF,GBCI,Financials,equity
+GBX,2.706285040572485e-06,VYM,ETF,GBX,Industrials,equity
+GD,0.0001796522219433368,VYM,ETF,GD,Industrials,equity
+GEF,3.7436943061252712e-06,VYM,ETF,GEF,Materials,equity
+GEN,2.706285040572485e-05,VYM,ETF,GEN,Information Technology,equity
+GILD,0.0002961577929399823,VYM,ETF,GILD,Health Care,equity
+GIS,3.491107702338506e-05,VYM,ETF,GIS,Consumer Staples,equity
+GLNG,8.705216880508162e-06,VYM,ETF,GLNG,Energy,equity
+GNTX,9.066054885917826e-06,VYM,ETF,GNTX,Consumer Discretionary,equity
+GPC,3.1257592218612206e-05,VYM,ETF,GPC,Consumer Discretionary,equity
+GPK,5.728303335878427e-06,VYM,ETF,GPK,Materials,equity
+GPN,2.7739421665867973e-05,VYM,ETF,GPN,Financials,equity
+GRMN,8.831510182401544e-05,VYM,ETF,GRMN,Consumer Discretionary,equity
+GS,0.0005105857776546755,VYM,ETF,GS,Financials,equity
+HAL,4.916417823706682e-05,VYM,ETF,HAL,Energy,equity
+HAS,2.426635586379995e-05,VYM,ETF,HAS,Consumer Discretionary,equity
+HASI,8.795426381860577e-06,VYM,ETF,HASI,Financials,equity
+HBAN,6.283091769195787e-05,VYM,ETF,HBAN,Financials,equity
+HD,0.000606252953838913,VYM,ETF,HD,Consumer Discretionary,equity
+HIG,7.108508706570395e-05,VYM,ETF,HIG,Financials,equity
+HII,2.3409365600952e-05,VYM,ETF,HII,Industrials,equity
+HLI,1.2539120687985848e-05,VYM,ETF,HLI,Financials,equity
+HLNE,6.35976984534534e-06,VYM,ETF,HLNE,Financials,equity
+HMN,3.833903807477687e-06,VYM,ETF,HMN,Financials,equity
+HNI,5.818512837230843e-06,VYM,ETF,HNI,Industrials,equity
+HOG,4.600684568973225e-06,VYM,ETF,HOG,Consumer Discretionary,equity
+HOMB,1.0464302156880276e-05,VYM,ETF,HOMB,Financials,equity
+HON,0.00014117786961653133,VYM,ETF,HON,Industrials,equity
+HONA,0.00012011395105074214,VYM,ETF,HONA,Industrials,equity
+HOPE,3.1573325473345664e-06,VYM,ETF,HOPE,Financials,equity
+HP,6.044036590611884e-06,VYM,ETF,HP,Energy,equity
+HPE,0.00011614473299123583,VYM,ETF,HPE,Information Technology,equity
+HPQ,4.564600768432258e-05,VYM,ETF,HPQ,Information Technology,equity
+HRB,1.0103464151470612e-05,VYM,ETF,HRB,Consumer Discretionary,equity
+HRI,8.97584538456541e-06,VYM,ETF,HRI,Industrials,equity
+HRL,1.3260796698805177e-05,VYM,ETF,HRL,Consumer Staples,equity
+HSY,4.6863835952580204e-05,VYM,ETF,HSY,Consumer Staples,equity
+HTH,2.8867040432773175e-06,VYM,ETF,HTH,Financials,equity
+HTO,3.924113308830104e-06,VYM,ETF,HTO,Utilities,equity
+HUBB,4.582642668702742e-05,VYM,ETF,HUBB,Industrials,equity
+HUBG,5.051732075735306e-06,VYM,ETF,HUBG,Industrials,equity
+HUM,8.001582769959315e-05,VYM,ETF,HUM,Health Care,equity
+HUN,2.9318087939535254e-06,VYM,ETF,HUN,Materials,equity
+HWC,1.1411501921080646e-05,VYM,ETF,HWC,Financials,equity
+IBM,0.0003852396755254933,VYM,ETF,IBM,Information Technology,equity
+IBOC,7.577598113602958e-06,VYM,ETF,IBOC,Financials,equity
+IBP,9.4719976420037e-06,VYM,ETF,IBP,Consumer Discretionary,equity
+IDA,1.4433520216386589e-05,VYM,ETF,IDA,Utilities,equity
+IEX,3.1212487467936e-05,VYM,ETF,IEX,Industrials,equity
+IFF,3.707610505584305e-05,VYM,ETF,IFF,Materials,equity
+IFS,3.1573325473345664e-06,VYM,ETF,IFS,Unclassified equity,equity
+INDB,7.352074360221917e-06,VYM,ETF,INDB,Financials,equity
+INGR,1.1411501921080646e-05,VYM,ETF,INGR,Consumer Staples,equity
+IOSP,3.879008558153896e-06,VYM,ETF,IOSP,Materials,equity
+IP,3.919602833762483e-05,VYM,ETF,IP,Materials,equity
+IPAR,4.104532311534936e-06,VYM,ETF,IPAR,Consumer Staples,equity
+IRDM,8.073750371041246e-06,VYM,ETF,IRDM,Communication Services,equity
+ITW,0.0001511009147652971,VYM,ETF,ITW,Industrials,equity
+IVZ,1.9485252292121897e-05,VYM,ETF,IVZ,Financials,equity
+JCI,0.00016440681621477846,VYM,ETF,JCI,Industrials,equity
+JEF,1.5155196227205916e-05,VYM,ETF,JEF,Financials,equity
+JJSF,2.074818531105572e-06,VYM,ETF,JJSF,Consumer Staples,equity
+JKHY,2.0252033053617432e-05,VYM,ETF,JKHY,Financials,equity
+JNJ,0.0011309114137045652,VYM,ETF,JNJ,Health Care,equity
+JPM,0.0017221895903189773,VYM,ETF,JPM,Financials,equity
+JXN,1.4433520216386589e-05,VYM,ETF,JXN,Financials,equity
+KALU,4.690894070325641e-06,VYM,ETF,KALU,Materials,equity
+KBH,6.1342460919643e-06,VYM,ETF,KBH,Consumer Discretionary,equity
+KBR,8.434588376450913e-06,VYM,ETF,KBR,Industrials,equity
+KDP,7.383647685695265e-05,VYM,ETF,KDP,Consumer Staples,equity
+KEY,3.829393332410067e-05,VYM,ETF,KEY,Financials,equity
+KFY,7.803121866984e-06,VYM,ETF,KFY,Industrials,equity
+KHC,4.0458961356558655e-05,VYM,ETF,KHC,Consumer Staples,equity
+KLIC,8.25416937374608e-06,VYM,ETF,KLIC,Information Technology,equity
+KMB,6.603335498996864e-05,VYM,ETF,KMB,Consumer Staples,equity
+KMI,0.00011456606671756855,VYM,ETF,KMI,Energy,equity
+KMPR,3.022018295305942e-06,VYM,ETF,KMPR,Financials,equity
+KMT,4.690894070325641e-06,VYM,ETF,KMT,Industrials,equity
+KO,0.0006233476543451958,VYM,ETF,KO,Consumer Staples,equity
+KR,5.886169963245155e-05,VYM,ETF,KR,Consumer Staples,equity
+KTB,8.389483625774704e-06,VYM,ETF,KTB,Consumer Discretionary,equity
+KVUE,6.675503100078798e-05,VYM,ETF,KVUE,Unclassified equity,equity
+KWR,3.969218059506313e-06,VYM,ETF,KWR,Materials,equity
+LAZ,7.216760108193294e-06,VYM,ETF,LAZ,Financials,equity
+LBRT,5.41257008114497e-06,VYM,ETF,LBRT,Energy,equity
+LCII,4.375160815592184e-06,VYM,ETF,LCII,Consumer Discretionary,equity
+LEA,1.204296843054756e-05,VYM,ETF,LEA,Consumer Discretionary,equity
+LEG,2.3454470351628206e-06,VYM,ETF,LEG,Unclassified equity,equity
+LEN,3.1302696969288414e-05,VYM,ETF,LEN,Consumer Discretionary,equity
+LEN.B,8.118855121717456e-07,VYM,ETF,LEN,Consumer Discretionary,equity
+LHX,9.440424316530354e-05,VYM,ETF,LHX,Industrials,equity
+LIN,0.00040391304230544343,VYM,ETF,LIN,Materials,equity
+LKQ,1.0419197406204067e-05,VYM,ETF,LKQ,Consumer Discretionary,equity
+LMT,0.00021663811749782745,VYM,ETF,LMT,Industrials,equity
+LNC,1.4343310715034173e-05,VYM,ETF,LNC,Financials,equity
+LNT,3.3512829752422614e-05,VYM,ETF,LNT,Utilities,equity
+LOW,0.00021325526119711182,VYM,ETF,LOW,Consumer Discretionary,equity
+LPX,8.389483625774704e-06,VYM,ETF,LPX,Industrials,equity
+LSTR,1.0780035411613734e-05,VYM,ETF,LSTR,Industrials,equity
+LUV,3.78879905680148e-05,VYM,ETF,LUV,Industrials,equity
+LVS,2.467229861988582e-05,VYM,ETF,LVS,Consumer Discretionary,equity
+LW,1.2674434940014473e-05,VYM,ETF,LW,Consumer Staples,equity
+LYB,2.9318087939535255e-05,VYM,ETF,LYB,Materials,equity
+LZB,2.9318087939535254e-06,VYM,ETF,LZB,Consumer Discretionary,equity
+M,1.1952758929195143e-05,VYM,ETF,M,Consumer Discretionary,equity
+MAN,4.420265566268392e-06,VYM,ETF,MAN,Industrials,equity
+MAS,2.6386279145581732e-05,VYM,ETF,MAS,Industrials,equity
+MC,9.066054885917826e-06,VYM,ETF,MC,Financials,equity
+MCD,0.0003519072647757755,VYM,ETF,MCD,Consumer Discretionary,equity
+MCHP,7.221270583260915e-05,VYM,ETF,MCHP,Information Technology,equity
+MCY,5.232151078440138e-06,VYM,ETF,MCY,Financials,equity
+MDLZ,0.00014645512544564766,VYM,ETF,MDLZ,Consumer Staples,equity
+MDT,0.00020053572150642118,VYM,ETF,MDT,Health Care,equity
+MDU,7.442283861574335e-06,VYM,ETF,MDU,Utilities,equity
+MET,9.508081442544666e-05,VYM,ETF,MET,Financials,equity
+MGEE,5.322360579792554e-06,VYM,ETF,MGEE,Utilities,equity
+MGRC,5.096836826411514e-06,VYM,ETF,MGRC,Industrials,equity
+MGY,1.0689825910261316e-05,VYM,ETF,MGY,Energy,equity
+MKC,2.3725098855685455e-05,VYM,ETF,MKC,Consumer Staples,equity
+MKTX,1.037409265552786e-05,VYM,ETF,MKTX,Financials,equity
+MLKN,2.7964945419249018e-06,VYM,ETF,MLKN,Industrials,equity
+MMM,0.00016846624377563722,VYM,ETF,MMM,Industrials,equity
+MMS,5.953827089259468e-06,VYM,ETF,MMS,Industrials,equity
+MO,0.0002090605193842245,VYM,ETF,MO,Consumer Staples,equity
+MOS,1.2854853942719304e-05,VYM,ETF,MOS,Materials,equity
+MPC,0.00017040574805471417,VYM,ETF,MPC,Energy,equity
+MRK,0.0005897446150914208,VYM,ETF,MRK,Health Care,equity
+MRSH,0.00016747393926076063,VYM,ETF,MRSH,Financials,equity
+MS,0.00043178777822334004,VYM,ETF,MS,Financials,equity
+MSCI,7.370116260492401e-05,VYM,ETF,MSCI,Financials,equity
+MSM,1.0238778403499236e-05,VYM,ETF,MSM,Industrials,equity
+MTB,6.616866924199726e-05,VYM,ETF,MTB,Financials,equity
+MTCH,1.6733862500873203e-05,VYM,ETF,MTCH,Communication Services,equity
+MTDR,1.0554511658232692e-05,VYM,ETF,MTDR,Energy,equity
+MTG,1.1411501921080646e-05,VYM,ETF,MTG,Financials,equity
+MTH,8.344378875098497e-06,VYM,ETF,MTH,Consumer Discretionary,equity
+MTN,9.562207143356115e-06,VYM,ETF,MTN,Consumer Discretionary,equity
+MUR,9.832835647413363e-06,VYM,ETF,MUR,Energy,equity
+MZTI,3.788799056801479e-06,VYM,ETF,MZTI,Consumer Staples,equity
+NAVI,1.037409265552786e-06,VYM,ETF,NAVI,Other,equity
+NBTB,4.871313073030474e-06,VYM,ETF,NBTB,Financials,equity
+NDAQ,7.703891415496341e-05,VYM,ETF,NDAQ,Financials,equity
+NE,9.742626146060949e-06,VYM,ETF,NE,Energy,equity
+NEE,0.0003322415934809488,VYM,ETF,NEE,Utilities,equity
+NEM,0.00018308018299472863,VYM,ETF,NEM,Materials,equity
+NEU,9.607311894032322e-06,VYM,ETF,NEU,Materials,equity
+NFG,1.416289171232934e-05,VYM,ETF,NFG,Utilities,equity
+NI,3.8925399833567586e-05,VYM,ETF,NI,Utilities,equity
+NJR,1.0644721159585108e-05,VYM,ETF,NJR,Utilities,equity
+NKE,9.011929185106377e-05,VYM,ETF,NKE,Consumer Discretionary,equity
+NMRK,4.330056064915976e-06,VYM,ETF,NMRK,Real Estate,equity
+NOC,0.0001327432812400804,VYM,ETF,NOC,Industrials,equity
+NOG,3.969218059506313e-06,VYM,ETF,NOG,Energy,equity
+NOMD,2.4807612871914446e-06,VYM,ETF,NOMD,Unclassified equity,equity
+NOV,1.2674434940014473e-05,VYM,ETF,NOV,Energy,equity
+NRG,4.9976063749238565e-05,VYM,ETF,NRG,Utilities,equity
+NSC,0.0001381558513212254,VYM,ETF,NSC,Industrials,equity
+NSP,3.337751550039399e-06,VYM,ETF,NSP,Industrials,equity
+NTAP,6.427426971359652e-05,VYM,ETF,NTAP,Information Technology,equity
+NTB,4.420265566268392e-06,VYM,ETF,NTB,Financials,equity
+NTRS,6.120714666761437e-05,VYM,ETF,NTRS,Financials,equity
+NUE,0.00010387624080730722,VYM,ETF,NUE,Materials,equity
+NWBI,4.149637062211144e-06,VYM,ETF,NWBI,Financials,equity
+NWE,7.712912365631583e-06,VYM,ETF,NWE,Utilities,equity
+NWL,4.284951314239768e-06,VYM,ETF,NWL,Consumer Discretionary,equity
+NWN,3.6985895554490634e-06,VYM,ETF,NWN,Utilities,equity
+NXPI,0.00010604126883976522,VYM,ETF,NXPI,Information Technology,equity
+NXST,9.923045148765778e-06,VYM,ETF,NXST,Communication Services,equity
+OC,2.0206928302941223e-05,VYM,ETF,OC,Industrials,equity
+OGE,1.7816376517102195e-05,VYM,ETF,OGE,Utilities,equity
+OGN,6.495084097373965e-06,VYM,ETF,OGN,Health Care,equity
+OGS,8.840531132536784e-06,VYM,ETF,OGS,Utilities,equity
+OKE,0.0001048234405715076,VYM,ETF,OKE,Energy,equity
+OLED,6.314665094669133e-06,VYM,ETF,OLED,Information Technology,equity
+OLN,3.879008558153896e-06,VYM,ETF,OLN,Materials,equity
+OMC,4.077469461129211e-05,VYM,ETF,OMC,Communication Services,equity
+OMF,1.3170587197452762e-05,VYM,ETF,OMF,Financials,equity
+ONB,1.6643652999520785e-05,VYM,ETF,ONB,Financials,equity
+ORCL,0.0004075214223595401,VYM,ETF,ORCL,Information Technology,equity
+ORI,1.7816376517102195e-05,VYM,ETF,ORI,Financials,equity
+OSK,1.623771024343491e-05,VYM,ETF,OSK,Industrials,equity
+OTIS,5.056242550802927e-05,VYM,ETF,OTIS,Industrials,equity
+OTTR,6.179350842640508e-06,VYM,ETF,OTTR,Utilities,equity
+OVV,3.2295001484164986e-05,VYM,ETF,OVV,Energy,equity
+OWL,1.2448911186633432e-05,VYM,ETF,OWL,Financials,equity
+OXY,7.57759811360296e-05,VYM,ETF,OXY,Energy,equity
+OZK,9.697521395384738e-06,VYM,ETF,OZK,Financials,equity
+PAG,7.036341105488462e-06,VYM,ETF,PAG,Consumer Discretionary,equity
+PAGS,2.8867040432773175e-06,VYM,ETF,PAGS,Financials,equity
+PATK,4.871313073030474e-06,VYM,ETF,PATK,Consumer Discretionary,equity
+PAYX,6.887495428256975e-05,VYM,ETF,PAYX,Industrials,equity
+PB,1.5741557985996625e-05,VYM,ETF,PB,Financials,equity
+PBF,1.2764644441366888e-05,VYM,ETF,PBF,Energy,equity
+PCAR,0.0001254814163812109,VYM,ETF,PCAR,Industrials,equity
+PEG,7.004767780015116e-05,VYM,ETF,PEG,Utilities,equity
+PEP,0.00034874993222844096,VYM,ETF,PEP,Consumer Staples,equity
+PFE,0.00026070545890848274,VYM,ETF,PFE,Health Care,equity
+PFG,4.456349366809359e-05,VYM,ETF,PFG,Financials,equity
+PFS,5.728303335878427e-06,VYM,ETF,PFS,Financials,equity
+PFSI,4.01432281018252e-06,VYM,ETF,PFSI,Financials,equity
+PG,0.000616897674998498,VYM,ETF,PG,Consumer Staples,equity
+PGR,0.00022611011513983114,VYM,ETF,PGR,Financials,equity
+PHIN,4.871313073030474e-06,VYM,ETF,PHIN,Consumer Discretionary,equity
+PII,6.540188848050173e-06,VYM,ETF,PII,Consumer Discretionary,equity
+PIPR,9.607311894032322e-06,VYM,ETF,PIPR,Financials,equity
+PKG,3.9060714085596205e-05,VYM,ETF,PKG,Materials,equity
+PM,0.0005448202834179175,VYM,ETF,PM,Consumer Staples,equity
+PNC,0.00018371164950419555,VYM,ETF,PNC,Financials,equity
+PNFP,2.8731726180744555e-05,VYM,ETF,PNFP,Financials,equity
+PNW,2.2371956335399214e-05,VYM,ETF,PNW,Utilities,equity
+POOL,1.0915349663642358e-05,VYM,ETF,POOL,Consumer Discretionary,equity
+POR,1.037409265552786e-05,VYM,ETF,POR,Utilities,equity
+POWI,6.089141341288092e-06,VYM,ETF,POWI,Information Technology,equity
+PPG,4.510475067620809e-05,VYM,ETF,PPG,Materials,equity
+PPL,4.84876069769237e-05,VYM,ETF,PPL,Utilities,equity
+PR,3.0806544711850125e-05,VYM,ETF,PR,Energy,equity
+PRGO,2.525866037867653e-06,VYM,ETF,PRGO,Health Care,equity
+PRI,1.831252877454048e-05,VYM,ETF,PRI,Financials,equity
+PRK,6.35976984534534e-06,VYM,ETF,PRK,Financials,equity
+PRMB,1.014856890214682e-05,VYM,ETF,PRMB,Consumer Staples,equity
+PRU,7.776059016578275e-05,VYM,ETF,PRU,Financials,equity
+PSX,0.00015534076132886065,VYM,ETF,PSX,Energy,equity
+PTEN,6.585293598726381e-06,VYM,ETF,PTEN,Energy,equity
+PZZA,1.7590852763721155e-06,VYM,ETF,PZZA,Consumer Discretionary,equity
+QCOM,0.00028510712902431136,VYM,ETF,QCOM,Information Technology,equity
+R,1.768106226507357e-05,VYM,ETF,R,Industrials,equity
+RCL,0.00014654533494700008,VYM,ETF,RCL,Consumer Discretionary,equity
+RDN,9.607311894032322e-06,VYM,ETF,RDN,Financials,equity
+RESIDUAL:VYM,0.00012444400711566115,VYM,ETF,RESIDUAL:VYM,Unresolved non-equity or undisclosed exposure,residual
+REYN,2.4807612871914446e-06,VYM,ETF,REYN,Consumer Staples,equity
+RF,4.839739747557129e-05,VYM,ETF,RF,Financials,equity
+RGA,2.837088817533489e-05,VYM,ETF,RGA,Financials,equity
+RHI,6.85592210278363e-06,VYM,ETF,RHI,Industrials,equity
+RJF,5.4170805562125914e-05,VYM,ETF,RJF,Financials,equity
+RL,2.589012688814344e-05,VYM,ETF,RL,Consumer Discretionary,equity
+RLI,9.20136913794645e-06,VYM,ETF,RLI,Financials,equity
+RNST,7.442283861574335e-06,VYM,ETF,RNST,Financials,equity
+ROK,9.873429923021951e-05,VYM,ETF,ROK,Industrials,equity
+ROL,2.0657975809703307e-05,VYM,ETF,ROL,Industrials,equity
+RPM,2.4717403370562033e-05,VYM,ETF,RPM,Materials,equity
+RPRX,4.424776041336014e-05,VYM,ETF,RPRX,Health Care,equity
+RRC,1.709470050628287e-05,VYM,ETF,RRC,Energy,equity
+RRR,5.502779582497387e-06,VYM,ETF,RRR,Consumer Discretionary,equity
+RS,3.784288581733859e-05,VYM,ETF,RS,Materials,equity
+RTX,0.0005314692772177598,VYM,ETF,RTX,Industrials,equity
+RYAN,9.020950135241618e-06,VYM,ETF,RYAN,Financials,equity
+SAIC,9.15626438727024e-06,VYM,ETF,SAIC,Industrials,equity
+SBCF,6.1342460919643e-06,VYM,ETF,SBCF,Financials,equity
+SBLK,4.420265566268392e-06,VYM,ETF,SBLK,Unclassified equity,equity
+SBUX,0.0002198405547958382,VYM,ETF,SBUX,Consumer Discretionary,equity
+SCCO,3.0761439961173917e-05,VYM,ETF,SCCO,Materials,equity
+SCI,2.1109023316465384e-05,VYM,ETF,SCI,Consumer Discretionary,equity
+SEIC,1.916951903738844e-05,VYM,ETF,SEIC,Financials,equity
+SF,2.2597480088780254e-05,VYM,ETF,SF,Financials,equity
+SFBS,8.389483625774704e-06,VYM,ETF,SFBS,Financials,equity
+SFNC,6.1342460919643e-06,VYM,ETF,SFNC,Financials,equity
+SGHC,4.104532311534936e-06,VYM,ETF,SGHC,Consumer Discretionary,equity
+SHOO,6.044036590611884e-06,VYM,ETF,SHOO,Consumer Discretionary,equity
+SIG,6.675503100078798e-06,VYM,ETF,SIG,Consumer Discretionary,equity
+SIGI,1.037409265552786e-05,VYM,ETF,SIGI,Financials,equity
+SIRI,9.607311894032322e-06,VYM,ETF,SIRI,Communication Services,equity
+SJM,2.282300384216129e-05,VYM,ETF,SJM,Consumer Staples,equity
+SLB,0.00013572019478471013,VYM,ETF,SLB,Energy,equity
+SLGN,6.449979346697757e-06,VYM,ETF,SLGN,Materials,equity
+SLM,8.97584538456541e-06,VYM,ETF,SLM,Financials,equity
+SLVM,2.2552375338104044e-06,VYM,ETF,SLVM,Materials,equity
+SM,1.416289171232934e-05,VYM,ETF,SM,Energy,equity
+SMG,5.322360579792554e-06,VYM,ETF,SMG,Materials,equity
+SNA,3.806840957071963e-05,VYM,ETF,SNA,Industrials,equity
+SNDR,3.337751550039399e-06,VYM,ETF,SNDR,Industrials,equity
+SO,0.00019534867517865723,VYM,ETF,SO,Utilities,equity
+SON,1.014856890214682e-05,VYM,ETF,SON,Materials,equity
+SPB,3.6534848047728547e-06,VYM,ETF,SPB,Consumer Staples,equity
+SR,8.434588376450913e-06,VYM,ETF,SR,Utilities,equity
+SRCE,2.8415992926011096e-06,VYM,ETF,SRCE,Financials,equity
+SRE,0.00010604126883976522,VYM,ETF,SRE,Utilities,equity
+SSB,1.8628262029273942e-05,VYM,ETF,SSB,Financials,equity
+SSNC,2.9227878438182837e-05,VYM,ETF,SSNC,Industrials,equity
+ST,1.231359693460481e-05,VYM,ETF,ST,Industrials,equity
+STBA,3.518170552744231e-06,VYM,ETF,STBA,Financials,equity
+STEP,6.089141341288092e-06,VYM,ETF,STEP,Financials,equity
+STNG,6.449979346697757e-06,VYM,ETF,STNG,Energy,equity
+STRA,3.1573325473345664e-06,VYM,ETF,STRA,Consumer Discretionary,equity
+STT,9.020950135241618e-05,VYM,ETF,STT,Financials,equity
+STZ,3.29264679936319e-05,VYM,ETF,STZ,Consumer Staples,equity
+SW,4.393202715862668e-05,VYM,ETF,SW,Materials,equity
+SWK,2.6882431403020018e-05,VYM,ETF,SWK,Industrials,equity
+SWKS,1.713980525695907e-05,VYM,ETF,SWKS,Information Technology,equity
+SWX,1.1772339926490312e-05,VYM,ETF,SWX,Utilities,equity
+SXT,9.517102392679907e-06,VYM,ETF,SXT,Materials,equity
+SYBT,4.01432281018252e-06,VYM,ETF,SYBT,Financials,equity
+SYF,4.654810269784674e-05,VYM,ETF,SYF,Financials,equity
+SYY,7.464836236912439e-05,VYM,ETF,SYY,Consumer Staples,equity
+T,0.0002882644615716459,VYM,ETF,T,Communication Services,equity
+TAP,1.1591920923785479e-05,VYM,ETF,TAP,Consumer Staples,equity
+TEL,0.00010996538214859533,VYM,ETF,TEL,Information Technology,equity
+TEX,1.299016819474793e-05,VYM,ETF,TEX,Industrials,equity
+TFC,0.0001182646562730176,VYM,ETF,TFC,Financials,equity
+TFSL,1.7590852763721155e-06,VYM,ETF,TFSL,Financials,equity
+TGT,0.00012006884630006593,VYM,ETF,TGT,Consumer Staples,equity
+THG,1.4794358221796253e-05,VYM,ETF,THG,Financials,equity
+THO,6.901026853459838e-06,VYM,ETF,THO,Consumer Discretionary,equity
+TIGO,1.583176748734904e-05,VYM,ETF,TIGO,Communication Services,equity
+TKR,1.6192605492758705e-05,VYM,ETF,TKR,Industrials,equity
+TMUS,0.00015416803781127925,VYM,ETF,TMUS,Communication Services,equity
+TNC,2.7513897912486935e-06,VYM,ETF,TNC,Industrials,equity
+TNET,3.2926467993631904e-06,VYM,ETF,TNET,Industrials,equity
+TNL,8.299274124422288e-06,VYM,ETF,TNL,Consumer Discretionary,equity
+TOWN,5.953827089259468e-06,VYM,ETF,TOWN,Financials,equity
+TPG,1.1591920923785479e-05,VYM,ETF,TPG,Financials,equity
+TPR,5.6380938345260114e-05,VYM,ETF,TPR,Consumer Discretionary,equity
+TRGP,0.00010509406907556484,VYM,ETF,TRGP,Energy,equity
+TRMK,4.73599882100185e-06,VYM,ETF,TRMK,Financials,equity
+TRN,4.555579818297017e-06,VYM,ETF,TRN,Industrials,equity
+TROW,4.3075036895778726e-05,VYM,ETF,TROW,Financials,equity
+TRV,0.00014532750667874247,VYM,ETF,TRV,Financials,equity
+TSCO,2.9588716443592507e-05,VYM,ETF,TSCO,Consumer Discretionary,equity
+TSN,2.918277368750663e-05,VYM,ETF,TSN,Consumer Staples,equity
+TTC,1.605729124073008e-05,VYM,ETF,TTC,Industrials,equity
+TXN,0.0004590761523824459,VYM,ETF,TXN,Information Technology,equity
+TXNM,1.0780035411613734e-05,VYM,ETF,TXNM,Utilities,equity
+TXRH,2.4717403370562033e-05,VYM,ETF,TXRH,Consumer Discretionary,equity
+UBSI,1.2088073181223768e-05,VYM,ETF,UBSI,Financials,equity
+UCB,7.712912365631583e-06,VYM,ETF,UCB,Financials,equity
+UFPI,8.840531132536784e-06,VYM,ETF,UFPI,Industrials,equity
+UGI,1.4207996463005549e-05,VYM,ETF,UGI,Utilities,equity
+UMBF,1.9214623788064645e-05,VYM,ETF,UMBF,Financials,equity
+UNH,0.0006850509532702484,VYM,ETF,UNH,Health Care,equity
+UNM,2.4942927123943074e-05,VYM,ETF,UNM,Financials,equity
+UNP,0.00031744723525915254,VYM,ETF,UNP,Industrials,equity
+UPS,0.00014248590738614138,VYM,ETF,UPS,Industrials,equity
+USB,0.0001795169076913082,VYM,ETF,USB,Financials,equity
+UVV,2.3454470351628206e-06,VYM,ETF,UVV,Consumer Staples,equity
+VAC,4.916417823706681e-06,VYM,ETF,VAC,Consumer Discretionary,equity
+VC,5.051732075735306e-06,VYM,ETF,VC,Consumer Discretionary,equity
+VCTR,7.712912365631583e-06,VYM,ETF,VCTR,Financials,equity
+VFC,9.20136913794645e-06,VYM,ETF,VFC,Consumer Discretionary,equity
+VIRT,8.885635883212993e-06,VYM,ETF,VIRT,Financials,equity
+VLO,0.00016945854829051378,VYM,ETF,VLO,Energy,equity
+VLY,1.2584225438662057e-05,VYM,ETF,VLY,Financials,equity
+VNOM,1.5470929481939372e-05,VYM,ETF,VNOM,Energy,equity
+VOYA,1.6869176752901826e-05,VYM,ETF,VOYA,Financials,equity
+VRSN,4.3255455898483554e-05,VYM,ETF,VRSN,Information Technology,equity
+VSH,8.434588376450913e-06,VYM,ETF,VSH,Information Technology,equity
+VTRS,3.7346733559900294e-05,VYM,ETF,VTRS,Health Care,equity
+VZ,0.0003589887106319402,VYM,ETF,VZ,Communication Services,equity
+WAFD,4.871313073030474e-06,VYM,ETF,WAFD,Financials,equity
+WAL,1.5606243733968e-05,VYM,ETF,WAL,Financials,equity
+WBS,2.2868108592837503e-05,VYM,ETF,WBS,Unclassified equity,equity
+WD,2.976913544629734e-06,VYM,ETF,WD,Financials,equity
+WDFC,5.638093834526011e-06,VYM,ETF,WDFC,Consumer Staples,equity
+WEC,6.531167897914931e-05,VYM,ETF,WEC,Utilities,equity
+WEN,2.165028032457988e-06,VYM,ETF,WEN,Consumer Discretionary,equity
+WERN,4.104532311534936e-06,VYM,ETF,WERN,Industrials,equity
+WFC,0.0004848760697692369,VYM,ETF,WFC,Financials,equity
+WFRD,1.1321292419728232e-05,VYM,ETF,WFRD,Energy,equity
+WH,1.0013254650118196e-05,VYM,ETF,WH,Consumer Discretionary,equity
+WKC,3.608380054096647e-06,VYM,ETF,WKC,Energy,equity
+WLK,4.284951314239768e-06,VYM,ETF,WLK,Materials,equity
+WLY,3.788799056801479e-06,VYM,ETF,WLY,Communication Services,equity
+WM,0.00015434845681398408,VYM,ETF,WM,Industrials,equity
+WMB,0.00015967081739377663,VYM,ETF,WMB,Energy,equity
+WMK,1.7139805256959074e-06,VYM,ETF,WMK,Consumer Staples,equity
+WOR,3.2024372980107747e-06,VYM,ETF,WOR,Industrials,equity
+WRB,3.0129973451707e-05,VYM,ETF,WRB,Financials,equity
+WS,2.1199232817817804e-06,VYM,ETF,WS,Materials,equity
+WSBC,7.08144585616467e-06,VYM,ETF,WSBC,Financials,equity
+WSC,7.938436119012625e-06,VYM,ETF,WSC,Industrials,equity
+WSM,4.889354973300956e-05,VYM,ETF,WSM,Consumer Discretionary,equity
+WSO,1.980098554685535e-05,VYM,ETF,WSO,Industrials,equity
+WTFC,1.934993804009327e-05,VYM,ETF,WTFC,Financials,equity
+WTRG,2.0703080560379515e-05,VYM,ETF,WTRG,Utilities,equity
+WU,3.6985895554490634e-06,VYM,ETF,WU,Financials,equity
+XEL,8.935251108956823e-05,VYM,ETF,XEL,Utilities,equity
+XOM,0.001184360543255872,VYM,ETF,XOM,Energy,equity
+XP,1.22684921839286e-05,VYM,ETF,XP,Financials,equity
+XYL,5.078794926141031e-05,VYM,ETF,XYL,Industrials,equity
+YOU,9.42689289132749e-06,VYM,ETF,YOU,Information Technology,equity
+YUM,7.753506641240171e-05,VYM,ETF,YUM,Consumer Discretionary,equity
+ZION,1.8492947777245316e-05,VYM,ETF,ZION,Financials,equity
+ZTS,5.953827089259468e-05,VYM,ETF,ZTS,Health Care,equity
+9101.JP,8.093201578228137e-05,FDVV,ETF,9101.JP,Industrials,equity
+9104.JP,7.97027690947504e-05,FDVV,ETF,9104.JP,Unclassified equity,equity
+AAPL,0.0024499679544871407,FDVV,ETF,AAPL,Information Technology,equity
+ABBV,0.00018014411940171695,FDVV,ETF,ABBV,Health Care,equity
+ACN,0.00025433510496205425,FDVV,ETF,ACN,Information Technology,equity
+ADP,0.00010119475956706617,FDVV,ETF,ADP,Industrials,equity
+AEP,0.00043519298050491813,FDVV,ETF,AEP,Utilities,equity
+AES,0.0003515645526338592,FDVV,ETF,AES,Utilities,equity
+AMT,0.00033832041090368675,FDVV,ETF,AMT,Real Estate,equity
+AVGO,0.0012316655277870856,FDVV,ETF,AVGO,Information Technology,equity
+BAC,0.0007787079499913971,FDVV,ETF,BAC,Financials,equity
+BAMI.IT,0.0005571659744031532,FDVV,ETF,BAMI.IT,Unclassified equity,equity
+BBY,0.0006531265222684745,FDVV,ETF,BBY,Consumer Discretionary,equity
+BMPS.IT,0.0005954312341924238,FDVV,ETF,BMPS.IT,Financials,equity
+BMY,0.00012026790978327261,FDVV,ETF,BMY,Health Care,equity
+BX,0.0005087891692809662,FDVV,ETF,BX,Financials,equity
+C6L.SG,8.097166890123398e-05,FDVV,ETF,C6L.SG,Industrials,equity
+CAT,0.00015920727259473774,FDVV,ETF,CAT,Industrials,equity
+CCI,0.00028173541015830925,FDVV,ETF,CCI,Real Estate,equity
+CMCSA,2.5615914843387444e-05,FDVV,ETF,CMCSA,Communication Services,equity
+DANSKE.DK,0.0005135078904363272,FDVV,ETF,DANSKE.DK,Financials,equity
+DELL,0.0010565177013733978,FDVV,ETF,DELL,Information Technology,equity
+DIS,4.401496203739947e-05,FDVV,ETF,DIS,Communication Services,equity
+DOC,0.0003938744305562963,FDVV,ETF,DOC,Real Estate,equity
+DUK,0.0004377307801178854,FDVV,ETF,DUK,Utilities,equity
+EA,2.0302396903737412e-05,FDVV,ETF,EA,Unclassified equity,equity
+EIX,0.00044506660712411865,FDVV,ETF,EIX,Utilities,equity
+ES,0.00040458077267350166,FDVV,ETF,ES,Utilities,equity
+EXC,0.0004182214455932002,FDVV,ETF,EXC,Utilities,equity
+F,0.00057639773709517,FDVV,ETF,F,Consumer Discretionary,equity
+FOXA,1.264934494588327e-05,FDVV,ETF,FOXA,Communication Services,equity
+GE,0.00015817629150196978,FDVV,ETF,GE,Industrials,equity
+GLPI,0.00029902417002164813,FDVV,ETF,GLPI,Real Estate,equity
+GOOGL,0.0007723634509589791,FDVV,ETF,GOOGL,Communication Services,equity
+GS,0.0007120907101510088,FDVV,ETF,GS,Financials,equity
+HD,0.0006323879410562584,FDVV,ETF,HD,Consumer Discretionary,equity
+HON,5.170766711420622e-05,FDVV,ETF,HON,Industrials,equity
+HONA,4.397530891844686e-05,FDVV,ETF,HONA,Industrials,equity
+HPQ,0.0004259934569079122,FDVV,ETF,HPQ,Information Technology,equity
+IBM,0.0003297156840909699,FDVV,ETF,IBM,Information Technology,equity
+JNJ,0.00020734615900320886,FDVV,ETF,JNJ,Health Care,equity
+JPM,0.0010931175301666586,FDVV,ETF,JPM,Financials,equity
+KHC,0.0005526851719615079,FDVV,ETF,KHC,Consumer Staples,equity
+KO,0.0007783510719208236,FDVV,ETF,KO,Consumer Staples,equity
+LLY,0.0002577056200730263,FDVV,ETF,LLY,Health Care,equity
+LMT,9.159870478053404e-05,FDVV,ETF,LMT,Industrials,equity
+LOW,0.00045335410898521457,FDVV,ETF,LOW,Consumer Discretionary,equity
+MAERSKA.DK,7.430994491719514e-05,FDVV,ETF,MAERSK,Industrials,equity
+MCD,0.0005404323582051508,FDVV,ETF,MCD,Consumer Discretionary,equity
+META,0.00025596088283911134,FDVV,ETF,META,Communication Services,equity
+MO,0.0006034808173398041,FDVV,ETF,MO,Consumer Staples,equity
+MRK,0.0001529817329191776,FDVV,ETF,MRK,Health Care,equity
+MSFT,0.001937134167073008,FDVV,ETF,MSFT,Information Technology,equity
+MTCH,1.4790613369324328e-05,FDVV,ETF,MTCH,Communication Services,equity
+MTN,0.000565056945074723,FDVV,ETF,MTN,Consumer Discretionary,equity
+NEE,0.00046453628852985115,FDVV,ETF,NEE,Utilities,equity
+NKE,0.0003609226887066757,FDVV,ETF,NKE,Consumer Discretionary,equity
+NLY,0.0004796441268507964,FDVV,ETF,NLY,Financials,equity
+NVDA,0.002605804711970907,FDVV,ETF,NVDA,Information Technology,equity
+NWSA,1.4076857228177306e-05,FDVV,ETF,NWSA,Communication Services,equity
+NXST,1.0111545332916093e-05,FDVV,ETF,NXST,Communication Services,equity
+NYT,1.356136668179335e-05,FDVV,ETF,NYT,Communication Services,equity
+O,0.00033713081733510833,FDVV,ETF,O,Real Estate,equity
+OHI,0.0003575521735957036,FDVV,ETF,OHI,Real Estate,equity
+OMC,1.6495697484286646e-05,FDVV,ETF,OMC,Communication Services,equity
+ORI,0.0005111287032991703,FDVV,ETF,ORI,Financials,equity
+ORK.NO,0.00046850160042511237,FDVV,ETF,ORK.NO,Consumer Staples,equity
+PAYX,9.072633616357657e-05,FDVV,ETF,PAYX,Industrials,equity
+PCAR,8.616622748402618e-05,FDVV,ETF,PCAR,Industrials,equity
+PEP,0.0005415426455358239,FDVV,ETF,PEP,Consumer Staples,equity
+PFE,0.00010519972458127999,FDVV,ETF,PFE,Health Care,equity
+PG,0.0006695032603959033,FDVV,ETF,PG,Consumer Staples,equity
+PLD,0.00039641223016926354,FDVV,ETF,PLD,Real Estate,equity
+PM,0.0007155008783809334,FDVV,ETF,PM,Consumer Staples,equity
+PRU,0.0005954708873113765,FDVV,ETF,PRU,Financials,equity
+PSA,0.000362627772821638,FDVV,ETF,PSA,Real Estate,equity
+RESIDUAL:FDVV,8.438183713115937e-05,FDVV,ETF,RESIDUAL:FDVV,Unresolved non-equity or undisclosed exposure,residual
+RTX,0.00013466199196307082,FDVV,ETF,RTX,Industrials,equity
+SBUX,0.0006247745422173568,FDVV,ETF,SBUX,Consumer Discretionary,equity
+SO,0.0004492698377330955,FDVV,ETF,SO,Utilities,equity
+SPG,0.0003910194059917083,FDVV,ETF,SPG,Real Estate,equity
+SWKS,0.0003220626321331158,FDVV,ETF,SWKS,Information Technology,equity
+T,4.223057168453192e-05,FDVV,ETF,T,Communication Services,equity
+TFC,0.0004878126693550345,FDVV,ETF,TFC,Financials,equity
+TJX,0.0006250917671689777,FDVV,ETF,TJX,Consumer Discretionary,equity
+TMUS,2.54969554865296e-05,FDVV,ETF,TMUS,Communication Services,equity
+TXN,0.000488367813020371,FDVV,ETF,TXN,Information Technology,equity
+UHS,7.042393925983915e-05,FDVV,ETF,UHS,Health Care,equity
+UNH,0.00019656051064809835,FDVV,ETF,UNH,Health Care,equity
+UNP,0.00011677843531544272,FDVV,ETF,UNP,Industrials,equity
+UPS,7.799768497978807e-05,FDVV,ETF,UPS,Industrials,equity
+USB,0.000563510473435571,FDVV,ETF,USB,Financials,equity
+VICI,0.0002868110093842436,FDVV,ETF,VICI,Real Estate,equity
+VZ,5.028015483191219e-05,FDVV,ETF,VZ,Communication Services,equity
+WFC,0.0006026481018417992,FDVV,ETF,WFC,Financials,equity
+WHR,0.00021967827899747126,FDVV,ETF,WHR,Consumer Discretionary,equity
+AAPL,0.004318379918557158,RECS,ETF,AAPL,Information Technology,equity
+ABBV,0.000240439966591318,RECS,ETF,ABBV,Health Care,equity
+ACI,1.675042566381253e-05,RECS,ETF,ACI,Consumer Staples,equity
+ACN,9.764822135854839e-05,RECS,ETF,ACN,Information Technology,equity
+AD,2.596157862886358e-07,RECS,ETF,AD,Unclassified equity,equity
+ADBE,0.0001142108619812868,RECS,ETF,ADBE,Information Technology,equity
+ADP,0.00030819280941086466,RECS,ETF,ADP,Industrials,equity
+ADSK,5.250469748432718e-05,RECS,ETF,ADSK,Information Technology,equity
+ADT,1.554860140093809e-05,RECS,ETF,ADT,Consumer Discretionary,equity
+ADV,5.2975850152382176e-08,RECS,ETF,ADV,Communication Services,equity
+AEE,4.22516342416796e-05,RECS,ETF,AEE,Utilities,equity
+AES,1.4497005170922954e-05,RECS,ETF,AES,Utilities,equity
+AGNC,2.399892824927401e-05,RECS,ETF,AGNC,Financials,equity
+AIT,3.515335968907742e-05,RECS,ETF,AIT,Industrials,equity
+ALGN,3.5341144730151555e-05,RECS,ETF,ALGN,Health Care,equity
+ALL,0.00013452920342550784,RECS,ETF,ALL,Financials,equity
+ALLY,2.3022446035688528e-05,RECS,ETF,ALLY,Financials,equity
+ALNY,1.5924171483086352e-05,RECS,ETF,ALNY,Health Care,equity
+AMAT,0.0002943718303878086,RECS,ETF,AMAT,Information Technology,equity
+AMC,1.0526789610049616e-06,RECS,ETF,AMC,Communication Services,equity
+AMCX,1.6093929160217367e-07,RECS,ETF,AMCX,Communication Services,equity
+AMG,1.7726907877398015e-05,RECS,ETF,AMG,Financials,equity
+AMGN,0.00011098095927481172,RECS,ETF,AMGN,Health Care,equity
+AMT,0.00015991774097873042,RECS,ETF,AMT,Real Estate,equity
+ANET,0.000163034972660561,RECS,ETF,ANET,Information Technology,equity
+ANGI,5.36464305340579e-08,RECS,ETF,ANGI,Communication Services,equity
+AOS,1.8290263000620413e-05,RECS,ETF,AOS,Industrials,equity
+APA,2.0318341444221032e-05,RECS,ETF,APA,Energy,equity
+APH,0.00016292230163591652,RECS,ETF,APH,Information Technology,equity
+APP,0.0001538647203290521,RECS,ETF,APP,Communication Services,equity
+APTV,4.3678800553842995e-05,RECS,ETF,APTV,Consumer Discretionary,equity
+ARE,1.626218455701979e-05,RECS,ETF,ARE,Real Estate,equity
+ARMK,5.32558376486237e-05,RECS,ETF,ARMK,Consumer Discretionary,equity
+ARWR,6.084235330801861e-06,RECS,ETF,ARWR,Health Care,equity
+ASND,6.3471343883056455e-06,RECS,ETF,ASND,Health Care,equity
+ASTS,5.826033302973456e-06,RECS,ETF,ASTS,Communication Services,equity
+ATEX,3.8491313908186534e-07,RECS,ETF,ATEX,Communication Services,equity
+ATNI,1.2338679022833316e-07,RECS,ETF,ATNI,Communication Services,equity
+ATO,3.9697757683071404e-05,RECS,ETF,ATO,Utilities,equity
+AU,8.025932655508381e-05,RECS,ETF,AU,Materials,equity
+AUGO,4.5068409857791565e-06,RECS,ETF,AUGO,Materials,equity
+AVTR,2.8843782308986598e-05,RECS,ETF,AVTR,Health Care,equity
+AVY,2.602700669287463e-05,RECS,ETF,AVY,Materials,equity
+AXTA,1.5285702343434307e-05,RECS,ETF,AXTA,Materials,equity
+AYI,2.839309821040869e-05,RECS,ETF,AYI,Industrials,equity
+BAC,0.000784040103492714,RECS,ETF,BAC,Financials,equity
+BALL,3.293749620440267e-05,RECS,ETF,BALL,Materials,equity
+BAND,5.713344851877166e-07,RECS,ETF,BAND,Communication Services,equity
+BATRA,1.7127261417137634e-07,RECS,ETF,BATRA,Communication Services,equity
+BATRK,1.0453276648880164e-06,RECS,ETF,BATRK,Communication Services,equity
+BAX,4.0636682888442065e-05,RECS,ETF,BAX,Health Care,equity
+BBIO,7.436287626535609e-06,RECS,ETF,BBIO,Health Care,equity
+BBWI,1.3182509883404031e-05,RECS,ETF,BBWI,Consumer Discretionary,equity
+BBY,5.607261326473567e-05,RECS,ETF,BBY,Consumer Discretionary,equity
+BDX,0.00015841546065013736,RECS,ETF,BDX,Health Care,equity
+BEN,1.7614236852753537e-05,RECS,ETF,BEN,Financials,equity
+BF.A,5.032639100786725e-06,RECS,ETF,BF.B,Consumer Staples,equity
+BF.B,1.5398373368078785e-05,RECS,ETF,BF.B,Consumer Staples,equity
+BIIB,1.58490574666567e-05,RECS,ETF,BIIB,Health Care,equity
+BLDR,1.8553162058124194e-05,RECS,ETF,BLDR,Industrials,equity
+BMBL,1.0595170030476435e-07,RECS,ETF,BMBL,Communication Services,equity
+BMRN,6.3471343883056455e-06,RECS,ETF,BMRN,Health Care,equity
+BMY,0.0004353232822180517,RECS,ETF,BMY,Health Care,equity
+BNY,0.00021122061420018317,RECS,ETF,BNY,Financials,equity
+BOC,1.3143375480844183e-07,RECS,ETF,BOC,Communication Services,equity
+BPOP,2.1182152633162035e-05,RECS,ETF,BPOP,Financials,equity
+BR,5.216668441039374e-05,RECS,ETF,BR,Industrials,equity
+BRX,1.7426451811679404e-05,RECS,ETF,BRX,Real Estate,equity
+BWA,4.615756309602153e-05,RECS,ETF,BWA,Consumer Discretionary,equity
+BXP,1.9942771362072767e-05,RECS,ETF,BXP,Real Estate,equity
+BYD,1.5811500458441874e-05,RECS,ETF,BYD,Consumer Discretionary,equity
+C,0.000425746245123271,RECS,ETF,C,Financials,equity
+CABO,5.2305269770706445e-08,RECS,ETF,CABO,Communication Services,equity
+CAG,2.6890817881815633e-05,RECS,ETF,CAG,Consumer Staples,equity
+CAH,0.00016115712224981966,RECS,ETF,CAH,Health Care,equity
+CAI,9.764822135854838e-07,RECS,ETF,CAI,Health Care,equity
+CARG,1.2254839011115029e-06,RECS,ETF,CARG,Communication Services,equity
+CARS,2.666965592754099e-07,RECS,ETF,CARS,Communication Services,equity
+CART,2.809264214469008e-05,RECS,ETF,CART,Consumer Staples,equity
+CBOE,6.185639252981892e-05,RECS,ETF,CBOE,Financials,equity
+CCK,2.5463651569652236e-05,RECS,ETF,CCK,Materials,equity
+CCO,2.5441094830518413e-07,RECS,ETF,CCO,Unclassified equity,equity
+CCOI,2.1543683905639595e-07,RECS,ETF,CCOI,Communication Services,equity
+CE,9.802379144069666e-06,RECS,ETF,CE,Materials,equity
+CF,4.086202493773102e-05,RECS,ETF,CF,Materials,equity
+CGNX,9.53948008656588e-06,RECS,ETF,CGNX,Information Technology,equity
+CHDN,2.0092999394932072e-05,RECS,ETF,CHDN,Consumer Discretionary,equity
+CHRD,1.2318698694463029e-05,RECS,ETF,CHRD,Energy,equity
+CHRW,4.645801916174014e-05,RECS,ETF,CHRW,Industrials,equity
+CHTR,2.0085176495462974e-05,RECS,ETF,CHTR,Communication Services,equity
+CHWY,2.043101246886551e-05,RECS,ETF,CHWY,Consumer Discretionary,equity
+CI,0.00023044980240617422,RECS,ETF,CI,Health Care,equity
+CIEN,5.3180723632194045e-05,RECS,ETF,CIEN,Information Technology,equity
+CL,0.0002955360976424682,RECS,ETF,CL,Consumer Staples,equity
+CMCSA,0.00025097532967764593,RECS,ETF,CMCSA,Communication Services,equity
+CMI,0.00024329429921564482,RECS,ETF,CMI,Industrials,equity
+CMS,3.0120720588290697e-05,RECS,ETF,CMS,Utilities,equity
+CNA,2.028078443600621e-06,RECS,ETF,CNA,Financials,equity
+CNC,9.554502889851813e-05,RECS,ETF,CNC,Health Care,equity
+CNK,1.6522067411193842e-06,RECS,ETF,CNK,Communication Services,equity
+CNM,2.4937853454644665e-05,RECS,ETF,CNM,Industrials,equity
+COKE,4.1913621167746156e-05,RECS,ETF,COKE,Consumer Staples,equity
+COP,0.00023022446035688525,RECS,ETF,COP,Energy,equity
+CORT,3.094697476901687e-05,RECS,ETF,CORT,Health Care,equity
+CRH,0.0001287829811686394,RECS,ETF,CRH,Materials,equity
+CRL,3.590449985337395e-05,RECS,ETF,CRL,Health Care,equity
+CRUS,6.046678322587035e-06,RECS,ETF,CRUS,Information Technology,equity
+CRWD,0.00017242422471426758,RECS,ETF,CRWD,Information Technology,equity
+CSCO,0.0004216149742196401,RECS,ETF,CSCO,Information Technology,equity
+CSL,4.086202493773102e-05,RECS,ETF,CSL,Industrials,equity
+CVS,0.000410610770812696,RECS,ETF,CVS,Health Care,equity
+CVX,0.000571692779046086,RECS,ETF,CVX,Energy,equity
+CZR,2.1557722715310297e-05,RECS,ETF,CZR,Consumer Discretionary,equity
+DAL,0.00015405884769721748,RECS,ETF,DAL,Industrials,equity
+DCI,2.9594922473283126e-05,RECS,ETF,DCI,Industrials,equity
+DDOG,8.20996199576103e-05,RECS,ETF,DDOG,Information Technology,equity
+DDS,6.797818486883562e-06,RECS,ETF,DDS,Consumer Discretionary,equity
+DECK,4.7021374284962536e-05,RECS,ETF,DECK,Consumer Discretionary,equity
+DG,0.00010373245668935027,RECS,ETF,DG,Consumer Staples,equity
+DHI,0.0001232245439528451,RECS,ETF,DHI,Consumer Discretionary,equity
+DINO,2.2196191854962346e-05,RECS,ETF,DINO,Energy,equity
+DIS,7.128237379772227e-05,RECS,ETF,DIS,Communication Services,equity
+DJT,6.91481833229488e-07,RECS,ETF,DJT,Communication Services,equity
+DOCU,1.0215506234432755e-05,RECS,ETF,DOCU,Information Technology,equity
+DT,1.2431369719107505e-05,RECS,ETF,DT,Information Technology,equity
+DV,8.101254737763544e-07,RECS,ETF,DV,Communication Services,equity
+DXCM,0.00010076545304037896,RECS,ETF,DXCM,Health Care,equity
+DY,3.335062329476576e-05,RECS,ETF,DY,Industrials,equity
+EA,0.00012550716809929638,RECS,ETF,EA,Unclassified equity,equity
+ECHO,1.8289399940571635e-05,RECS,ETF,ECHO,Communication Services,equity
+ED,5.502101703472054e-05,RECS,ETF,ED,Utilities,equity
+EEFT,5.032639100786725e-06,RECS,ETF,EEFT,Financials,equity
+EG,2.9069124358275558e-05,RECS,ETF,EG,Financials,equity
+EIX,3.9059288543419355e-05,RECS,ETF,EIX,Utilities,equity
+ELV,0.0002732272347628614,RECS,ETF,ELV,Health Care,equity
+EMN,1.5586158409152918e-05,RECS,ETF,EMN,Materials,equity
+EPR,8.487883856550745e-06,RECS,ETF,EPR,Real Estate,equity
+EQIX,0.00019612269689782297,RECS,ETF,EQIX,Real Estate,equity
+ES,3.849593342019696e-05,RECS,ETF,ES,Utilities,equity
+ESTC,5.595994224009119e-06,RECS,ETF,ESTC,Information Technology,equity
+ETR,6.82410839263394e-05,RECS,ETF,ETR,Utilities,equity
+ETSY,2.67030328407415e-05,RECS,ETF,ETSY,Consumer Discretionary,equity
+EVER,3.1053599115338765e-07,RECS,ETF,EVER,Communication Services,equity
+EVRG,2.6402576775022897e-05,RECS,ETF,EVRG,Utilities,equity
+EXC,6.463561113771607e-05,RECS,ETF,EXC,Utilities,equity
+EXEL,7.098274552602172e-06,RECS,ETF,EXEL,Health Care,equity
+EXPD,6.027899818479622e-05,RECS,ETF,EXPD,Industrials,equity
+EXPE,0.00012412591215000095,RECS,ETF,EXPE,Consumer Discretionary,equity
+F,0.00020892963669907875,RECS,ETF,F,Consumer Discretionary,equity
+FAF,1.483501824485639e-05,RECS,ETF,FAF,Financials,equity
+FCN,1.3407851932692991e-05,RECS,ETF,FCN,Industrials,equity
+FDS,2.01305564031469e-05,RECS,ETF,FDS,Financials,equity
+FDX,0.00018526872152373815,RECS,ETF,FDX,Industrials,equity
+FE,3.6467854976596345e-05,RECS,ETF,FE,Utilities,equity
+FERG,0.00012585353452788296,RECS,ETF,FERG,Industrials,equity
+FFIV,2.0731468534584118e-05,RECS,ETF,FFIV,Information Technology,equity
+FICO,2.2308862879606828e-05,RECS,ETF,FICO,Information Technology,equity
+FIVE,4.101225297059033e-05,RECS,ETF,FIVE,Consumer Discretionary,equity
+FLS,2.561387960251154e-05,RECS,ETF,FLS,Industrials,equity
+FNB,1.2544040743751985e-05,RECS,ETF,FNB,Financials,equity
+FOX,2.8466246155015298e-05,RECS,ETF,FOXA,Communication Services,equity
+FOXA,4.491514019550797e-05,RECS,ETF,FOXA,Communication Services,equity
+FR,1.6036842507730834e-05,RECS,ETF,FR,Real Estate,equity
+FTI,4.180095014310168e-05,RECS,ETF,FTI,Energy,equity
+FTNT,8.889743844449386e-05,RECS,ETF,FTNT,Information Technology,equity
+FTV,5.1640886295386176e-05,RECS,ETF,FTV,Industrials,equity
+FUBO,1.2338679022833316e-07,RECS,ETF,FUBO,Communication Services,equity
+FWONK,9.434630383996156e-06,RECS,ETF,FWONK,Communication Services,equity
+G,1.562371541736774e-05,RECS,ETF,G,Industrials,equity
+GAP,1.596172849130118e-05,RECS,ETF,GAP,Consumer Discretionary,equity
+GD,0.00026549049107060715,RECS,ETF,GD,Industrials,equity
+GGG,3.673075403410012e-05,RECS,ETF,GGG,Industrials,equity
+GILD,9.024949074022763e-05,RECS,ETF,GILD,Health Care,equity
+GIS,7.526424446251192e-05,RECS,ETF,GIS,Consumer Staples,equity
+GLIBK,3.806450479973079e-07,RECS,ETF,GLIBK,Communication Services,equity
+GLPI,2.309756005211818e-05,RECS,ETF,GLPI,Real Estate,equity
+GM,0.00029275687903457107,RECS,ETF,GM,Consumer Discretionary,equity
+GOGO,8.690902020156811e-08,RECS,ETF,GOGO,Communication Services,equity
+GOOG,0.00011805416212078199,RECS,ETF,GOOGL,Communication Services,equity
+GOOGL,0.000178994940253975,RECS,ETF,GOOGL,Communication Services,equity
+GRND,2.3736337159237586e-07,RECS,ETF,GRND,Communication Services,equity
+GSAT,1.8710529302675056e-06,RECS,ETF,GSAT,Communication Services,equity
+GTES,1.859071906633902e-05,RECS,ETF,GTES,Industrials,equity
+GTLB,5.032639100786725e-06,RECS,ETF,GTLB,Information Technology,equity
+GTM,4.566295232063556e-07,RECS,ETF,GTM,Communication Services,equity
+GTN,1.763626403807153e-07,RECS,ETF,GTN,Communication Services,equity
+HAL,4.1613165102027545e-05,RECS,ETF,HAL,Energy,equity
+HALO,5.408209182934988e-06,RECS,ETF,HALO,Health Care,equity
+HII,3.54162587465812e-05,RECS,ETF,HII,Industrials,equity
+HLT,0.0002572655062715602,RECS,ETF,HLT,Consumer Discretionary,equity
+HPE,5.934007297942556e-05,RECS,ETF,HPE,Information Technology,equity
+HRB,2.0881696567443424e-05,RECS,ETF,HRB,Consumer Discretionary,equity
+HST,3.218635604010614e-05,RECS,ETF,HST,Real Estate,equity
+HUBS,1.2206027669818549e-05,RECS,ETF,HUBS,Information Technology,equity
+HXL,1.9754986320998638e-05,RECS,ETF,HXL,Industrials,equity
+IBTA,1.5823706486111692e-07,RECS,ETF,IBTA,Communication Services,equity
+IDT,6.225364051710878e-07,RECS,ETF,IDT,Communication Services,equity
+IHRT,1.1198692373984585e-07,RECS,ETF,IHRT,Communication Services,equity
+ILMN,0.00010230529037718684,RECS,ETF,ILMN,Health Care,equity
+IMAX,1.0095488307841292e-06,RECS,ETF,IMAX,Communication Services,equity
+INCY,1.0140392218003103e-05,RECS,ETF,INCY,Health Care,equity
+INSM,1.1041760415158934e-05,RECS,ETF,INSM,Health Care,equity
+INTU,8.401502737656646e-05,RECS,ETF,INTU,Information Technology,equity
+INVH,3.4026649442632636e-05,RECS,ETF,INVH,Real Estate,equity
+IONS,4.694626026853288e-06,RECS,ETF,IONS,Health Care,equity
+IQV,0.00012874542416042457,RECS,ETF,IQV,Health Care,equity
+IRDM,1.937076873770891e-06,RECS,ETF,IRDM,Communication Services,equity
+IT,9.990164185143795e-06,RECS,ETF,IT,Information Technology,equity
+ITW,0.00022797103986399567,RECS,ETF,ITW,Industrials,equity
+JAZZ,5.081463211465999e-05,RECS,ETF,JAZZ,Health Care,equity
+JBHT,5.659841137974325e-05,RECS,ETF,JBHT,Industrials,equity
+JBS,1.832782000883524e-05,RECS,ETF,JBS,Consumer Staples,equity
+JLL,3.0721632719727915e-05,RECS,ETF,JLL,Real Estate,equity
+KEX,1.9341859230635545e-05,RECS,ETF,KEX,Industrials,equity
+KEYS,4.694626026853288e-05,RECS,ETF,KEYS,Information Technology,equity
+KHC,8.409014139299608e-05,RECS,ETF,KHC,Consumer Staples,equity
+KLAC,0.00016600197630953228,RECS,ETF,KLAC,Information Technology,equity
+KMX,2.704104591467494e-05,RECS,ETF,KMX,Consumer Discretionary,equity
+KR,0.0001299096914150842,RECS,ETF,KR,Consumer Staples,equity
+KRC,8.262541807261787e-06,RECS,ETF,KRC,Real Estate,equity
+KVYO,2.4787625421785365e-06,RECS,ETF,KVYO,Information Technology,equity
+LBRDA,1.8932788297159662e-08,RECS,ETF,LBRDA,Unclassified equity,equity
+LBRDK,1.3717967660924455e-07,RECS,ETF,LBRDK,Unclassified equity,equity
+LBTYA,7.864200911032874e-07,RECS,ETF,LBTYA,Communication Services,equity
+LBTYK,5.910933023235531e-07,RECS,ETF,LBTYK,Communication Services,equity
+LDOS,4.153805108559789e-05,RECS,ETF,LDOS,Industrials,equity
+LEA,2.3322902101407136e-05,RECS,ETF,LEA,Consumer Discretionary,equity
+LFUS,9.727265127640013e-06,RECS,ETF,LFUS,Information Technology,equity
+LILA,1.1866655032187736e-07,RECS,ETF,LILA,Communication Services,equity
+LILAK,4.81931867425725e-07,RECS,ETF,LILAK,Communication Services,equity
+LION,1.0373036100829186e-06,RECS,ETF,LION,Communication Services,equity
+LLYVA,7.37638419843296e-07,RECS,ETF,LLYVA,Communication Services,equity
+LLYVK,1.8990836409056494e-06,RECS,ETF,LLYVK,Communication Services,equity
+LNC,1.4534562179137779e-05,RECS,ETF,LNC,Financials,equity
+LOPE,1.4121435088774691e-05,RECS,ETF,LOPE,Consumer Discretionary,equity
+LRCX,0.00027732094865827743,RECS,ETF,LRCX,Information Technology,equity
+LSCC,1.4534562179137779e-05,RECS,ETF,LSCC,Information Technology,equity
+LUMN,2.657515836360158e-06,RECS,ETF,LUMN,Communication Services,equity
+LUV,5.321828064040887e-05,RECS,ETF,LUV,Industrials,equity
+LVS,4.848609760534075e-05,RECS,ETF,LVS,Consumer Discretionary,equity
+LW,2.6440133783237724e-05,RECS,ETF,LW,Consumer Staples,equity
+LYFT,1.697576771310149e-05,RECS,ETF,LYFT,Industrials,equity
+LYV,3.9051425871078565e-05,RECS,ETF,LYV,Communication Services,equity
+M,2.0693911526369298e-05,RECS,ETF,M,Consumer Discretionary,equity
+MA,0.0009240150731093716,RECS,ETF,MA,Financials,equity
+MANH,1.0591076316581017e-05,RECS,ETF,MANH,Information Technology,equity
+MAS,3.804524932161905e-05,RECS,ETF,MAS,Industrials,equity
+MAX,1.7003589944787032e-07,RECS,ETF,MAX,Communication Services,equity
+MCS,2.662204115252623e-07,RECS,ETF,MCS,Communication Services,equity
+MDB,2.4637397388926058e-05,RECS,ETF,MDB,Information Technology,equity
+MDGL,4.619512010423636e-06,RECS,ETF,MDGL,Health Care,equity
+MEDP,4.213896321703511e-05,RECS,ETF,MEDP,Health Care,equity
+MET,9.83618045146301e-05,RECS,ETF,MET,Financials,equity
+META,0.0018627332113704815,RECS,ETF,META,Communication Services,equity
+MFP,5.708665248653599e-06,RECS,ETF,MFP,Industrials,equity
+MGM,2.918179538292004e-05,RECS,ETF,MGM,Consumer Discretionary,equity
+MGNI,1.4896372124616296e-06,RECS,ETF,MGNI,Communication Services,equity
+MIDD,1.5924171483086352e-05,RECS,ETF,MIDD,Industrials,equity
+MKTX,1.0929089390514456e-05,RECS,ETF,MKTX,Financials,equity
+MLI,3.898417452698971e-05,RECS,ETF,MLI,Industrials,equity
+MNTN,9.991647686968282e-08,RECS,ETF,MNTN,Communication Services,equity
+MO,0.0004709648830139219,RECS,ETF,MO,Consumer Staples,equity
+MORN,7.92452873332835e-06,RECS,ETF,MORN,Financials,equity
+MPT,4.431726969349504e-06,RECS,ETF,MPT,Real Estate,equity
+MRNA,1.0290620250862408e-05,RECS,ETF,MRNA,Health Care,equity
+MRP,8.112313774402483e-06,RECS,ETF,MRP,Real Estate,equity
+MRSH,0.00017869624508614357,RECS,ETF,MRSH,Financials,equity
+MSA,1.964231529635416e-05,RECS,ETF,MSA,Industrials,equity
+MSCI,8.236251901511408e-05,RECS,ETF,MSCI,Financials,equity
+MSGE,1.327411029972975e-06,RECS,ETF,MSGE,Communication Services,equity
+MSGS,2.6837603732446123e-06,RECS,ETF,MSGS,Unclassified equity,equity
+MSI,6.595010642523499e-05,RECS,ETF,MSI,Information Technology,equity
+MTCH,2.5324403027688473e-05,RECS,ETF,MTCH,Communication Services,equity
+MTG,1.2281141686248202e-05,RECS,ETF,MTG,Financials,equity
+MU,0.000747947818598266,RECS,ETF,MU,Information Technology,equity
+MUSA,3.2299027064750625e-05,RECS,ETF,MUSA,Consumer Discretionary,equity
+MWH,3.1923456982602363e-06,RECS,ETF,MWH,Industrials,equity
+NBIX,9.16391000441762e-06,RECS,ETF,NBIX,Health Care,equity
+NCMI,6.236397549584229e-08,RECS,ETF,NCMI,Communication Services,equity
+NDSN,4.334078747990956e-05,RECS,ETF,NDSN,Industrials,equity
+NEE,0.00025193241110505485,RECS,ETF,NEE,Utilities,equity
+NEM,0.0002044603527215144,RECS,ETF,NEM,Materials,equity
+NEU,1.0215506234432755e-05,RECS,ETF,NEU,Materials,equity
+NFLX,6.743492488575761e-05,RECS,ETF,NFLX,Communication Services,equity
+NIQ,4.969636092796106e-07,RECS,ETF,NIQ,Communication Services,equity
+NLY,3.203612800724684e-05,RECS,ETF,NLY,Financials,equity
+NMAX,1.9956025230271778e-07,RECS,ETF,NMAX,Communication Services,equity
+NNN,1.65626406227384e-05,RECS,ETF,NNN,Real Estate,equity
+NOV,1.0365734267292059e-05,RECS,ETF,NOV,Energy,equity
+NOW,0.0001150746731702278,RECS,ETF,NOW,Information Technology,equity
+NTAP,3.3275509278336105e-05,RECS,ETF,NTAP,Information Technology,equity
+NTNX,1.5248145335219478e-05,RECS,ETF,NTNX,Information Technology,equity
+NTRA,2.01305564031469e-05,RECS,ETF,NTRA,Health Care,equity
+NTRS,6.516140925272364e-05,RECS,ETF,NTRS,Financials,equity
+NVDA,0.004287282715755282,RECS,ETF,NVDA,Information Technology,equity
+NVR,5.7161766502965636e-05,RECS,ETF,NVR,Consumer Discretionary,equity
+NVST,1.352052295733747e-05,RECS,ETF,NVST,Health Care,equity
+NWS,4.9459576384979305e-06,RECS,ETF,NWSA,Communication Services,equity
+NWSA,1.4047730061065226e-05,RECS,ETF,NWSA,Communication Services,equity
+NXDR,2.338632086547869e-07,RECS,ETF,NXDR,Communication Services,equity
+NXST,2.346001109572692e-06,RECS,ETF,NXST,Communication Services,equity
+NYT,3.329134470260878e-05,RECS,ETF,NYT,Communication Services,equity
+OC,3.057140468686861e-05,RECS,ETF,OC,Industrials,equity
+OGN,1.149244451373685e-05,RECS,ETF,OGN,Health Care,equity
+OHI,2.79799711200456e-05,RECS,ETF,OHI,Real Estate,equity
+OLN,4.206384920060546e-06,RECS,ETF,OLN,Materials,equity
+OMC,8.570961975533282e-05,RECS,ETF,OMC,Communication Services,equity
+ORI,1.919163119777624e-05,RECS,ETF,ORI,Financials,equity
+OSK,2.4111599273918483e-05,RECS,ETF,OSK,Industrials,equity
+OTIS,7.732987991432736e-05,RECS,ETF,OTIS,Industrials,equity
+OXY,6.519896626093847e-05,RECS,ETF,OXY,Energy,equity
+P,2.2008406813888217e-05,RECS,ETF,P,Information Technology,equity
+PANW,0.00023844944515593222,RECS,ETF,PANW,Information Technology,equity
+PCAR,0.00018985067652594695,RECS,ETF,PCAR,Industrials,equity
+PCG,5.3518736706127476e-05,RECS,ETF,PCG,Utilities,equity
+PEGA,2.6289905750378416e-06,RECS,ETF,PEGA,Information Technology,equity
+PGR,0.00024705000003712743,RECS,ETF,PGR,Financials,equity
+PH,0.0003387266570895185,RECS,ETF,PH,Industrials,equity
+PHM,8.33765582369144e-05,RECS,ETF,PHM,Consumer Discretionary,equity
+PINS,3.391868386043337e-05,RECS,ETF,PINS,Communication Services,equity
+PKG,4.277743235668716e-05,RECS,ETF,PKG,Materials,equity
+PLTR,0.00026503980697202925,RECS,ETF,PLTR,Information Technology,equity
+PNR,2.925690939934969e-05,RECS,ETF,PNR,Industrials,equity
+PODD,3.81203633380487e-05,RECS,ETF,PODD,Health Care,equity
+POWL,1.6412412589879096e-05,RECS,ETF,POWL,Industrials,equity
+PPG,4.829831256426662e-05,RECS,ETF,PPG,Materials,equity
+PPL,3.673075403410012e-05,RECS,ETF,PPL,Utilities,equity
+PPLI,1.0397655846424252e-06,RECS,ETF,PPLI,Communication Services,equity
+PRU,8.157382184260273e-05,RECS,ETF,PRU,Financials,equity
+PSKY,1.541790038335992e-06,RECS,ETF,PSKY,Unclassified equity,equity
+PSX,0.0001355056856390933,RECS,ETF,PSX,Energy,equity
+PUBM,2.467735804566663e-07,RECS,ETF,PUBM,Communication Services,equity
+QNST,4.4874863571657274e-07,RECS,ETF,QNST,Communication Services,equity
+QRVO,6.985603527957693e-06,RECS,ETF,QRVO,Unclassified equity,equity
+QSR,8.934812254307179e-05,RECS,ETF,QSR,Consumer Discretionary,equity
+R,2.561387960251154e-05,RECS,ETF,R,Industrials,equity
+RBLX,1.0731881634092298e-05,RECS,ETF,RBLX,Communication Services,equity
+RDDT,6.894232543639461e-05,RECS,ETF,RDDT,Communication Services,equity
+REGN,4.334078747990956e-05,RECS,ETF,REGN,Health Care,equity
+RESIDUAL:FCOM,1.2029517242610402e-07,RECS,ETF,RESIDUAL:FCOM,Unresolved non-equity or undisclosed exposure,residual
+RESIDUAL:RECS,0.00014876330953892672,RECS,ETF,RESIDUAL:RECS,Unresolved non-equity or undisclosed exposure,residual
+RESIDUAL:VOX,1.2801379486189897e-06,RECS,ETF,RESIDUAL:VOX,Unresolved non-equity or undisclosed exposure,residual
+RESIDUAL:XLC,1.980286099051003e-06,RECS,ETF,RESIDUAL:XLC,Unresolved non-equity or undisclosed exposure,residual
+REYN,5.333095166505336e-06,RECS,ETF,REYN,Consumer Staples,equity
+RF,5.130287322145273e-05,RECS,ETF,RF,Financials,equity
+RGA,3.0045606571861046e-05,RECS,ETF,RGA,Financials,equity
+RJF,6.076723929158897e-05,RECS,ETF,RJF,Financials,equity
+RL,4.6608247194599444e-05,RECS,ETF,RL,Consumer Discretionary,equity
+RNG,4.093713895416067e-06,RECS,ETF,RNG,Information Technology,equity
+RNR,2.5501208577867064e-05,RECS,ETF,RNR,Financials,equity
+ROIV,8.562997872980398e-06,RECS,ETF,ROIV,Health Care,equity
+ROK,0.00014756148527605257,RECS,ETF,ROK,Industrials,equity
+ROKU,4.709966633787032e-05,RECS,ETF,ROKU,Unclassified equity,equity
+ROST,0.00027596889636254373,RECS,ETF,ROST,Consumer Discretionary,equity
+RS,4.0524011863797576e-05,RECS,ETF,RS,Materials,equity
+RUM,2.9318243749465325e-07,RECS,ETF,RUM,Communication Services,equity
+RVMD,1.8853618123842808e-05,RECS,ETF,RVMD,Health Care,equity
+RVTY,4.037378383093828e-05,RECS,ETF,RVTY,Health Care,equity
+RYN,1.190557160409994e-05,RECS,ETF,RYN,Real Estate,equity
+SAIC,1.4196549105204344e-05,RECS,ETF,SAIC,Industrials,equity
+SBAC,3.6956096083389085e-05,RECS,ETF,SBAC,Real Estate,equity
+SBGI,2.1661301188265968e-07,RECS,ETF,SBGI,Communication Services,equity
+SBUX,0.00040276135609579734,RECS,ETF,SBUX,Consumer Discretionary,equity
+SCHL,2.3770806981377148e-07,RECS,ETF,SCHL,Communication Services,equity
+SCHW,0.00033406958807088,RECS,ETF,SCHW,Financials,equity
+SEAT,8.717544961784407e-09,RECS,ETF,SEAT,Unclassified equity,equity
+SEIC,2.08441395592286e-05,RECS,ETF,SEIC,Financials,equity
+SF,2.396137124105918e-05,RECS,ETF,SF,Financials,equity
+SFD,4.957525084357073e-06,RECS,ETF,SFD,Consumer Staples,equity
+SHEN,2.4191017323489554e-07,RECS,ETF,SHEN,Communication Services,equity
+SIRI,2.3194118744668412e-06,RECS,ETF,SIRI,Communication Services,equity
+SKYD,4.5014066369185045e-06,RECS,ETF,SKYD,Unclassified equity,equity
+SLGN,6.497362421164951e-06,RECS,ETF,SLGN,Materials,equity
+SLM,9.65215111121036e-06,RECS,ETF,SLM,Financials,equity
+SMG,5.595994224009119e-06,RECS,ETF,SMG,Materials,equity
+SMMT,1.0140392218003104e-06,RECS,ETF,SMMT,Health Care,equity
+SMTC,9.05123897977314e-06,RECS,ETF,SMTC,Information Technology,equity
+SNA,5.7349551544039765e-05,RECS,ETF,SNA,Industrials,equity
+SNAP,2.717141305045008e-06,RECS,ETF,SNAP,Unclassified equity,equity
+SNDK,0.00012750604288933533,RECS,ETF,SNDK,Information Technology,equity
+SNOW,9.208978414275411e-05,RECS,ETF,SNOW,Information Technology,equity
+SPCX,1.4498022815617545e-05,RECS,ETF,SPCX,Communication Services,equity
+SPHR,1.5703782076470682e-06,RECS,ETF,SPHR,Communication Services,equity
+SPOK,8.985777114454698e-08,RECS,ETF,SPOK,Communication Services,equity
+SSB,1.9567201279924505e-05,RECS,ETF,SSB,Financials,equity
+SSD,2.0881696567443424e-05,RECS,ETF,SSD,Industrials,equity
+SSP,6.437571664086946e-08,RECS,ETF,SSP,Communication Services,equity
+SSTK,6.086819252967041e-08,RECS,ETF,SSTK,Communication Services,equity
+ST,1.859071906633902e-05,RECS,ETF,ST,Industrials,equity
+STAG,1.3407851932692991e-05,RECS,ETF,STAG,Real Estate,equity
+STGW,4.389781800294857e-07,RECS,ETF,STGW,Communication Services,equity
+STT,9.46812177095771e-05,RECS,ETF,STT,Financials,equity
+SUI,2.8017528128260426e-05,RECS,ETF,SUI,Real Estate,equity
+SWK,3.879638948591558e-05,RECS,ETF,SWK,Industrials,equity
+SYF,4.893678170391867e-05,RECS,ETF,SYF,Financials,equity
+T,6.13763557514707e-05,RECS,ETF,T,Communication Services,equity
+TAP,2.4562283372496403e-05,RECS,ETF,TAP,Consumer Staples,equity
+TBLA,2.1745485222179502e-07,RECS,ETF,TBLA,Communication Services,equity
+TDAY,4.0251922606383625e-07,RECS,ETF,TDAY,Communication Services,equity
+TDS,1.4342348415654955e-06,RECS,ETF,TDS,Communication Services,equity
+TER,4.679603223567357e-05,RECS,ETF,TER,Information Technology,equity
+TFC,0.00012254851780497822,RECS,ETF,TFC,Financials,equity
+TGT,0.0002442707814292303,RECS,ETF,TGT,Consumer Staples,equity
+THC,6.576232138416086e-05,RECS,ETF,THC,Health Care,equity
+THG,1.5736386442012223e-05,RECS,ETF,THG,Financials,equity
+THO,1.3407851932692991e-05,RECS,ETF,THO,Consumer Discretionary,equity
+TJX,0.0006024519687740287,RECS,ETF,TJX,Consumer Discretionary,equity
+TKO,1.6748247620235127e-05,RECS,ETF,TKO,Communication Services,equity
+TKR,2.396137124105918e-05,RECS,ETF,TKR,Industrials,equity
+TMUS,5.206095887839244e-05,RECS,ETF,TMUS,Communication Services,equity
+TNL,1.5811500458441874e-05,RECS,ETF,TNL,Consumer Discretionary,equity
+TOL,4.675847522745875e-05,RECS,ETF,TOL,Consumer Discretionary,equity
+TPR,0.00010624877623974362,RECS,ETF,TPR,Consumer Discretionary,equity
+TRIP,4.302949997302179e-07,RECS,ETF,TRIP,Communication Services,equity
+TROW,4.5293751907080525e-05,RECS,ETF,TROW,Financials,equity
+TSN,6.703925966346496e-05,RECS,ETF,TSN,Consumer Staples,equity
+TTC,2.3736029191770228e-05,RECS,ETF,TTC,Industrials,equity
+TTD,2.605478648514089e-06,RECS,ETF,TTD,Communication Services,equity
+TTEK,2.381114320819988e-05,RECS,ETF,TTEK,Industrials,equity
+TTGT,4.2917144427246316e-08,RECS,ETF,TTGT,Communication Services,equity
+TTWO,4.740371916315164e-05,RECS,ETF,TTWO,Communication Services,equity
+UHS,2.7679515054326988e-05,RECS,ETF,UHS,Health Care,equity
+UI,2.103192460030273e-06,RECS,ETF,UI,Information Technology,equity
+ULS,1.9754986320998638e-05,RECS,ETF,ULS,Industrials,equity
+UNIT,6.057781676495666e-07,RECS,ETF,UNIT,Communication Services,equity
+USB,0.00018451758135944163,RECS,ETF,USB,Financials,equity
+UTHR,1.168022955481098e-05,RECS,ETF,UTHR,Health Care,equity
+VFC,1.716355275417562e-05,RECS,ETF,VFC,Consumer Discretionary,equity
+VICI,5.333095166505335e-05,RECS,ETF,VICI,Real Estate,equity
+VKTX,1.9154074189561417e-06,RECS,ETF,VKTX,Health Care,equity
+VLO,0.00014327998633956236,RECS,ETF,VLO,Energy,equity
+VLTO,6.711437367989461e-05,RECS,ETF,VLTO,Industrials,equity
+VNT,3.981042870771588e-06,RECS,ETF,VNT,Information Technology,equity
+VRSN,2.2834660994614395e-05,RECS,ETF,VRSN,Information Technology,equity
+VRTX,6.606277744987946e-05,RECS,ETF,VRTX,Health Care,equity
+VSNT,1.4514540575615465e-05,RECS,ETF,VSNT,Communication Services,equity
+VTRS,6.403469900627886e-05,RECS,ETF,VTRS,Health Care,equity
+VZ,6.622247056239208e-05,RECS,ETF,VZ,Communication Services,equity
+W,2.8205313169334556e-05,RECS,ETF,W,Consumer Discretionary,equity
+WAL,1.626218455701979e-05,RECS,ETF,WAL,Financials,equity
+WBD,1.9065964772263284e-05,RECS,ETF,WBD,Unclassified equity,equity
+WBS,2.4261827306777796e-05,RECS,ETF,WBS,Unclassified equity,equity
+WFRD,9.314138037276924e-06,RECS,ETF,WFRD,Energy,equity
+WH,2.0506126485295165e-05,RECS,ETF,WH,Consumer Discretionary,equity
+WLY,8.930161945550019e-07,RECS,ETF,WLY,Communication Services,equity
+WMG,1.4491242048012387e-06,RECS,ETF,WMG,Unclassified equity,equity
+WMS,2.7303944972178723e-05,RECS,ETF,WMS,Industrials,equity
+WSC,1.1229545456233065e-05,RECS,ETF,WSC,Industrials,equity
+WSO,2.967003648971278e-05,RECS,ETF,WSO,Industrials,equity
+WTFC,2.0243227427791378e-05,RECS,ETF,WTFC,Financials,equity
+WU,3.905928854341935e-06,RECS,ETF,WU,Financials,equity
+YELP,5.202697609553541e-07,RECS,ETF,YELP,Communication Services,equity
+ZBH,5.836359076584008e-05,RECS,ETF,ZBH,Health Care,equity
+ZBRA,1.3144952875189209e-05,RECS,ETF,ZBRA,Information Technology,equity
+ZD,8.329543885487118e-07,RECS,ETF,ZD,Communication Services,equity
+ZION,1.892873214027246e-05,RECS,ETF,ZION,Financials,equity
+ZIP,1.1533982564822447e-07,RECS,ETF,ZIP,Communication Services,equity
+ZM,2.5388537553222582e-05,RECS,ETF,ZM,Information Technology,equity
+ZTS,0.00010572297812473605,RECS,ETF,ZTS,Health Care,equity
+MNST,0.0329367463488691,MNST,Direct,MNST,Consumer Staples,equity
+SEIC,0.032047480120155354,SEIC,Direct,SEIC,Financials,equity
+COST,0.028754431669976238,COST,Direct,COST,Consumer Staples,equity
+AAPL,0.0020591238869651523,LRGF,ETF,AAPL,Information Technology,equity
+ABBV,0.0002832187188845204,LRGF,ETF,ABBV,Health Care,equity
+ABNB,4.7405224180511676e-05,LRGF,ETF,ABNB,Consumer Discretionary,equity
+ABT,7.188335302565395e-05,LRGF,ETF,ABT,Health Care,equity
+ADBE,3.248710187742383e-05,LRGF,ETF,ADBE,Information Technology,equity
+ADI,8.426342049456806e-05,LRGF,ETF,ADI,Information Technology,equity
+ADP,8.203557236234889e-05,LRGF,ETF,ADP,Industrials,equity
+AEIS,7.61416450252121e-06,LRGF,ETF,AEIS,Information Technology,equity
+AER,0.0002035237970914651,LRGF,ETF,AER,Industrials,equity
+AGX,3.234609883108084e-05,LRGF,ETF,AGX,Industrials,equity
+AIG,8.8465311275589e-05,LRGF,ETF,AIG,Financials,equity
+ALL,4.994327901468542e-05,LRGF,ETF,ALL,Financials,equity
+ALNY,1.474891864747627e-05,LRGF,ETF,ALNY,Health Care,equity
+AM,2.1658067918282548e-05,LRGF,ETF,AM,Energy,equity
+AMAT,0.0001145508748490413,LRGF,ETF,AMAT,Information Technology,equity
+AMD,0.00027523794646150743,LRGF,ETF,AMD,Information Technology,equity
+AMG,7.884890351499743e-05,LRGF,ETF,AMG,Financials,equity
+AMGN,0.00015487774610313513,LRGF,ETF,AMGN,Health Care,equity
+AMT,8.629386436190705e-06,LRGF,ETF,AMT,Real Estate,equity
+AMZN,0.0009548726298346969,LRGF,ETF,AMZN,Consumer Discretionary,equity
+ANET,0.00011060278955143772,LRGF,ETF,ANET,Information Technology,equity
+APA,3.925524810188713e-05,LRGF,ETF,APA,Energy,equity
+APH,5.953148616600842e-05,LRGF,ETF,APH,Information Technology,equity
+APP,0.00014413331397179963,LRGF,ETF,APP,Communication Services,equity
+AS,4.946386865711926e-05,LRGF,ETF,AS,Consumer Discretionary,equity
+ATO,5.953148616600842e-05,LRGF,ETF,ATO,Utilities,equity
+AVGO,0.0006674802207784241,LRGF,ETF,AVGO,Information Technology,equity
+AWK,1.3677295495269582e-05,LRGF,ETF,AWK,Utilities,equity
+AXP,7.831309193889407e-05,LRGF,ETF,AXP,Financials,equity
+AXSM,1.5397532660654003e-05,LRGF,ETF,AXSM,Health Care,equity
+AYI,3.353052442036192e-05,LRGF,ETF,AYI,Industrials,equity
+BAC,0.00012763595754967035,LRGF,ETF,BAC,Financials,equity
+BAH,7.501362065446821e-06,LRGF,ETF,BAH,Industrials,equity
+BBY,9.303380997710175e-05,LRGF,ETF,BBY,Consumer Discretionary,equity
+BDX,2.2334882540728882e-05,LRGF,ETF,BDX,Health Care,equity
+BKNG,0.00019080532231132777,LRGF,ETF,BKNG,Consumer Discretionary,equity
+BLK,3.860663408870939e-05,LRGF,ETF,BLK,Financials,equity
+BMY,0.0001522832900504242,LRGF,ETF,BMY,Health Care,equity
+BNY,0.0002864335883411405,LRGF,ETF,BNY,Financials,equity
+BRK.B,0.00014579714991864686,LRGF,ETF,BRK.B,Financials,equity
+BRX,7.444960846909627e-05,LRGF,ETF,BRX,Real Estate,equity
+BSX,1.5143727177236626e-05,LRGF,ETF,BSX,Health Care,equity
+BTSG,2.958243912275833e-05,LRGF,ETF,BTSG,Health Care,equity
+BWA,1.1618651018661993e-05,LRGF,ETF,BWA,Consumer Discretionary,equity
+C,6.25489513577483e-05,LRGF,ETF,C,Financials,equity
+CAH,7.072712804564146e-05,LRGF,ETF,CAH,Health Care,equity
+CART,4.004486516140785e-06,LRGF,ETF,CART,Consumer Staples,equity
+CAT,0.00010803653410799539,LRGF,ETF,CAT,Industrials,equity
+CB,6.204134039091356e-06,LRGF,ETF,CB,Financials,equity
+CCI,3.657619022137041e-05,LRGF,ETF,CCI,Real Estate,equity
+CDNS,1.9966031362166727e-05,LRGF,ETF,CDNS,Information Technology,equity
+CEG,4.024226942628802e-05,LRGF,ETF,CEG,Utilities,equity
+CF,3.291011101645279e-05,LRGF,ETF,CF,Materials,equity
+CHRW,3.5307162804283536e-05,LRGF,ETF,CHRW,Industrials,equity
+CHTR,1.570773936260857e-05,LRGF,ETF,CHTR,Communication Services,equity
+CI,2.3857715441233125e-05,LRGF,ETF,CI,Health Care,equity
+CME,8.039993702477026e-05,LRGF,ETF,CME,Financials,equity
+CMI,2.1601666699745357e-05,LRGF,ETF,CMI,Industrials,equity
+CNM,3.0400256791547645e-05,LRGF,ETF,CNM,Industrials,equity
+COKE,2.6508572712481248e-05,LRGF,ETF,COKE,Consumer Staples,equity
+CORT,1.861240211727407e-06,LRGF,ETF,CORT,Health Care,equity
+COST,5.9926294695768787e-05,LRGF,ETF,COST,Consumer Staples,equity
+CR,5.7162634987446256e-05,LRGF,ETF,CR,Industrials,equity
+CRH,5.0197084498102785e-06,LRGF,ETF,CRH,Materials,equity
+CRM,6.26899544040913e-05,LRGF,ETF,CRM,Information Technology,equity
+CRS,3.0964268976919585e-05,LRGF,ETF,CRS,Industrials,equity
+CRUS,4.732062235270589e-05,LRGF,ETF,CRUS,Information Technology,equity
+CRWD,9.0636758189271e-05,LRGF,ETF,CRWD,Information Technology,equity
+CSCO,0.00014870181267331238,LRGF,ETF,CSCO,Information Technology,equity
+CTAS,6.398718243044675e-05,LRGF,ETF,CTAS,Industrials,equity
+CTSH,4.794103575661503e-06,LRGF,ETF,CTSH,Information Technology,equity
+CVNA,3.491235427452318e-05,LRGF,ETF,CVNA,Consumer Discretionary,equity
+CVS,6.065951053675231e-05,LRGF,ETF,CVS,Health Care,equity
+CVX,0.00016336612949298285,LRGF,ETF,CVX,Energy,equity
+CW,2.7072584897853185e-06,LRGF,ETF,CW,Industrials,equity
+DD,3.883223896285817e-05,LRGF,ETF,DD,Industrials,equity
+DECK,3.5307162804283536e-05,LRGF,ETF,DECK,Consumer Discretionary,equity
+DELL,6.505880558265345e-05,LRGF,ETF,DELL,Information Technology,equity
+DIS,7.247556582029448e-06,LRGF,ETF,DIS,Communication Services,equity
+DOCU,9.932254584399889e-05,LRGF,ETF,DOCU,Information Technology,equity
+DUK,5.662682341134293e-05,LRGF,ETF,DUK,Utilities,equity
+DVA,4.3400737664370896e-05,LRGF,ETF,DVA,Health Care,equity
+EAT,1.2831277217211668e-05,LRGF,ETF,EAT,Consumer Discretionary,equity
+EBAY,0.0001668066038237517,LRGF,ETF,EBAY,Consumer Discretionary,equity
+ECG,1.6412754594323497e-05,LRGF,ETF,ECG,Industrials,equity
+ECL,8.113315286575378e-05,LRGF,ETF,ECL,Materials,equity
+ED,6.424098791386414e-05,LRGF,ETF,ED,Utilities,equity
+EIX,1.9261016130451803e-05,LRGF,ETF,EIX,Utilities,equity
+ELV,7.924371204475777e-06,LRGF,ETF,ELV,Health Care,equity
+EME,4.760262844539186e-05,LRGF,ETF,EME,Industrials,equity
+EMR,5.8403461795264534e-05,LRGF,ETF,EMR,Industrials,equity
+EOG,3.581477377111828e-06,LRGF,ETF,EOG,Energy,equity
+ESI,3.871943652578378e-05,LRGF,ETF,ESI,Materials,equity
+ESTC,3.316391649987016e-05,LRGF,ETF,ESTC,Information Technology,equity
+ETN,8.959333564633289e-05,LRGF,ETF,ETN,Industrials,equity
+ETR,2.7410992209076355e-05,LRGF,ETF,ETR,Utilities,equity
+ETSY,5.924948007332245e-05,LRGF,ETF,ETSY,Consumer Discretionary,equity
+EVR,2.4252523970993484e-06,LRGF,ETF,EVR,Financials,equity
+EXC,0.00010733151887628046,LRGF,ETF,EXC,Utilities,equity
+EXEL,5.738823986159504e-05,LRGF,ETF,EXEL,Health Care,equity
+EXPD,3.8634834697977996e-05,LRGF,ETF,EXPD,Industrials,equity
+EXPE,7.98077242301297e-05,LRGF,ETF,EXPE,Consumer Discretionary,equity
+F,7.371639262811274e-05,LRGF,ETF,F,Consumer Discretionary,equity
+FFIV,6.54254135031452e-06,LRGF,ETF,FFIV,Information Technology,equity
+FICO,3.37279286852421e-05,LRGF,ETF,FICO,Information Technology,equity
+FIS,5.414516979570637e-06,LRGF,ETF,FIS,Financials,equity
+FLEX,1.745617713726159e-05,LRGF,ETF,FLEX,Information Technology,equity
+FLS,4.117288953215172e-06,LRGF,ETF,FLS,Industrials,equity
+FOXA,8.479923207067141e-05,LRGF,ETF,FOXA,Communication Services,equity
+FROG,3.6463387784296014e-05,LRGF,ETF,FROG,Information Technology,equity
+FTI,9.368242399027948e-05,LRGF,ETF,FTI,Energy,equity
+FTNT,7.34343865354268e-05,LRGF,ETF,FTNT,Information Technology,equity
+GD,3.1471879943754334e-05,LRGF,ETF,GD,Industrials,equity
+GE,0.00024105880802796777,LRGF,ETF,GE,Industrials,equity
+GEHC,0.00010651370120749115,LRGF,ETF,GEHC,Health Care,equity
+GEV,7.924371204475779e-05,LRGF,ETF,GEV,Industrials,equity
+GH,4.027047003555662e-05,LRGF,ETF,GH,Health Care,equity
+GILD,0.0001819785316102569,LRGF,ETF,GILD,Health Care,equity
+GL,1.5397532660654003e-05,LRGF,ETF,GL,Financials,equity
+GLW,1.3226085746972026e-05,LRGF,ETF,GLW,Information Technology,equity
+GM,0.00019091812474840222,LRGF,ETF,GM,Consumer Discretionary,equity
+GME,3.127447567887415e-05,LRGF,ETF,GME,Consumer Discretionary,equity
+GOOG,0.0009450870184184938,LRGF,ETF,GOOGL,Communication Services,equity
+GOOGL,0.0001735183488296778,LRGF,ETF,GOOGL,Communication Services,equity
+GS,0.0001453459401703493,LRGF,ETF,GS,Financials,equity
+GTLB,1.5143727177236626e-05,LRGF,ETF,GTLB,Information Technology,equity
+GWRE,3.355872502963052e-06,LRGF,ETF,GWRE,Information Technology,equity
+HALO,3.9593655413110285e-05,LRGF,ETF,HALO,Health Care,equity
+HAS,6.491780253631045e-05,LRGF,ETF,HAS,Consumer Discretionary,equity
+HL,1.1167441270364441e-05,LRGF,ETF,HL,Materials,equity
+HOOD,2.8313411705671465e-05,LRGF,ETF,HOOD,Financials,equity
+HPE,3.400993477792807e-05,LRGF,ETF,HPE,Information Technology,equity
+HST,6.759686041682718e-05,LRGF,ETF,HST,Real Estate,equity
+HUBS,9.53180593278581e-06,LRGF,ETF,HUBS,Information Technology,equity
+HUM,1.858420150800547e-05,LRGF,ETF,HUM,Health Care,equity
+HWM,6.9429900019286e-05,LRGF,ETF,HWM,Industrials,equity
+IBKR,9.05521563614652e-05,LRGF,ETF,IBKR,Financials,equity
+IBM,9.796891659910622e-05,LRGF,ETF,IBM,Information Technology,equity
+IDCC,3.807082251260605e-05,LRGF,ETF,IDCC,Information Technology,equity
+IDXX,5.5329595384987465e-05,LRGF,ETF,IDXX,Health Care,equity
+ILMN,2.7128986116390383e-05,LRGF,ETF,ILMN,Health Care,equity
+INTC,7.391379689299293e-05,LRGF,ETF,INTC,Information Technology,equity
+INTU,4.63054004190364e-05,LRGF,ETF,INTU,Information Technology,equity
+IOT,4.103188648580874e-05,LRGF,ETF,IOT,Information Technology,equity
+IQV,1.5566736316265585e-05,LRGF,ETF,IQV,Health Care,equity
+IT,1.5764140581145764e-05,LRGF,ETF,IT,Information Technology,equity
+JBL,5.2650537504470734e-05,LRGF,ETF,JBL,Information Technology,equity
+JCI,7.89899065613404e-05,LRGF,ETF,JCI,Industrials,equity
+JNJ,0.0003577529291814225,LRGF,ETF,JNJ,Health Care,equity
+JPM,0.0004340355772529775,LRGF,ETF,JPM,Financials,equity
+JXN,9.306201058637033e-06,LRGF,ETF,JXN,Financials,equity
+KHC,8.572985217653511e-06,LRGF,ETF,KHC,Consumer Staples,equity
+KLAC,0.00011776574430566138,LRGF,ETF,KLAC,Information Technology,equity
+KMI,2.8821022672506207e-05,LRGF,ETF,KMI,Energy,equity
+KO,0.0001502810467923538,LRGF,ETF,KO,Consumer Staples,equity
+KR,0.00010101458240011471,LRGF,ETF,KR,Consumer Staples,equity
+LDOS,3.824002616821763e-05,LRGF,ETF,LDOS,Industrials,equity
+LHX,2.055824415680727e-05,LRGF,ETF,LHX,Industrials,equity
+LIN,0.00014548694321669231,LRGF,ETF,LIN,Materials,equity
+LITE,3.327671893694454e-05,LRGF,ETF,LITE,Information Technology,equity
+LLY,0.00041060087095077337,LRGF,ETF,LLY,Health Care,equity
+LMT,4.8758853425404344e-05,LRGF,ETF,LMT,Industrials,equity
+LRCX,0.00015834642104317257,LRGF,ETF,LRCX,Information Technology,equity
+LUMN,1.7766383839216155e-06,LRGF,ETF,LUMN,Communication Services,equity
+LVS,5.668322462988012e-06,LRGF,ETF,LVS,Consumer Discretionary,equity
+MA,0.00018750585102690195,LRGF,ETF,MA,Financials,equity
+MANH,3.9593655413110285e-05,LRGF,ETF,MANH,Information Technology,equity
+MCD,4.8279443067838186e-05,LRGF,ETF,MCD,Consumer Discretionary,equity
+MCK,0.0001116180114851072,LRGF,ETF,MCK,Health Care,equity
+MDLZ,2.8482615361283044e-05,LRGF,ETF,MDLZ,Consumer Staples,equity
+MDT,7.972312240232392e-05,LRGF,ETF,MDT,Health Care,equity
+MEDP,9.765870989715166e-05,LRGF,ETF,MEDP,Health Care,equity
+MELI,1.1336644925976024e-05,LRGF,ETF,MELI,Consumer Discretionary,equity
+META,0.0005439897527912376,LRGF,ETF,META,Communication Services,equity
+MGM,1.2944079654286058e-05,LRGF,ETF,MGM,Consumer Discretionary,equity
+MLI,8.902932346096096e-05,LRGF,ETF,MLI,Industrials,equity
+MMM,3.525076158574634e-05,LRGF,ETF,MMM,Industrials,equity
+MO,0.0002359544977503517,LRGF,ETF,MO,Consumer Staples,equity
+MPC,0.00014579714991864686,LRGF,ETF,MPC,Energy,equity
+MPWR,1.646915581286069e-05,LRGF,ETF,MPWR,Information Technology,equity
+MRK,0.00010922095969727646,LRGF,ETF,MRK,Health Care,equity
+MRVL,3.415093782427106e-05,LRGF,ETF,MRVL,Information Technology,equity
+MS,5.155071374299545e-05,LRGF,ETF,MS,Financials,equity
+MSCI,4.760262844539186e-05,LRGF,ETF,MSCI,Financials,equity
+MSFT,0.0015933062230664658,LRGF,ETF,MSFT,Information Technology,equity
+MSI,3.141547872521714e-05,LRGF,ETF,MSI,Information Technology,equity
+MTCH,1.7230572263112812e-05,LRGF,ETF,MTCH,Communication Services,equity
+MTD,6.83300762578107e-05,LRGF,ETF,MTD,Health Care,equity
+MU,0.0002982778442339513,LRGF,ETF,MU,Information Technology,equity
+NBIS,1.649735642212929e-05,LRGF,ETF,NBIS,Information Technology,equity
+NDAQ,5.707803315964047e-05,LRGF,ETF,NDAQ,Financials,equity
+NEE,3.3558725029630516e-05,LRGF,ETF,NEE,Utilities,equity
+NEM,7.241916460175727e-05,LRGF,ETF,NEM,Materials,equity
+NET,9.362602277174228e-06,LRGF,ETF,NET,Information Technology,equity
+NFLX,6.249255013921112e-05,LRGF,ETF,NFLX,Communication Services,equity
+NOC,3.451754574476282e-05,LRGF,ETF,NOC,Industrials,equity
+NOW,5.752924290793804e-06,LRGF,ETF,NOW,Information Technology,equity
+NRG,3.144367933448574e-05,LRGF,ETF,NRG,Utilities,equity
+NTAP,1.243646868745131e-05,LRGF,ETF,NTAP,Information Technology,equity
+NTNX,2.7410992209076355e-05,LRGF,ETF,NTNX,Information Technology,equity
+NTRS,0.0001011837860557263,LRGF,ETF,NTRS,Financials,equity
+NUE,3.0005448261787283e-05,LRGF,ETF,NUE,Materials,equity
+NVDA,0.0017284153420723146,LRGF,ETF,NVDA,Information Technology,equity
+NVT,3.214869456620066e-05,LRGF,ETF,NVT,Industrials,equity
+NXPI,9.813812025471782e-06,LRGF,ETF,NXPI,Information Technology,equity
+NYT,1.6835763733352453e-05,LRGF,ETF,NYT,Communication Services,equity
+OKTA,6.480500009923608e-05,LRGF,ETF,OKTA,Information Technology,equity
+OMC,2.030443867338989e-05,LRGF,ETF,OMC,Communication Services,equity
+ONON,7.2193559727608505e-06,LRGF,ETF,ONON,Consumer Discretionary,equity
+ORCL,6.012369896064897e-05,LRGF,ETF,ORCL,Information Technology,equity
+OSCR,7.227816155541428e-05,LRGF,ETF,OSCR,Financials,equity
+PANW,4.0298670644825216e-05,LRGF,ETF,PANW,Information Technology,equity
+PCOR,5.1127704603966495e-05,LRGF,ETF,PCOR,Information Technology,equity
+PEP,0.00011703252846467786,LRGF,ETF,PEP,Consumer Staples,equity
+PFE,0.00012416728260963294,LRGF,ETF,PFE,Health Care,equity
+PFG,2.7298189772001968e-05,LRGF,ETF,PFG,Financials,equity
+PG,0.00017780484143850453,LRGF,ETF,PG,Consumer Staples,equity
+PH,3.240250004961804e-05,LRGF,ETF,PH,Industrials,equity
+PLTR,0.00016322512644663986,LRGF,ETF,PLTR,Information Technology,equity
+PM,0.00011020798102167736,LRGF,ETF,PM,Consumer Staples,equity
+PTCT,4.314693218095352e-05,LRGF,ETF,PTCT,Health Care,equity
+PYPL,2.2052876448042914e-05,LRGF,ETF,PYPL,Financials,equity
+Q,2.8369812924208654e-05,LRGF,ETF,Q,Information Technology,equity
+QCOM,8.243038089210926e-05,LRGF,ETF,QCOM,Information Technology,equity
+R,3.440474330768843e-06,LRGF,ETF,R,Industrials,equity
+RBC,8.939593138145272e-06,LRGF,ETF,RBC,Industrials,equity
+RBRK,5.6006410007433785e-05,LRGF,ETF,RBRK,Information Technology,equity
+RDDT,1.7315174090918604e-05,LRGF,ETF,RDDT,Communication Services,equity
+REG,3.4320141479882636e-05,LRGF,ETF,REG,Real Estate,equity
+RESIDUAL:LRGF,3.840922982382849e-05,LRGF,ETF,RESIDUAL:LRGF,Unresolved non-equity or undisclosed exposure,residual
+RGLD,8.149976078624554e-06,LRGF,ETF,RGLD,Materials,equity
+RL,0.0001193167778154342,LRGF,ETF,RL,Consumer Discretionary,equity
+RMBS,1.1703252846467785e-05,LRGF,ETF,RMBS,Information Technology,equity
+RNR,7.106553535686462e-06,LRGF,ETF,RNR,Financials,equity
+RS,2.8398013533477254e-05,LRGF,ETF,RS,Materials,equity
+RTX,9.224419291758103e-05,LRGF,ETF,RTX,Industrials,equity
+SANM,3.203589212912628e-05,LRGF,ETF,SANM,Information Technology,equity
+SCCO,2.3716712394890137e-05,LRGF,ETF,SCCO,Materials,equity
+SJM,1.838679724312529e-05,LRGF,ETF,SJM,Consumer Staples,equity
+SMTC,2.9526037904221135e-05,LRGF,ETF,SMTC,Information Technology,equity
+SN,9.072136001707678e-05,LRGF,ETF,SN,Consumer Discretionary,equity
+SNDK,5.645761975573134e-05,LRGF,ETF,SNDK,Information Technology,equity
+SNEX,3.75914121550399e-05,LRGF,ETF,SNEX,Financials,equity
+SNOW,3.4461144526225624e-05,LRGF,ETF,SNOW,Information Technology,equity
+SNX,8.939593138145272e-06,LRGF,ETF,SNX,Information Technology,equity
+SO,2.9723442169101318e-05,LRGF,ETF,SO,Utilities,equity
+SPCX,0.0001357577330190263,LRGF,ETF,SPCX,Communication Services,equity
+SPG,6.252075074847972e-05,LRGF,ETF,SPG,Real Estate,equity
+SPGI,4.884345525321013e-05,LRGF,ETF,SPGI,Financials,equity
+SPOT,8.795770030875428e-05,LRGF,ETF,SPOT,Communication Services,equity
+SPXC,1.4438711945521701e-05,LRGF,ETF,SPXC,Industrials,equity
+STLD,2.4252523970993483e-05,LRGF,ETF,STLD,Materials,equity
+STRL,3.550456706916372e-05,LRGF,ETF,STRL,Industrials,equity
+STT,0.00011331004804122304,LRGF,ETF,STT,Financials,equity
+STX,6.920429514513722e-05,LRGF,ETF,STX,Information Technology,equity
+SWKS,5.696523072256609e-06,LRGF,ETF,SWKS,Information Technology,equity
+SYF,8.939593138145272e-05,LRGF,ETF,SYF,Financials,equity
+SYK,2.053004354753867e-05,LRGF,ETF,SYK,Health Care,equity
+T,0.00016277391669834232,LRGF,ETF,T,Communication Services,equity
+TAP,1.1336644925976024e-05,LRGF,ETF,TAP,Consumer Staples,equity
+TEAM,7.32369822705466e-05,LRGF,ETF,TEAM,Information Technology,equity
+TEL,7.143214327735639e-05,LRGF,ETF,TEL,Information Technology,equity
+TGT,8.979073991121309e-05,LRGF,ETF,TGT,Consumer Staples,equity
+THC,5.327095090837987e-05,LRGF,ETF,THC,Health Care,equity
+TIGO,6.472039827143028e-05,LRGF,ETF,TIGO,Communication Services,equity
+TJX,4.230091390289561e-05,LRGF,ETF,TJX,Consumer Discretionary,equity
+TMO,9.334401667905631e-06,LRGF,ETF,TMO,Health Care,equity
+TPR,9.170838134147768e-05,LRGF,ETF,TPR,Consumer Discretionary,equity
+TRV,0.0001801172913985295,LRGF,ETF,TRV,Financials,equity
+TSLA,0.0003397609404680576,LRGF,ETF,TSLA,Consumer Discretionary,equity
+TT,0.00012382887529840974,LRGF,ETF,TT,Industrials,equity
+TTMI,1.762538079287317e-05,LRGF,ETF,TTMI,Information Technology,equity
+TWLO,9.193398621562645e-06,LRGF,ETF,TWLO,Information Technology,equity
+UAL,1.0885435177678471e-05,LRGF,ETF,UAL,Industrials,equity
+UBER,8.838070944778323e-05,LRGF,ETF,UBER,Industrials,equity
+UGI,4.5882391280007444e-05,LRGF,ETF,UGI,Utilities,equity
+ULS,5.0366288153714375e-05,LRGF,ETF,ULS,Industrials,equity
+ULTA,4.898445829955311e-05,LRGF,ETF,ULTA,Consumer Discretionary,equity
+UNH,8.305079429601838e-05,LRGF,ETF,UNH,Health Care,equity
+V,0.00040529915640827714,LRGF,ETF,V,Financials,equity
+VEEV,7.574683649545174e-05,LRGF,ETF,VEEV,Health Care,equity
+VLO,7.061432560856707e-05,LRGF,ETF,VLO,Energy,equity
+VMRK,5.640121853719415e-05,LRGF,ETF,VMRK,Real Estate,equity
+VOYA,2.0050633189972517e-05,LRGF,ETF,VOYA,Financials,equity
+VRSN,1.83585966338567e-05,LRGF,ETF,VRSN,Information Technology,equity
+VRT,1.0885435177678471e-05,LRGF,ETF,VRT,Industrials,equity
+VST,5.225572897471037e-05,LRGF,ETF,VST,Utilities,equity
+VTRS,9.419003495711422e-06,LRGF,ETF,VTRS,Health Care,equity
+VZ,0.00015287550284506476,LRGF,ETF,VZ,Communication Services,equity
+W,4.4923570564875135e-05,LRGF,ETF,W,Consumer Discretionary,equity
+WAB,1.3818298541612566e-05,LRGF,ETF,WAB,Industrials,equity
+WDC,3.248710187742383e-05,LRGF,ETF,WDC,Information Technology,equity
+WFC,0.00016297132096322248,LRGF,ETF,WFC,Financials,equity
+WFRD,4.582599006147025e-05,LRGF,ETF,WFRD,Energy,equity
+WMT,0.0002658471435750646,LRGF,ETF,WMT,Consumer Staples,equity
+WSM,0.00012986380568188953,LRGF,ETF,WSM,Consumer Discretionary,equity
+WTS,1.2718474780137281e-05,LRGF,ETF,WTS,Industrials,equity
+WWD,5.640121853719415e-06,LRGF,ETF,WWD,Industrials,equity
+XOM,0.0002856721718908883,LRGF,ETF,XOM,Energy,equity
+XP,4.751802661758607e-05,LRGF,ETF,XP,Financials,equity
+YUM,1.644095520359209e-05,LRGF,ETF,YUM,Consumer Discretionary,equity
+ZS,1.3141483919166237e-05,LRGF,ETF,ZS,Information Technology,equity
+ADBE,0.025108832640799984,ADBE,Direct,ADBE,Information Technology,equity
+APPF,0.024935098828699577,APPF,Direct,APPF,Information Technology,equity
+ADI,0.00017881448093982764,SPMO,ETF,ADI,Information Technology,equity
+ADM,3.929612156395227e-05,SPMO,ETF,ADM,Consumer Staples,equity
+AEP,7.15453670317537e-05,SPMO,ETF,AEP,Utilities,equity
+ALB,1.972146574131104e-05,SPMO,ETF,ALB,Materials,equity
+AMAT,0.0004516362464678898,SPMO,ETF,AMAT,Information Technology,equity
+AMD,0.0009453824712742366,SPMO,ETF,AMD,Information Technology,equity
+APH,0.00034632459814207993,SPMO,ETF,APH,Information Technology,equity
+ATO,2.6890683436353387e-05,SPMO,ETF,ATO,Utilities,equity
+AVGO,0.0015719916724767605,SPMO,ETF,AVGO,Information Technology,equity
+BG,1.9183162706188403e-05,SPMO,ETF,BG,Consumer Staples,equity
+BNY,0.00014514607292488471,SPMO,ETF,BNY,Financials,equity
+C,0.0002544215890547794,SPMO,ETF,C,Financials,equity
+CAH,9.711476120007879e-05,SPMO,ETF,CAH,Health Care,equity
+CAT,0.0005934301595831472,SPMO,ETF,CAT,Industrials,equity
+CBOE,3.467160912585327e-05,SPMO,ETF,CBOE,Financials,equity
+CHRW,3.0340716525093904e-05,SPMO,ETF,CHRW,Industrials,equity
+CIEN,0.00010374567585999852,SPMO,ETF,CIEN,Information Technology,equity
+CME,0.00010577654640159755,SPMO,ETF,CME,Financials,equity
+CMI,0.00011098829851437578,SPMO,ETF,CMI,Industrials,equity
+CNP,2.9655603571301462e-05,SPMO,ETF,CNP,Utilities,equity
+COR,8.461144979336672e-05,SPMO,ETF,COR,Health Care,equity
+CSCO,0.0004635523181999226,SPMO,ETF,CSCO,Information Technology,equity
+DG,4.844727316103704e-05,SPMO,ETF,DG,Consumer Staples,equity
+DLTR,2.530024265076379e-05,SPMO,ETF,DLTR,Consumer Staples,equity
+EBAY,4.193870010000883e-05,SPMO,ETF,EBAY,Consumer Discretionary,equity
+EME,3.7142909423461726e-05,SPMO,ETF,EME,Industrials,equity
+ETR,4.377382408338145e-05,SPMO,ETF,ETR,Utilities,equity
+EVRG,2.1165096608230826e-05,SPMO,ETF,EVRG,Utilities,equity
+EXPD,2.853006086149959e-05,SPMO,ETF,EXPD,Industrials,equity
+F,6.004525673595197e-05,SPMO,ETF,F,Consumer Discretionary,equity
+FCX,0.00011827985780830962,SPMO,ETF,FCX,Materials,equity
+FE,2.3783206824509094e-05,SPMO,ETF,FE,Utilities,equity
+FIX,0.0001004179843701495,SPMO,ETF,FIX,Industrials,equity
+FOX,8.661785201518743e-06,SPMO,ETF,FOXA,Communication Services,equity
+FOXA,1.5317168181216762e-05,SPMO,ETF,FOXA,Communication Services,equity
+GD,0.00012177882753660674,SPMO,ETF,GD,Industrials,equity
+GE,0.0004242806649557487,SPMO,ETF,GE,Industrials,equity
+GEV,0.0003092061570383965,SPMO,ETF,GEV,Industrials,equity
+GILD,0.00022486385876259113,SPMO,ETF,GILD,Health Care,equity
+GLW,0.00019537953342973775,SPMO,ETF,GLW,Information Technology,equity
+GM,0.00010575207808181922,SPMO,ETF,GM,Consumer Discretionary,equity
+GOOG,0.0008501517706970868,SPMO,ETF,GOOGL,Communication Services,equity
+GOOGL,0.0010736454035520932,SPMO,ETF,GOOGL,Communication Services,equity
+GS,0.00035716406380386756,SPMO,ETF,GS,Financials,equity
+HAS,1.5463978099886573e-05,SPMO,ETF,HAS,Consumer Discretionary,equity
+HCA,8.262951589132429e-05,SPMO,ETF,HCA,Health Care,equity
+HII,2.241298091692421e-05,SPMO,ETF,HII,Industrials,equity
+HOOD,8.260504757154599e-05,SPMO,ETF,HOOD,Financials,equity
+HSY,2.659706359901377e-05,SPMO,ETF,HSY,Consumer Staples,equity
+HWM,0.0001305874226567953,SPMO,ETF,HWM,Industrials,equity
+IDXX,4.651427589855122e-05,SPMO,ETF,IDXX,Health Care,equity
+INTC,0.0005768161704536804,SPMO,ETF,INTC,Information Technology,equity
+IVZ,1.43139670703064e-05,SPMO,ETF,IVZ,Financials,equity
+JBL,3.073220964154673e-05,SPMO,ETF,JBL,Information Technology,equity
+JCI,0.00010756273374541355,SPMO,ETF,JCI,Industrials,equity
+JNJ,0.001137165161696564,SPMO,ETF,JNJ,Health Care,equity
+KLAC,0.00031752538576301906,SPMO,ETF,KLAC,Information Technology,equity
+KO,0.0003398649617206083,SPMO,ETF,KO,Consumer Staples,equity
+L,1.8522518072174265e-05,SPMO,ETF,L,Financials,equity
+LDOS,1.8889542868848787e-05,SPMO,ETF,LDOS,Industrials,equity
+LHX,8.830616607989024e-05,SPMO,ETF,LHX,Industrials,equity
+LMT,0.00013105232073258303,SPMO,ETF,LMT,Industrials,equity
+LRCX,0.0008385537871221718,SPMO,ETF,LRCX,Information Technology,equity
+LUV,4.722385717212197e-06,SPMO,ETF,LUV,Industrials,equity
+MCK,0.00013579917476957355,SPMO,ETF,MCK,Health Care,equity
+MNST,0.0001162489872667106,SPMO,ETF,MNST,Consumer Staples,equity
+MO,0.00011666494870294172,SPMO,ETF,MO,Consumer Staples,equity
+MPWR,6.503679397072547e-05,SPMO,ETF,MPWR,Information Technology,equity
+MS,0.0002474970545575201,SPMO,ETF,MS,Financials,equity
+MU,0.002649992436949391,SPMO,ETF,MU,Information Technology,equity
+NEM,0.00031463812402917946,SPMO,ETF,NEM,Materials,equity
+NI,1.8595923031509167e-05,SPMO,ETF,NI,Utilities,equity
+NOC,8.294760404844221e-05,SPMO,ETF,NOC,Industrials,equity
+NRG,2.0186363817098768e-05,SPMO,ETF,NRG,Utilities,equity
+NTRS,3.467160912585327e-05,SPMO,ETF,NTRS,Financials,equity
+NVDA,0.0022130371823484824,SPMO,ETF,NVDA,Information Technology,equity
+PH,0.00011394896520755025,SPMO,ETF,PH,Industrials,equity
+PLTR,0.0004136369458521875,SPMO,ETF,PLTR,Information Technology,equity
+PM,0.00034204264218087714,SPMO,ETF,PM,Consumer Staples,equity
+PWR,0.00010271800642930986,SPMO,ETF,PWR,Industrials,equity
+RESIDUAL:SPMO,2.994922340864115e-05,SPMO,ETF,RESIDUAL:SPMO,Unresolved non-equity or undisclosed exposure,residual
+RL,1.2307564848485672e-05,SPMO,ETF,RL,Consumer Discretionary,equity
+ROK,5.661969196698976e-05,SPMO,ETF,ROK,Industrials,equity
+ROL,1.1353300377131911e-05,SPMO,ETF,ROL,Industrials,equity
+RTX,0.0004039964278595367,SPMO,ETF,RTX,Industrials,equity
+SCHW,0.00017340698226882297,SPMO,ETF,SCHW,Financials,equity
+SNDK,0.0005693778012410768,SPMO,ETF,SNDK,Information Technology,equity
+STT,5.123666161576342e-05,SPMO,ETF,STT,Financials,equity
+STX,0.00044309680286526253,SPMO,ETF,STX,Information Technology,equity
+TEL,7.431028716670177e-05,SPMO,ETF,TEL,Information Technology,equity
+TER,7.088472239773956e-05,SPMO,ETF,TER,Information Technology,equity
+TKO,1.0252225987108344e-05,SPMO,ETF,TKO,Communication Services,equity
+TPR,3.1343917636004266e-05,SPMO,ETF,TPR,Consumer Discretionary,equity
+ULTA,2.6988556715466597e-05,SPMO,ETF,ULTA,Consumer Discretionary,equity
+VTR,4.891217123682477e-05,SPMO,ETF,VTR,Real Estate,equity
+WDC,0.0003751238105211408,SPMO,ETF,WDC,Information Technology,equity
+WEC,3.004709668775429e-05,SPMO,ETF,WEC,Utilities,equity
+WELL,0.0002193095501729167,SPMO,ETF,WELL,Real Estate,equity
+WMB,8.143056822218751e-05,SPMO,ETF,WMB,Energy,equity
+XOM,0.0007706052630978286,SPMO,ETF,XOM,Energy,equity
+AAPL,0.0024628163023928075,OEF,ETF,AAPL,Information Technology,equity
+ABBV,0.00024940028030562544,OEF,ETF,ABBV,Health Care,equity
+ABT,9.202310820765677e-05,OEF,ETF,ABT,Health Care,equity
+ACN,7.489346409324868e-05,OEF,ETF,ACN,Information Technology,equity
+ADBE,4.5403875965900915e-05,OEF,ETF,ADBE,Information Technology,equity
+AMAT,0.00014157754051185466,OEF,ETF,AMAT,Information Technology,equity
+AMD,0.0003995082459989524,OEF,ETF,AMD,Information Technology,equity
+AMGN,0.00012103114007476014,OEF,ETF,AMGN,Health Care,equity
+AMT,4.237695090150752e-05,OEF,ETF,AMT,Real Estate,equity
+AMZN,0.0012607830830713123,OEF,ETF,AMZN,Consumer Discretionary,equity
+ANET,9.378881449521956e-05,OEF,ETF,ANET,Information Technology,equity
+AVGO,0.0007314151655597857,OEF,ETF,AVGO,Information Technology,equity
+AXP,8.220853299886605e-05,OEF,ETF,AXP,Financials,equity
+BA,6.556044514470239e-05,OEF,ETF,BA,Industrials,equity
+BAC,0.00015817976586504268,OEF,ETF,BAC,Financials,equity
+BKNG,5.9116763757622496e-05,OEF,ETF,BKNG,Consumer Discretionary,equity
+BLK,8.418062054081933e-05,OEF,ETF,BLK,Financials,equity
+BMY,6.108885129957578e-05,OEF,ETF,BMY,Health Care,equity
+BNY,4.937098230029529e-05,OEF,ETF,BNY,Financials,equity
+BRK.B,0.000515540373467366,OEF,ETF,BRK.B,Financials,equity
+C,9.84438583442488e-05,OEF,ETF,C,Financials,equity
+CAT,0.00013247383406818667,OEF,ETF,CAT,Industrials,equity
+CMCSA,4.173487588784832e-05,OEF,ETF,CMCSA,Communication Services,equity
+COF,5.861227624689028e-05,OEF,ETF,COF,Financials,equity
+COP,7.773693915373945e-05,OEF,ETF,COP,Energy,equity
+COST,0.00022752386734023683,OEF,ETF,COST,Consumer Staples,equity
+CRM,8.47080393020394e-05,OEF,ETF,CRM,Information Technology,equity
+CSCO,0.00018709607273019474,OEF,ETF,CSCO,Information Technology,equity
+CVS,5.246670111615217e-05,OEF,ETF,CVS,Health Care,equity
+CVX,0.0002003961980131354,OEF,ETF,CVX,Energy,equity
+DE,8.35156142766723e-05,OEF,ETF,DE,Industrials,equity
+DELL,5.037995732175976e-05,OEF,ETF,DELL,Information Technology,equity
+DHR,7.078877025592733e-05,OEF,ETF,DHR,Health Care,equity
+DIS,9.897127710546886e-05,OEF,ETF,DIS,Communication Services,equity
+DUK,4.806390102248906e-05,OEF,ETF,DUK,Utilities,equity
+EMR,4.5495600967852235e-05,OEF,ETF,EMR,Industrials,equity
+FDX,3.3754800718083915e-05,OEF,ETF,FDX,Industrials,equity
+GD,4.423438219102165e-05,OEF,ETF,GD,Industrials,equity
+GE,0.0001675357160640768,OEF,ETF,GE,Industrials,equity
+GEV,0.00010628634601108624,OEF,ETF,GEV,Industrials,equity
+GILD,0.00010103508964937347,OEF,ETF,GILD,Health Care,equity
+GM,3.785949455540526e-05,OEF,ETF,GM,Consumer Discretionary,equity
+GOOG,0.0006541827139167785,OEF,ETF,GOOGL,Communication Services,equity
+GOOGL,0.0008136466298091395,OEF,ETF,GOOGL,Communication Services,equity
+GS,0.00012697033395110775,OEF,ETF,GS,Financials,equity
+HD,0.00016957659735749358,OEF,ETF,HD,Consumer Discretionary,equity
+IBM,0.00011158346487377467,OEF,ETF,IBM,Information Technology,equity
+INTC,0.00014196737177014777,OEF,ETF,INTC,Information Technology,equity
+INTU,4.45095571968756e-05,OEF,ETF,INTU,Information Technology,equity
+ISRG,7.828728916544734e-05,OEF,ETF,ISRG,Health Care,equity
+JNJ,0.00032716015070985275,OEF,ETF,JNJ,Health Care,equity
+JPM,0.0004375741218087481,OEF,ETF,JPM,Financials,equity
+KO,0.0001789325475565277,OEF,ETF,KO,Consumer Staples,equity
+LIN,0.00011541298370524206,OEF,ETF,LIN,Materials,equity
+LLY,0.0005436540865654439,OEF,ETF,LLY,Health Care,equity
+LMT,5.748864497298666e-05,OEF,ETF,LMT,Industrials,equity
+LOW,6.26252450822603e-05,OEF,ETF,LOW,Consumer Discretionary,equity
+LRCX,0.00013325349658477282,OEF,ETF,LRCX,Information Technology,equity
+MA,0.0002551789554285583,OEF,ETF,MA,Financials,equity
+MCD,9.582969578863632e-05,OEF,ETF,MCD,Consumer Discretionary,equity
+MDLZ,4.079469461784734e-05,OEF,ETF,MDLZ,Consumer Staples,equity
+MDT,6.0561432538355724e-05,OEF,ETF,MDT,Health Care,equity
+META,0.0006805765832282694,OEF,ETF,META,Communication Services,equity
+MMM,4.680268224565847e-05,OEF,ETF,MMM,Industrials,equity
+MO,6.090540129567315e-05,OEF,ETF,MO,Consumer Staples,equity
+MRK,0.000176616491257257,OEF,ETF,MRK,Health Care,equity
+MS,0.0001074558397859655,OEF,ETF,MS,Financials,equity
+MSFT,0.00194803266019154,OEF,ETF,MSFT,Information Technology,equity
+MU,0.0003984534084765123,OEF,ETF,MU,Information Technology,equity
+NEE,8.718461435472489e-05,OEF,ETF,NEE,Utilities,equity
+NFLX,0.00012813982772598702,OEF,ETF,NFLX,Communication Services,equity
+NOW,5.1113757337370276e-05,OEF,ETF,NOW,Information Technology,equity
+NVDA,0.0020806440817626535,OEF,ETF,NVDA,Information Technology,equity
+ORCL,0.00011314278990694703,OEF,ETF,ORCL,Information Technology,equity
+PANW,0.00012976794651062287,OEF,ETF,PANW,Information Technology,equity
+PEP,9.319260198253603e-05,OEF,ETF,PEP,Consumer Staples,equity
+PFE,8.016765170544931e-05,OEF,ETF,PFE,Health Care,equity
+PG,0.000188265566505074,OEF,ETF,PG,Consumer Staples,equity
+PLTR,0.00018732538523507302,OEF,ETF,PLTR,Information Technology,equity
+PM,0.00014483377808112639,OEF,ETF,PM,Consumer Staples,equity
+QCOM,8.812479562472586e-05,OEF,ETF,QCOM,Information Technology,equity
+RESIDUAL:OEF,2.543075679100269e-05,OEF,ETF,RESIDUAL:OEF,Unresolved non-equity or undisclosed exposure,residual
+RTX,0.0001273143027084252,OEF,ETF,RTX,Industrials,equity
+SBUX,6.003401377713565e-05,OEF,ETF,SBUX,Consumer Discretionary,equity
+SCHW,7.253154529300234e-05,OEF,ETF,SCHW,Financials,equity
+SNDK,6.228127632494288e-05,OEF,ETF,SNDK,Information Technology,equity
+SO,5.180169485200513e-05,OEF,ETF,SO,Utilities,equity
+T,7.188947027934313e-05,OEF,ETF,T,Communication Services,equity
+TMO,0.00012839207148135316,OEF,ETF,TMO,Health Care,equity
+TMUS,3.918950708369933e-05,OEF,ETF,TMUS,Communication Services,equity
+TSLA,0.0005126968984068751,OEF,ETF,TSLA,Consumer Discretionary,equity
+TXN,0.0001299513965145255,OEF,ETF,TXN,Information Technology,equity
+UBER,6.99632452383655e-05,OEF,ETF,UBER,Industrials,equity
+UNH,0.0001717321349033495,OEF,ETF,UNH,Health Care,equity
+UNP,8.491442055642986e-05,OEF,ETF,UNP,Industrials,equity
+UPS,4.001503210126116e-05,OEF,ETF,UPS,Industrials,equity
+USB,4.570198222224269e-05,OEF,ETF,USB,Financials,equity
+V,0.00034617015736426276,OEF,ETF,V,Financials,equity
+VZ,9.209190195912026e-05,OEF,ETF,VZ,Communication Services,equity
+WFC,0.00012440203389647096,OEF,ETF,WFC,Financials,equity
+WMT,0.00026948805573296346,OEF,ETF,WMT,Consumer Staples,equity
+XOM,0.0003259447944339978,OEF,ETF,XOM,Energy,equity
+DIS,0.02290636074327051,DIS,Direct,DIS,Communication Services,equity
+EL,0.021308821981154673,EL,Direct,EL,Consumer Staples,equity
+GOOG,0.02086781815780444,GOOG,Direct,GOOGL,Communication Services,equity
+VCTR,0.020852519879844652,VCTR,Direct,VCTR,Financials,equity
+RMD,0.019010160158130424,RMD,Direct,RMD,Health Care,equity
+EW,0.018351199151237268,EW,Direct,EW,Health Care,equity
+AAPL,0.0010800797730218198,GARP,ETF,AAPL,Information Technology,equity
+ABNB,0.00018198449508052795,GARP,ETF,ABNB,Consumer Discretionary,equity
+ADBE,0.00039173329133359794,GARP,ETF,ADBE,Information Technology,equity
+ADSK,0.00023065727127958037,GARP,ETF,ADSK,Information Technology,equity
+AFRM,1.23835603161306e-05,GARP,ETF,AFRM,Financials,equity
+ALAB,1.2257929994082898e-05,GARP,ETF,ALAB,Information Technology,equity
+ALNY,1.3765493858655318e-05,GARP,ETF,ALNY,Health Care,equity
+AMAT,0.00036633801909109824,GARP,ETF,AMAT,Information Technology,equity
+AMD,0.00034446039586593426,GARP,ETF,AMD,Information Technology,equity
+AMZN,0.00042251272023528493,GARP,ETF,AMZN,Consumer Discretionary,equity
+ANET,0.0002482096219885307,GARP,ETF,ANET,Information Technology,equity
+APH,0.0002473481569230608,GARP,ETF,APH,Information Technology,equity
+APP,0.0002151688472899852,GARP,ETF,APP,Communication Services,equity
+ATI,9.314591020393886e-06,GARP,ETF,ATI,Industrials,equity
+AVGO,0.0002996103708949047,GARP,ETF,AVGO,Information Technology,equity
+AXON,4.343219705077689e-06,GARP,ETF,AXON,Industrials,equity
+BE,9.942742630632394e-06,GARP,ETF,BE,Industrials,equity
+BKNG,4.14041647091497e-05,GARP,ETF,BKNG,Consumer Discretionary,equity
+BURL,3.7096839381799925e-05,GARP,ETF,BURL,Consumer Discretionary,equity
+CAT,0.0005219939881082007,GARP,ETF,CAT,Industrials,equity
+CCL,2.5646532886595112e-05,GARP,ETF,CCL,Consumer Discretionary,equity
+CDE,7.762159183661572e-05,GARP,ETF,CDE,Materials,equity
+CDNS,0.00011549016033956581,GARP,ETF,CDNS,Information Technology,equity
+CEG,2.8284769649596848e-05,GARP,ETF,CEG,Utilities,equity
+CMG,0.00010493721328755887,GARP,ETF,CMG,Consumer Discretionary,equity
+CNC,2.2200672624715292e-05,GARP,ETF,CNC,Health Care,equity
+COHR,3.476370482948547e-05,GARP,ETF,COHR,Information Technology,equity
+CPAY,1.8826601118291305e-05,GARP,ETF,CPAY,Financials,equity
+CRCL,4.666269104628921e-06,GARP,ETF,CRCL,Financials,equity
+CRDO,9.2248550760741e-06,GARP,ETF,CRDO,Information Technology,equity
+CRS,1.6888304720983904e-05,GARP,ETF,CRS,Industrials,equity
+CRWD,9.420479434691235e-05,GARP,ETF,CRWD,Information Technology,equity
+CVNA,0.00011254682136587679,GARP,ETF,CVNA,Consumer Discretionary,equity
+DAL,1.7157512553943267e-05,GARP,ETF,DAL,Industrials,equity
+DASH,0.00015334078165365198,GARP,ETF,DASH,Consumer Discretionary,equity
+DDOG,2.3474923034056265e-05,GARP,ETF,DDOG,Information Technology,equity
+DELL,8.636187281336297e-05,GARP,ETF,DELL,Information Technology,equity
+DXCM,2.0513636871503297e-05,GARP,ETF,DXCM,Health Care,equity
+EME,7.679602114887367e-05,GARP,ETF,EME,Industrials,equity
+EXPE,0.00013586021970015744,GARP,ETF,EXPE,Consumer Discretionary,equity
+FCX,8.788738386679934e-05,GARP,ETF,FCX,Materials,equity
+FICO,6.766090201711935e-06,GARP,ETF,FICO,Information Technology,equity
+FIX,0.00010393217071117724,GARP,ETF,FIX,Industrials,equity
+FLEX,2.3780025244743544e-05,GARP,ETF,FLEX,Information Technology,equity
+FLUT,5.210068927206831e-05,GARP,ETF,FLUT,Consumer Discretionary,equity
+FN,3.26459365435385e-05,GARP,ETF,FN,Information Technology,equity
+FSLR,1.6296047488473312e-05,GARP,ETF,FSLR,Information Technology,equity
+FTAI,3.7689096614310523e-06,GARP,ETF,FTAI,Industrials,equity
+FTI,1.6744727210072244e-05,GARP,ETF,FTI,Energy,equity
+FTNT,0.0002216836768476017,GARP,ETF,FTNT,Information Technology,equity
+GE,0.00019774212690308252,GARP,ETF,GE,Industrials,equity
+GEV,4.228357696348362e-05,GARP,ETF,GEV,Industrials,equity
+GOOG,0.00036131280620919015,GARP,ETF,GOOGL,Communication Services,equity
+GOOGL,0.00038065987580453625,GARP,ETF,GOOGL,Communication Services,equity
+HEI,1.3927018558430936e-05,GARP,ETF,HEI,Industrials,equity
+HEI.A,3.6845578737704526e-05,GARP,ETF,HEI,Industrials,equity
+HLT,2.7871984305725825e-05,GARP,ETF,HLT,Consumer Discretionary,equity
+HOOD,2.0549531249231213e-05,GARP,ETF,HOOD,Financials,equity
+HWM,0.00011459280089636793,GARP,ETF,HWM,Industrials,equity
+IDXX,0.00012785577346683245,GARP,ETF,IDXX,Health Care,equity
+INCY,1.3496286025695959e-05,GARP,ETF,INCY,Health Care,equity
+INTC,0.00021678409428774133,GARP,ETF,INTC,Information Technology,equity
+IOT,6.26356891352113e-06,GARP,ETF,IOT,Information Technology,equity
+IREN,3.0869164846006714e-06,GARP,ETF,IREN,Information Technology,equity
+J,3.499701828471692e-05,GARP,ETF,J,Industrials,equity
+JBL,0.0001098906374140111,GARP,ETF,JBL,Information Technology,equity
+KLAC,0.0005746510402350516,GARP,ETF,KLAC,Information Technology,equity
+LITE,1.932912240648211e-05,GARP,ETF,LITE,Information Technology,equity
+LLY,0.0003697120905975223,GARP,ETF,LLY,Health Care,equity
+LPLA,1.5990945277786033e-05,GARP,ETF,LPLA,Financials,equity
+LRCX,0.0005745792514795958,GARP,ETF,LRCX,Information Technology,equity
+LVS,5.183148143910894e-05,GARP,ETF,LVS,Consumer Discretionary,equity
+LYV,9.027435998570567e-06,GARP,ETF,LYV,Communication Services,equity
+MA,0.00017415952073584253,GARP,ETF,MA,Financials,equity
+MAR,2.964875600325761e-05,GARP,ETF,MAR,Consumer Discretionary,equity
+MCHP,2.7710459605950213e-05,GARP,ETF,MCHP,Information Technology,equity
+MCK,8.078029707667222e-05,GARP,ETF,MCK,Health Care,equity
+MDB,1.0624735807462777e-05,GARP,ETF,MDB,Information Technology,equity
+MELI,0.00032066242343232673,GARP,ETF,MELI,Consumer Discretionary,equity
+META,0.0009212830459535248,GARP,ETF,META,Communication Services,equity
+MPWR,2.6759258596160472e-05,GARP,ETF,MPWR,Information Technology,equity
+MRVL,5.484660916825378e-05,GARP,ETF,MRVL,Information Technology,equity
+MSFT,0.0010986910078737435,GARP,ETF,MSFT,Information Technology,equity
+MTZ,4.415008460533519e-06,GARP,ETF,MTZ,Industrials,equity
+MU,0.0006872875975452482,GARP,ETF,MU,Information Technology,equity
+NBIX,1.0445263918823203e-05,GARP,ETF,NBIX,Health Care,equity
+NEM,4.332451391759314e-05,GARP,ETF,NEM,Materials,equity
+NET,3.8299301035685075e-05,GARP,ETF,NET,Information Technology,equity
+NFLX,8.707976036792127e-05,GARP,ETF,NFLX,Communication Services,equity
+NOW,8.797711981111913e-05,GARP,ETF,NOW,Information Technology,equity
+NTRA,1.403470169161468e-05,GARP,ETF,NTRA,Health Care,equity
+NVDA,0.0008013240355868336,GARP,ETF,NVDA,Information Technology,equity
+OKTA,2.4623543121349538e-05,GARP,ETF,OKTA,Information Technology,equity
+ON,2.2380144513354868e-05,GARP,ETF,ON,Information Technology,equity
+ORCL,0.00017195201650557575,GARP,ETF,ORCL,Information Technology,equity
+P,4.0452963699359955e-05,GARP,ETF,P,Information Technology,equity
+PANW,0.00011188277537791038,GARP,ETF,PANW,Information Technology,equity
+PLTR,0.0004597531371279965,GARP,ETF,PLTR,Information Technology,equity
+PWR,0.00010059399358248117,GARP,ETF,PWR,Industrials,equity
+RCL,0.00039302548893180295,GARP,ETF,RCL,Consumer Discretionary,equity
+RDDT,3.822751228022925e-06,GARP,ETF,RDDT,Communication Services,equity
+RESIDUAL:GARP,1.925733365102611e-05,GARP,ETF,RESIDUAL:GARP,Unresolved non-equity or undisclosed exposure,residual
+RKLB,1.809076637486905e-05,GARP,ETF,RKLB,Industrials,equity
+RKT,8.955647243114737e-06,GARP,ETF,RKT,Financials,equity
+RMD,2.2254514191307165e-05,GARP,ETF,RMD,Health Care,equity
+SMCI,1.3370655703648256e-05,GARP,ETF,SMCI,Information Technology,equity
+SN,4.4706447460117856e-05,GARP,ETF,SN,Consumer Discretionary,equity
+SNOW,3.975302333366562e-05,GARP,ETF,SNOW,Information Technology,equity
+SOFI,1.396291293615885e-05,GARP,ETF,SOFI,Financials,equity
+SPCX,2.812324494982123e-05,GARP,ETF,SPCX,Communication Services,equity
+STLD,7.137597011195854e-05,GARP,ETF,STLD,Materials,equity
+STX,4.653706072424151e-05,GARP,ETF,STX,Information Technology,equity
+TDG,1.2563032204770175e-05,GARP,ETF,TDG,Industrials,equity
+TEAM,2.0513636871503297e-05,GARP,ETF,TEAM,Information Technology,equity
+TER,4.802667739994998e-05,GARP,ETF,TER,Information Technology,equity
+TOST,5.545681358962835e-06,GARP,ETF,TOST,Financials,equity
+TPR,0.00012591747706952505,GARP,ETF,TPR,Consumer Discretionary,equity
+TRGP,5.621059552191454e-05,GARP,ETF,TRGP,Energy,equity
+TWLO,2.483890938771703e-05,GARP,ETF,TWLO,Information Technology,equity
+UAL,3.733015283703137e-06,GARP,ETF,UAL,Industrials,equity
+UBER,0.00014395440187780223,GARP,ETF,UBER,Industrials,equity
+UTHR,1.430390952457404e-05,GARP,ETF,UTHR,Health Care,equity
+V,0.001018036341119119,GARP,ETF,V,Financials,equity
+VRT,8.316727319557856e-05,GARP,ETF,VRT,Industrials,equity
+VST,7.385268217518466e-05,GARP,ETF,VST,Utilities,equity
+WDAY,3.1802418666932494e-05,GARP,ETF,WDAY,Information Technology,equity
+WDC,0.0002486941960878576,GARP,ETF,WDC,Information Technology,equity
+WELL,5.7036166209656594e-05,GARP,ETF,WELL,Real Estate,equity
+XPO,8.094182177644783e-06,GARP,ETF,XPO,Industrials,equity
+XYZ,2.979233351416927e-05,GARP,ETF,XYZ,Financials,equity
+ZS,8.578756276971633e-06,GARP,ETF,ZS,Information Technology,equity
+AVGO,0.0178146533065389,AVGO,Direct,AVGO,Information Technology,equity
+AAPL,0.001295160980155542,SPYG,ETF,AAPL,Information Technology,equity
+ABBV,0.00012065370650323841,SPYG,ETF,ABBV,Health Care,equity
+ABNB,1.9004575998988574e-05,SPYG,ETF,ABNB,Consumer Discretionary,equity
+ADSK,1.632959888045568e-05,SPYG,ETF,ADSK,Information Technology,equity
+ALLE,4.44081168697617e-06,SPYG,ETF,ALLE,Industrials,equity
+AMAT,0.00014888957608775224,SPYG,ETF,AMAT,Information Technology,equity
+AMD,0.00042019869324718616,SPYG,ETF,AMD,Information Technology,equity
+AMGN,8.659582789603532e-05,SPYG,ETF,AMGN,Health Care,equity
+AMZN,0.0007028021582404255,SPYG,ETF,AMZN,Consumer Discretionary,equity
+ANET,9.86594501953013e-05,SPYG,ETF,ANET,Information Technology,equity
+APH,0.00010072250444358155,SPYG,ETF,APH,Information Technology,equity
+APO,1.5507873883259303e-05,SPYG,ETF,APO,Financials,equity
+APP,5.6192002999769344e-05,SPYG,ETF,APP,Communication Services,equity
+AVGO,0.000769274465460439,SPYG,ETF,AVGO,Information Technology,equity
+AXON,8.21724997196378e-06,SPYG,ETF,AXON,Industrials,equity
+AXP,5.8797046075987636e-05,SPYG,ETF,AXP,Financials,equity
+AZO,1.7431060046910403e-05,SPYG,ETF,AZO,Consumer Discretionary,equity
+BA,3.0316407343372756e-05,SPYG,ETF,BA,Industrials,equity
+BE,2.8882759475923756e-05,SPYG,ETF,BE,Industrials,equity
+BKNG,6.218884712824504e-05,SPYG,ETF,BKNG,Consumer Discretionary,equity
+BNY,3.2694164782068655e-05,SPYG,ETF,BNY,Financials,equity
+BRK.B,0.000542216113575559,SPYG,ETF,BRK.B,Financials,equity
+BSX,2.160961907520688e-05,SPYG,ETF,BSX,Health Care,equity
+CASY,1.2972764849355585e-05,SPYG,ETF,CASY,Consumer Staples,equity
+CAT,0.00013930861229065404,SPYG,ETF,CAT,Industrials,equity
+CBOE,9.528513265362255e-06,SPYG,ETF,CBOE,Financials,equity
+CCL,1.9843784506763594e-05,SPYG,ETF,CCL,Consumer Discretionary,equity
+CDNS,2.9529649367333666e-05,SPYG,ETF,CDNS,Information Technology,equity
+CEG,3.0823429150153496e-05,SPYG,ETF,CEG,Utilities,equity
+CIEN,1.9284312168246914e-05,SPYG,ETF,CIEN,Information Technology,equity
+CINF,8.54943667295806e-06,SPYG,ETF,CINF,Financials,equity
+CME,3.101574776651861e-05,SPYG,ETF,CME,Financials,equity
+CMI,2.1801937691571986e-05,SPYG,ETF,CMI,Industrials,equity
+COHR,2.2291475987774085e-05,SPYG,ETF,COHR,Information Technology,equity
+CRWD,0.00011778641076834039,SPYG,ETF,CRWD,Information Technology,equity
+CSCO,0.00010428914060162543,SPYG,ETF,CSCO,Information Technology,equity
+CVNA,1.4179127079282184e-05,SPYG,ETF,CVNA,Consumer Discretionary,equity
+DASH,3.445999935051194e-05,SPYG,ETF,DASH,Consumer Discretionary,equity
+DDOG,3.0438791917423282e-05,SPYG,ETF,DDOG,Information Technology,equity
+DXCM,7.902546781548146e-06,SPYG,ETF,DXCM,Health Care,equity
+EBAY,1.8165367491213546e-05,SPYG,ETF,EBAY,Consumer Discretionary,equity
+ECHO,7.098305294930413e-06,SPYG,ETF,ECHO,Communication Services,equity
+EME,1.4581247822591048e-05,SPYG,ETF,EME,Industrials,equity
+EW,1.4074226015810305e-05,SPYG,ETF,EW,Health Care,equity
+EXPE,1.5035819097635853e-05,SPYG,ETF,EXPE,Consumer Discretionary,equity
+FERG,1.1206930280912305e-05,SPYG,ETF,FERG,Industrials,equity
+FICO,3.881339348459488e-06,SPYG,ETF,FICO,Information Technology,equity
+FIX,1.9773850464449013e-05,SPYG,ETF,FIX,Industrials,equity
+FLEX,1.4633698354326985e-05,SPYG,ETF,FLEX,Information Technology,equity
+FOX,2.727427650268829e-06,SPYG,ETF,FOXA,Communication Services,equity
+FOXA,4.510745729290755e-06,SPYG,ETF,FOXA,Communication Services,equity
+FSLR,1.0437655815451864e-05,SPYG,ETF,FSLR,Information Technology,equity
+FTNT,2.4057310556217366e-05,SPYG,ETF,FTNT,Information Technology,equity
+GD,2.468671693704863e-05,SPYG,ETF,GD,Industrials,equity
+GE,9.164856245326411e-05,SPYG,ETF,GE,Industrials,equity
+GEV,0.00011178956663986469,SPYG,ETF,GEV,Industrials,equity
+GILD,5.7380881719117284e-05,SPYG,ETF,GILD,Health Care,equity
+GLW,3.2082241911816034e-05,SPYG,ETF,GLW,Information Technology,equity
+GOOG,0.000688046075312048,SPYG,ETF,GOOGL,Communication Services,equity
+GOOGL,0.0008557653922930025,SPYG,ETF,GOOGL,Communication Services,equity
+GS,8.682311353355772e-05,SPYG,ETF,GS,Financials,equity
+HCA,3.760703125466828e-05,SPYG,ETF,HCA,Health Care,equity
+HLT,4.25198977272679e-05,SPYG,ETF,HLT,Consumer Discretionary,equity
+HOOD,3.332357116289992e-05,SPYG,ETF,HOOD,Financials,equity
+HWM,4.363884240430126e-05,SPYG,ETF,HWM,Industrials,equity
+IBKR,1.781569727964062e-05,SPYG,ETF,IBKR,Financials,equity
+IBM,6.061533117616686e-05,SPYG,ETF,IBM,Information Technology,equity
+IDXX,2.8165935542199254e-05,SPYG,ETF,IDXX,Health Care,equity
+ILMN,9.12639252205339e-06,SPYG,ETF,ILMN,Health Care,equity
+INCY,1.050758985776645e-05,SPYG,ETF,INCY,Health Care,equity
+INTU,2.6207782357390865e-05,SPYG,ETF,INTU,Information Technology,equity
+ISRG,8.236481833600291e-05,SPYG,ETF,ISRG,Health Care,equity
+JBL,8.182282950806486e-06,SPYG,ETF,JBL,Information Technology,equity
+JCI,2.860302330666541e-05,SPYG,ETF,JCI,Industrials,equity
+JNJ,0.00020300104132866265,SPYG,ETF,JNJ,Health Care,equity
+JPM,0.00031293735584719085,SPYG,ETF,JPM,Financials,equity
+KKR,1.8550004723943767e-05,SPYG,ETF,KKR,Financials,equity
+KLAC,0.0001000930980627503,SPYG,ETF,KLAC,Information Technology,equity
+KO,7.906043483663875e-05,SPYG,ETF,KO,Consumer Staples,equity
+LITE,2.6714804164171605e-05,SPYG,ETF,LITE,Information Technology,equity
+LLY,0.0005717982134746286,SPYG,ETF,LLY,Health Care,equity
+LRCX,0.00014014782079842906,SPYG,ETF,LRCX,Information Technology,equity
+LVS,5.280020194751195e-06,SPYG,ETF,LVS,Consumer Discretionary,equity
+LYV,7.517909548817926e-06,SPYG,ETF,LYV,Communication Services,equity
+MA,0.0001798179063013776,SPYG,ETF,MA,Financials,equity
+MAR,4.5142424314064844e-05,SPYG,ETF,MAR,Consumer Discretionary,equity
+MCD,4.435566633802576e-05,SPYG,ETF,MCD,Consumer Discretionary,equity
+MCO,1.8515037702786475e-05,SPYG,ETF,MCO,Financials,equity
+META,0.0007157924066003598,SPYG,ETF,META,Communication Services,equity
+MNST,3.3026351483062936e-05,SPYG,ETF,MNST,Consumer Staples,equity
+MPWR,3.4512449882247874e-05,SPYG,ETF,MPWR,Information Technology,equity
+MRVL,3.220462648586656e-05,SPYG,ETF,MRVL,Information Technology,equity
+MS,6.897244923275983e-05,SPYG,ETF,MS,Financials,equity
+MSCI,1.2378325489681608e-05,SPYG,ETF,MSCI,Financials,equity
+MSFT,0.002048927571732722,SPYG,ETF,MSFT,Information Technology,equity
+MTD,8.35711805659295e-06,SPYG,ETF,MTD,Health Care,equity
+MU,0.0004190622650595741,SPYG,ETF,MU,Information Technology,equity
+NCLH,2.3952409492745485e-06,SPYG,ETF,NCLH,Consumer Discretionary,equity
+NEM,6.675204338927172e-05,SPYG,ETF,NEM,Materials,equity
+NFLX,0.000134762899540206,SPYG,ETF,NFLX,Communication Services,equity
+NOW,3.2781582334961885e-05,SPYG,ETF,NOW,Information Technology,equity
+NRG,7.675261144025743e-06,SPYG,ETF,NRG,Utilities,equity
+NVDA,0.002188376052108005,SPYG,ETF,NVDA,Information Technology,equity
+OKTA,1.4948401544742621e-05,SPYG,ETF,OKTA,Information Technology,equity
+ORCL,6.189162744840804e-05,SPYG,ETF,ORCL,Information Technology,equity
+ORLY,3.675033923631461e-05,SPYG,ETF,ORLY,Consumer Discretionary,equity
+P,1.7326158983438522e-05,SPYG,ETF,P,Information Technology,equity
+PANW,7.645539176042045e-05,SPYG,ETF,PANW,Information Technology,equity
+PGR,3.7467163170039104e-05,SPYG,ETF,PGR,Financials,equity
+PH,3.41802631812536e-05,SPYG,ETF,PH,Industrials,equity
+PLTR,0.00019700419720018695,SPYG,ETF,PLTR,Information Technology,equity
+PM,8.533701513437279e-05,SPYG,ETF,PM,Consumer Staples,equity
+PODD,5.262536684172548e-06,SPYG,ETF,PODD,Health Care,equity
+PWR,4.5020039740014325e-05,SPYG,ETF,PWR,Industrials,equity
+RCL,4.2432480174374664e-05,SPYG,ETF,RCL,Consumer Discretionary,equity
+RDDT,4.63313030334128e-06,SPYG,ETF,RDDT,Communication Services,equity
+RESIDUAL:SPYG,3.6365702003581937e-06,SPYG,ETF,RESIDUAL:SPYG,Unresolved non-equity or undisclosed exposure,residual
+RL,7.605327101711157e-06,SPYG,ETF,RL,Consumer Discretionary,equity
+RMD,9.476062733626315e-06,SPYG,ETF,RMD,Health Care,equity
+ROK,1.204613878868733e-05,SPYG,ETF,ROK,Industrials,equity
+ROL,5.822009022689232e-06,SPYG,ETF,ROL,Industrials,equity
+ROST,1.849755419220783e-05,SPYG,ETF,ROST,Consumer Discretionary,equity
+RTX,0.00013388872401127368,SPYG,ETF,RTX,Industrials,equity
+SNDK,6.552819764876648e-05,SPYG,ETF,SNDK,Information Technology,equity
+SPG,1.566522547846712e-05,SPYG,ETF,SPG,Real Estate,equity
+SPGI,3.1662637657928524e-05,SPYG,ETF,SPGI,Financials,equity
+STE,6.3465143400486214e-06,SPYG,ETF,STE,Health Care,equity
+STX,3.7169943490202126e-05,SPYG,ETF,STX,Information Technology,equity
+SYK,2.4197178640846536e-05,SPYG,ETF,SYK,Health Care,equity
+TDG,3.409284562836036e-05,SPYG,ETF,TDG,Industrials,equity
+TEL,2.2099157371408978e-05,SPYG,ETF,TEL,Information Technology,equity
+TER,1.131183134438418e-05,SPYG,ETF,TER,Information Technology,equity
+TJX,4.2484930706110605e-05,SPYG,ETF,TJX,Consumer Discretionary,equity
+TKO,6.06677817079028e-06,SPYG,ETF,TKO,Communication Services,equity
+TPR,1.3742039314816024e-05,SPYG,ETF,TPR,Consumer Discretionary,equity
+TSLA,0.0003343196892848753,SPYG,ETF,TSLA,Consumer Discretionary,equity
+TT,2.484406853225645e-05,SPYG,ETF,TT,Industrials,equity
+TTWO,9.59844730767684e-06,SPYG,ETF,TTWO,Communication Services,equity
+TWLO,1.6049862711197343e-05,SPYG,ETF,TWLO,Information Technology,equity
+UBER,7.358809602552244e-05,SPYG,ETF,UBER,Industrials,equity
+ULTA,1.4493830269697815e-05,SPYG,ETF,ULTA,Consumer Discretionary,equity
+URI,1.9843784506763594e-05,SPYG,ETF,URI,Industrials,equity
+V,0.00019987149293508496,SPYG,ETF,V,Financials,equity
+VEEV,1.4388929206225937e-05,SPYG,ETF,VEEV,Health Care,equity
+VRSK,7.010887742037182e-06,SPYG,ETF,VRSK,Industrials,equity
+VRSN,1.2588127616625364e-05,SPYG,ETF,VRSN,Information Technology,equity
+VRT,3.905816263269592e-05,SPYG,ETF,VRT,Industrials,equity
+VST,2.1364849927105828e-05,SPYG,ETF,VST,Utilities,equity
+VTR,1.2098589320423268e-05,SPYG,ETF,VTR,Real Estate,equity
+WDAY,8.531953162379415e-06,SPYG,ETF,WDAY,Information Technology,equity
+WELL,8.993517841655676e-05,SPYG,ETF,WELL,Real Estate,equity
+WRB,4.9653170043355606e-06,SPYG,ETF,WRB,Financials,equity
+WYNN,3.2169659464709264e-06,SPYG,ETF,WYNN,Consumer Discretionary,equity
+YUM,1.0909710601075315e-05,SPYG,ETF,YUM,Consumer Discretionary,equity
+AAL,5.695751167225671e-06,SCHG,ETF,AAL,Industrials,equity
+AAPL,0.0015464630588744857,SCHG,ETF,AAPL,Information Technology,equity
+ABNB,4.916332586447421e-05,SCHG,ETF,ABNB,Consumer Discretionary,equity
+ADBE,7.592669465316326e-05,SCHG,ETF,ADBE,Information Technology,equity
+ADSK,3.5073836135021234e-05,SCHG,ETF,ADSK,Information Technology,equity
+AFRM,1.4022872756736885e-05,SCHG,ETF,AFRM,Financials,equity
+ALAB,2.5480992063904313e-05,SCHG,ETF,ALAB,Information Technology,equity
+ALNY,2.0601298812450743e-05,SCHG,ETF,ALNY,Health Care,equity
+AMD,0.0003948054888019057,SCHG,ETF,AMD,Information Technology,equity
+AMZN,0.0008446199428241225,SCHG,ETF,AMZN,Consumer Discretionary,equity
+ANET,0.0001297032458782267,SCHG,ETF,ANET,Information Technology,equity
+APO,4.0369885465950365e-05,SCHG,ETF,APO,Financials,equity
+APP,5.385982244095854e-05,SCHG,ETF,APP,Communication Services,equity
+AVGO,0.0005831816333998284,SCHG,ETF,AVGO,Information Technology,equity
+AXON,2.927815950872143e-05,SCHG,ETF,AXON,Industrials,equity
+AZO,3.164306204014261e-05,SCHG,ETF,AZO,Consumer Discretionary,equity
+BKNG,9.897616721293029e-05,SCHG,ETF,BKNG,Consumer Discretionary,equity
+BKR,4.04698109250245e-05,SCHG,ETF,BKR,Energy,equity
+BLDR,4.546608387873123e-06,SCHG,ETF,BLDR,Industrials,equity
+BLK,0.0001070201666683981,SCHG,ETF,BLK,Financials,equity
+CACI,8.810094641702865e-06,SCHG,ETF,CACI,Industrials,equity
+CASY,1.7836694444733018e-05,SCHG,ETF,CASY,Consumer Staples,equity
+CAVA,4.230177767471697e-06,SCHG,ETF,CAVA,Consumer Discretionary,equity
+CCL,1.9718623923962557e-05,SCHG,ETF,CCL,Consumer Discretionary,equity
+CDNS,5.995527544448074e-05,SCHG,ETF,CDNS,Information Technology,equity
+CEG,5.634130467463287e-05,SCHG,ETF,CEG,Utilities,equity
+CELH,3.197614690372306e-06,SCHG,ETF,CELH,Consumer Staples,equity
+CHDN,3.7305504721010237e-06,SCHG,ETF,CHDN,Consumer Discretionary,equity
+CHE,4.4133744424409435e-06,SCHG,ETF,CHE,Health Care,equity
+CLH,1.0042508636950524e-05,SCHG,ETF,CLH,Industrials,equity
+CNM,5.146161142317931e-06,SCHG,ETF,CNM,Industrials,equity
+COHR,3.489063946005199e-05,SCHG,ETF,COHR,Information Technology,equity
+COIN,2.6796677275047086e-05,SCHG,ETF,COIN,Financials,equity
+COST,0.0002686662509639898,SCHG,ETF,COST,Consumer Staples,equity
+CPNG,1.3673133649977415e-05,SCHG,ETF,CPNG,Consumer Discretionary,equity
+CRCL,3.5473537971317773e-06,SCHG,ETF,CRCL,Financials,equity
+CRDO,2.3565754098316732e-05,SCHG,ETF,CRDO,Information Technology,equity
+CRM,0.00013516583764094602,SCHG,ETF,CRM,Information Technology,equity
+CRS,1.5138707049731387e-05,SCHG,ETF,CRS,Industrials,equity
+CRWD,0.00015090409744512222,SCHG,ETF,CRWD,Information Technology,equity
+CSL,8.976637073493089e-06,SCHG,ETF,CSL,Industrials,equity
+CVNA,3.377480516705749e-05,SCHG,ETF,CVNA,Consumer Discretionary,equity
+CW,1.3773059109051546e-05,SCHG,ETF,CW,Industrials,equity
+DASH,5.632465043145385e-05,SCHG,ETF,DASH,Consumer Discretionary,equity
+DDOG,5.037908561654284e-05,SCHG,ETF,DDOG,Information Technology,equity
+DECK,7.927419753214677e-06,SCHG,ETF,DECK,Consumer Discretionary,equity
+DHR,8.630228815369423e-05,SCHG,ETF,DHR,Health Care,equity
+DIS,0.00011982727967306637,SCHG,ETF,DIS,Communication Services,equity
+DKNG,7.810840050961518e-06,SCHG,ETF,DKNG,Consumer Discretionary,equity
+DOCU,8.293813103153169e-06,SCHG,ETF,DOCU,Information Technology,equity
+DPZ,6.761622730683105e-06,SCHG,ETF,DPZ,Consumer Discretionary,equity
+DT,1.0375593500530973e-05,SCHG,ETF,DT,Information Technology,equity
+DUOL,3.863784417533203e-06,SCHG,ETF,DUOL,Consumer Discretionary,equity
+DXCM,2.251653677803832e-05,SCHG,ETF,DXCM,Health Care,equity
+EFX,1.447253732257049e-05,SCHG,ETF,EFX,Industrials,equity
+EME,2.091772943285217e-05,SCHG,ETF,EME,Industrials,equity
+EQIX,6.620061663661415e-05,SCHG,ETF,EQIX,Real Estate,equity
+ESTC,5.812330869478828e-06,SCHG,ETF,ESTC,Information Technology,equity
+FCNCA,1.2907038463742381e-05,SCHG,ETF,FCNCA,Financials,equity
+FDS,7.277904269232802e-06,SCHG,ETF,FDS,Financials,equity
+FICO,1.7070599258497985e-05,SCHG,ETF,FICO,Information Technology,equity
+FIX,3.485733097369395e-05,SCHG,ETF,FIX,Industrials,equity
+FLUT,1.1158342929945028e-05,SCHG,ETF,FLUT,Consumer Discretionary,equity
+FRVO,6.994782135189419e-07,SCHG,ETF,FRVO,Utilities,equity
+FTAI,1.2490682384266821e-05,SCHG,ETF,FTAI,Industrials,equity
+FTNT,6.834901400670804e-05,SCHG,ETF,FTNT,Information Technology,equity
+FWONK,1.5804876776892283e-05,SCHG,ETF,FWONK,Communication Services,equity
+GDDY,8.343775832690236e-06,SCHG,ETF,GDDY,Information Technology,equity
+GE,0.0002247157032145496,SCHG,ETF,GE,Industrials,equity
+GEV,0.0001549011158080876,SCHG,ETF,GEV,Industrials,equity
+GNRC,7.011436378368442e-06,SCHG,ETF,GNRC,Industrials,equity
+GOOG,0.0005266571320502263,SCHG,ETF,GOOGL,Communication Services,equity
+GOOGL,0.0006611734542071903,SCHG,ETF,GOOGL,Communication Services,equity
+GWW,3.64561383188801e-05,SCHG,ETF,GWW,Industrials,equity
+HEI,2.0601298812450743e-05,SCHG,ETF,HEI,Industrials,equity
+HLT,4.618221633542919e-05,SCHG,ETF,HLT,Consumer Discretionary,equity
+HOOD,5.3210306956976656e-05,SCHG,ETF,HOOD,Financials,equity
+HUBS,8.626897966733618e-06,SCHG,ETF,HUBS,Information Technology,equity
+HUM,2.9527973156406767e-05,SCHG,ETF,HUM,Health Care,equity
+IBKR,2.7762623379430384e-05,SCHG,ETF,IBKR,Financials,equity
+IDXX,2.812901672936888e-05,SCHG,ETF,IDXX,Health Care,equity
+INSM,1.6920711069886787e-05,SCHG,ETF,INSM,Health Care,equity
+INTU,6.37857513756559e-05,SCHG,ETF,INTU,Information Technology,equity
+IQV,2.7995782783936702e-05,SCHG,ETF,IQV,Health Care,equity
+ISRG,8.565277266971235e-05,SCHG,ETF,ISRG,Health Care,equity
+KKR,4.8680352812282564e-05,SCHG,ETF,KKR,Financials,equity
+KLAC,0.000147040313027589,SCHG,ETF,KLAC,Information Technology,equity
+KNSL,5.246086601392065e-06,SCHG,ETF,KNSL,Financials,equity
+LII,7.777531564603473e-06,SCHG,ETF,LII,Industrials,equity
+LIN,0.00014522500052107558,SCHG,ETF,LIN,Materials,equity
+LLY,0.0004879027081726411,SCHG,ETF,LLY,Health Care,equity
+LPLA,1.895252873772752e-05,SCHG,ETF,LPLA,Financials,equity
+LULU,8.0939621850049e-06,SCHG,ETF,LULU,Consumer Discretionary,equity
+LYV,1.8319667496924672e-05,SCHG,ETF,LYV,Communication Services,equity
+MA,0.00030507242655333284,SCHG,ETF,MA,Financials,equity
+MAR,4.803083732830068e-05,SCHG,ETF,MAR,Consumer Discretionary,equity
+MBGL,3.947055633428315e-06,SCHG,ETF,MBGL,Industrials,equity
+MCK,6.821578006127586e-05,SCHG,ETF,MCK,Health Care,equity
+MCO,4.864704432592452e-05,SCHG,ETF,MCO,Financials,equity
+MDB,2.344917439606358e-05,SCHG,ETF,MDB,Information Technology,equity
+MEDP,8.543626750838506e-06,SCHG,ETF,MEDP,Health Care,equity
+META,0.00041808812076617907,SCHG,ETF,META,Communication Services,equity
+MKL,1.4439228836212446e-05,SCHG,ETF,MKL,Financials,equity
+MLM,1.996843757164789e-05,SCHG,ETF,MLM,Materials,equity
+MPWR,3.9970183629653826e-05,SCHG,ETF,MPWR,Information Technology,equity
+MRNA,3.1809604471932835e-05,SCHG,ETF,MRNA,Health Care,equity
+MSCI,2.6646789086435887e-05,SCHG,ETF,MSCI,Financials,equity
+MSFT,0.0012520326937125483,SCHG,ETF,MSFT,Information Technology,equity
+MSTR,2.8378830377054218e-05,SCHG,ETF,MSTR,Information Technology,equity
+MTD,1.8219742037850534e-05,SCHG,ETF,MTD,Health Care,equity
+MTZ,9.45961012568474e-06,SCHG,ETF,MTZ,Industrials,equity
+NBIX,9.909274691518344e-06,SCHG,ETF,NBIX,Health Care,equity
+NET,6.253668313722922e-05,SCHG,ETF,NET,Information Technology,equity
+NFLX,0.00021896998931778688,SCHG,ETF,NFLX,Communication Services,equity
+NOW,9.796025837900991e-05,SCHG,ETF,NOW,Information Technology,equity
+NTRA,2.9594590129122853e-05,SCHG,ETF,NTRA,Health Care,equity
+NVDA,0.0017771243269039461,SCHG,ETF,NVDA,Information Technology,equity
+NVR,1.1025108984512846e-05,SCHG,ETF,NVR,Consumer Discretionary,equity
+OKLO,3.630625013026889e-06,SCHG,ETF,OKLO,Utilities,equity
+OKTA,1.8686060846863162e-05,SCHG,ETF,OKTA,Information Technology,equity
+OLED,2.39821101777923e-06,SCHG,ETF,OLED,Information Technology,equity
+ORLY,4.724808789888663e-05,SCHG,ETF,ORLY,Consumer Discretionary,equity
+PANW,0.00019890162628706482,SCHG,ETF,PANW,Information Technology,equity
+PAYC,6.361920894386567e-06,SCHG,ETF,PAYC,Industrials,equity
+PCOR,4.79642203555846e-06,SCHG,ETF,PCOR,Information Technology,equity
+PCTY,4.430028685619965e-06,SCHG,ETF,PCTY,Industrials,equity
+PEN,8.127270671362946e-06,SCHG,ETF,PEN,Health Care,equity
+PFGC,9.975891664234434e-06,SCHG,ETF,PFGC,Consumer Staples,equity
+PGR,8.173902552264208e-05,SCHG,ETF,PGR,Financials,equity
+PH,7.922423480260969e-05,SCHG,ETF,PH,Industrials,equity
+PINS,6.778276973862129e-06,SCHG,ETF,PINS,Communication Services,equity
+PLTR,0.00027461181577890083,SCHG,ETF,PLTR,Information Technology,equity
+PODD,6.595080298892882e-06,SCHG,ETF,PODD,Health Care,equity
+POOL,3.8471301743541804e-06,SCHG,ETF,POOL,Consumer Discretionary,equity
+PSX,6.341935802571741e-05,SCHG,ETF,PSX,Energy,equity
+PTC,1.1624661738957656e-05,SCHG,ETF,PTC,Information Technology,equity
+PWR,5.8439739315189697e-05,SCHG,ETF,PWR,Industrials,equity
+RBC,9.992545907413456e-06,SCHG,ETF,RBC,Industrials,equity
+RBRK,9.692769530191054e-06,SCHG,ETF,RBRK,Information Technology,equity
+RDDT,1.2424065411550732e-05,SCHG,ETF,RDDT,Communication Services,equity
+REGN,5.121179777549397e-05,SCHG,ETF,REGN,Health Care,equity
+RESIDUAL:SCHG,1.5405174940594975e-05,SCHG,ETF,RESIDUAL:SCHG,Unresolved non-equity or undisclosed exposure,residual
+RGEN,6.145415733059276e-06,SCHG,ETF,RGEN,Health Care,equity
+RKLB,2.0934383676031192e-05,SCHG,ETF,RKLB,Industrials,equity
+RMD,2.2366648589427123e-05,SCHG,ETF,RMD,Health Care,equity
+ROIV,1.0009200150592479e-05,SCHG,ETF,ROIV,Health Care,equity
+ROP,2.751280973174505e-05,SCHG,ETF,ROP,Information Technology,equity
+SAIA,6.045490273985141e-06,SCHG,ETF,SAIA,Industrials,equity
+SBAC,1.2907038463742381e-05,SCHG,ETF,SBAC,Real Estate,equity
+SHW,4.979618710527706e-05,SCHG,ETF,SHW,Materials,equity
+SMCI,1.3539899704545232e-05,SCHG,ETF,SMCI,Information Technology,equity
+SNOW,7.349517514902598e-05,SCHG,ETF,SNOW,Information Technology,equity
+SNPS,5.405967335910681e-05,SCHG,ETF,SNPS,Information Technology,equity
+SOFI,1.475565945661387e-05,SCHG,ETF,SOFI,Financials,equity
+SPGI,8.48034062675822e-05,SCHG,ETF,SPGI,Financials,equity
+STZ,1.1657970225315701e-05,SCHG,ETF,STZ,Consumer Staples,equity
+SUI,9.009945559851134e-06,SCHG,ETF,SUI,Real Estate,equity
+TDG,4.203530978385261e-05,SCHG,ETF,TDG,Industrials,equity
+TDY,1.8219742037850534e-05,SCHG,ETF,TDY,Information Technology,equity
+TEAM,1.988516635575278e-05,SCHG,ETF,TEAM,Information Technology,equity
+TEL,3.850461022989985e-05,SCHG,ETF,TEL,Information Technology,equity
+TEM,4.163560794755607e-06,SCHG,ETF,TEM,Health Care,equity
+TKO,7.477755187381071e-06,SCHG,ETF,TKO,Communication Services,equity
+TLN,8.610243723554595e-06,SCHG,ETF,TLN,Utilities,equity
+TMO,0.00014712358424348414,SCHG,ETF,TMO,Health Care,equity
+TMUS,5.389313092731658e-05,SCHG,ETF,TMUS,Communication Services,equity
+TOST,1.0275668041456836e-05,SCHG,ETF,TOST,Financials,equity
+TPL,1.3856330324946659e-05,SCHG,ETF,TPL,Energy,equity
+TRGP,4.0436502438666454e-05,SCHG,ETF,TRGP,Energy,equity
+TSLA,0.0003951552279086652,SCHG,ETF,TSLA,Consumer Discretionary,equity
+TT,6.30363104325999e-05,SCHG,ETF,TT,Industrials,equity
+TTD,3.830475931175159e-06,SCHG,ETF,TTD,Communication Services,equity
+TTWO,2.4581662932237104e-05,SCHG,ETF,TTWO,Communication Services,equity
+TW,7.994036725930765e-06,SCHG,ETF,TW,Financials,equity
+TXRH,8.277158859974148e-06,SCHG,ETF,TXRH,Consumer Discretionary,equity
+TYL,1.0125779852845636e-05,SCHG,ETF,TYL,Information Technology,equity
+UBER,9.879297053796105e-05,SCHG,ETF,UBER,Industrials,equity
+ULTA,1.5038781590657254e-05,SCHG,ETF,ULTA,Consumer Discretionary,equity
+UNH,0.00022688075482782256,SCHG,ETF,UNH,Health Care,equity
+URI,4.1735533406630205e-05,SCHG,ETF,URI,Industrials,equity
+V,0.0004039653225503681,SCHG,ETF,V,Financials,equity
+VEEV,2.746284700220798e-05,SCHG,ETF,VEEV,Health Care,equity
+VMC,2.2416611318964186e-05,SCHG,ETF,VMC,Materials,equity
+VRT,6.376909713247689e-05,SCHG,ETF,VRT,Industrials,equity
+VRTX,8.870049917147346e-05,SCHG,ETF,VRTX,Health Care,equity
+WAT,2.613050754788619e-05,SCHG,ETF,WAT,Health Care,equity
+WDAY,2.5847385413842807e-05,SCHG,ETF,WDAY,Information Technology,equity
+WING,1.9318922087666014e-06,SCHG,ETF,WING,Consumer Discretionary,equity
+WMS,6.245341192133411e-06,SCHG,ETF,WMS,Industrials,equity
+WST,1.5471791913311834e-05,SCHG,ETF,WST,Health Care,equity
+XYZ,2.819563370208497e-05,SCHG,ETF,XYZ,Financials,equity
+ZM,1.6554317719948296e-05,SCHG,ETF,ZM,Information Technology,equity
+ZS,1.2490682384266821e-05,SCHG,ETF,ZS,Information Technology,equity
+WDC,0.014243839794689872,WDC,Direct,WDC,Information Technology,equity
+SCHL,0.014205875198715811,SCHL,Direct,SCHL,Communication Services,equity
+NYT,0.014110335155131737,NYT,Direct,NYT,Communication Services,equity
+VRTX,0.013598416514299331,VRTX,Direct,VRTX,Health Care,equity
+THC,0.013478055192521581,THC,Direct,THC,Health Care,equity
+PSO,0.012102344866833906,PSO,Direct,PSO,Communication Services,equity
+OHI,0.011300000000000001,OHI,Direct,OHI,Real Estate,equity
+ASML,0.01123479561944022,ASML,Direct,ASML,Information Technology,equity
+META,0.010607265878243536,META,Direct,META,Communication Services,equity
+CLS,0.010162779809831362,CLS,Direct,CLS,Information Technology,equity
+NBIX,0.010058457149601971,NBIX,Direct,NBIX,Health Care,equity
+EXEL,0.008589645928754901,EXEL,Direct,EXEL,Health Care,equity
+FAST,0.008199780791093297,FAST,Direct,FAST,Industrials,equity
+SBUX,0.007459848567749007,SBUX,Direct,SBUX,Consumer Discretionary,equity
+PODD,0.007414065905454587,PODD,Direct,PODD,Health Care,equity
+CNQ,0.007030372226408975,CNQ,Direct,CNQ,Energy,equity
+SPOT,0.007000000000000719,SPOT,Direct,SPOT,Communication Services,equity
+CAMT,0.0070000000000000435,CAMT,Direct,CAMT,Information Technology,equity
+MU,0.007000000000000035,MU,Direct,MU,Information Technology,equity
+KLAC,0.00700000000000003,KLAC,Direct,KLAC,Information Technology,equity
+INOD,0.007000000000000029,INOD,Direct,INOD,Industrials,equity
+AMKR,0.0070000000000000045,AMKR,Direct,AMKR,Information Technology,equity
+ANET,0.007000000000000004,ANET,Direct,ANET,Information Technology,equity
+INCY,0.007,INCY,Direct,INCY,Health Care,equity
+NFLX,0.007,NFLX,Direct,NFLX,Communication Services,equity
+NVDA,0.007,NVDA,Direct,NVDA,Information Technology,equity
+TSM,0.007,TSM,Direct,TSM,Information Technology,equity
+TTD,0.007,TTD,Direct,TTD,Communication Services,equity
+ROST,0.006290151432251893,ROST,Direct,ROST,Consumer Discretionary,equity
+B,0.006215586009484759,B,Direct,B,Materials,equity
+WTS,0.005880386834337932,WTS,Direct,WTS,Industrials,equity
+RL,0.005625000000000209,RL,Direct,RL,Consumer Discretionary,equity
+TGT,0.0056250000000000015,TGT,Direct,TGT,Consumer Staples,equity
+MLI,0.005507689688735009,MLI,Direct,MLI,Industrials,equity
+VLO,0.005469627773594156,VLO,Direct,VLO,Energy,equity
+RTX,0.00516214268583331,RTX,Direct,RTX,Industrials,equity
+FIX,0.005062500000000637,FIX,Direct,FIX,Industrials,equity
+LMT,0.005062500000000186,LMT,Direct,LMT,Industrials,equity
+NVT,0.005062500000000038,NVT,Direct,NVT,Industrials,equity
+VRT,0.005062500000000001,VRT,Direct,VRT,Industrials,equity
+KGC,0.004981218450682062,KGC,Direct,KGC,Materials,equity
+OGC,0.004803195539833547,OGC,Direct,OGC,Materials,equity
+SU,0.004500000000003366,SU,Direct,SU,Energy,equity
+MGY,0.004500000000001541,MGY,Direct,MGY,Energy,equity
+EOG,0.004500000000001156,EOG,Direct,EOG,Energy,equity
+AEM,0.004500000000000004,AEM,Direct,AEM,Materials,equity
+AU,0.004500000000000001,AU,Direct,AU,Materials,equity
+CHRD,0.004500000000000001,CHRD,Direct,CHRD,Energy,equity
+PR,0.004500000000000001,PR,Direct,PR,Energy,equity

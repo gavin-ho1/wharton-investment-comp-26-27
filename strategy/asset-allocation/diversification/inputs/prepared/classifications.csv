@@ -1,0 +1,1249 @@
+ticker,sector,source,kind
+9101.JP,Industrials,inputs/raw/EFA.csv via inputs/security_aliases.csv,equity
+9104.JP,Unclassified equity,No matching issuer reference,equity
+A,Health Care,inputs/raw/IWB.csv,equity
+AA,Materials,inputs/raw/IWB.csv,equity
+AAL,Industrials,inputs/raw/IWB.csv,equity
+AAP,Consumer Discretionary,inputs/raw/IWM.csv,equity
+AAPL,Information Technology,inputs/raw/GARP-sectors.csv,equity
+ABBV,Health Care,inputs/raw/LRGF-sectors.csv,equity
+ABG,Consumer Discretionary,inputs/raw/IWM.csv,equity
+ABM,Industrials,inputs/raw/IWM.csv,equity
+ABNB,Consumer Discretionary,inputs/raw/GARP-sectors.csv,equity
+ABT,Health Care,inputs/raw/LRGF-sectors.csv,equity
+ACGL,Financials,inputs/raw/IWB.csv,equity
+ACI,Consumer Staples,inputs/raw/IWB.csv,equity
+ACM,Industrials,inputs/raw/IWB.csv,equity
+ACN,Information Technology,inputs/raw/OEF-sectors.csv,equity
+ACT,Financials,inputs/raw/IWM.csv,equity
+AD,Unclassified equity,No matching issuer reference,equity
+ADBE,Information Technology,inputs/raw/GARP-sectors.csv,equity
+ADI,Information Technology,inputs/raw/LRGF-sectors.csv,equity
+ADIG,Information Technology,inputs/raw/IWM.csv,equity
+ADM,Consumer Staples,inputs/raw/IWB.csv,equity
+ADNT,Consumer Discretionary,inputs/raw/IWM.csv,equity
+ADP,Industrials,inputs/raw/LRGF-sectors.csv,equity
+ADSK,Information Technology,inputs/raw/GARP-sectors.csv,equity
+ADT,Consumer Discretionary,inputs/raw/IWB.csv,equity
+ADV,Communication Services,inputs/raw/IWM.csv,equity
+AEE,Utilities,inputs/raw/IWB.csv,equity
+AEIS,Information Technology,inputs/raw/LRGF-sectors.csv,equity
+AEM,Materials,Submitted weights.csv sector label,equity
+AEO,Consumer Discretionary,inputs/raw/IWM.csv,equity
+AEP,Utilities,inputs/raw/IWB.csv,equity
+AER,Industrials,inputs/raw/LRGF-sectors.csv,equity
+AES,Utilities,inputs/raw/IWB.csv,equity
+AFG,Financials,inputs/raw/IWB.csv,equity
+AFL,Financials,inputs/raw/IWB.csv,equity
+AFRM,Financials,inputs/raw/GARP-sectors.csv,equity
+AGCO,Industrials,inputs/raw/IWB.csv,equity
+AGNC,Financials,inputs/raw/IWB.csv,equity
+AGNT,Real Estate,inputs/raw/IWM.csv,equity
+AGO,Financials,inputs/raw/IWB.csv,equity
+AGX,Industrials,inputs/raw/LRGF-sectors.csv,equity
+AIG,Financials,inputs/raw/LRGF-sectors.csv,equity
+AIN,Industrials,inputs/raw/IWM.csv,equity
+AIT,Industrials,inputs/raw/IWB.csv,equity
+AIZ,Financials,inputs/raw/IWB.csv,equity
+AJG,Financials,inputs/raw/IWB.csv,equity
+AKAM,Information Technology,inputs/raw/IWB.csv,equity
+ALAB,Information Technology,inputs/raw/GARP-sectors.csv,equity
+ALB,Materials,inputs/raw/IWB.csv,equity
+ALGN,Health Care,inputs/raw/IWB.csv,equity
+ALK,Industrials,inputs/raw/IWB.csv,equity
+ALL,Financials,inputs/raw/LRGF-sectors.csv,equity
+ALLE,Industrials,inputs/raw/IWB.csv,equity
+ALLY,Financials,inputs/raw/IWB.csv,equity
+ALNY,Health Care,inputs/raw/GARP-sectors.csv,equity
+ALSN,Industrials,inputs/raw/IWB.csv,equity
+ALV,Unclassified equity,No matching issuer reference,equity
+AM,Energy,inputs/raw/LRGF-sectors.csv,equity
+AMAT,Information Technology,inputs/raw/GARP-sectors.csv,equity
+AMBP,Materials,inputs/raw/IWM.csv,equity
+AMC,Communication Services,inputs/raw/IWM.csv,equity
+AMCR,Materials,inputs/raw/IWB.csv,equity
+AMCX,Communication Services,inputs/raw/IWM.csv,equity
+AMD,Information Technology,inputs/raw/GARP-sectors.csv,equity
+AME,Industrials,inputs/raw/IWB.csv,equity
+AMG,Financials,inputs/raw/LRGF-sectors.csv,equity
+AMGN,Health Care,inputs/raw/LRGF-sectors.csv,equity
+AMKR,Information Technology,inputs/raw/IWB.csv,equity
+AMN,Health Care,inputs/raw/IWM.csv,equity
+AMP,Financials,inputs/raw/IWB.csv,equity
+AMR,Materials,inputs/raw/IWM.csv,equity
+AMT,Real Estate,inputs/raw/LRGF-sectors.csv,equity
+AMZN,Consumer Discretionary,inputs/raw/GARP-sectors.csv,equity
+AN,Consumer Discretionary,inputs/raw/IWB.csv,equity
+ANDE,Consumer Staples,inputs/raw/IWM.csv,equity
+ANET,Information Technology,inputs/raw/GARP-sectors.csv,equity
+ANGI,Communication Services,inputs/raw/IWM.csv,equity
+AON,Financials,inputs/raw/IWB.csv,equity
+AOS,Industrials,inputs/raw/IWB.csv,equity
+APA,Energy,inputs/raw/LRGF-sectors.csv,equity
+APAM,Financials,inputs/raw/IWM.csv,equity
+APD,Materials,inputs/raw/IWB.csv,equity
+APH,Information Technology,inputs/raw/GARP-sectors.csv,equity
+APO,Financials,inputs/raw/IWB.csv,equity
+APP,Communication Services,inputs/raw/GARP-sectors.csv,equity
+APPF,Information Technology,inputs/raw/IWB.csv,equity
+APTV,Consumer Discretionary,inputs/raw/IWB.csv,equity
+AR,Energy,inputs/raw/IWB.csv,equity
+ARE,Real Estate,inputs/raw/IWB.csv,equity
+ARES,Financials,inputs/raw/IWB.csv,equity
+ARMK,Consumer Discretionary,inputs/raw/IWB.csv,equity
+AROC,Energy,inputs/raw/IWM.csv,equity
+ARW,Information Technology,inputs/raw/IWB.csv,equity
+ARWR,Health Care,inputs/raw/IWB.csv,equity
+AS,Consumer Discretionary,inputs/raw/LRGF-sectors.csv,equity
+ASB,Financials,inputs/raw/IWM.csv,equity
+ASH,Materials,inputs/raw/IWM.csv,equity
+ASML,Information Technology,Submitted weights.csv sector label,equity
+ASND,Health Care,inputs/raw/IWB.csv,equity
+ASO,Consumer Discretionary,inputs/raw/IWM.csv,equity
+ASTS,Communication Services,inputs/raw/IWB.csv,equity
+ATEX,Communication Services,inputs/raw/IWM.csv,equity
+ATI,Industrials,inputs/raw/GARP-sectors.csv,equity
+ATKR,Unclassified equity,No matching issuer reference,equity
+ATNI,Communication Services,inputs/raw/IWM.csv,equity
+ATO,Utilities,inputs/raw/LRGF-sectors.csv,equity
+ATR,Materials,inputs/raw/IWB.csv,equity
+AU,Materials,inputs/raw/IWB.csv,equity
+AUB,Financials,inputs/raw/IWM.csv,equity
+AUGO,Materials,inputs/raw/IWB.csv,equity
+AVA,Utilities,inputs/raw/IWM.csv,equity
+AVGO,Information Technology,inputs/raw/GARP-sectors.csv,equity
+AVNT,Materials,inputs/raw/IWM.csv,equity
+AVT,Information Technology,inputs/raw/IWB.csv,equity
+AVTR,Health Care,inputs/raw/IWB.csv,equity
+AVY,Materials,inputs/raw/IWB.csv,equity
+AWK,Utilities,inputs/raw/LRGF-sectors.csv,equity
+AWR,Utilities,inputs/raw/IWM.csv,equity
+AXON,Industrials,inputs/raw/GARP-sectors.csv,equity
+AXP,Financials,inputs/raw/LRGF-sectors.csv,equity
+AXS,Financials,inputs/raw/IWB.csv,equity
+AXSM,Health Care,inputs/raw/LRGF-sectors.csv,equity
+AXTA,Materials,inputs/raw/IWB.csv,equity
+AYI,Industrials,inputs/raw/LRGF-sectors.csv,equity
+AZO,Consumer Discretionary,inputs/raw/IWB.csv,equity
+B,Materials,Submitted weights.csv sector label,equity
+BA,Industrials,inputs/raw/OEF-sectors.csv,equity
+BAC,Financials,inputs/raw/LRGF-sectors.csv,equity
+BAH,Industrials,inputs/raw/LRGF-sectors.csv,equity
+BALL,Materials,inputs/raw/IWB.csv,equity
+BAMI.IT,Unclassified equity,No matching issuer reference,equity
+BAND,Communication Services,inputs/raw/IWM.csv,equity
+BANF,Financials,inputs/raw/IWM.csv,equity
+BANR,Financials,inputs/raw/IWM.csv,equity
+BAP,Unclassified equity,No matching issuer reference,equity
+BATRA,Communication Services,inputs/raw/IWM.csv,equity
+BATRK,Communication Services,inputs/raw/IWM.csv,equity
+BAX,Health Care,inputs/raw/IWB.csv,equity
+BBIO,Health Care,inputs/raw/IWB.csv,equity
+BBT,Financials,inputs/raw/IWM.csv,equity
+BBWI,Consumer Discretionary,inputs/raw/IWB.csv,equity
+BBY,Consumer Discretionary,inputs/raw/LRGF-sectors.csv,equity
+BC,Consumer Discretionary,inputs/raw/IWB.csv,equity
+BCC,Industrials,inputs/raw/IWM.csv,equity
+BDX,Health Care,inputs/raw/LRGF-sectors.csv,equity
+BE,Industrials,inputs/raw/GARP-sectors.csv,equity
+BEN,Financials,inputs/raw/IWB.csv,equity
+BF.A,Consumer Staples,inputs/raw/IWB.csv,equity
+BF.B,Consumer Staples,inputs/raw/IWB.csv,equity
+BFH,Financials,inputs/raw/IWM.csv,equity
+BG,Consumer Staples,inputs/raw/IWB.csv,equity
+BHE,Information Technology,inputs/raw/IWM.csv,equity
+BIIB,Health Care,inputs/raw/IWB.csv,equity
+BJ,Consumer Staples,inputs/raw/IWB.csv,equity
+BKE,Consumer Discretionary,inputs/raw/IWM.csv,equity
+BKH,Utilities,inputs/raw/IWM.csv,equity
+BKNG,Consumer Discretionary,inputs/raw/GARP-sectors.csv,equity
+BKR,Energy,inputs/raw/IWB.csv,equity
+BKU,Financials,inputs/raw/IWM.csv,equity
+BLDR,Industrials,inputs/raw/IWB.csv,equity
+BLK,Financials,inputs/raw/LRGF-sectors.csv,equity
+BMBL,Communication Services,inputs/raw/IWM.csv,equity
+BMPS.IT,Financials,inputs/raw/EFA.csv via inputs/security_aliases.csv,equity
+BMRN,Health Care,inputs/raw/IWB.csv,equity
+BMY,Health Care,inputs/raw/LRGF-sectors.csv,equity
+BNY,Financials,inputs/raw/LRGF-sectors.csv,equity
+BOC,Communication Services,inputs/raw/IWM.csv,equity
+BOH,Financials,inputs/raw/IWM.csv,equity
+BOKF,Financials,inputs/raw/IWB.csv,equity
+BPOP,Financials,inputs/raw/IWB.csv,equity
+BR,Industrials,inputs/raw/IWB.csv,equity
+BRK.B,Financials,inputs/raw/LRGF-sectors.csv,equity
+BRO,Financials,inputs/raw/IWB.csv,equity
+BRSL,Consumer Discretionary,inputs/raw/IWM.csv,equity
+BRX,Real Estate,inputs/raw/LRGF-sectors.csv,equity
+BSX,Health Care,inputs/raw/LRGF-sectors.csv,equity
+BTSG,Health Care,inputs/raw/LRGF-sectors.csv,equity
+BTU,Energy,inputs/raw/IWM.csv,equity
+BURL,Consumer Discretionary,inputs/raw/GARP-sectors.csv,equity
+BWA,Consumer Discretionary,inputs/raw/LRGF-sectors.csv,equity
+BX,Financials,inputs/raw/IWB.csv,equity
+BXP,Real Estate,inputs/raw/IWB.csv,equity
+BYD,Consumer Discretionary,inputs/raw/IWB.csv,equity
+C,Financials,inputs/raw/LRGF-sectors.csv,equity
+C6L.SG,Industrials,inputs/raw/EFA.csv via inputs/security_aliases.csv,equity
+CABO,Communication Services,inputs/raw/IWM.csv,equity
+CACI,Industrials,inputs/raw/IWB.csv,equity
+CAG,Consumer Staples,inputs/raw/IWB.csv,equity
+CAH,Health Care,inputs/raw/LRGF-sectors.csv,equity
+CAI,Health Care,inputs/raw/IWB.csv,equity
+CAKE,Consumer Discretionary,inputs/raw/IWM.csv,equity
+CALM,Consumer Staples,inputs/raw/IWM.csv,equity
+CAMT,Information Technology,Submitted weights.csv sector label,equity
+CAR,Industrials,inputs/raw/IWB.csv,equity
+CARG,Communication Services,inputs/raw/IWM.csv,equity
+CARR,Industrials,inputs/raw/IWB.csv,equity
+CARS,Communication Services,inputs/raw/IWM.csv,equity
+CART,Consumer Staples,inputs/raw/LRGF-sectors.csv,equity
+CASY,Consumer Staples,inputs/raw/IWB.csv,equity
+CAT,Industrials,inputs/raw/GARP-sectors.csv,equity
+CATY,Financials,inputs/raw/IWM.csv,equity
+CAVA,Consumer Discretionary,inputs/raw/IWB.csv,equity
+CB,Financials,inputs/raw/LRGF-sectors.csv,equity
+CBOE,Financials,inputs/raw/IWB.csv,equity
+CBRE,Real Estate,inputs/raw/IWB.csv,equity
+CBSH,Financials,inputs/raw/IWB.csv,equity
+CBT,Materials,inputs/raw/IWM.csv,equity
+CBU,Financials,inputs/raw/IWM.csv,equity
+CC,Materials,inputs/raw/IWM.csv,equity
+CCI,Real Estate,inputs/raw/LRGF-sectors.csv,equity
+CCK,Materials,inputs/raw/IWB.csv,equity
+CCL,Consumer Discretionary,inputs/raw/GARP-sectors.csv,equity
+CCO,Unclassified equity,No matching issuer reference,equity
+CCOI,Communication Services,inputs/raw/IWM.csv,equity
+CCS,Consumer Discretionary,inputs/raw/IWM.csv,equity
+CDE,Materials,inputs/raw/GARP-sectors.csv,equity
+CDNS,Information Technology,inputs/raw/GARP-sectors.csv,equity
+CDW,Information Technology,inputs/raw/IWB.csv,equity
+CE,Materials,inputs/raw/IWB.csv,equity
+CEG,Utilities,inputs/raw/GARP-sectors.csv,equity
+CELH,Consumer Staples,inputs/raw/IWB.csv,equity
+CF,Materials,inputs/raw/LRGF-sectors.csv,equity
+CFG,Financials,inputs/raw/IWB.csv,equity
+CFR,Financials,inputs/raw/IWB.csv,equity
+CG,Financials,inputs/raw/IWB.csv,equity
+CGNX,Information Technology,inputs/raw/IWB.csv,equity
+CHCO,Financials,inputs/raw/IWM.csv,equity
+CHD,Consumer Staples,inputs/raw/IWB.csv,equity
+CHDN,Consumer Discretionary,inputs/raw/IWB.csv,equity
+CHE,Health Care,inputs/raw/IWB.csv,equity
+CHRD,Energy,inputs/raw/IWB.csv,equity
+CHRW,Industrials,inputs/raw/LRGF-sectors.csv,equity
+CHTR,Communication Services,inputs/raw/LRGF-sectors.csv,equity
+CHWY,Consumer Discretionary,inputs/raw/IWB.csv,equity
+CI,Health Care,inputs/raw/LRGF-sectors.csv,equity
+CIEN,Information Technology,inputs/raw/IWB.csv,equity
+CINF,Financials,inputs/raw/IWB.csv,equity
+CL,Consumer Staples,inputs/raw/IWB.csv,equity
+CLF,Materials,inputs/raw/IWB.csv,equity
+CLH,Industrials,inputs/raw/IWB.csv,equity
+CLS,Information Technology,Submitted weights.csv sector label,equity
+CLX,Consumer Staples,inputs/raw/IWB.csv,equity
+CMC,Materials,inputs/raw/IWM.csv,equity
+CMCSA,Communication Services,inputs/raw/OEF-sectors.csv,equity
+CME,Financials,inputs/raw/LRGF-sectors.csv,equity
+CMG,Consumer Discretionary,inputs/raw/GARP-sectors.csv,equity
+CMI,Industrials,inputs/raw/LRGF-sectors.csv,equity
+CMS,Utilities,inputs/raw/IWB.csv,equity
+CNA,Financials,inputs/raw/IWB.csv,equity
+CNC,Health Care,inputs/raw/GARP-sectors.csv,equity
+CNH,Industrials,inputs/raw/IWB.csv,equity
+CNK,Communication Services,inputs/raw/IWM.csv,equity
+CNM,Industrials,inputs/raw/LRGF-sectors.csv,equity
+CNO,Financials,inputs/raw/IWM.csv,equity
+CNP,Utilities,inputs/raw/IWB.csv,equity
+CNQ,Energy,Submitted weights.csv sector label,equity
+CNS,Financials,inputs/raw/IWM.csv,equity
+CNX,Energy,inputs/raw/IWM.csv,equity
+CNXC,Industrials,inputs/raw/IWM.csv,equity
+COF,Financials,inputs/raw/OEF-sectors.csv,equity
+COHR,Information Technology,inputs/raw/GARP-sectors.csv,equity
+COIN,Financials,inputs/raw/IWB.csv,equity
+COKE,Consumer Staples,inputs/raw/LRGF-sectors.csv,equity
+COLB,Financials,inputs/raw/IWB.csv,equity
+COLM,Consumer Discretionary,inputs/raw/IWB.csv,equity
+COO,Health Care,inputs/raw/IWB.csv,equity
+COP,Energy,inputs/raw/OEF-sectors.csv,equity
+COR,Health Care,inputs/raw/IWB.csv,equity
+CORT,Health Care,inputs/raw/LRGF-sectors.csv,equity
+COST,Consumer Staples,inputs/raw/LRGF-sectors.csv,equity
+CPAY,Financials,inputs/raw/GARP-sectors.csv,equity
+CPB,Consumer Staples,inputs/raw/IWB.csv,equity
+CPK,Utilities,inputs/raw/IWM.csv,equity
+CPNG,Consumer Discretionary,inputs/raw/IWB.csv,equity
+CPRI,Consumer Discretionary,inputs/raw/IWM.csv,equity
+CPRT,Industrials,inputs/raw/IWB.csv,equity
+CPT,Real Estate,inputs/raw/IWB.csv,equity
+CR,Industrials,inputs/raw/LRGF-sectors.csv,equity
+CRBG,Financials,inputs/raw/IWB.csv,equity
+CRC,Energy,inputs/raw/IWM.csv,equity
+CRCL,Financials,inputs/raw/GARP-sectors.csv,equity
+CRDO,Information Technology,inputs/raw/GARP-sectors.csv,equity
+CRH,Materials,inputs/raw/LRGF-sectors.csv,equity
+CRI,Consumer Discretionary,inputs/raw/IWM.csv,equity
+CRL,Health Care,inputs/raw/IWB.csv,equity
+CRM,Information Technology,inputs/raw/LRGF-sectors.csv,equity
+CROX,Consumer Discretionary,inputs/raw/IWB.csv,equity
+CRS,Industrials,inputs/raw/GARP-sectors.csv,equity
+CRUS,Information Technology,inputs/raw/LRGF-sectors.csv,equity
+CRWD,Information Technology,inputs/raw/GARP-sectors.csv,equity
+CSCO,Information Technology,inputs/raw/LRGF-sectors.csv,equity
+CSL,Industrials,inputs/raw/IWB.csv,equity
+CSX,Industrials,inputs/raw/IWB.csv,equity
+CTAS,Industrials,inputs/raw/LRGF-sectors.csv,equity
+CTSH,Information Technology,inputs/raw/LRGF-sectors.csv,equity
+CTVA,Materials,inputs/raw/IWB.csv,equity
+CVBF,Financials,inputs/raw/IWM.csv,equity
+CVNA,Consumer Discretionary,inputs/raw/GARP-sectors.csv,equity
+CVS,Health Care,inputs/raw/LRGF-sectors.csv,equity
+CVX,Energy,inputs/raw/LRGF-sectors.csv,equity
+CW,Industrials,inputs/raw/LRGF-sectors.csv,equity
+CWEN,Utilities,inputs/raw/IWB.csv,equity
+CWK,Real Estate,inputs/raw/IWM.csv,equity
+CWT,Utilities,inputs/raw/IWM.csv,equity
+CXT,Information Technology,inputs/raw/IWM.csv,equity
+CYH,Health Care,inputs/raw/IWM.csv,equity
+CZR,Consumer Discretionary,inputs/raw/IWB.csv,equity
+D,Utilities,inputs/raw/IWB.csv,equity
+DAL,Industrials,inputs/raw/GARP-sectors.csv,equity
+DAN,Consumer Discretionary,inputs/raw/IWM.csv,equity
+DANSKE.DK,Financials,inputs/raw/EFA.csv via inputs/security_aliases.csv,equity
+DAR,Consumer Staples,inputs/raw/IWB.csv,equity
+DASH,Consumer Discretionary,inputs/raw/GARP-sectors.csv,equity
+DCI,Industrials,inputs/raw/IWB.csv,equity
+DD,Industrials,inputs/raw/LRGF-sectors.csv,equity
+DDOG,Information Technology,inputs/raw/GARP-sectors.csv,equity
+DDS,Consumer Discretionary,inputs/raw/IWB.csv,equity
+DE,Industrials,inputs/raw/OEF-sectors.csv,equity
+DECK,Consumer Discretionary,inputs/raw/LRGF-sectors.csv,equity
+DELL,Information Technology,inputs/raw/GARP-sectors.csv,equity
+DG,Consumer Staples,inputs/raw/IWB.csv,equity
+DGX,Health Care,inputs/raw/IWB.csv,equity
+DHI,Consumer Discretionary,inputs/raw/IWB.csv,equity
+DHR,Health Care,inputs/raw/OEF-sectors.csv,equity
+DINO,Energy,inputs/raw/IWB.csv,equity
+DIS,Communication Services,inputs/raw/LRGF-sectors.csv,equity
+DJT,Communication Services,inputs/raw/IWM.csv,equity
+DK,Energy,inputs/raw/IWM.csv,equity
+DKNG,Consumer Discretionary,inputs/raw/IWB.csv,equity
+DKS,Consumer Discretionary,inputs/raw/IWB.csv,equity
+DLB,Information Technology,inputs/raw/IWB.csv,equity
+DLR,Real Estate,inputs/raw/IWB.csv,equity
+DLTR,Consumer Staples,inputs/raw/IWB.csv,equity
+DMC,Consumer Staples,inputs/raw/IWM.csv,equity
+DOC,Real Estate,inputs/raw/IWB.csv,equity
+DOCU,Information Technology,inputs/raw/LRGF-sectors.csv,equity
+DOV,Industrials,inputs/raw/IWB.csv,equity
+DOW,Materials,inputs/raw/IWB.csv,equity
+DOX,Information Technology,inputs/raw/IWB.csv,equity
+DPZ,Consumer Discretionary,inputs/raw/IWB.csv,equity
+DRI,Consumer Discretionary,inputs/raw/IWB.csv,equity
+DT,Information Technology,inputs/raw/IWB.csv,equity
+DTE,Utilities,inputs/raw/IWB.csv,equity
+DTM,Energy,inputs/raw/IWB.csv,equity
+DUK,Utilities,inputs/raw/LRGF-sectors.csv,equity
+DUOL,Consumer Discretionary,inputs/raw/IWB.csv,equity
+DV,Communication Services,inputs/raw/IWM.csv,equity
+DVA,Health Care,inputs/raw/LRGF-sectors.csv,equity
+DVN,Energy,inputs/raw/IWB.csv,equity
+DXC,Information Technology,inputs/raw/IWM.csv,equity
+DXCM,Health Care,inputs/raw/GARP-sectors.csv,equity
+DY,Industrials,inputs/raw/IWB.csv,equity
+EA,Unclassified equity,No matching issuer reference,equity
+EAT,Consumer Discretionary,inputs/raw/LRGF-sectors.csv,equity
+EBAY,Consumer Discretionary,inputs/raw/LRGF-sectors.csv,equity
+EBC,Financials,inputs/raw/IWM.csv,equity
+ECG,Industrials,inputs/raw/LRGF-sectors.csv,equity
+ECHO,Communication Services,inputs/raw/IWB.csv,equity
+ECL,Materials,inputs/raw/LRGF-sectors.csv,equity
+ED,Utilities,inputs/raw/LRGF-sectors.csv,equity
+EEFT,Financials,inputs/raw/IWB.csv,equity
+EFOR,Information Technology,inputs/raw/IWM.csv,equity
+EFX,Industrials,inputs/raw/IWB.csv,equity
+EG,Financials,inputs/raw/IWB.csv,equity
+EHC,Health Care,inputs/raw/IWB.csv,equity
+EIX,Utilities,inputs/raw/LRGF-sectors.csv,equity
+EL,Consumer Staples,inputs/raw/IWB.csv,equity
+ELAN,Health Care,inputs/raw/IWB.csv,equity
+ELV,Health Care,inputs/raw/LRGF-sectors.csv,equity
+EME,Industrials,inputs/raw/GARP-sectors.csv,equity
+EMN,Materials,inputs/raw/IWB.csv,equity
+EMR,Industrials,inputs/raw/LRGF-sectors.csv,equity
+ENR,Consumer Staples,inputs/raw/IWM.csv,equity
+EOG,Energy,inputs/raw/LRGF-sectors.csv,equity
+EPAM,Information Technology,inputs/raw/IWB.csv,equity
+EPR,Real Estate,inputs/raw/IWB.csv,equity
+EQH,Financials,inputs/raw/IWB.csv,equity
+EQIX,Real Estate,inputs/raw/IWB.csv,equity
+EQT,Energy,inputs/raw/IWB.csv,equity
+ES,Utilities,inputs/raw/IWB.csv,equity
+ESI,Materials,inputs/raw/LRGF-sectors.csv,equity
+ESNT,Financials,inputs/raw/IWM.csv,equity
+ESS,Real Estate,inputs/raw/IWB.csv,equity
+ESTC,Information Technology,inputs/raw/LRGF-sectors.csv,equity
+ETN,Industrials,inputs/raw/LRGF-sectors.csv,equity
+ETR,Utilities,inputs/raw/LRGF-sectors.csv,equity
+ETSY,Consumer Discretionary,inputs/raw/LRGF-sectors.csv,equity
+EVER,Communication Services,inputs/raw/IWM.csv,equity
+EVR,Financials,inputs/raw/LRGF-sectors.csv,equity
+EVRG,Utilities,inputs/raw/IWB.csv,equity
+EW,Health Care,inputs/raw/IWB.csv,equity
+EWBC,Financials,inputs/raw/IWB.csv,equity
+EXC,Utilities,inputs/raw/LRGF-sectors.csv,equity
+EXE,Energy,inputs/raw/IWB.csv,equity
+EXEL,Health Care,inputs/raw/LRGF-sectors.csv,equity
+EXP,Materials,inputs/raw/IWB.csv,equity
+EXPD,Industrials,inputs/raw/LRGF-sectors.csv,equity
+EXPE,Consumer Discretionary,inputs/raw/GARP-sectors.csv,equity
+EXPO,Industrials,inputs/raw/IWM.csv,equity
+EXR,Real Estate,inputs/raw/IWB.csv,equity
+F,Consumer Discretionary,inputs/raw/LRGF-sectors.csv,equity
+FAF,Financials,inputs/raw/IWB.csv,equity
+FANG,Energy,inputs/raw/IWB.csv,equity
+FAST,Industrials,inputs/raw/IWB.csv,equity
+FBIN,Industrials,inputs/raw/IWB.csv,equity
+FBP,Financials,inputs/raw/IWM.csv,equity
+FCF,Financials,inputs/raw/IWM.csv,equity
+FCFS,Financials,inputs/raw/IWM.csv,equity
+FCN,Industrials,inputs/raw/IWB.csv,equity
+FCNCA,Financials,inputs/raw/IWB.csv,equity
+FCX,Materials,inputs/raw/GARP-sectors.csv,equity
+FDS,Financials,inputs/raw/IWB.csv,equity
+FDX,Industrials,inputs/raw/OEF-sectors.csv,equity
+FDXF,Industrials,inputs/raw/IWB.csv,equity
+FE,Utilities,inputs/raw/IWB.csv,equity
+FERG,Industrials,inputs/raw/IWB.csv,equity
+FFBC,Financials,inputs/raw/IWM.csv,equity
+FFIN,Financials,inputs/raw/IWM.csv,equity
+FFIV,Information Technology,inputs/raw/LRGF-sectors.csv,equity
+FG,Financials,inputs/raw/IWM.csv,equity
+FHB,Financials,inputs/raw/IWB.csv,equity
+FHN,Financials,inputs/raw/IWB.csv,equity
+FIBK,Financials,inputs/raw/IWM.csv,equity
+FICO,Information Technology,inputs/raw/GARP-sectors.csv,equity
+FIS,Financials,inputs/raw/LRGF-sectors.csv,equity
+FISV,Financials,inputs/raw/IWB.csv,equity
+FITB,Financials,inputs/raw/IWB.csv,equity
+FIVE,Consumer Discretionary,inputs/raw/IWB.csv,equity
+FIX,Industrials,inputs/raw/GARP-sectors.csv,equity
+FLEX,Information Technology,inputs/raw/GARP-sectors.csv,equity
+FLG,Financials,inputs/raw/IWM.csv,equity
+FLNG,Energy,inputs/raw/IWM.csv,equity
+FLO,Consumer Staples,inputs/raw/IWM.csv,equity
+FLR,Industrials,inputs/raw/IWM.csv,equity
+FLS,Industrials,inputs/raw/LRGF-sectors.csv,equity
+FLUT,Consumer Discretionary,inputs/raw/GARP-sectors.csv,equity
+FMC,Materials,inputs/raw/IWM.csv,equity
+FN,Information Technology,inputs/raw/GARP-sectors.csv,equity
+FNB,Financials,inputs/raw/IWB.csv,equity
+FNF,Financials,inputs/raw/IWB.csv,equity
+FOX,Communication Services,inputs/raw/IWB.csv,equity
+FOXA,Communication Services,inputs/raw/LRGF-sectors.csv,equity
+FR,Real Estate,inputs/raw/IWB.csv,equity
+FRME,Financials,inputs/raw/IWM.csv,equity
+FROG,Information Technology,inputs/raw/LRGF-sectors.csv,equity
+FRVO,Utilities,inputs/raw/IWB.csv,equity
+FSLR,Information Technology,inputs/raw/GARP-sectors.csv,equity
+FTAI,Industrials,inputs/raw/GARP-sectors.csv,equity
+FTI,Energy,inputs/raw/GARP-sectors.csv,equity
+FTNT,Information Technology,inputs/raw/GARP-sectors.csv,equity
+FTV,Industrials,inputs/raw/IWB.csv,equity
+FUBO,Communication Services,inputs/raw/IWM.csv,equity
+FUL,Materials,inputs/raw/IWM.csv,equity
+FULT,Financials,inputs/raw/IWM.csv,equity
+FWONK,Communication Services,inputs/raw/IWB.csv,equity
+G,Industrials,inputs/raw/IWB.csv,equity
+GAP,Consumer Discretionary,inputs/raw/IWB.csv,equity
+GATX,Industrials,inputs/raw/IWM.csv,equity
+GBCI,Financials,inputs/raw/IWM.csv,equity
+GBX,Industrials,inputs/raw/IWM.csv,equity
+GD,Industrials,inputs/raw/LRGF-sectors.csv,equity
+GDDY,Information Technology,inputs/raw/IWB.csv,equity
+GE,Industrials,inputs/raw/GARP-sectors.csv,equity
+GEF,Materials,inputs/raw/IWM.csv,equity
+GEHC,Health Care,inputs/raw/LRGF-sectors.csv,equity
+GEN,Information Technology,inputs/raw/IWB.csv,equity
+GEV,Industrials,inputs/raw/GARP-sectors.csv,equity
+GGG,Industrials,inputs/raw/IWB.csv,equity
+GH,Health Care,inputs/raw/LRGF-sectors.csv,equity
+GILD,Health Care,inputs/raw/LRGF-sectors.csv,equity
+GIS,Consumer Staples,inputs/raw/IWB.csv,equity
+GL,Financials,inputs/raw/LRGF-sectors.csv,equity
+GLIBK,Communication Services,inputs/raw/IWM.csv,equity
+GLNG,Energy,inputs/raw/IWM.csv,equity
+GLPI,Real Estate,inputs/raw/IWB.csv,equity
+GLW,Information Technology,inputs/raw/LRGF-sectors.csv,equity
+GM,Consumer Discretionary,inputs/raw/LRGF-sectors.csv,equity
+GME,Consumer Discretionary,inputs/raw/LRGF-sectors.csv,equity
+GNRC,Industrials,inputs/raw/IWB.csv,equity
+GNTX,Consumer Discretionary,inputs/raw/IWB.csv,equity
+GNW,Financials,inputs/raw/IWM.csv,equity
+GOGO,Communication Services,inputs/raw/IWM.csv,equity
+GOOG,Communication Services,inputs/raw/GARP-sectors.csv,equity
+GOOGL,Communication Services,inputs/raw/GARP-sectors.csv,equity
+GPC,Consumer Discretionary,inputs/raw/IWB.csv,equity
+GPI,Consumer Discretionary,inputs/raw/IWM.csv,equity
+GPK,Materials,inputs/raw/IWB.csv,equity
+GPN,Financials,inputs/raw/IWB.csv,equity
+GRMN,Consumer Discretionary,inputs/raw/IWB.csv,equity
+GRND,Communication Services,inputs/raw/IWM.csv,equity
+GS,Financials,inputs/raw/LRGF-sectors.csv,equity
+GSAT,Communication Services,inputs/raw/IWB.csv,equity
+GT,Consumer Discretionary,inputs/raw/IWM.csv,equity
+GTES,Industrials,inputs/raw/IWB.csv,equity
+GTLB,Information Technology,inputs/raw/LRGF-sectors.csv,equity
+GTM,Communication Services,inputs/raw/IWM.csv,equity
+GTN,Communication Services,inputs/raw/IWM.csv,equity
+GWRE,Information Technology,inputs/raw/LRGF-sectors.csv,equity
+GWW,Industrials,inputs/raw/IWB.csv,equity
+GXO,Industrials,inputs/raw/IWB.csv,equity
+HAL,Energy,inputs/raw/IWB.csv,equity
+HALO,Health Care,inputs/raw/LRGF-sectors.csv,equity
+HAS,Consumer Discretionary,inputs/raw/LRGF-sectors.csv,equity
+HASI,Financials,inputs/raw/IWM.csv,equity
+HBAN,Financials,inputs/raw/IWB.csv,equity
+HCA,Health Care,inputs/raw/IWB.csv,equity
+HD,Consumer Discretionary,inputs/raw/OEF-sectors.csv,equity
+HEI,Industrials,inputs/raw/GARP-sectors.csv,equity
+HEI.A,Industrials,inputs/raw/GARP-sectors.csv,equity
+HIG,Financials,inputs/raw/IWB.csv,equity
+HII,Industrials,inputs/raw/IWB.csv,equity
+HL,Materials,inputs/raw/LRGF-sectors.csv,equity
+HLI,Financials,inputs/raw/IWB.csv,equity
+HLNE,Financials,inputs/raw/IWB.csv,equity
+HLT,Consumer Discretionary,inputs/raw/GARP-sectors.csv,equity
+HMN,Financials,inputs/raw/IWM.csv,equity
+HNI,Industrials,inputs/raw/IWM.csv,equity
+HOG,Consumer Discretionary,inputs/raw/IWM.csv,equity
+HOMB,Financials,inputs/raw/IWM.csv,equity
+HON,Industrials,inputs/raw/IWB.csv,equity
+HONA,Industrials,inputs/raw/IWB.csv,equity
+HOOD,Financials,inputs/raw/GARP-sectors.csv,equity
+HOPE,Financials,inputs/raw/IWM.csv,equity
+HP,Energy,inputs/raw/IWM.csv,equity
+HPE,Information Technology,inputs/raw/LRGF-sectors.csv,equity
+HPQ,Information Technology,inputs/raw/IWB.csv,equity
+HRB,Consumer Discretionary,inputs/raw/IWB.csv,equity
+HRI,Industrials,inputs/raw/IWM.csv,equity
+HRL,Consumer Staples,inputs/raw/IWB.csv,equity
+HSIC,Health Care,inputs/raw/IWB.csv,equity
+HST,Real Estate,inputs/raw/LRGF-sectors.csv,equity
+HSY,Consumer Staples,inputs/raw/IWB.csv,equity
+HTH,Financials,inputs/raw/IWM.csv,equity
+HTO,Utilities,inputs/raw/IWM.csv,equity
+HTZ,Industrials,inputs/raw/IWM.csv,equity
+HUBB,Industrials,inputs/raw/IWB.csv,equity
+HUBG,Industrials,inputs/raw/IWM.csv,equity
+HUBS,Information Technology,inputs/raw/LRGF-sectors.csv,equity
+HUM,Health Care,inputs/raw/LRGF-sectors.csv,equity
+HUN,Materials,inputs/raw/IWM.csv,equity
+HWC,Financials,inputs/raw/IWM.csv,equity
+HWM,Industrials,inputs/raw/GARP-sectors.csv,equity
+HXL,Industrials,inputs/raw/IWB.csv,equity
+IBKR,Financials,inputs/raw/LRGF-sectors.csv,equity
+IBM,Information Technology,inputs/raw/LRGF-sectors.csv,equity
+IBOC,Financials,inputs/raw/IWM.csv,equity
+IBP,Consumer Discretionary,inputs/raw/IWM.csv,equity
+IBTA,Communication Services,inputs/raw/IWM.csv,equity
+ICE,Financials,inputs/raw/IWB.csv,equity
+ICLR,Unclassified equity,No matching issuer reference,equity
+IDA,Utilities,inputs/raw/IWB.csv,equity
+IDCC,Information Technology,inputs/raw/LRGF-sectors.csv,equity
+IDT,Communication Services,inputs/raw/IWM.csv,equity
+IDXX,Health Care,inputs/raw/GARP-sectors.csv,equity
+IEX,Industrials,inputs/raw/IWB.csv,equity
+IFF,Materials,inputs/raw/IWB.csv,equity
+IFS,Unclassified equity,No matching issuer reference,equity
+IHRT,Communication Services,inputs/raw/IWM.csv,equity
+ILMN,Health Care,inputs/raw/LRGF-sectors.csv,equity
+IMAX,Communication Services,inputs/raw/IWM.csv,equity
+INCY,Health Care,inputs/raw/GARP-sectors.csv,equity
+INDB,Financials,inputs/raw/IWM.csv,equity
+INGR,Consumer Staples,inputs/raw/IWB.csv,equity
+INOD,Industrials,inputs/raw/IWM.csv,equity
+INSM,Health Care,inputs/raw/IWB.csv,equity
+INTC,Information Technology,inputs/raw/GARP-sectors.csv,equity
+INTU,Information Technology,inputs/raw/LRGF-sectors.csv,equity
+INVH,Real Estate,inputs/raw/IWB.csv,equity
+IONS,Health Care,inputs/raw/IWB.csv,equity
+IOSP,Materials,inputs/raw/IWM.csv,equity
+IOT,Information Technology,inputs/raw/GARP-sectors.csv,equity
+IP,Materials,inputs/raw/IWB.csv,equity
+IPAR,Consumer Staples,inputs/raw/IWM.csv,equity
+IQV,Health Care,inputs/raw/LRGF-sectors.csv,equity
+IR,Industrials,inputs/raw/IWB.csv,equity
+IRDM,Communication Services,inputs/raw/IWB.csv,equity
+IREN,Information Technology,inputs/raw/GARP-sectors.csv,equity
+IRM,Real Estate,inputs/raw/IWB.csv,equity
+ISRG,Health Care,inputs/raw/OEF-sectors.csv,equity
+IT,Information Technology,inputs/raw/LRGF-sectors.csv,equity
+ITT,Industrials,inputs/raw/IWB.csv,equity
+ITW,Industrials,inputs/raw/IWB.csv,equity
+IVZ,Financials,inputs/raw/IWB.csv,equity
+J,Industrials,inputs/raw/GARP-sectors.csv,equity
+JAZZ,Health Care,inputs/raw/IWB.csv,equity
+JBHT,Industrials,inputs/raw/IWB.csv,equity
+JBL,Information Technology,inputs/raw/GARP-sectors.csv,equity
+JBS,Consumer Staples,inputs/raw/IWB.csv,equity
+JCI,Industrials,inputs/raw/LRGF-sectors.csv,equity
+JEF,Financials,inputs/raw/IWB.csv,equity
+JHX,Materials,inputs/raw/IWB.csv,equity
+JJSF,Consumer Staples,inputs/raw/IWM.csv,equity
+JKHY,Financials,inputs/raw/IWB.csv,equity
+JLL,Real Estate,inputs/raw/IWB.csv,equity
+JNJ,Health Care,inputs/raw/LRGF-sectors.csv,equity
+JPM,Financials,inputs/raw/LRGF-sectors.csv,equity
+JXN,Financials,inputs/raw/LRGF-sectors.csv,equity
+KALU,Materials,inputs/raw/IWM.csv,equity
+KBH,Consumer Discretionary,inputs/raw/IWM.csv,equity
+KBR,Industrials,inputs/raw/IWB.csv,equity
+KD,Information Technology,inputs/raw/IWB.csv,equity
+KDP,Consumer Staples,inputs/raw/IWB.csv,equity
+KEX,Industrials,inputs/raw/IWB.csv,equity
+KEY,Financials,inputs/raw/IWB.csv,equity
+KEYS,Information Technology,inputs/raw/IWB.csv,equity
+KFY,Industrials,inputs/raw/IWM.csv,equity
+KGC,Materials,Submitted weights.csv sector label,equity
+KHC,Consumer Staples,inputs/raw/LRGF-sectors.csv,equity
+KIM,Real Estate,inputs/raw/IWB.csv,equity
+KKR,Financials,inputs/raw/IWB.csv,equity
+KLAC,Information Technology,inputs/raw/GARP-sectors.csv,equity
+KLIC,Information Technology,inputs/raw/IWM.csv,equity
+KMB,Consumer Staples,inputs/raw/IWB.csv,equity
+KMI,Energy,inputs/raw/LRGF-sectors.csv,equity
+KMPR,Financials,inputs/raw/IWM.csv,equity
+KMT,Industrials,inputs/raw/IWM.csv,equity
+KMX,Consumer Discretionary,inputs/raw/IWB.csv,equity
+KNSL,Financials,inputs/raw/IWB.csv,equity
+KNX,Industrials,inputs/raw/IWB.csv,equity
+KO,Consumer Staples,inputs/raw/LRGF-sectors.csv,equity
+KR,Consumer Staples,inputs/raw/LRGF-sectors.csv,equity
+KRC,Real Estate,inputs/raw/IWB.csv,equity
+KSS,Consumer Discretionary,inputs/raw/IWM.csv,equity
+KTB,Consumer Discretionary,inputs/raw/IWM.csv,equity
+KVUE,Unclassified equity,No matching issuer reference,equity
+KVYO,Information Technology,inputs/raw/IWB.csv,equity
+KWR,Materials,inputs/raw/IWM.csv,equity
+L,Financials,inputs/raw/IWB.csv,equity
+LAD,Consumer Discretionary,inputs/raw/IWB.csv,equity
+LAMR,Real Estate,inputs/raw/IWB.csv,equity
+LAZ,Financials,inputs/raw/IWB.csv,equity
+LBRDA,Unclassified equity,No matching issuer reference,equity
+LBRDK,Unclassified equity,No matching issuer reference,equity
+LBRT,Energy,inputs/raw/IWM.csv,equity
+LBTYA,Communication Services,inputs/raw/IWB.csv,equity
+LBTYK,Communication Services,inputs/raw/IWB.csv,equity
+LCII,Consumer Discretionary,inputs/raw/IWM.csv,equity
+LDOS,Industrials,inputs/raw/LRGF-sectors.csv,equity
+LEA,Consumer Discretionary,inputs/raw/IWB.csv,equity
+LECO,Industrials,inputs/raw/IWB.csv,equity
+LEG,Unclassified equity,No matching issuer reference,equity
+LEN,Consumer Discretionary,inputs/raw/IWB.csv,equity
+LEN.B,Consumer Discretionary,inputs/raw/IWB.csv,equity
+LFUS,Information Technology,inputs/raw/IWB.csv,equity
+LH,Health Care,inputs/raw/IWB.csv,equity
+LHX,Industrials,inputs/raw/LRGF-sectors.csv,equity
+LII,Industrials,inputs/raw/IWB.csv,equity
+LILA,Communication Services,inputs/raw/IWM.csv,equity
+LILAK,Communication Services,inputs/raw/IWM.csv,equity
+LIN,Materials,inputs/raw/LRGF-sectors.csv,equity
+LION,Communication Services,inputs/raw/IWM.csv,equity
+LITE,Information Technology,inputs/raw/GARP-sectors.csv,equity
+LKQ,Consumer Discretionary,inputs/raw/IWB.csv,equity
+LLY,Health Care,inputs/raw/GARP-sectors.csv,equity
+LLYVA,Communication Services,inputs/raw/IWB.csv,equity
+LLYVK,Communication Services,inputs/raw/IWB.csv,equity
+LMT,Industrials,inputs/raw/LRGF-sectors.csv,equity
+LNC,Financials,inputs/raw/IWB.csv,equity
+LNG,Energy,inputs/raw/IWB.csv,equity
+LNT,Utilities,inputs/raw/IWB.csv,equity
+LOPE,Consumer Discretionary,inputs/raw/IWB.csv,equity
+LOW,Consumer Discretionary,inputs/raw/OEF-sectors.csv,equity
+LPLA,Financials,inputs/raw/GARP-sectors.csv,equity
+LPX,Industrials,inputs/raw/IWB.csv,equity
+LRCX,Information Technology,inputs/raw/GARP-sectors.csv,equity
+LSCC,Information Technology,inputs/raw/IWB.csv,equity
+LSTR,Industrials,inputs/raw/IWB.csv,equity
+LULU,Consumer Discretionary,inputs/raw/IWB.csv,equity
+LUMN,Communication Services,inputs/raw/LRGF-sectors.csv,equity
+LUV,Industrials,inputs/raw/IWB.csv,equity
+LVS,Consumer Discretionary,inputs/raw/GARP-sectors.csv,equity
+LW,Consumer Staples,inputs/raw/IWB.csv,equity
+LYB,Materials,inputs/raw/IWB.csv,equity
+LYFT,Industrials,inputs/raw/IWB.csv,equity
+LYV,Communication Services,inputs/raw/GARP-sectors.csv,equity
+LZB,Consumer Discretionary,inputs/raw/IWM.csv,equity
+M,Consumer Discretionary,inputs/raw/IWB.csv,equity
+MA,Financials,inputs/raw/GARP-sectors.csv,equity
+MAA,Real Estate,inputs/raw/IWB.csv,equity
+MAERSKA.DK,Industrials,inputs/raw/EFA.csv via inputs/security_aliases.csv,equity
+MAN,Industrials,inputs/raw/IWM.csv,equity
+MANH,Information Technology,inputs/raw/LRGF-sectors.csv,equity
+MAR,Consumer Discretionary,inputs/raw/GARP-sectors.csv,equity
+MAS,Industrials,inputs/raw/IWB.csv,equity
+MAT,Consumer Discretionary,inputs/raw/IWB.csv,equity
+MATX,Industrials,inputs/raw/IWM.csv,equity
+MAX,Communication Services,inputs/raw/IWM.csv,equity
+MBGL,Industrials,inputs/raw/IWB.csv,equity
+MC,Financials,inputs/raw/IWM.csv,equity
+MCD,Consumer Discretionary,inputs/raw/LRGF-sectors.csv,equity
+MCHP,Information Technology,inputs/raw/GARP-sectors.csv,equity
+MCK,Health Care,inputs/raw/GARP-sectors.csv,equity
+MCO,Financials,inputs/raw/IWB.csv,equity
+MCS,Communication Services,inputs/raw/IWM.csv,equity
+MCY,Financials,inputs/raw/IWM.csv,equity
+MDB,Information Technology,inputs/raw/GARP-sectors.csv,equity
+MDGL,Health Care,inputs/raw/IWB.csv,equity
+MDLZ,Consumer Staples,inputs/raw/LRGF-sectors.csv,equity
+MDT,Health Care,inputs/raw/LRGF-sectors.csv,equity
+MDU,Utilities,inputs/raw/IWB.csv,equity
+MEDP,Health Care,inputs/raw/LRGF-sectors.csv,equity
+MELI,Consumer Discretionary,inputs/raw/GARP-sectors.csv,equity
+MET,Financials,inputs/raw/IWB.csv,equity
+META,Communication Services,inputs/raw/GARP-sectors.csv,equity
+MFP,Industrials,inputs/raw/IWB.csv,equity
+MGEE,Utilities,inputs/raw/IWM.csv,equity
+MGM,Consumer Discretionary,inputs/raw/LRGF-sectors.csv,equity
+MGNI,Communication Services,inputs/raw/IWM.csv,equity
+MGRC,Industrials,inputs/raw/IWM.csv,equity
+MGY,Energy,inputs/raw/IWM.csv,equity
+MHK,Consumer Discretionary,inputs/raw/IWB.csv,equity
+MHO,Consumer Discretionary,inputs/raw/IWM.csv,equity
+MIDD,Industrials,inputs/raw/IWB.csv,equity
+MKC,Consumer Staples,inputs/raw/IWB.csv,equity
+MKL,Financials,inputs/raw/IWB.csv,equity
+MKTX,Financials,inputs/raw/IWB.csv,equity
+MLI,Industrials,inputs/raw/LRGF-sectors.csv,equity
+MLKN,Industrials,inputs/raw/IWM.csv,equity
+MLM,Materials,inputs/raw/IWB.csv,equity
+MMM,Industrials,inputs/raw/LRGF-sectors.csv,equity
+MMS,Industrials,inputs/raw/IWM.csv,equity
+MNST,Consumer Staples,inputs/raw/IWB.csv,equity
+MNTN,Communication Services,inputs/raw/IWM.csv,equity
+MO,Consumer Staples,inputs/raw/LRGF-sectors.csv,equity
+MOH,Health Care,inputs/raw/IWB.csv,equity
+MORN,Financials,inputs/raw/IWB.csv,equity
+MOS,Materials,inputs/raw/IWB.csv,equity
+MPC,Energy,inputs/raw/LRGF-sectors.csv,equity
+MPT,Real Estate,inputs/raw/IWB.csv,equity
+MPWR,Information Technology,inputs/raw/GARP-sectors.csv,equity
+MRK,Health Care,inputs/raw/LRGF-sectors.csv,equity
+MRNA,Health Care,inputs/raw/IWB.csv,equity
+MRP,Real Estate,inputs/raw/IWB.csv,equity
+MRSH,Financials,inputs/raw/IWB.csv,equity
+MRVL,Information Technology,inputs/raw/GARP-sectors.csv,equity
+MS,Financials,inputs/raw/LRGF-sectors.csv,equity
+MSA,Industrials,inputs/raw/IWB.csv,equity
+MSCI,Financials,inputs/raw/LRGF-sectors.csv,equity
+MSFT,Information Technology,inputs/raw/GARP-sectors.csv,equity
+MSGE,Communication Services,inputs/raw/IWM.csv,equity
+MSGS,Unclassified equity,No matching issuer reference,equity
+MSI,Information Technology,inputs/raw/LRGF-sectors.csv,equity
+MSM,Industrials,inputs/raw/IWB.csv,equity
+MSTR,Information Technology,inputs/raw/IWB.csv,equity
+MTB,Financials,inputs/raw/IWB.csv,equity
+MTCH,Communication Services,inputs/raw/LRGF-sectors.csv,equity
+MTD,Health Care,inputs/raw/LRGF-sectors.csv,equity
+MTDR,Energy,inputs/raw/IWB.csv,equity
+MTG,Financials,inputs/raw/IWB.csv,equity
+MTH,Consumer Discretionary,inputs/raw/IWM.csv,equity
+MTN,Consumer Discretionary,inputs/raw/IWB.csv,equity
+MTZ,Industrials,inputs/raw/GARP-sectors.csv,equity
+MU,Information Technology,inputs/raw/GARP-sectors.csv,equity
+MUR,Energy,inputs/raw/IWM.csv,equity
+MUSA,Consumer Discretionary,inputs/raw/IWB.csv,equity
+MWH,Industrials,inputs/raw/IWB.csv,equity
+MZTI,Consumer Staples,inputs/raw/IWM.csv,equity
+NAVI,Other,inputs/raw/IWM.csv,equity
+NBIS,Information Technology,inputs/raw/LRGF-sectors.csv,equity
+NBIX,Health Care,inputs/raw/GARP-sectors.csv,equity
+NBTB,Financials,inputs/raw/IWM.csv,equity
+NCLH,Consumer Discretionary,inputs/raw/IWB.csv,equity
+NCMI,Communication Services,inputs/raw/IWM.csv,equity
+NDAQ,Financials,inputs/raw/LRGF-sectors.csv,equity
+NDSN,Industrials,inputs/raw/IWB.csv,equity
+NE,Energy,inputs/raw/IWM.csv,equity
+NEE,Utilities,inputs/raw/LRGF-sectors.csv,equity
+NEM,Materials,inputs/raw/GARP-sectors.csv,equity
+NET,Information Technology,inputs/raw/GARP-sectors.csv,equity
+NEU,Materials,inputs/raw/IWB.csv,equity
+NFG,Utilities,inputs/raw/IWB.csv,equity
+NFLX,Communication Services,inputs/raw/GARP-sectors.csv,equity
+NI,Utilities,inputs/raw/IWB.csv,equity
+NIQ,Communication Services,inputs/raw/IWB.csv,equity
+NJR,Utilities,inputs/raw/IWM.csv,equity
+NKE,Consumer Discretionary,inputs/raw/IWB.csv,equity
+NLY,Financials,inputs/raw/IWB.csv,equity
+NMAX,Communication Services,inputs/raw/IWM.csv,equity
+NMRK,Real Estate,inputs/raw/IWM.csv,equity
+NNN,Real Estate,inputs/raw/IWB.csv,equity
+NOC,Industrials,inputs/raw/LRGF-sectors.csv,equity
+NOG,Energy,inputs/raw/IWM.csv,equity
+NOMD,Unclassified equity,No matching issuer reference,equity
+NOV,Energy,inputs/raw/IWB.csv,equity
+NOW,Information Technology,inputs/raw/GARP-sectors.csv,equity
+NRG,Utilities,inputs/raw/LRGF-sectors.csv,equity
+NSC,Industrials,inputs/raw/IWB.csv,equity
+NSIT,Information Technology,inputs/raw/IWM.csv,equity
+NSP,Industrials,inputs/raw/IWM.csv,equity
+NTAP,Information Technology,inputs/raw/LRGF-sectors.csv,equity
+NTB,Financials,inputs/raw/IWM.csv,equity
+NTNX,Information Technology,inputs/raw/LRGF-sectors.csv,equity
+NTRA,Health Care,inputs/raw/GARP-sectors.csv,equity
+NTRS,Financials,inputs/raw/LRGF-sectors.csv,equity
+NUE,Materials,inputs/raw/LRGF-sectors.csv,equity
+NVDA,Information Technology,inputs/raw/GARP-sectors.csv,equity
+NVR,Consumer Discretionary,inputs/raw/IWB.csv,equity
+NVST,Health Care,inputs/raw/IWB.csv,equity
+NVT,Industrials,inputs/raw/LRGF-sectors.csv,equity
+NWBI,Financials,inputs/raw/IWM.csv,equity
+NWE,Utilities,inputs/raw/IWM.csv,equity
+NWL,Consumer Discretionary,inputs/raw/IWM.csv,equity
+NWN,Utilities,inputs/raw/IWM.csv,equity
+NWS,Communication Services,inputs/raw/IWB.csv,equity
+NWSA,Communication Services,inputs/raw/IWB.csv,equity
+NXDR,Communication Services,inputs/raw/IWM.csv,equity
+NXPI,Information Technology,inputs/raw/LRGF-sectors.csv,equity
+NXST,Communication Services,inputs/raw/IWB.csv,equity
+NYT,Communication Services,inputs/raw/LRGF-sectors.csv,equity
+O,Real Estate,inputs/raw/IWB.csv,equity
+OC,Industrials,inputs/raw/IWB.csv,equity
+ODFL,Industrials,inputs/raw/IWB.csv,equity
+OGC,Materials,Submitted weights.csv sector label,equity
+OGE,Utilities,inputs/raw/IWB.csv,equity
+OGN,Health Care,inputs/raw/IWB.csv,equity
+OGS,Utilities,inputs/raw/IWM.csv,equity
+OHI,Real Estate,inputs/raw/IWB.csv,equity
+OI,Materials,inputs/raw/IWM.csv,equity
+OKE,Energy,inputs/raw/IWB.csv,equity
+OKLO,Utilities,inputs/raw/IWB.csv,equity
+OKTA,Information Technology,inputs/raw/GARP-sectors.csv,equity
+OLED,Information Technology,inputs/raw/IWB.csv,equity
+OLN,Materials,inputs/raw/IWB.csv,equity
+OMC,Communication Services,inputs/raw/LRGF-sectors.csv,equity
+OMF,Financials,inputs/raw/IWB.csv,equity
+ON,Information Technology,inputs/raw/GARP-sectors.csv,equity
+ONB,Financials,inputs/raw/IWM.csv,equity
+ONON,Consumer Discretionary,inputs/raw/LRGF-sectors.csv,equity
+OPTU,Communication Services,inputs/raw/IWM.csv,equity
+ORCL,Information Technology,inputs/raw/GARP-sectors.csv,equity
+ORI,Financials,inputs/raw/IWB.csv,equity
+ORK.NO,Consumer Staples,inputs/raw/EFA.csv via inputs/security_aliases.csv,equity
+ORLY,Consumer Discretionary,inputs/raw/IWB.csv,equity
+OSCR,Financials,inputs/raw/LRGF-sectors.csv,equity
+OSK,Industrials,inputs/raw/IWB.csv,equity
+OTIS,Industrials,inputs/raw/IWB.csv,equity
+OTTR,Utilities,inputs/raw/IWM.csv,equity
+OVV,Energy,inputs/raw/IWB.csv,equity
+OWL,Financials,inputs/raw/IWB.csv,equity
+OXY,Energy,inputs/raw/IWB.csv,equity
+OZK,Financials,inputs/raw/IWB.csv,equity
+P,Information Technology,inputs/raw/GARP-sectors.csv,equity
+PAG,Consumer Discretionary,inputs/raw/IWB.csv,equity
+PAGS,Financials,inputs/raw/IWM.csv,equity
+PANW,Information Technology,inputs/raw/GARP-sectors.csv,equity
+PATK,Consumer Discretionary,inputs/raw/IWM.csv,equity
+PAYC,Industrials,inputs/raw/IWB.csv,equity
+PAYX,Industrials,inputs/raw/IWB.csv,equity
+PB,Financials,inputs/raw/IWB.csv,equity
+PBF,Energy,inputs/raw/IWM.csv,equity
+PCAR,Industrials,inputs/raw/IWB.csv,equity
+PCG,Utilities,inputs/raw/IWB.csv,equity
+PCOR,Information Technology,inputs/raw/LRGF-sectors.csv,equity
+PCTY,Industrials,inputs/raw/IWB.csv,equity
+PEG,Utilities,inputs/raw/IWB.csv,equity
+PEGA,Information Technology,inputs/raw/IWB.csv,equity
+PEN,Health Care,inputs/raw/IWB.csv,equity
+PENN,Consumer Discretionary,inputs/raw/IWM.csv,equity
+PEP,Consumer Staples,inputs/raw/LRGF-sectors.csv,equity
+PFE,Health Care,inputs/raw/LRGF-sectors.csv,equity
+PFG,Financials,inputs/raw/LRGF-sectors.csv,equity
+PFGC,Consumer Staples,inputs/raw/IWB.csv,equity
+PFS,Financials,inputs/raw/IWM.csv,equity
+PFSI,Financials,inputs/raw/IWM.csv,equity
+PG,Consumer Staples,inputs/raw/LRGF-sectors.csv,equity
+PGR,Financials,inputs/raw/IWB.csv,equity
+PH,Industrials,inputs/raw/LRGF-sectors.csv,equity
+PHIN,Consumer Discretionary,inputs/raw/IWM.csv,equity
+PHM,Consumer Discretionary,inputs/raw/IWB.csv,equity
+PII,Consumer Discretionary,inputs/raw/IWM.csv,equity
+PINS,Communication Services,inputs/raw/IWB.csv,equity
+PIPR,Financials,inputs/raw/IWM.csv,equity
+PKG,Materials,inputs/raw/IWB.csv,equity
+PLD,Real Estate,inputs/raw/IWB.csv,equity
+PLTR,Information Technology,inputs/raw/GARP-sectors.csv,equity
+PM,Consumer Staples,inputs/raw/LRGF-sectors.csv,equity
+PNC,Financials,inputs/raw/IWB.csv,equity
+PNFP,Financials,inputs/raw/IWB.csv,equity
+PNR,Industrials,inputs/raw/IWB.csv,equity
+PNW,Utilities,inputs/raw/IWB.csv,equity
+PODD,Health Care,inputs/raw/IWB.csv,equity
+POOL,Consumer Discretionary,inputs/raw/IWB.csv,equity
+POR,Utilities,inputs/raw/IWM.csv,equity
+POST,Consumer Staples,inputs/raw/IWB.csv,equity
+POWI,Information Technology,inputs/raw/IWM.csv,equity
+POWL,Industrials,inputs/raw/IWB.csv,equity
+PPG,Materials,inputs/raw/IWB.csv,equity
+PPL,Utilities,inputs/raw/IWB.csv,equity
+PPLI,Communication Services,inputs/raw/IWB.csv,equity
+PR,Energy,inputs/raw/IWB.csv,equity
+PRG,Financials,inputs/raw/IWM.csv,equity
+PRGO,Health Care,inputs/raw/IWM.csv,equity
+PRI,Financials,inputs/raw/IWB.csv,equity
+PRK,Financials,inputs/raw/IWM.csv,equity
+PRMB,Consumer Staples,inputs/raw/IWB.csv,equity
+PRU,Financials,inputs/raw/IWB.csv,equity
+PSA,Real Estate,inputs/raw/IWB.csv,equity
+PSKY,Unclassified equity,No matching issuer reference,equity
+PSO,Communication Services,Submitted weights.csv sector label,equity
+PSX,Energy,inputs/raw/IWB.csv,equity
+PTC,Information Technology,inputs/raw/IWB.csv,equity
+PTCT,Health Care,inputs/raw/LRGF-sectors.csv,equity
+PTEN,Energy,inputs/raw/IWM.csv,equity
+PUBM,Communication Services,inputs/raw/IWM.csv,equity
+PVH,Consumer Discretionary,inputs/raw/IWB.csv,equity
+PWR,Industrials,inputs/raw/GARP-sectors.csv,equity
+PYPL,Financials,inputs/raw/LRGF-sectors.csv,equity
+PZZA,Consumer Discretionary,inputs/raw/IWM.csv,equity
+Q,Information Technology,inputs/raw/LRGF-sectors.csv,equity
+QCOM,Information Technology,inputs/raw/LRGF-sectors.csv,equity
+QDEL,Health Care,inputs/raw/IWM.csv,equity
+QNST,Communication Services,inputs/raw/IWM.csv,equity
+QRVO,Unclassified equity,No matching issuer reference,equity
+QSR,Consumer Discretionary,inputs/raw/IWB.csv,equity
+R,Industrials,inputs/raw/LRGF-sectors.csv,equity
+RBC,Industrials,inputs/raw/LRGF-sectors.csv,equity
+RBLX,Communication Services,inputs/raw/IWB.csv,equity
+RBRK,Information Technology,inputs/raw/LRGF-sectors.csv,equity
+RCL,Consumer Discretionary,inputs/raw/GARP-sectors.csv,equity
+RDDT,Communication Services,inputs/raw/GARP-sectors.csv,equity
+RDN,Financials,inputs/raw/IWM.csv,equity
+REG,Real Estate,inputs/raw/LRGF-sectors.csv,equity
+REGN,Health Care,inputs/raw/IWB.csv,equity
+RESIDUAL:FCOM,Unresolved non-equity or undisclosed exposure,1 minus disclosed weights; not assigned to cash,residual
+RESIDUAL:FDVV,Unresolved non-equity or undisclosed exposure,1 minus disclosed weights; not assigned to cash,residual
+RESIDUAL:FNDX,Unresolved non-equity or undisclosed exposure,1 minus disclosed weights; not assigned to cash,residual
+RESIDUAL:GARP,Unresolved non-equity or undisclosed exposure,1 minus disclosed weights; not assigned to cash,residual
+RESIDUAL:LRGF,Unresolved non-equity or undisclosed exposure,1 minus disclosed weights; not assigned to cash,residual
+RESIDUAL:OEF,Unresolved non-equity or undisclosed exposure,1 minus disclosed weights; not assigned to cash,residual
+RESIDUAL:RECS,Unresolved non-equity or undisclosed exposure,1 minus disclosed weights; not assigned to cash,residual
+RESIDUAL:SCHG,Unresolved non-equity or undisclosed exposure,1 minus disclosed weights; not assigned to cash,residual
+RESIDUAL:SPMO,Unresolved non-equity or undisclosed exposure,1 minus disclosed weights; not assigned to cash,residual
+RESIDUAL:SPYG,Unresolved non-equity or undisclosed exposure,1 minus disclosed weights; not assigned to cash,residual
+RESIDUAL:VOX,Unresolved non-equity or undisclosed exposure,1 minus disclosed weights; not assigned to cash,residual
+RESIDUAL:VYM,Unresolved non-equity or undisclosed exposure,1 minus disclosed weights; not assigned to cash,residual
+RESIDUAL:XLC,Unresolved non-equity or undisclosed exposure,1 minus disclosed weights; not assigned to cash,residual
+REYN,Consumer Staples,inputs/raw/IWB.csv,equity
+REZI,Industrials,inputs/raw/IWM.csv,equity
+RF,Financials,inputs/raw/IWB.csv,equity
+RGA,Financials,inputs/raw/IWB.csv,equity
+RGEN,Health Care,inputs/raw/IWB.csv,equity
+RGLD,Materials,inputs/raw/LRGF-sectors.csv,equity
+RHI,Industrials,inputs/raw/IWB.csv,equity
+RITM,Financials,inputs/raw/IWB.csv,equity
+RJF,Financials,inputs/raw/IWB.csv,equity
+RKLB,Industrials,inputs/raw/GARP-sectors.csv,equity
+RKT,Financials,inputs/raw/GARP-sectors.csv,equity
+RL,Consumer Discretionary,inputs/raw/LRGF-sectors.csv,equity
+RLI,Financials,inputs/raw/IWB.csv,equity
+RMBS,Information Technology,inputs/raw/LRGF-sectors.csv,equity
+RMD,Health Care,inputs/raw/GARP-sectors.csv,equity
+RNG,Information Technology,inputs/raw/IWB.csv,equity
+RNR,Financials,inputs/raw/LRGF-sectors.csv,equity
+RNST,Financials,inputs/raw/IWM.csv,equity
+ROIV,Health Care,inputs/raw/IWB.csv,equity
+ROK,Industrials,inputs/raw/IWB.csv,equity
+ROKU,Unclassified equity,No matching issuer reference,equity
+ROL,Industrials,inputs/raw/IWB.csv,equity
+ROP,Information Technology,inputs/raw/IWB.csv,equity
+ROST,Consumer Discretionary,inputs/raw/IWB.csv,equity
+RPM,Materials,inputs/raw/IWB.csv,equity
+RPRX,Health Care,inputs/raw/IWB.csv,equity
+RRC,Energy,inputs/raw/IWB.csv,equity
+RRR,Consumer Discretionary,inputs/raw/IWM.csv,equity
+RRX,Industrials,inputs/raw/IWB.csv,equity
+RS,Materials,inputs/raw/LRGF-sectors.csv,equity
+RSG,Industrials,inputs/raw/IWB.csv,equity
+RTX,Industrials,inputs/raw/LRGF-sectors.csv,equity
+RUM,Communication Services,inputs/raw/IWM.csv,equity
+RUSHA,Industrials,inputs/raw/IWM.csv,equity
+RVMD,Health Care,inputs/raw/IWB.csv,equity
+RVTY,Health Care,inputs/raw/IWB.csv,equity
+RYAN,Financials,inputs/raw/IWB.csv,equity
+RYN,Real Estate,inputs/raw/IWB.csv,equity
+SAIA,Industrials,inputs/raw/IWB.csv,equity
+SAIC,Industrials,inputs/raw/IWB.csv,equity
+SANM,Information Technology,inputs/raw/LRGF-sectors.csv,equity
+SBAC,Real Estate,inputs/raw/IWB.csv,equity
+SBCF,Financials,inputs/raw/IWM.csv,equity
+SBGI,Communication Services,inputs/raw/IWM.csv,equity
+SBLK,Unclassified equity,No matching issuer reference,equity
+SBUX,Consumer Discretionary,inputs/raw/OEF-sectors.csv,equity
+SCCO,Materials,inputs/raw/LRGF-sectors.csv,equity
+SCHL,Communication Services,inputs/raw/IWM.csv,equity
+SCHW,Financials,inputs/raw/OEF-sectors.csv,equity
+SCI,Consumer Discretionary,inputs/raw/IWB.csv,equity
+SEAT,Unclassified equity,No matching issuer reference,equity
+SEIC,Financials,inputs/raw/IWB.csv,equity
+SF,Financials,inputs/raw/IWB.csv,equity
+SFBS,Financials,inputs/raw/IWM.csv,equity
+SFD,Consumer Staples,inputs/raw/IWB.csv,equity
+SFM,Consumer Staples,inputs/raw/IWB.csv,equity
+SFNC,Financials,inputs/raw/IWM.csv,equity
+SGHC,Consumer Discretionary,inputs/raw/IWM.csv,equity
+SGI,Consumer Discretionary,inputs/raw/IWB.csv,equity
+SHEN,Communication Services,inputs/raw/IWM.csv,equity
+SHOO,Consumer Discretionary,inputs/raw/IWM.csv,equity
+SHW,Materials,inputs/raw/IWB.csv,equity
+SIG,Consumer Discretionary,inputs/raw/IWM.csv,equity
+SIGI,Financials,inputs/raw/IWM.csv,equity
+SIRI,Communication Services,inputs/raw/IWB.csv,equity
+SJM,Consumer Staples,inputs/raw/LRGF-sectors.csv,equity
+SKYD,Unclassified equity,No matching issuer reference,equity
+SLB,Energy,inputs/raw/IWB.csv,equity
+SLGN,Materials,inputs/raw/IWB.csv,equity
+SLM,Financials,inputs/raw/IWB.csv,equity
+SLVM,Materials,inputs/raw/IWM.csv,equity
+SM,Energy,inputs/raw/IWM.csv,equity
+SMCI,Information Technology,inputs/raw/GARP-sectors.csv,equity
+SMG,Materials,inputs/raw/IWB.csv,equity
+SMMT,Health Care,inputs/raw/IWB.csv,equity
+SMTC,Information Technology,inputs/raw/LRGF-sectors.csv,equity
+SN,Consumer Discretionary,inputs/raw/GARP-sectors.csv,equity
+SNA,Industrials,inputs/raw/IWB.csv,equity
+SNAP,Unclassified equity,No matching issuer reference,equity
+SNDK,Information Technology,inputs/raw/LRGF-sectors.csv,equity
+SNDR,Industrials,inputs/raw/IWB.csv,equity
+SNEX,Financials,inputs/raw/LRGF-sectors.csv,equity
+SNOW,Information Technology,inputs/raw/GARP-sectors.csv,equity
+SNPS,Information Technology,inputs/raw/IWB.csv,equity
+SNX,Information Technology,inputs/raw/LRGF-sectors.csv,equity
+SO,Utilities,inputs/raw/LRGF-sectors.csv,equity
+SOFI,Financials,inputs/raw/GARP-sectors.csv,equity
+SOLS,Materials,inputs/raw/IWB.csv,equity
+SOLV,Health Care,inputs/raw/IWB.csv,equity
+SON,Materials,inputs/raw/IWB.csv,equity
+SPB,Consumer Staples,inputs/raw/IWM.csv,equity
+SPCX,Communication Services,inputs/raw/GARP-sectors.csv,equity
+SPG,Real Estate,inputs/raw/LRGF-sectors.csv,equity
+SPGI,Financials,inputs/raw/LRGF-sectors.csv,equity
+SPHR,Communication Services,inputs/raw/IWM.csv,equity
+SPOK,Communication Services,inputs/raw/IWM.csv,equity
+SPOT,Communication Services,inputs/raw/LRGF-sectors.csv,equity
+SPXC,Industrials,inputs/raw/LRGF-sectors.csv,equity
+SR,Utilities,inputs/raw/IWM.csv,equity
+SRCE,Financials,inputs/raw/IWM.csv,equity
+SRE,Utilities,inputs/raw/IWB.csv,equity
+SSB,Financials,inputs/raw/IWB.csv,equity
+SSD,Industrials,inputs/raw/IWB.csv,equity
+SSNC,Industrials,inputs/raw/IWB.csv,equity
+SSP,Communication Services,inputs/raw/IWM.csv,equity
+SSTK,Communication Services,inputs/raw/IWM.csv,equity
+ST,Industrials,inputs/raw/IWB.csv,equity
+STAG,Real Estate,inputs/raw/IWB.csv,equity
+STBA,Financials,inputs/raw/IWM.csv,equity
+STE,Health Care,inputs/raw/IWB.csv,equity
+STEP,Financials,inputs/raw/IWM.csv,equity
+STGW,Communication Services,inputs/raw/IWM.csv,equity
+STLD,Materials,inputs/raw/GARP-sectors.csv,equity
+STNG,Energy,inputs/raw/IWM.csv,equity
+STRA,Consumer Discretionary,inputs/raw/IWM.csv,equity
+STRL,Industrials,inputs/raw/LRGF-sectors.csv,equity
+STT,Financials,inputs/raw/LRGF-sectors.csv,equity
+STWD,Financials,inputs/raw/IWB.csv,equity
+STX,Information Technology,inputs/raw/GARP-sectors.csv,equity
+STZ,Consumer Staples,inputs/raw/IWB.csv,equity
+SU,Energy,Submitted weights.csv sector label,equity
+SUI,Real Estate,inputs/raw/IWB.csv,equity
+SW,Materials,inputs/raw/IWB.csv,equity
+SWK,Industrials,inputs/raw/IWB.csv,equity
+SWKS,Information Technology,inputs/raw/LRGF-sectors.csv,equity
+SWX,Utilities,inputs/raw/IWM.csv,equity
+SXT,Materials,inputs/raw/IWM.csv,equity
+SYBT,Financials,inputs/raw/IWM.csv,equity
+SYF,Financials,inputs/raw/LRGF-sectors.csv,equity
+SYK,Health Care,inputs/raw/LRGF-sectors.csv,equity
+SYY,Consumer Staples,inputs/raw/IWB.csv,equity
+T,Communication Services,inputs/raw/LRGF-sectors.csv,equity
+TAP,Consumer Staples,inputs/raw/LRGF-sectors.csv,equity
+TBLA,Communication Services,inputs/raw/IWM.csv,equity
+TDAY,Communication Services,inputs/raw/IWM.csv,equity
+TDG,Industrials,inputs/raw/GARP-sectors.csv,equity
+TDS,Communication Services,inputs/raw/IWM.csv,equity
+TDY,Information Technology,inputs/raw/IWB.csv,equity
+TEAM,Information Technology,inputs/raw/GARP-sectors.csv,equity
+TEL,Information Technology,inputs/raw/LRGF-sectors.csv,equity
+TEM,Health Care,inputs/raw/IWB.csv,equity
+TER,Information Technology,inputs/raw/GARP-sectors.csv,equity
+TEX,Industrials,inputs/raw/IWM.csv,equity
+TFC,Financials,inputs/raw/IWB.csv,equity
+TFSL,Financials,inputs/raw/IWB.csv,equity
+TFX,Health Care,inputs/raw/IWB.csv,equity
+TGT,Consumer Staples,inputs/raw/LRGF-sectors.csv,equity
+THC,Health Care,inputs/raw/LRGF-sectors.csv,equity
+THG,Financials,inputs/raw/IWB.csv,equity
+THO,Consumer Discretionary,inputs/raw/IWB.csv,equity
+TIGO,Communication Services,inputs/raw/LRGF-sectors.csv,equity
+TJX,Consumer Discretionary,inputs/raw/LRGF-sectors.csv,equity
+TKO,Communication Services,inputs/raw/IWB.csv,equity
+TKR,Industrials,inputs/raw/IWB.csv,equity
+TLN,Utilities,inputs/raw/IWB.csv,equity
+TMO,Health Care,inputs/raw/LRGF-sectors.csv,equity
+TMUS,Communication Services,inputs/raw/OEF-sectors.csv,equity
+TNC,Industrials,inputs/raw/IWM.csv,equity
+TNET,Industrials,inputs/raw/IWM.csv,equity
+TNL,Consumer Discretionary,inputs/raw/IWB.csv,equity
+TOL,Consumer Discretionary,inputs/raw/IWB.csv,equity
+TOST,Financials,inputs/raw/GARP-sectors.csv,equity
+TOWN,Financials,inputs/raw/IWM.csv,equity
+TPG,Financials,inputs/raw/IWB.csv,equity
+TPL,Energy,inputs/raw/IWB.csv,equity
+TPR,Consumer Discretionary,inputs/raw/GARP-sectors.csv,equity
+TRGP,Energy,inputs/raw/GARP-sectors.csv,equity
+TRIP,Communication Services,inputs/raw/IWM.csv,equity
+TRMB,Information Technology,inputs/raw/IWB.csv,equity
+TRMK,Financials,inputs/raw/IWM.csv,equity
+TRN,Industrials,inputs/raw/IWM.csv,equity
+TROW,Financials,inputs/raw/IWB.csv,equity
+TRU,Industrials,inputs/raw/IWB.csv,equity
+TRV,Financials,inputs/raw/LRGF-sectors.csv,equity
+TSCO,Consumer Discretionary,inputs/raw/IWB.csv,equity
+TSLA,Consumer Discretionary,inputs/raw/LRGF-sectors.csv,equity
+TSM,Information Technology,Submitted weights.csv sector label,equity
+TSN,Consumer Staples,inputs/raw/IWB.csv,equity
+TT,Industrials,inputs/raw/LRGF-sectors.csv,equity
+TTC,Industrials,inputs/raw/IWB.csv,equity
+TTD,Communication Services,inputs/raw/IWB.csv,equity
+TTEK,Industrials,inputs/raw/IWB.csv,equity
+TTGT,Communication Services,inputs/raw/IWM.csv,equity
+TTMI,Information Technology,inputs/raw/LRGF-sectors.csv,equity
+TTWO,Communication Services,inputs/raw/IWB.csv,equity
+TW,Financials,inputs/raw/IWB.csv,equity
+TWLO,Information Technology,inputs/raw/GARP-sectors.csv,equity
+TXN,Information Technology,inputs/raw/OEF-sectors.csv,equity
+TXNM,Utilities,inputs/raw/IWM.csv,equity
+TXRH,Consumer Discretionary,inputs/raw/IWB.csv,equity
+TXT,Industrials,inputs/raw/IWB.csv,equity
+TYL,Information Technology,inputs/raw/IWB.csv,equity
+UAL,Industrials,inputs/raw/GARP-sectors.csv,equity
+UBER,Industrials,inputs/raw/GARP-sectors.csv,equity
+UBSI,Financials,inputs/raw/IWM.csv,equity
+UCB,Financials,inputs/raw/IWM.csv,equity
+UDR,Real Estate,inputs/raw/IWB.csv,equity
+UFPI,Industrials,inputs/raw/IWM.csv,equity
+UGI,Utilities,inputs/raw/LRGF-sectors.csv,equity
+UHAL.B,Industrials,inputs/raw/IWB.csv,equity
+UHS,Health Care,inputs/raw/IWB.csv,equity
+UI,Information Technology,inputs/raw/IWB.csv,equity
+ULS,Industrials,inputs/raw/LRGF-sectors.csv,equity
+ULTA,Consumer Discretionary,inputs/raw/LRGF-sectors.csv,equity
+UMBF,Financials,inputs/raw/IWM.csv,equity
+UNFI,Consumer Staples,inputs/raw/IWM.csv,equity
+UNH,Health Care,inputs/raw/LRGF-sectors.csv,equity
+UNIT,Communication Services,inputs/raw/IWM.csv,equity
+UNM,Financials,inputs/raw/IWB.csv,equity
+UNP,Industrials,inputs/raw/OEF-sectors.csv,equity
+UPS,Industrials,inputs/raw/OEF-sectors.csv,equity
+URI,Industrials,inputs/raw/IWB.csv,equity
+USB,Financials,inputs/raw/OEF-sectors.csv,equity
+USFD,Consumer Staples,inputs/raw/IWB.csv,equity
+UTHR,Health Care,inputs/raw/GARP-sectors.csv,equity
+UVV,Consumer Staples,inputs/raw/IWM.csv,equity
+V,Financials,inputs/raw/GARP-sectors.csv,equity
+VAC,Consumer Discretionary,inputs/raw/IWM.csv,equity
+VC,Consumer Discretionary,inputs/raw/IWM.csv,equity
+VCTR,Financials,inputs/raw/IWM.csv,equity
+VEEV,Health Care,inputs/raw/LRGF-sectors.csv,equity
+VFC,Consumer Discretionary,inputs/raw/IWB.csv,equity
+VGNT,Consumer Discretionary,inputs/raw/IWM.csv,equity
+VICI,Real Estate,inputs/raw/IWB.csv,equity
+VIRT,Financials,inputs/raw/IWB.csv,equity
+VKTX,Health Care,inputs/raw/IWB.csv,equity
+VLO,Energy,inputs/raw/LRGF-sectors.csv,equity
+VLTO,Industrials,inputs/raw/IWB.csv,equity
+VLY,Financials,inputs/raw/IWM.csv,equity
+VMC,Materials,inputs/raw/IWB.csv,equity
+VMRK,Real Estate,inputs/raw/LRGF-sectors.csv,equity
+VNO,Real Estate,inputs/raw/IWB.csv,equity
+VNOM,Energy,inputs/raw/IWB.csv,equity
+VNT,Information Technology,inputs/raw/IWB.csv,equity
+VOYA,Financials,inputs/raw/LRGF-sectors.csv,equity
+VRSK,Industrials,inputs/raw/IWB.csv,equity
+VRSN,Information Technology,inputs/raw/LRGF-sectors.csv,equity
+VRT,Industrials,inputs/raw/GARP-sectors.csv,equity
+VRTX,Health Care,inputs/raw/IWB.csv,equity
+VSH,Information Technology,inputs/raw/IWM.csv,equity
+VSNT,Communication Services,inputs/raw/IWB.csv,equity
+VST,Utilities,inputs/raw/GARP-sectors.csv,equity
+VTR,Real Estate,inputs/raw/IWB.csv,equity
+VTRS,Health Care,inputs/raw/LRGF-sectors.csv,equity
+VZ,Communication Services,inputs/raw/LRGF-sectors.csv,equity
+W,Consumer Discretionary,inputs/raw/LRGF-sectors.csv,equity
+WAB,Industrials,inputs/raw/LRGF-sectors.csv,equity
+WAFD,Financials,inputs/raw/IWM.csv,equity
+WAL,Financials,inputs/raw/IWB.csv,equity
+WAT,Health Care,inputs/raw/IWB.csv,equity
+WBD,Unclassified equity,No matching issuer reference,equity
+WBS,Unclassified equity,No matching issuer reference,equity
+WCC,Industrials,inputs/raw/IWB.csv,equity
+WD,Financials,inputs/raw/IWM.csv,equity
+WDAY,Information Technology,inputs/raw/GARP-sectors.csv,equity
+WDC,Information Technology,inputs/raw/GARP-sectors.csv,equity
+WDFC,Consumer Staples,inputs/raw/IWM.csv,equity
+WEC,Utilities,inputs/raw/IWB.csv,equity
+WELL,Real Estate,inputs/raw/GARP-sectors.csv,equity
+WEN,Consumer Discretionary,inputs/raw/IWM.csv,equity
+WERN,Industrials,inputs/raw/IWM.csv,equity
+WFC,Financials,inputs/raw/LRGF-sectors.csv,equity
+WFRD,Energy,inputs/raw/LRGF-sectors.csv,equity
+WH,Consumer Discretionary,inputs/raw/IWB.csv,equity
+WHR,Consumer Discretionary,inputs/raw/IWB.csv,equity
+WING,Consumer Discretionary,inputs/raw/IWB.csv,equity
+WKC,Energy,inputs/raw/IWM.csv,equity
+WLK,Materials,inputs/raw/IWB.csv,equity
+WLY,Communication Services,inputs/raw/IWM.csv,equity
+WM,Industrials,inputs/raw/IWB.csv,equity
+WMB,Energy,inputs/raw/IWB.csv,equity
+WMG,Unclassified equity,No matching issuer reference,equity
+WMK,Consumer Staples,inputs/raw/IWM.csv,equity
+WMS,Industrials,inputs/raw/IWB.csv,equity
+WMT,Consumer Staples,inputs/raw/LRGF-sectors.csv,equity
+WOR,Industrials,inputs/raw/IWM.csv,equity
+WPC,Real Estate,inputs/raw/IWB.csv,equity
+WRB,Financials,inputs/raw/IWB.csv,equity
+WS,Materials,inputs/raw/IWM.csv,equity
+WSBC,Financials,inputs/raw/IWM.csv,equity
+WSC,Industrials,inputs/raw/IWB.csv,equity
+WSM,Consumer Discretionary,inputs/raw/LRGF-sectors.csv,equity
+WSO,Industrials,inputs/raw/IWB.csv,equity
+WST,Health Care,inputs/raw/IWB.csv,equity
+WTFC,Financials,inputs/raw/IWB.csv,equity
+WTRG,Utilities,inputs/raw/IWB.csv,equity
+WTS,Industrials,inputs/raw/LRGF-sectors.csv,equity
+WTW,Financials,inputs/raw/IWB.csv,equity
+WU,Financials,inputs/raw/IWB.csv,equity
+WWD,Industrials,inputs/raw/LRGF-sectors.csv,equity
+WY,Real Estate,inputs/raw/IWB.csv,equity
+WYNN,Consumer Discretionary,inputs/raw/IWB.csv,equity
+XEL,Utilities,inputs/raw/IWB.csv,equity
+XOM,Energy,inputs/raw/LRGF-sectors.csv,equity
+XP,Financials,inputs/raw/LRGF-sectors.csv,equity
+XPO,Industrials,inputs/raw/GARP-sectors.csv,equity
+XRAY,Health Care,inputs/raw/IWM.csv,equity
+XRX,Information Technology,inputs/raw/IWM.csv,equity
+XYL,Industrials,inputs/raw/IWB.csv,equity
+XYZ,Financials,inputs/raw/GARP-sectors.csv,equity
+YELP,Communication Services,inputs/raw/IWM.csv,equity
+YOU,Information Technology,inputs/raw/IWM.csv,equity
+YUM,Consumer Discretionary,inputs/raw/LRGF-sectors.csv,equity
+ZBH,Health Care,inputs/raw/IWB.csv,equity
+ZBRA,Information Technology,inputs/raw/IWB.csv,equity
+ZD,Communication Services,inputs/raw/IWM.csv,equity
+ZION,Financials,inputs/raw/IWB.csv,equity
+ZIP,Communication Services,inputs/raw/IWM.csv,equity
+ZM,Information Technology,inputs/raw/IWB.csv,equity
+ZS,Information Technology,inputs/raw/GARP-sectors.csv,equity
+ZTS,Health Care,inputs/raw/IWB.csv,equity

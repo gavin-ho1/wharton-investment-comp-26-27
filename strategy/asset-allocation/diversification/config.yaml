@@ -1,0 +1,9 @@
+weights_file: ../../projections/data/wharton/weights.csv
+annual_covariance_file: ../../projections/data/wharton/covariance_annual.csv
+etf_lookthrough_file: inputs/prepared/etf_lookthrough.csv
+sector_classification_file: inputs/prepared/classifications.csv
+company_mapping_file: inputs/prepared/company_mapping.csv
+lookthrough_metadata_file: inputs/prepared/metadata.json
+output_dir: results
+weight_sum_tolerance: 1.0e-10
+matrix_tolerance: 1.0e-10

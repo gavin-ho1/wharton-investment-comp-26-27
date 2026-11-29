@@ -1,0 +1,12 @@
+prices:
+  mode: cache
+  cache_dir: strategy/projections/data/external/yahoo_cache
+  download_dir: outputs/market-prices
+  download_start_date: 1995-01-01
+output_dir: outputs/asset-allocation
+sector_budgets_file: outputs/sector-allocation/sector_budgets/sector_budgets.csv
+holding_weights:
+  script: strategy/asset-allocation/bayes_stein.py
+  last_price_date: 2026-11-05
+  budget_rounding_decimals: 4
+  submitted_outputs_dir: strategy/projections/research/settled_original_20261106/source_outputs

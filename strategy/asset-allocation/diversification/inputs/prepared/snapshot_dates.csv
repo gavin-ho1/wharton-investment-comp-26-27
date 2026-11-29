@@ -1,0 +1,14 @@
+etf,holdings_as_of,source_layer,disclosed_weight,zero_weight_rows,residual_weight,url
+FNDX,2026-08-31,sec_nport,0.997951,0,0.0020489999999999675,https://tickerinside.com/api/v1/fund/fndx.json
+VYM,2026-07-31,sec_nport,0.9972409999999999,0,0.002759000000000067,https://tickerinside.com/api/v1/fund/vym.json
+FDVV,2026-07-31,sec_nport,0.997872,0,0.0021280000000000188,https://tickerinside.com/api/v1/fund/fdvv.json
+RECS,2026-07-31,sec_nport,0.996039,0,0.003960999999999992,https://tickerinside.com/api/v1/fund/recs.json
+LRGF,2026-11-09,issuer,0.998638,1,0.0013619999999999743,https://tickerinside.com/api/v1/fund/lrgf.json
+SPMO,2026-08-31,sec_nport,0.998776,0,0.0012240000000000029,https://tickerinside.com/api/v1/fund/spmo.json
+OEF,2026-11-09,issuer,0.998891,0,0.0011090000000000266,https://tickerinside.com/api/v1/fund/oef.json
+GARP,2026-11-09,issuer,0.998927,0,0.0010729999999999906,https://tickerinside.com/api/v1/fund/garp.json
+SPYG,2026-11-09,issuer,0.999792,0,0.00020799999999998597,https://tickerinside.com/api/v1/fund/spyg.json
+SCHG,2026-08-31,sec_nport,0.999075,0,0.0009249999999999536,https://tickerinside.com/api/v1/fund/schg.json
+XLC,2026-11-09,issuer,0.997144,0,0.0028559999999999697,https://tickerinside.com/api/v1/fund/xlc.json
+VOX,2026-08-31,sec_nport,0.998091,0,0.0019090000000000495,https://tickerinside.com/api/v1/fund/vox.json
+FCOM,2026-07-31,sec_nport,0.997827,0,0.0021729999999999805,https://tickerinside.com/api/v1/fund/fcom.json

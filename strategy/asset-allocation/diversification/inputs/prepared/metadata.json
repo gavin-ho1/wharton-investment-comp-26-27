@@ -1,0 +1,44 @@
+{
+  "retrieved_on": "2026-11-10",
+  "source_hashes": {
+    "inputs/raw/IWB.csv": "89ee1fd3e9eb3cc84b3e9a5582779f0c07633b21598b5b1bab1714428e21217e",
+    "inputs/raw/IWM.csv": "9be2a014c3a6585a281cb1d30ae47a088f18b3f34a4f6029b5c3dfde1334a330",
+    "inputs/raw/EFA.csv": "6bcefe0d29839e6ec40d47064f929664f367ca8d73d176fd91c0a2caa17076a6",
+    "inputs/raw/OEF-sectors.csv": "875ab275f3f82fa78a9a82c68592833913573e73e3aef693cf607824a3c04079",
+    "inputs/raw/LRGF-sectors.csv": "70ff009ccf6696bc3a3d257415afd9cb49dfe2543d384649b67943e8380ca5a2",
+    "inputs/raw/GARP-sectors.csv": "d664dce73aa6f2e6f2760f950c17fb6714c8ebb3b7e4c571679e261aad36b0aa",
+    "inputs/raw/FNDX.json": "dc7c224e124f1d258201c3c11dc689802210d5bd48aa3bc0f46228f9dabf79ab",
+    "inputs/raw/VYM.json": "1019f6f41d57bf9ded5e02fdbf4c6714a0b49d39df9c3414f45a30b8f9661e39",
+    "inputs/raw/FDVV.json": "deb2b1a5e6f76a5bd984af3fdab63a24aa69bf03af00874f14381a6a24595965",
+    "inputs/raw/RECS.json": "01a92dfe337c958dba692727437b81ba11151d3eddc05a042da0dd4a53e43885",
+    "inputs/raw/LRGF.json": "498df00a9e69b7c9d19afa45e49a7b68c28f942d722ea8291c4e503a74e32e1a",
+    "inputs/raw/SPMO.json": "870410ae909db47e429a3c67d2d5c5a303c76ae13178d7f8b9abf1778ce56474",
+    "inputs/raw/OEF.json": "96300eb7dbc99c4ec07eda88629120740b322e23d4595729788252f0abc61bee",
+    "inputs/raw/GARP.json": "4f2e744f5d3a612c1ad9e6b818dae7d2b9088f8a4f70a12fa9b56861eebf5825",
+    "inputs/raw/SPYG.json": "e33e5ac973e661dfa5570aecb825a54f8edb77d212fe98e9fd664c3c49841cbc",
+    "inputs/raw/SCHG.json": "f3c9e5993d4a27672ef3dca3c5a8f1f19703fc7cc09b5dabe0ae9d7b7b329a59",
+    "inputs/raw/XLC.json": "f91f9c69c04e0b173d15bdfe53209b86f1c6b1ecbecead4d00e2aacf2357c874",
+    "inputs/raw/VOX.json": "20aa30cc4bc4315c82bf25e85cf3804b748d405149a234e25b7a907efb6bfa43",
+    "inputs/raw/FCOM.json": "466d736623b5c1c0930d589a59790450110042b96e4fcae9e18d478dbfe81f8b"
+  },
+  "company_aliases_sha256": "bc17c4eac156418be845220e4e9e01e6869f22ef174995a2277ff00d995b83d3",
+  "security_aliases_sha256": "042f08d4373c5ec3c73ee410605e1a8d4a1275469ff51a78a6de06e118f1d163",
+  "non_equity_positions_sha256": "08ed312f64e658ba664a8e1b54981b5f35b5a42965951bb3c1bf9cd78899b456",
+  "excluded_non_equity_positions": [
+    {
+      "etf": "XLC",
+      "ticker": "XASZ6",
+      "reason": "Communication-services index futures contract; excluded from long equity ownership and retained within the net residual"
+    }
+  ],
+  "preparation_script_sha256": "24b86cfaf67aec0dec7b284ef622c1b434343c31c451576a691e181ea07d27ee",
+  "preparation_config_sha256": "9ccb8a095dee005cbfea16aacc1700bbe9de5eeda531dbf631fd79d102a4aeb8",
+  "weights_sha256": "655ab1b3dd7e7a5cab726953de7461bbed8e9345e3a956f9219fe8e15d73204a",
+  "nested_etfs": [
+    "FCOM",
+    "VOX",
+    "XLC"
+  ],
+  "unclassified_sector": "Unclassified equity",
+  "residual_sector": "Unresolved non-equity or undisclosed exposure"
+}

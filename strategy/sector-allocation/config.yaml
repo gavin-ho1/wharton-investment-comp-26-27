@@ -1,0 +1,23 @@
+prices:
+  mode: cache
+  cache_dir: strategy/projections/data/external/yahoo_cache
+  download_dir: outputs/market-prices
+  download_start_date: 1995-01-01
+output_dir: outputs/sector-allocation
+sector_budgets:
+  script: strategy/sector-allocation/sector_allocation.py
+  assets_file: strategy/projections/research/settled_original_20261106/early_ep_assets.csv
+  start_date: 2016-11-01
+  last_price_date: 2026-11-04
+  submitted_targets_file: strategy/projections/research/settled_original_20261106/sector_targets_bayes_stein.csv
+  overrides:
+    SUB_SLEEVES: {}
+    AI_VIEWS:
+    - - rel>=
+      - Information Technology
+      - Multi-Sector ETF
+      - 0.1
+    AI_CORR_VIEWS: []
+    TAIL_VIEWS: []
+    AI_CONFIDENCE: 1.0
+    USE_IMPLIED_VOL: false

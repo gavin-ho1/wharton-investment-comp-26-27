@@ -1,0 +1,9 @@
+source_manifest_file: inputs/source_manifest.json
+weights_file: ../../projections/data/wharton/weights.csv
+security_aliases_file: inputs/security_aliases.csv
+company_aliases_file: inputs/company_aliases.csv
+non_equity_positions_file: inputs/non_equity_positions.csv
+output_dir: inputs/prepared
+unclassified_sector: Unclassified equity
+residual_sector: Unresolved non-equity or undisclosed exposure
+weight_sum_tolerance: 1.0e-10

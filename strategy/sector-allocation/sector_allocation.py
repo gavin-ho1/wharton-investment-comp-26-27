@@ -1,27 +1,4 @@
-"""
-GARCH-scenario entropy pooling -> max-Sharpe sector weights -> 7-year Monte Carlo.
-
-Pipeline
-  1. History    : 10y of daily prices for every ticker in assets.csv, rolled into
-                  equal-weight sector-sleeve returns. Used only to *fit* models, never
-                  directly as scenarios.
-  2. GARCH prior: a GARCH(1,1)-t per sector captures volatility clustering; jointly
-                  resampling whole days of standardised residuals (filtered historical
-                  simulation) keeps cross-sector correlation and fat tails. Drift per
-                  sector comes from CAPM (rf + beta x ERP), not the sample mean, so the
-                  survivorship-inflated 10y returns don't leak into the prior.
-                  10,000 simulated 7-year daily paths; each path's year-1 sector return
-                  vector is one prior scenario, prior probability p = 1/N.
-  3. Views      : sector predictions / stress tests as moment constraints on the
-                  1-year scenarios (VIEWS block - currently empty, so q = p).
-  4. Pooling    : minimise KL(q || p) subject to the views -> posterior path weights q.
-  5. Frontier   : q-weighted means/covariances; sweep target returns, minimise variance
-                  at each, record weights; solve max-Sharpe and draw the CML.
-  6. Monte Carlo: replay the same 10,000 paths for the tangency portfolio over 7 years,
-                  weighted by q. $300k at t=0, +$150k at the start of year 2.
-
-Run:  .venv/bin/python sector_allocation.py      (outputs land in ./outputs)
-"""
+"""GARCH-scenario entropy pooling -> max-Sharpe sector weights -> 6-year Monte Carlo."""
 
 from pathlib import Path
 
@@ -41,9 +18,6 @@ ROOT = Path(__file__).parent
 OUT = ROOT / "outputs"
 OUT.mkdir(exist_ok=True)
 
-# ---------------------------------------------------------------------------
-# Configuration
-# ---------------------------------------------------------------------------
 START, END = "2016-11-01", "2026-11-05"
 PERIODS_PER_YEAR = 1             # scenarios are 1-year returns, so views/moments are already annual
 MAX_WEIGHT = 0.30                # per-sector cap; long-only
@@ -51,9 +25,9 @@ MIN_ASSET_WEIGHT = 0.005         # every ticker in assets.csv holds at least thi
 N_FRONTIER = 60
 SEED = 7
 
-N_PATHS = 10_000                 # simulated paths = prior scenarios = Monte Carlo paths
+N_PATHS = 10_000
 CHUNK = 1_000                    # paths simulated at once (bounds memory)
-MC_YEARS = 7
+MC_YEARS = 6
 TRADING_DAYS = 252
 INITIAL_CAPITAL = 300_000
 YEAR2_CONTRIBUTION = 150_000     # added at the first day of year 2
@@ -72,26 +46,9 @@ MAX_PERSISTENCE = 0.995          # cap on GARCH alpha+beta (keeps long-run vol f
 SUB_SLEEVES = {"LMT": "Aerospace & Defense", "RTX": "Aerospace & Defense"}
 MARKET = "Multi-Sector ETF"      # the sleeve that stands in for "the market" in views
 
-# ---------------------------------------------------------------------------
-# Views (annualised). Kinds - every one is linear in the path probabilities:
-#   ("mean"|"mean>="|"mean<=", s, value)        E[r_s] (=|>=|<=) value
-#   ("rel>=", a, b, spread)                       E[r_a - r_b] >= spread
-#   ("vol", s, value)                             vol(r_s) == value (needs a pinned mean)
-#   ("tail_rel>=", a, b, cond, frac, delta)       in the worst `frac` of `cond`'s prior
-#                                                 scenarios, E[r_a - r_b | tail] >= delta
-#   ("event>=", {s: +1/-1, ...}, mult)            P(all signs hold) >= mult x prior P
-#   ("tail_mean<=", s, frac)                      E[r_s | s's own worst `frac` prior
-#                                                 scenarios] stays <= its prior value
-#   ("corr>=", a, b)                              corr(a, b) >= prior corr (stage 2 only)
-# Tail and event sets are fixed from the prior first; that is what keeps them linear
-# (a true CVaR view is not, because the quantile moves as the probabilities move).
-#
-# Pooling runs in two stages (Meucci's sequential recipe):
-#   1. mean, relative, tail and event views from the equal-weight GARCH prior;
-#   2. vol (options-implied) and correlation views, with every sector mean pinned at
-#      its stage-1 value so second moments are linear, tail/event views re-imposed.
-# Views shape the year-1 scenarios AND shift the drift of years 2-7 of the Monte Carlo.
-# ---------------------------------------------------------------------------
+# Views constrain annual means, spreads, volatility, covariance, tails or scenario
+# probabilities.
+# Constraints must remain linear in scenario weights.
 
 # AI chain (V5-V7). One thesis, so one joint confidence (AI_CONFIDENCE) rather than
 # three stacked ones. V6's Utilities >= Staples leg is dropped: no Utilities sleeve.
@@ -122,7 +79,7 @@ TAIL_VIEWS = [
     ("tail_mean<=", "Information Technology", 0.05),
 ]
 
-# V4: options-implied vol per sector. Each sleeve is split into the part its sector
+# options-implied vol per sector. Each sleeve is split into the part its sector
 # ETF explains (beta x ETF vol -> replaced with the ETF's implied vol) and its
 # stock-specific residual (kept at its historical level - the options don't price it).
 USE_IMPLIED_VOL = True
@@ -147,9 +104,6 @@ VIEWS = AI_VIEWS + AI_CORR_VIEWS + TAIL_VIEWS
 MIN_ENS_FRACTION = 1 / 3         # warn if views leave fewer effective scenarios than this
 
 
-# ---------------------------------------------------------------------------
-# Step 1 - History: sleeve returns used to fit the scenario generator
-# ---------------------------------------------------------------------------
 def load_prices(assets: pd.DataFrame) -> pd.DataFrame:
     px = yf.download(assets.yf_ticker.tolist() + ["^IRX", MARKET_PROXY], start=START, end=END,
                      auto_adjust=True, progress=False)["Close"]
@@ -177,15 +131,7 @@ def build_sleeves(px: pd.DataFrame, assets: pd.DataFrame) -> pd.DataFrame:
     return pd.DataFrame(sleeves).dropna()
 
 
-# ---------------------------------------------------------------------------
-# V4 - options-implied vol targets
-# ---------------------------------------------------------------------------
-# Each sleeve's daily return = beta x its sector ETF + residual. The ETF part is what
-# sector options price, so its vol is swapped for the ETF's implied vol; the residual
-# (stock-specific risk of a 2-13 name basket) keeps its historical vol:
-#     sigma_view = sqrt(beta^2 * IV_etf^2 + sigma_resid^2)
-# Scaling a whole sleeve by IV / realised would instead double the Staples sleeve's vol
-# whenever XLP options are bid, even though most of its risk is COST/EL/MNST/TGT-specific.
+# Replace the sector-ETF component with its implied volatility; retain the sleeve residual.
 def _atm_implied_vol(etf: str):
     tk = yf.Ticker(etf)
     spot = tk.history(period="5d")["Close"].iloc[-1]
@@ -234,9 +180,6 @@ def implied_vol_targets(daily: pd.DataFrame) -> pd.DataFrame:
     return pd.DataFrame(rows).set_index("sleeve")
 
 
-# ---------------------------------------------------------------------------
-# Two-stage entropy pooling (see the VIEWS block for the recipe)
-# ---------------------------------------------------------------------------
 def _pool_stage(X, p, views, vol_fix=None, label=""):
     A_eq, b_eq, A_in, b_in = views_to_constraints(X, views, vol_fix)
     q, res = entropy_pooling(p, A_eq, b_eq, A_in, b_in)
@@ -300,15 +243,8 @@ def pool_views(X, p, mean_views, corr_views, vol_targets, label=""):
     return _pool_stage(X, q1, stage2, vol_fix=vol_views, label=f"{label} stage 2")
 
 
-# ---------------------------------------------------------------------------
-# Steps 2-3 - Views as linear constraints on q, solved by entropy pooling
-# ---------------------------------------------------------------------------
 def views_to_constraints(X: pd.DataFrame, views, vol_fix=None):
-    """Every view becomes a row a with a @ q (=|<=) b.  Means are linear in q;
-    vol views fix the second moment about the view (or prior) mean, which is the
-    standard Meucci linearisation and keeps the problem convex. Tail/event sets are
-    taken from X under equal weights - the prior - so they don't move with q.
-    corr views need both means pinned ("mean" views) and both vols known (vol_fix)."""
+    """Every view becomes a row a with a @ q (=|<=) b."""
     cols = list(X.columns)
     T = len(X)
     prior_mu = X.mean()
@@ -365,12 +301,7 @@ def views_to_constraints(X: pd.DataFrame, views, vol_fix=None):
 
 
 def entropy_pooling(p, A_eq, b_eq, A_in, b_in):
-    """min_q sum q log(q/p)  s.t.  A_eq q = b_eq,  A_in q <= b_in,  sum q = 1.
-    Solved in the dual, one variable per view instead of one per scenario:
-        q(l, v) ∝ p * exp(-A_in' l - A_eq' v),   l >= 0
-        max  -log Z(l, v) - l'b_in - v'b_eq
-    Rows are standardised first so weekly-return-sized constraints don't leave the
-    optimiser with vanishing gradients, and Z is computed with log-sum-exp."""
+    """min_q sum q log(q/p) s.t."""
     if len(b_in) + len(b_eq) == 0:
         return p.copy(), None
     n_in = len(b_in)
@@ -398,9 +329,6 @@ def entropy_pooling(p, A_eq, b_eq, A_in, b_in):
     return q_of(res.x)[0], res
 
 
-# ---------------------------------------------------------------------------
-# Step 4 - Probability-weighted moments
-# ---------------------------------------------------------------------------
 def weighted_moments(X: pd.DataFrame, q):
     mu = X.values.T @ q
     D = X.values - mu
@@ -415,9 +343,6 @@ def to_corr(cov):
     return cov / np.outer(sd, sd)
 
 
-# ---------------------------------------------------------------------------
-# Step 5 - Efficient frontier sweep + tangency portfolio
-# ---------------------------------------------------------------------------
 def sleeve_bounds(assets: pd.DataFrame, sleeves):
     """Per-sleeve (lo, hi). Tickers are equal-weighted inside a sleeve, so a per-ticker
     floor of MIN_ASSET_WEIGHT becomes a sleeve floor of MIN_ASSET_WEIGHT x member count."""
@@ -484,14 +409,8 @@ def frontier(mu, cov, bounds):
     return pd.DataFrame(rows)
 
 
-# ---------------------------------------------------------------------------
-# Step 2 - GARCH scenario generator (filtered historical simulation)
-# ---------------------------------------------------------------------------
 def fit_sector_garch(daily: pd.DataFrame, market: pd.Series, rf: float):
-    """One GARCH(1,1)-t per sector. Returns everything the simulator needs:
-    daily GARCH params, the next-day variance/shock to start from (so year 1 begins in
-    today's vol regime), the joint matrix of standardised residuals to resample, and the
-    per-sector daily drift."""
+    """One GARCH(1,1)-t per sector."""
     sleeves = list(daily.columns)
     params, resid_std, sig2_next, rows = {}, {}, {}, []
     m = market.reindex(daily.index).fillna(0.0)
@@ -547,15 +466,8 @@ def fit_sector_garch(daily: pd.DataFrame, market: pd.Series, rf: float):
     return model, info
 
 
-# ---------------------------------------------------------------------------
-# Correlation calibration
-# ---------------------------------------------------------------------------
-# Standardising each sector by its *own* GARCH sigma strips out the common volatility
-# regimes (2020, 2022: everything volatile at once) that drive real co-movement, and
-# per-sector variance paths only partly rebuild them. Left alone, simulated sector
-# correlations come out ~30% below history, overstating diversification. Fix: linearly
-# recolour the shock rows (keeps each day's joint shape and fat tails) with a matrix
-# tuned until the simulated 1-year correlations match realised daily correlations.
+# Calibrate joint correlation after marginal standardization removes common volatility
+# regimes.
 def _nearest_corr(C):
     vals, vecs = np.linalg.eigh((C + C.T) / 2)
     C = vecs @ np.diag(np.maximum(vals, 1e-6)) @ vecs.T
@@ -594,11 +506,7 @@ def calibrate_correlation(model, target, iters=8, n=4_000, step=0.6):
 
 
 def simulate_days(model, n, days, chunk_id):
-    """Yield one (n x sectors) array of simple daily returns per simulated day.
-    Each day draws a whole historical row of standardised shocks (so the 11 sectors'
-    shocks keep their real joint behaviour), scales it by each sector's GARCH sigma, and
-    feeds the shock back into the variance recursion. Seeding by chunk makes the stream
-    reproducible, so the scenario pass and the portfolio pass see identical paths."""
+    """Yield one (n x sectors) array of simple daily returns per simulated day."""
     rng = np.random.default_rng([SEED, chunk_id])
     om, al, be, Z = model["omega"], model["alpha"], model["beta"], model["Z"]
     mu_early, mu_late = model["mu_d"], model.get("mu_d_late", model["mu_d"])
@@ -654,9 +562,6 @@ def weighted_percentiles(values, q, ps):
     return out
 
 
-# ---------------------------------------------------------------------------
-# Plot styling (reference palette, light mode)
-# ---------------------------------------------------------------------------
 INK, INK2, MUTED, GRID = "#0b0b0b", "#52514e", "#8a8984", "#e6e5e0"
 SERIES = ["#2a78d6", "#eb6834", "#1baf7a", "#eda100", "#e87ba4", "#008300", "#6250d6", "#e34948"]
 OTHER = "#b9b8b2"
@@ -695,7 +600,6 @@ def plot_frontier(front_prior, front_post, mu, cov, w_tan, rf, mu_prior, cov_pri
     sharpe = (t_ret - rf) / t_vol
     x_max = max(sv.max(), front_post.vol.max()) * 1.12
 
-    # Main chart: posterior frontier, CML and tangency
     fig, ax = plt.subplots(figsize=(11, 7))
     x = np.linspace(0, x_max, 50)
     ax.plot(x, rf + sharpe * x, color=SERIES[1], lw=2,
@@ -727,7 +631,6 @@ def plot_frontier(front_prior, front_post, mu, cov, w_tan, rf, mu_prior, cov_pri
     ax.legend(loc="upper left")
     fig.tight_layout(); fig.savefig(OUT / "efficient_frontier.png", dpi=160); plt.close(fig)
 
-    # Comparison: how far the views moved the frontier from raw history (only meaningful with views)
     if not VIEWS:
         (OUT / "prior_vs_posterior.png").unlink(missing_ok=True)
         return
@@ -753,7 +656,6 @@ def plot_frontier(front_prior, front_post, mu, cov, w_tan, rf, mu_prior, cov_pri
 
 
 def plot_weights(w_tan, front_post, sleeves):
-    # Tangency weights: one measure, one colour
     s = pd.Series(w_tan, sleeves).sort_values()
     s = s[s > 1e-4]
     fig, ax = plt.subplots(figsize=(9, 0.5 * len(s) + 1.5))
@@ -764,7 +666,6 @@ def plot_weights(w_tan, front_post, sleeves):
     ax.set_title("Max-Sharpe sector weights")
     fig.tight_layout(); fig.savefig(OUT / "tangency_weights.png", dpi=160); plt.close(fig)
 
-    # Weights along the frontier: top 7 sleeves by peak weight, rest folded into "Other"
     W = front_post[sleeves]
     top = W.max().sort_values(ascending=False).index[:7]
     stack = W[top].copy(); stack["Other"] = W.drop(columns=top).sum(axis=1)
@@ -818,9 +719,6 @@ def plot_monte_carlo(values, q):
     fig.tight_layout(); fig.savefig(OUT / "monte_carlo_terminal.png", dpi=160); plt.close(fig)
 
 
-# ---------------------------------------------------------------------------
-# Main
-# ---------------------------------------------------------------------------
 def main():
     assets = pd.read_csv(ROOT / "assets.csv")
     assets["sleeve"] = assets.ticker.map(SUB_SLEEVES).fillna(assets.sleeve)
@@ -869,7 +767,7 @@ def main():
         q = q_ai
     if VIEWS or vol_targets:
         kl = float(q @ np.log(q / p))
-        ens = float(np.exp(-q @ np.log(q)))  # effective number of scenarios
+        ens = float(np.exp(-q @ np.log(q)))
         print(f"  KL={kl:.4f}  effective scenarios={ens:,.0f}/{N:,} ({ens / N:.0%})")
         if ens < MIN_ENS_FRACTION * N:
             print(f"  WARNING: views overpower the data (ENS below {MIN_ENS_FRACTION:.0%} of J) "
