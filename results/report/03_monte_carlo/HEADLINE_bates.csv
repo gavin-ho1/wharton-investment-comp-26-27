@@ -1,0 +1,4 @@
+strategy,p_reach_900k,p_make_400k_profit_(>=850k),p_lose_money_(<450k),median_ending_value,p10_ending_value,p90_ending_value,median_max_drawdown,projected_sharpe
+"Our strategy (35% retention, 50/50 BIL/gold)",0.5433,0.5991,0.0403,940082.9175,559675.4007,1509511.4619,0.2321,0.6382
+"Same portfolio, no risk overlay",0.6037,0.6590,0.0436,1011319.0742,560159.9606,1743215.7022,0.2678,0.6468
+S&P 500,0.3879,0.4526,0.0812,811783.6484,478743.1054,1301198.8395,0.2579,0.4778

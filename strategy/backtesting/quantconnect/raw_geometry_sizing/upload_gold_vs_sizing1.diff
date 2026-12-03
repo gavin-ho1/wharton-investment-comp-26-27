@@ -1,0 +1,361 @@
+diff --git a/backtesting/quantconnect/raw_geometry_sizing/upload/ablation.py b/backtesting/quantconnect/raw_geometry_sizing/upload/ablation.py
+index 036a18b..c516f1e 100644
+--- a/backtesting/quantconnect/raw_geometry_sizing/upload/ablation.py
++++ b/backtesting/quantconnect/raw_geometry_sizing/upload/ablation.py
+@@ -12,12 +12,13 @@ from performance import summarize
+ from allocation_capture import allocation_record
+ from sizing_config import CONFIG as SIZING_CONFIG
+ from review_capture import ReviewCapture
++RULE_PARKING={p["name"]:p["parking"] for p in SIZING_CONFIG["policies"]}
+ 
+-RELEASE_ID = '2026-12-03-raw-sizing1'
++RELEASE_ID = '2026-12-03-raw-sizing3-gold'
+ 
+ METRIC_KEYS={'CAGR':'cagr','Sharpe':'sharpe','max_drawdown':'max_dd','final_value':'value',
+     'fees':'fees','extra_rebalances':'extra','mean_risky_weight':'mean_risk','risk_off_session_fraction':'off_frac'}
+-BOOK_CODES={'annual_control': 'B0', 'raw_bil_00': 'B1', 'raw_bil_15': 'B2', 'raw_bil_35': 'B3', 'raw_bil_50': 'B4', 'raw_bil_65': 'B5', 'raw_bil_85': 'B6', 'raw_cash_00': 'B7', 'raw_cash_15': 'B8', 'raw_cash_35': 'B9', 'raw_cash_50': 'B10', 'raw_cash_65': 'B11', 'raw_cash_85': 'B12', 'fixed_bil_35': 'B13', 'fixed_bil_65': 'B14', 'fixed_bil_84': 'B15'}
++BOOK_CODES={'annual_control': 'B0', 'raw_bil_00': 'B1', 'raw_bil_15': 'B2', 'raw_bil_35': 'B3', 'raw_bil_50': 'B4', 'raw_bil_65': 'B5', 'raw_bil_85': 'B6', 'raw_cash_00': 'B7', 'raw_cash_15': 'B8', 'raw_cash_35': 'B9', 'raw_cash_50': 'B10', 'raw_cash_65': 'B11', 'raw_cash_85': 'B12', 'fixed_bil_35': 'B13', 'fixed_bil_65': 'B14', 'fixed_bil_84': 'B15', 'raw_bilgld_35': 'B16', 'raw_gld_35': 'B17'}
+ 
+ 
+ def metric_export(metrics):
+@@ -82,7 +83,7 @@ class AblationController:
+         for row in cfg['books']:
+             name=row['name'];experiment={**common,**row}
+             ctx=SimpleNamespace(cfg=algorithm.cfg,market=algorithm.market,pending=None,_formation_work=None,
+-                pending_kind='annual',formation_date=None,raw_signal_cache=self.raw_signal_cache,
++                pending_kind='annual',formation_date=None,raw_signal_cache=self.raw_signal_cache,gold=algorithm._gold_parking,
+                 set_runtime_statistic=lambda k,v,n=name:self.progress(n,k,v))
+             self.contexts[name]=ctx
+             self.books[name]=ShadowBook(name,algorithm.cfg['initial_cash'],algorithm.cfg['execution'],cfg['maximum_virtual_fills'])
+@@ -231,6 +232,7 @@ class AblationController:
+             if a.time.date()!=intended:raise RuntimeError('Missed virtual execution session: '+name+' '+str(intended))
+             due.append(name);symbols.update(ctx.pending);symbols.update(book.positions)
+             symbols.add(self.managers[name].parking)
++            if RULE_PARKING[name] in ("BIL_GLD","GLD"):symbols.add(self.a._gold_parking)
+         if not due:return
+         # Paired execution: no variant wins merely because BIL or a selected stock
+         # was missing at one book's earlier fill time. Native control waits too.
+@@ -284,7 +286,7 @@ class AblationController:
+             book.last_stale_age=max([v['age_hours'] for v in stale],default=0.)
+             manager=self.managers[name]
+             book.scales.append(manager.scale)
+-            book.exposures.append(sum(q*prices[s] for s,q in book.positions.items() if s!=manager.parking)/nav)
++            book.exposures.append(sum(q*prices[s] for s,q in book.positions.items() if s not in (manager.parking,a._gold_parking))/nav)
+             if name in self.cfg['plot_books']:
+                 a.plot('Ablation NAV',name,nav)
+                 if self.cfg['plot_risk_scales']:a.plot('Ablation risk scale',name,manager.scale)
+diff --git a/backtesting/quantconnect/raw_geometry_sizing/upload/allocation_capture.py b/backtesting/quantconnect/raw_geometry_sizing/upload/allocation_capture.py
+index e1b8fc8..c7ed91b 100644
+--- a/backtesting/quantconnect/raw_geometry_sizing/upload/allocation_capture.py
++++ b/backtesting/quantconnect/raw_geometry_sizing/upload/allocation_capture.py
+@@ -6,7 +6,7 @@ is isolated with Null framework portfolio/execution models in main.py.
+ import hashlib,json,math
+ from datetime import date,datetime,timedelta
+ 
+-RELEASE_ID = '2026-12-03-raw-sizing1'
++RELEASE_ID = '2026-12-03-raw-sizing3-gold'
+ FORMAT='allocation_archive_v2'
+ LEGACY_FORMAT='allocation_archive_v1'
+ 
+diff --git a/backtesting/quantconnect/raw_geometry_sizing/upload/config_validation.py b/backtesting/quantconnect/raw_geometry_sizing/upload/config_validation.py
+index fa5db52..0bbb2b3 100644
+--- a/backtesting/quantconnect/raw_geometry_sizing/upload/config_validation.py
++++ b/backtesting/quantconnect/raw_geometry_sizing/upload/config_validation.py
+@@ -373,7 +373,7 @@ def validate_config(cfg):
+     return cfg
+ 
+ 
+-RELEASE_ID = '2026-12-03-raw-sizing1'
++RELEASE_ID = '2026-12-03-raw-sizing3-gold'
+ 
+ def validate_identity_bridges(cfg):
+     rules=cfg['identity_bridges']
+diff --git a/backtesting/quantconnect/raw_geometry_sizing/upload/execution.py b/backtesting/quantconnect/raw_geometry_sizing/upload/execution.py
+index f4a3ff1..cdbd13a 100644
+--- a/backtesting/quantconnect/raw_geometry_sizing/upload/execution.py
++++ b/backtesting/quantconnect/raw_geometry_sizing/upload/execution.py
+@@ -171,7 +171,7 @@ def configure_equity_lot_size(database, properties_type, market, equity_type, st
+             raise RuntimeError('Could not override research equity lot size')
+ 
+ 
+-RELEASE_ID = '2026-12-03-raw-sizing1'
++RELEASE_ID = '2026-12-03-raw-sizing3-gold'
+ 
+ 
+ def validate_release_modules(expected,modules):
+diff --git a/backtesting/quantconnect/raw_geometry_sizing/upload/experiment_config.py b/backtesting/quantconnect/raw_geometry_sizing/upload/experiment_config.py
+index c360d38..a73d455 100644
+--- a/backtesting/quantconnect/raw_geometry_sizing/upload/experiment_config.py
++++ b/backtesting/quantconnect/raw_geometry_sizing/upload/experiment_config.py
+@@ -91,7 +91,13 @@ ABLATION = {'books': [{'name': 'annual_control',
+             'risk_method': 'none'},
+            {'name': 'fixed_bil_84',
+             'quarterly_rebalance': False,
+-            'risk_method': 'none'}],
++            'risk_method': 'none'},
++           {'name': 'raw_bilgld_35',
++            'quarterly_rebalance': False,
++            'risk_method': 'geometry_raw'},
++           {'name': 'raw_gld_35',
++            'quarterly_rebalance': False,
++            'risk_method': 'geometry_raw'}],
+  'native_control': 'annual_control',
+  'nav_tolerance_usd': 0.05,
+  'cash_tolerance_usd': 0.05,
+@@ -101,13 +107,13 @@ ABLATION = {'books': [{'name': 'annual_control',
+  'artifact_prefix': 'raw_geometry_sizing',
+  'maximum_virtual_fills': 100000,
+  'plot_books': ['annual_control',
+-                'raw_bil_00',
++                'raw_bilgld_35',
+                 'raw_bil_15',
+                 'raw_bil_35',
+                 'raw_bil_65',
+                 'raw_bil_85',
+                 'raw_cash_35',
+-                'fixed_bil_65',
++                'raw_gld_35',
+                 'fixed_bil_84'],
+  'plot_risk_scales': False,
+  'maximum_custom_series': 10}
+@@ -116,4 +122,4 @@ ALLOCATION_CAPTURE = {'transport': 'downloadable_insights',
+  'period_seconds': 60,
+  'max_tag_characters': 2000,
+  'max_holdings': 500}
+-RELEASE_ID = '2026-12-03-raw-sizing1'
++RELEASE_ID = '2026-12-03-raw-sizing3-gold'
+diff --git a/backtesting/quantconnect/raw_geometry_sizing/upload/main.py b/backtesting/quantconnect/raw_geometry_sizing/upload/main.py
+index 401d84c..a12044d 100644
+--- a/backtesting/quantconnect/raw_geometry_sizing/upload/main.py
++++ b/backtesting/quantconnect/raw_geometry_sizing/upload/main.py
+@@ -26,7 +26,7 @@ from management import validate_experiment,session_close_history
+ from ablation import AblationController,validate_ablation
+ 
+ 
+-RELEASE_ID = '2026-12-03-raw-sizing1'
++RELEASE_ID = '2026-12-03-raw-sizing3-gold'
+ 
+ class ReplayFee(FeeModel):
+     def __init__(self,bps):
+@@ -137,6 +137,8 @@ class GlanceHistoricalStrategy(QCAlgorithm):
+         self._allocation_capture=AllocationCapture(self,ALLOCATION_CAPTURE,Insight,InsightDirection.FLAT)
+         parking=self.add_equity(EXPERIMENT['parking_ticker'],Resolution.HOUR,fill_forward=False,
+             data_normalization_mode=DataNormalizationMode.RAW).symbol
++        self._gold_parking=self.add_equity(SIZING_CONFIG["gold_parking"]["ticker"],Resolution.HOUR,fill_forward=False,
++            data_normalization_mode=DataNormalizationMode.RAW).symbol
+         signals={}  # Portfolio sleeves only; no unrelated sector ETF feeds.
+         self._ablation=AblationController(self,ABLATION,EXPERIMENT,self._management_history,parking,signals)
+         self.set_runtime_statistic('Ablation native control',ABLATION['native_control'])
+diff --git a/backtesting/quantconnect/raw_geometry_sizing/upload/management.py b/backtesting/quantconnect/raw_geometry_sizing/upload/management.py
+index ebeec23..442b26f 100644
+--- a/backtesting/quantconnect/raw_geometry_sizing/upload/management.py
++++ b/backtesting/quantconnect/raw_geometry_sizing/upload/management.py
+@@ -10,11 +10,11 @@ from sizing_rules import validate_config,portfolio_targets
+ validate_config(SIZING_CONFIG)
+ RULES={p["name"]:p for p in SIZING_CONFIG["policies"]}
+ 
+-RELEASE_ID = '2026-12-03-raw-sizing1'
++RELEASE_ID = '2026-12-03-raw-sizing3-gold'
+ 
+ KEYS=set('name quarterly_rebalance risk_method quarter_months review_frequency parking_ticker minimum_scale_change signal_lag history_extra_calendar_days history_calendar_multiplier volatility_window target_volatility minimum_risk_scale regime_risk_scale hmm_observations hmm_max_iterations hmm_tolerance hmm_variance_floor hmm_density_floor hmm_initial_stay hmm_transition_stay_prior hmm_transition_switch_prior hmm_enter_probability hmm_exit_probability geometry_tickers geometry_window geometry_reference_windows geometry_enter_quantile geometry_exit_quantile geometry_eigenvalue_floor geometry_normalization portfolio_hmm_return_source portfolio_geometry_source window_policy'.split())
+ KEYS.update({'signal_history_recovery','signal_recovery_max_sessions_per_symbol','missing_signal_policy'})
+-MODES={'annual_control': (False, 'none'), 'raw_bil_00': (False, 'geometry_raw'), 'raw_bil_15': (False, 'geometry_raw'), 'raw_bil_35': (False, 'geometry_raw'), 'raw_bil_50': (False, 'geometry_raw'), 'raw_bil_65': (False, 'geometry_raw'), 'raw_bil_85': (False, 'geometry_raw'), 'raw_cash_00': (False, 'geometry_raw'), 'raw_cash_15': (False, 'geometry_raw'), 'raw_cash_35': (False, 'geometry_raw'), 'raw_cash_50': (False, 'geometry_raw'), 'raw_cash_65': (False, 'geometry_raw'), 'raw_cash_85': (False, 'geometry_raw'), 'fixed_bil_35': (False, 'none'), 'fixed_bil_65': (False, 'none'), 'fixed_bil_84': (False, 'none')}
++MODES={'annual_control': (False, 'none'), 'raw_bil_00': (False, 'geometry_raw'), 'raw_bil_15': (False, 'geometry_raw'), 'raw_bil_35': (False, 'geometry_raw'), 'raw_bil_50': (False, 'geometry_raw'), 'raw_bil_65': (False, 'geometry_raw'), 'raw_bil_85': (False, 'geometry_raw'), 'raw_cash_00': (False, 'geometry_raw'), 'raw_cash_15': (False, 'geometry_raw'), 'raw_cash_35': (False, 'geometry_raw'), 'raw_cash_50': (False, 'geometry_raw'), 'raw_cash_65': (False, 'geometry_raw'), 'raw_cash_85': (False, 'geometry_raw'), 'fixed_bil_35': (False, 'none'), 'fixed_bil_65': (False, 'none'), 'fixed_bil_84': (False, 'none'), 'raw_bilgld_35': (False, 'geometry_raw'), 'raw_gld_35': (False, 'geometry_raw')}
+ 
+ 
+ def validate_experiment(c):
+@@ -152,7 +152,8 @@ class ManagementController:
+ 
+     def weights(self):
+         if not self.base_weights:raise RuntimeError('No annual allocation to manage')
+-        return portfolio_targets(self.base_weights,self.scale,self.parking,RULES[self.cfg['name']]['parking'])
++        return portfolio_targets(self.base_weights,self.scale,self.parking,RULES[self.cfg['name']]['parking'],
++            self.a.gold,SIZING_CONFIG['gold_parking']['gold_share'])
+ 
+     def annual_targets(self,weights,cutoff):
+         if abs(sum(weights.values())-1)>1e-8 or any(w<0 or not math.isfinite(w) for w in weights.values()):
+diff --git a/backtesting/quantconnect/raw_geometry_sizing/upload/overlay_config.py b/backtesting/quantconnect/raw_geometry_sizing/upload/overlay_config.py
+index 7c6c50e..5d967da 100644
+--- a/backtesting/quantconnect/raw_geometry_sizing/upload/overlay_config.py
++++ b/backtesting/quantconnect/raw_geometry_sizing/upload/overlay_config.py
+@@ -22,4 +22,4 @@ CONFIG = {
+     'implementation_protocol_year': 2026,
+ }
+ 
+-RELEASE_ID = '2026-12-03-raw-sizing1'
++RELEASE_ID = '2026-12-03-raw-sizing3-gold'
+diff --git a/backtesting/quantconnect/raw_geometry_sizing/upload/overlay_models.py b/backtesting/quantconnect/raw_geometry_sizing/upload/overlay_models.py
+index 684c4d6..143a1eb 100644
+--- a/backtesting/quantconnect/raw_geometry_sizing/upload/overlay_models.py
++++ b/backtesting/quantconnect/raw_geometry_sizing/upload/overlay_models.py
+@@ -197,4 +197,4 @@ def advanced_review(manager,cutoff):
+         'retrospective_method':c['method_first_publication_year'][method]>2016,
+         'protocol_year':c['implementation_protocol_year']}
+ 
+-RELEASE_ID = '2026-12-03-raw-sizing1'
++RELEASE_ID = '2026-12-03-raw-sizing3-gold'
+diff --git a/backtesting/quantconnect/raw_geometry_sizing/upload/performance.py b/backtesting/quantconnect/raw_geometry_sizing/upload/performance.py
+index b1d385c..dd49337 100644
+--- a/backtesting/quantconnect/raw_geometry_sizing/upload/performance.py
++++ b/backtesting/quantconnect/raw_geometry_sizing/upload/performance.py
+@@ -22,4 +22,4 @@ def summarize(observations,risk_free,cfg):
+             'observations':len(returns),'first_date':str(dates[0].date()),'last_date':str(dates[-1].date())}
+ 
+ 
+-RELEASE_ID = '2026-12-03-raw-sizing1'
++RELEASE_ID = '2026-12-03-raw-sizing3-gold'
+diff --git a/backtesting/quantconnect/raw_geometry_sizing/upload/replay_selection.py b/backtesting/quantconnect/raw_geometry_sizing/upload/replay_selection.py
+index 630cf54..0dfffd4 100644
+--- a/backtesting/quantconnect/raw_geometry_sizing/upload/replay_selection.py
++++ b/backtesting/quantconnect/raw_geometry_sizing/upload/replay_selection.py
+@@ -4,7 +4,7 @@ from datetime import date,datetime
+ import pandas as pd
+ from frozen_allocations import ARCHIVE
+ 
+-RELEASE_ID = '2026-12-03-raw-sizing1'
++RELEASE_ID = '2026-12-03-raw-sizing3-gold'
+ 
+ class MissingData(RuntimeError):pass
+ 
+@@ -94,4 +94,4 @@ class FrozenAllocationEngine:
+         a.next_formation+=1;a.replay_phase='waiting_for_order_submission'
+         a.debug('FROZEN_ALLOCATION_LOADED date='+str(cutoff)+' holdings='+str(len(weights)))
+ 
+-RELEASE_ID = '2026-12-03-raw-sizing1'
++RELEASE_ID = '2026-12-03-raw-sizing3-gold'
+diff --git a/backtesting/quantconnect/raw_geometry_sizing/upload/review_capture.py b/backtesting/quantconnect/raw_geometry_sizing/upload/review_capture.py
+index 572d5e7..d526a85 100644
+--- a/backtesting/quantconnect/raw_geometry_sizing/upload/review_capture.py
++++ b/backtesting/quantconnect/raw_geometry_sizing/upload/review_capture.py
+@@ -52,4 +52,4 @@ class ReviewCapture:
+                     'review_kind': row['kind'],
+                     'reason_part': chunk, 'part_index': i, 'part_count': len(chunks)})
+ 
+-RELEASE_ID = '2026-12-03-raw-sizing1'
++RELEASE_ID = '2026-12-03-raw-sizing3-gold'
+diff --git a/backtesting/quantconnect/raw_geometry_sizing/upload/risk_math.py b/backtesting/quantconnect/raw_geometry_sizing/upload/risk_math.py
+index 9041ab4..b5fa893 100644
+--- a/backtesting/quantconnect/raw_geometry_sizing/upload/risk_math.py
++++ b/backtesting/quantconnect/raw_geometry_sizing/upload/risk_math.py
+@@ -2,7 +2,7 @@
+ import math
+ import numpy as np
+ 
+-RELEASE_ID = '2026-12-03-raw-sizing1'
++RELEASE_ID = '2026-12-03-raw-sizing3-gold'
+ 
+ 
+ def finite_returns(values,minimum):
+diff --git a/backtesting/quantconnect/raw_geometry_sizing/upload/shadow_ledger.py b/backtesting/quantconnect/raw_geometry_sizing/upload/shadow_ledger.py
+index e361c6e..3327330 100644
+--- a/backtesting/quantconnect/raw_geometry_sizing/upload/shadow_ledger.py
++++ b/backtesting/quantconnect/raw_geometry_sizing/upload/shadow_ledger.py
+@@ -3,7 +3,7 @@ import math
+ from execution import fee_amount,trade_deltas
+ from sizing_rules import quantities
+ 
+-RELEASE_ID = '2026-12-03-raw-sizing1'
++RELEASE_ID = '2026-12-03-raw-sizing3-gold'
+ 
+ 
+ class ShadowBook:
+diff --git a/backtesting/quantconnect/raw_geometry_sizing/upload/sizing_config.py b/backtesting/quantconnect/raw_geometry_sizing/upload/sizing_config.py
+index 8fa2f9f..f2094b4 100644
+--- a/backtesting/quantconnect/raw_geometry_sizing/upload/sizing_config.py
++++ b/backtesting/quantconnect/raw_geometry_sizing/upload/sizing_config.py
+@@ -19,11 +19,15 @@ CONFIG = {
+         {'name': 'fixed_bil_35', 'kind': 'fixed', 'retention': 0.35, 'parking': 'BIL'},
+         {'name': 'fixed_bil_65', 'kind': 'fixed', 'retention': 0.65, 'parking': 'BIL'},
+         {'name': 'fixed_bil_84', 'kind': 'fixed', 'retention': 0.84, 'parking': 'BIL'},
++        # Side checks added after viewing BIL results: risk-off money split BIL/gold, or all gold.
++        {'name': 'raw_bilgld_35', 'kind': 'raw', 'retention': 0.35, 'parking': 'BIL_GLD'},
++        {'name': 'raw_gld_35', 'kind': 'raw', 'retention': 0.35, 'parking': 'GLD'},
+     ],
++    'gold_parking': {'ticker': 'GLD', 'gold_share': 0.5},
+     'capture': {
+         'source_model': 'raw_geometry_reviews_v1', 'period_seconds': 60,
+         'max_tag_characters': 2000, 'reason_chunk_characters': 600,
+     },
+ }
+ 
+-RELEASE_ID = '2026-12-03-raw-sizing1'
++RELEASE_ID = '2026-12-03-raw-sizing3-gold'
+diff --git a/backtesting/quantconnect/raw_geometry_sizing/upload/sizing_rules.py b/backtesting/quantconnect/raw_geometry_sizing/upload/sizing_rules.py
+index 1de9db7..e96a0e4 100644
+--- a/backtesting/quantconnect/raw_geometry_sizing/upload/sizing_rules.py
++++ b/backtesting/quantconnect/raw_geometry_sizing/upload/sizing_rules.py
+@@ -4,7 +4,7 @@ from execution import target_quantities
+ 
+ 
+ def validate_config(c):
+-    keys = {'study_label', 'default_book', 'policies', 'capture'}
++    keys = {'study_label', 'default_book', 'policies', 'gold_parking', 'capture'}
+     if not isinstance(c, dict) or set(c) != keys:
+         raise ValueError('SIZING CONFIG missing/unknown keys; expected ' + str(sorted(keys)))
+     if not isinstance(c['study_label'], str) or not c['study_label']:
+@@ -17,7 +17,7 @@ def validate_config(c):
+             raise ValueError('Policy missing/unknown keys')
+         if not isinstance(p['name'], str) or not p['name']:
+             raise ValueError('Invalid policy name')
+-        if p['kind'] not in {'control', 'raw', 'fixed'} or p['parking'] not in {'cash', 'BIL'}:
++        if p['kind'] not in {'control', 'raw', 'fixed'} or p['parking'] not in {'cash', 'BIL', 'BIL_GLD', 'GLD'}:
+             raise ValueError('Invalid policy kind/parking')
+         x = p['retention']
+         if isinstance(x, bool) or not isinstance(x, (int, float)) or not math.isfinite(x) or not 0 <= x <= 1:
+@@ -31,6 +31,14 @@ def validate_config(c):
+     default = next(p for p in c['policies'] if p['name'] == c['default_book'])
+     if default['kind'] != 'raw':
+         raise ValueError('default_book must use raw geometry')
++    gold = c['gold_parking']
++    if not isinstance(gold, dict) or set(gold) != {'ticker', 'gold_share'}:
++        raise ValueError('gold_parking missing/unknown keys; expected [\'gold_share\', \'ticker\']')
++    if not isinstance(gold['ticker'], str) or not gold['ticker'] or gold['ticker'] == 'BIL':
++        raise ValueError('Invalid gold_parking.ticker')
++    x = gold['gold_share']
++    if isinstance(x, bool) or not isinstance(x, (int, float)) or not math.isfinite(x) or not 0 < x < 1:
++        raise ValueError('gold_parking.gold_share must be strictly between zero and one')
+     cap = c['capture']
+     if not isinstance(cap, dict) or set(cap) != {'source_model', 'period_seconds', 'max_tag_characters', 'reason_chunk_characters'}:
+         raise ValueError('Capture missing/unknown keys')
+@@ -57,13 +65,24 @@ class TargetWeights(dict):
+             raise ValueError('Position weights plus explicit cash must sum to one')
+ 
+ 
+-def portfolio_targets(base, scale, parking_symbol, parking_policy):
++def portfolio_targets(base, scale, parking_symbol, parking_policy, gold_symbol, gold_share):
+     if not 0 <= scale <= 1 or abs(sum(base.values()) - 1) > 1e-8:
+         raise ValueError('Invalid base basket or equity retention')
+     positions = {s: w * scale for s, w in base.items() if w * scale > 0}
+     if parking_policy == 'BIL':
+         positions[parking_symbol] = (positions[parking_symbol] if parking_symbol in positions else 0) + 1 - scale
+         return TargetWeights({s: w for s, w in positions.items() if w > 0}, 0.0)
++    if parking_policy == 'BIL_GLD':
++        if gold_symbol in positions or not 0 < gold_share < 1:
++            raise ValueError('Gold parking overlaps the basket or has an invalid share')
++        positions[parking_symbol] = (positions[parking_symbol] if parking_symbol in positions else 0) + (1 - scale) * (1 - gold_share)
++        positions[gold_symbol] = (1 - scale) * gold_share
++        return TargetWeights({s: w for s, w in positions.items() if w > 0}, 0.0)
++    if parking_policy == 'GLD':
++        if gold_symbol in positions:
++            raise ValueError('Gold parking overlaps the basket')
++        positions[gold_symbol] = 1 - scale
++        return TargetWeights({s: w for s, w in positions.items() if w > 0}, 0.0)
+     if parking_policy == 'cash':
+         return TargetWeights(positions, 1 - scale)
+     raise ValueError('Unknown defensive parking policy')
+@@ -79,4 +98,4 @@ def quantities(nav, weights, prices, cash_buffer, quantity_step):
+     normalized = {s: w / investable for s, w in weights.items()}
+     return target_quantities(nav * investable, normalized, prices, cash_buffer, quantity_step)
+ 
+-RELEASE_ID = '2026-12-03-raw-sizing1'
++RELEASE_ID = '2026-12-03-raw-sizing3-gold'
+diff --git a/backtesting/quantconnect/raw_geometry_sizing/upload/strategy_config.py b/backtesting/quantconnect/raw_geometry_sizing/upload/strategy_config.py
+index 4affc6d..5936c13 100644
+--- a/backtesting/quantconnect/raw_geometry_sizing/upload/strategy_config.py
++++ b/backtesting/quantconnect/raw_geometry_sizing/upload/strategy_config.py
+@@ -207,4 +207,4 @@ CONFIG = {'universe_policy': 'historical_fundamental_universe_no_reference_filte
+              'selection_policy': 'lowest_beta_among_largest_candidates'}}
+ 
+ 
+-RELEASE_ID = '2026-12-03-raw-sizing1'
++RELEASE_ID = '2026-12-03-raw-sizing3-gold'

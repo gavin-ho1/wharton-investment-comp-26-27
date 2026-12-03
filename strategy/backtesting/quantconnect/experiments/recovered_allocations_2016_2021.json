@@ -1,0 +1,2251 @@
+{
+  "schema_version": 1,
+  "source_run_id": "9e8e412dc82f23b2cdfb34092b4b78b6",
+  "source_status": "partial_dated_targets",
+  "decision_dates": [
+    "2016-10-31",
+    "2017-10-31",
+    "2018-10-31",
+    "2019-10-31",
+    "2020-10-30",
+    "2021-10-29",
+    "2022-10-31",
+    "2023-10-31",
+    "2024-10-31",
+    "2025-10-31"
+  ],
+  "allocations": [
+    {
+      "decision_date": "2016-10-31",
+      "known_at": "2016-10-31 12:47:00",
+      "holdings": [
+        {
+          "sector": "Information Technology",
+          "sid": "AAPL R735QTJ8XC9X",
+          "ticker": "AAPL R735QTJ8XC9X",
+          "weight": 0.004500000000000001
+        },
+        {
+          "sector": "Financials",
+          "sid": "AJG R735QTJ8XC9X",
+          "ticker": "AJG R735QTJ8XC9X",
+          "weight": 0.05
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "ANET VR60JOYTXC2T",
+          "ticker": "ANET VR60JOYTXC2T",
+          "weight": 0.004500000000000001
+        },
+        {
+          "sector": "Industrials",
+          "sid": "AOS R735QTJ8XC9X",
+          "ticker": "AOS R735QTJ8XC9X",
+          "weight": 0.005645109556251939
+        },
+        {
+          "sector": "Utilities",
+          "sid": "AWK U21CEQEKX4DH",
+          "ticker": "AWK U21CEQEKX4DH",
+          "weight": 0.02265874910322049
+        },
+        {
+          "sector": "Industrials",
+          "sid": "AYI S9PGYU1KYMW5",
+          "ticker": "AYI S9PGYU1KYMW5",
+          "weight": 0.005645109556251953
+        },
+        {
+          "sector": "Industrials",
+          "sid": "AZZ R735QTJ8XC9X",
+          "ticker": "AZZ R735QTJ8XC9X",
+          "weight": 0.005645109556251969
+        },
+        {
+          "sector": "Health Care",
+          "sid": "BDX R735QTJ8XC9X",
+          "ticker": "BDX R735QTJ8XC9X",
+          "weight": 0.004500000000000077
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "BR TRGAEJU9B59H",
+          "ticker": "BR TRGAEJU9B59H",
+          "weight": 0.004500000000000121
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "CDN R735QTJ8XC9X",
+          "ticker": "CDN R735QTJ8XC9X",
+          "weight": 0.004500000000000014
+        },
+        {
+          "sector": "Health Care",
+          "sid": "CERN R735QTJ8XC9X",
+          "ticker": "CERN R735QTJ8XC9X",
+          "weight": 0.004500000000000001
+        },
+        {
+          "sector": "Energy",
+          "sid": "CHV R735QTJ8XC9X",
+          "ticker": "CHV R735QTJ8XC9X",
+          "weight": 0.03978480848937399
+        },
+        {
+          "sector": "Financials",
+          "sid": "CMB R735QTJ8XC9X",
+          "ticker": "CMB R735QTJ8XC9X",
+          "weight": 0.0499999999999999
+        },
+        {
+          "sector": "Communication Services",
+          "sid": "CMCSA SJTSDFE19S9X",
+          "ticker": "CMCSA SJTSDFE19S9X",
+          "weight": 0.006814783014242015
+        },
+        {
+          "sector": "Industrials",
+          "sid": "CPRT R735QTJ8XC9X",
+          "ticker": "CPRT R735QTJ8XC9X",
+          "weight": 0.005645109556251986
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "CRUS R735QTJ8XC9X",
+          "ticker": "CRUS R735QTJ8XC9X",
+          "weight": 0.004500000000000049
+        },
+        {
+          "sector": "Industrials",
+          "sid": "CSL R735QTJ8XC9X",
+          "ticker": "CSL R735QTJ8XC9X",
+          "weight": 0.005645109556251939
+        },
+        {
+          "sector": "Industrials",
+          "sid": "EFX R735QTJ8XC9X",
+          "ticker": "EFX R735QTJ8XC9X",
+          "weight": 0.005645109556251955
+        },
+        {
+          "sector": "Real Estate",
+          "sid": "EXR T142WIKPMLPH",
+          "ticker": "EXR T142WIKPMLPH",
+          "weight": 0.005500000000000118
+        },
+        {
+          "sector": "Financials",
+          "sid": "FDS R735QTJ8XC9X",
+          "ticker": "FDS R735QTJ8XC9X",
+          "weight": 0.05
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "FFIV RL97B90OK5ET",
+          "ticker": "FFIV RL97B90OK5ET",
+          "weight": 0.004500000000000001
+        },
+        {
+          "sector": "Real Estate",
+          "sid": "FRT R735QTJ8XC9X",
+          "ticker": "FRT R735QTJ8XC9X",
+          "weight": 0.004500000000000011
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "FTNT UHQJ0EDGU6HX",
+          "ticker": "FTNT UHQJ0EDGU6HX",
+          "weight": 0.004500000000000077
+        },
+        {
+          "sector": "Industrials",
+          "sid": "HRS R735QTJ8XC9X",
+          "ticker": "HRS R735QTJ8XC9X",
+          "weight": 0.005645109556251945
+        },
+        {
+          "sector": "Health Care",
+          "sid": "IDPH R735QTJ8XC9X",
+          "ticker": "IDPH R735QTJ8XC9X",
+          "weight": 0.004500000000000053
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "INTU R735QTJ8XC9X",
+          "ticker": "INTU R735QTJ8XC9X",
+          "weight": 0.004500000000000062
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "IPHI URJ11VBW89YD",
+          "ticker": "IPHI URJ11VBW89YD",
+          "weight": 0.004500000000000029
+        },
+        {
+          "sector": "Communication Services",
+          "sid": "JFAX RMLG7TXYB49X",
+          "ticker": "JFAX RMLG7TXYB49X",
+          "weight": 0.00681478301424203
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "JKHY R735QTJ8XC9X",
+          "ticker": "JKHY R735QTJ8XC9X",
+          "weight": 0.004500000000000001
+        },
+        {
+          "sector": "Health Care",
+          "sid": "JNJ R735QTJ8XC9X",
+          "ticker": "JNJ R735QTJ8XC9X",
+          "weight": 0.00450000000000002
+        },
+        {
+          "sector": "Health Care",
+          "sid": "LH R735QTJ8XC9X",
+          "ticker": "LH R735QTJ8XC9X",
+          "weight": 0.004500000000000046
+        },
+        {
+          "sector": "Industrials",
+          "sid": "LMT R735QTJ8XC9X",
+          "ticker": "LMT R735QTJ8XC9X",
+          "weight": 0.013799156693060425
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "sid": "MELI TV0AIPE7984L",
+          "ticker": "MELI TV0AIPE7984L",
+          "weight": 0.007000000000000041
+        },
+        {
+          "sector": "Industrials",
+          "sid": "MIDD R735QTJ8XC9X",
+          "ticker": "MIDD R735QTJ8XC9X",
+          "weight": 0.005645109556251939
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "MSFT R735QTJ8XC9X",
+          "ticker": "MSFT R735QTJ8XC9X",
+          "weight": 0.004500000000000001
+        },
+        {
+          "sector": "Financials",
+          "sid": "MXB TXNSVRVKOEP1",
+          "ticker": "MXB TXNSVRVKOEP1",
+          "weight": 0.05
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "MXL UL6LC6GQH8PX",
+          "ticker": "MXL UL6LC6GQH8PX",
+          "weight": 0.004500000000000005
+        },
+        {
+          "sector": "Industrials",
+          "sid": "MYRG U5U7JQ91JZOL",
+          "ticker": "MYRG U5U7JQ91JZOL",
+          "weight": 0.00564510955625194
+        },
+        {
+          "sector": "Financials",
+          "sid": "NOB R735QTJ8XC9X",
+          "ticker": "NOB R735QTJ8XC9X",
+          "weight": 0.04999999999999999
+        },
+        {
+          "sector": "Health Care",
+          "sid": "PDX R735QTJ8XC9X",
+          "ticker": "PDX R735QTJ8XC9X",
+          "weight": 0.004500000000000001
+        },
+        {
+          "sector": "Health Care",
+          "sid": "PFE R735QTJ8XC9X",
+          "ticker": "PFE R735QTJ8XC9X",
+          "weight": 0.004500000000000042
+        },
+        {
+          "sector": "Consumer Staples",
+          "sid": "PG R735QTJ8XC9X",
+          "ticker": "PG R735QTJ8XC9X",
+          "weight": 0.005
+        },
+        {
+          "sector": "Health Care",
+          "sid": "PRGO R735QTJ8XC9X",
+          "ticker": "PRGO R735QTJ8XC9X",
+          "weight": 0.004500000000000001
+        },
+        {
+          "sector": "Health Care",
+          "sid": "RESM R735QTJ8XC9X",
+          "ticker": "RESM R735QTJ8XC9X",
+          "weight": 0.010999999999999927
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "RHAT RN45PLW5RGBP",
+          "ticker": "RHAT RN45PLW5RGBP",
+          "weight": 0.004500000000000012
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "sid": "ROST R735QTJ8XC9X",
+          "ticker": "ROST R735QTJ8XC9X",
+          "weight": 0.04202629269077954
+        },
+        {
+          "sector": "Industrials",
+          "sid": "RTNB R735QTJ8XC9X",
+          "ticker": "RTNB R735QTJ8XC9X",
+          "weight": 0.005645109556251939
+        },
+        {
+          "sector": "Communication Services",
+          "sid": "SBC R735QTJ8XC9X",
+          "ticker": "SBC R735QTJ8XC9X",
+          "weight": 0.009086377352322681
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "sid": "SBUX R735QTJ8XC9X",
+          "ticker": "SBUX R735QTJ8XC9X",
+          "weight": 0.010754656356581098
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "SNPS R735QTJ8XC9X",
+          "ticker": "SNPS R735QTJ8XC9X",
+          "weight": 0.012499999999999845
+        },
+        {
+          "sector": "Multi-Sector ETF",
+          "sid": "SPY R735QTJ8XC9X",
+          "ticker": "SPY",
+          "weight": 0.3
+        },
+        {
+          "sector": "Health Care",
+          "sid": "STRL R735QTJ8XC9X",
+          "ticker": "STRL R735QTJ8XC9X",
+          "weight": 0.004500000000000001
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "TDSC R735QTJ8XC9X",
+          "ticker": "TDSC R735QTJ8XC9X",
+          "weight": 0.004500000000000001
+        },
+        {
+          "sector": "Health Care",
+          "sid": "TRL R735QTJ8XC9X",
+          "ticker": "TRL R735QTJ8XC9X",
+          "weight": 0.004500000000000001
+        },
+        {
+          "sector": "Industrials",
+          "sid": "TTC R735QTJ8XC9X",
+          "ticker": "TTC R735QTJ8XC9X",
+          "weight": 0.005645109556251939
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "TYL R735QTJ8XC9X",
+          "ticker": "TYL R735QTJ8XC9X",
+          "weight": 0.004500000000000031
+        },
+        {
+          "sector": "Health Care",
+          "sid": "UNH R735QTJ8XC9X",
+          "ticker": "UNH R735QTJ8XC9X",
+          "weight": 0.004500000000000043
+        },
+        {
+          "sector": "Financials",
+          "sid": "V U12VRGLO8PR9",
+          "ticker": "V U12VRGLO8PR9",
+          "weight": 0.04999999999999996
+        },
+        {
+          "sector": "Industrials",
+          "sid": "WAB R735QTJ8XC9X",
+          "ticker": "WAB R735QTJ8XC9X",
+          "weight": 0.005645109556252053
+        },
+        {
+          "sector": "Utilities",
+          "sid": "WEC R735QTJ8XC9X",
+          "ticker": "WEC R735QTJ8XC9X",
+          "weight": 0.013519078611154553
+        },
+        {
+          "sector": "Health Care",
+          "sid": "ZMH S6ZZPKTVDY05",
+          "ticker": "ZMH S6ZZPKTVDY05",
+          "weight": 0.004500000000000001
+        }
+      ]
+    },
+    {
+      "decision_date": "2017-10-31",
+      "known_at": "2017-10-31 13:19:00",
+      "holdings": [
+        {
+          "sector": "Information Technology",
+          "sid": "AAPL R735QTJ8XC9X",
+          "ticker": "AAPL R735QTJ8XC9X",
+          "weight": 0.0045000000000000205
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "ADBE R735QTJ8XC9X",
+          "ticker": "ADBE R735QTJ8XC9X",
+          "weight": 0.0045000000000000664
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "AMAT R735QTJ8XC9X",
+          "ticker": "AMAT R735QTJ8XC9X",
+          "weight": 0.004500000000000299
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "APH R735QTJ8XC9X",
+          "ticker": "APH R735QTJ8XC9X",
+          "weight": 0.004500000000000035
+        },
+        {
+          "sector": "Communication Services",
+          "sid": "ATVI R735QTJ8XC9X",
+          "ticker": "ATVI R735QTJ8XC9X",
+          "weight": 0.0045000000000000005
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "AVGO UEW4IOBWVPT1",
+          "ticker": "AVGO UEW4IOBWVPT1",
+          "weight": 0.004500000000000034
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "BR TRGAEJU9B59H",
+          "ticker": "BR TRGAEJU9B59H",
+          "weight": 0.004500000000000001
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "CAVM TS9TTCTBLS2T",
+          "ticker": "CAVM TS9TTCTBLS2T",
+          "weight": 0.00450000000000003
+        },
+        {
+          "sector": "Health Care",
+          "sid": "CERN R735QTJ8XC9X",
+          "ticker": "CERN R735QTJ8XC9X",
+          "weight": 0.004500000000000027
+        },
+        {
+          "sector": "Energy",
+          "sid": "CHV R735QTJ8XC9X",
+          "ticker": "CHV R735QTJ8XC9X",
+          "weight": 0.005000000000000006
+        },
+        {
+          "sector": "Financials",
+          "sid": "CMB R735QTJ8XC9X",
+          "ticker": "CMB R735QTJ8XC9X",
+          "weight": 0.04999999999999996
+        },
+        {
+          "sector": "Communication Services",
+          "sid": "CMCSA SJTSDFE19S9X",
+          "ticker": "CMCSA SJTSDFE19S9X",
+          "weight": 0.004500000000000023
+        },
+        {
+          "sector": "Health Care",
+          "sid": "COO R735QTJ8XC9X",
+          "ticker": "COO R735QTJ8XC9X",
+          "weight": 0.004500000000000001
+        },
+        {
+          "sector": "Industrials",
+          "sid": "CPRT R735QTJ8XC9X",
+          "ticker": "CPRT R735QTJ8XC9X",
+          "weight": 0.004500000000000063
+        },
+        {
+          "sector": "Industrials",
+          "sid": "CTAS R735QTJ8XC9X",
+          "ticker": "CTAS R735QTJ8XC9X",
+          "weight": 0.004500000000000049
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "sid": "CTRL VIQQUWAUCYN9",
+          "ticker": "CTRL VIQQUWAUCYN9",
+          "weight": 0.00450000000000021
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "CY R735QTJ8XC9X",
+          "ticker": "CY R735QTJ8XC9X",
+          "weight": 0.004500000000000001
+        },
+        {
+          "sector": "Utilities",
+          "sid": "DTE R735QTJ8XC9X",
+          "ticker": "DTE R735QTJ8XC9X",
+          "weight": 0.05
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "EEFT R735QTJ8XC9X",
+          "ticker": "EEFT R735QTJ8XC9X",
+          "weight": 0.004500000000000001
+        },
+        {
+          "sector": "Financials",
+          "sid": "FDS R735QTJ8XC9X",
+          "ticker": "FDS R735QTJ8XC9X",
+          "weight": 0.05
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "FTNT UHQJ0EDGU6HX",
+          "ticker": "FTNT UHQJ0EDGU6HX",
+          "weight": 0.004500000000000001
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "sid": "HAS R735QTJ8XC9X",
+          "ticker": "HAS R735QTJ8XC9X",
+          "weight": 0.0045000000000000465
+        },
+        {
+          "sector": "Industrials",
+          "sid": "HEI R735QTJ8XC9X",
+          "ticker": "HEI R735QTJ8XC9X",
+          "weight": 0.0045
+        },
+        {
+          "sector": "Utilities",
+          "sid": "HOU R735QTJ8XC9X",
+          "ticker": "HOU R735QTJ8XC9X",
+          "weight": 0.03516266707949627
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "INTU R735QTJ8XC9X",
+          "ticker": "INTU R735QTJ8XC9X",
+          "weight": 0.004500000000000018
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "ITRI R735QTJ8XC9X",
+          "ticker": "ITRI R735QTJ8XC9X",
+          "weight": 0.004500000000000001
+        },
+        {
+          "sector": "Health Care",
+          "sid": "JNJ R735QTJ8XC9X",
+          "ticker": "JNJ R735QTJ8XC9X",
+          "weight": 0.00799999999999998
+        },
+        {
+          "sector": "Health Care",
+          "sid": "LH R735QTJ8XC9X",
+          "ticker": "LH R735QTJ8XC9X",
+          "weight": 0.004500000000000023
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "LITEV W2FOQ7ODG679",
+          "ticker": "LITEV W2FOQ7ODG679",
+          "weight": 0.004500000000000001
+        },
+        {
+          "sector": "Industrials",
+          "sid": "LMT R735QTJ8XC9X",
+          "ticker": "LMT R735QTJ8XC9X",
+          "weight": 0.007500000000000123
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "LOGIY R735QTJ8XC9X",
+          "ticker": "LOGIY R735QTJ8XC9X",
+          "weight": 0.004500000000000027
+        },
+        {
+          "sector": "Financials",
+          "sid": "MA TIX2XDPLFR6T",
+          "ticker": "MA TIX2XDPLFR6T",
+          "weight": 0.049999999999999885
+        },
+        {
+          "sector": "Industrials",
+          "sid": "MIDD R735QTJ8XC9X",
+          "ticker": "MIDD R735QTJ8XC9X",
+          "weight": 0.0045
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "MKSI RJG7T2VJICTH",
+          "ticker": "MKSI RJG7T2VJICTH",
+          "weight": 0.00450000000000002
+        },
+        {
+          "sector": "Materials",
+          "sid": "MON RYZHQ6NEYVZ9",
+          "ticker": "MON RYZHQ6NEYVZ9",
+          "weight": 0.05
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "MSCC R735QTJ8XC9X",
+          "ticker": "MSCC R735QTJ8XC9X",
+          "weight": 0.004500000000000001
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "MSFT R735QTJ8XC9X",
+          "ticker": "MSFT R735QTJ8XC9X",
+          "weight": 0.004500000000000001
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "sid": "MTN R735QTJ8XC9X",
+          "ticker": "MTN R735QTJ8XC9X",
+          "weight": 0.004500000000000003
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "MU R735QTJ8XC9X",
+          "ticker": "MU R735QTJ8XC9X",
+          "weight": 0.00450000000000007
+        },
+        {
+          "sector": "Financials",
+          "sid": "NOB R735QTJ8XC9X",
+          "ticker": "NOB R735QTJ8XC9X",
+          "weight": 0.05
+        },
+        {
+          "sector": "Industrials",
+          "sid": "NOC R735QTJ8XC9X",
+          "ticker": "NOC R735QTJ8XC9X",
+          "weight": 0.004500000000000058
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "NTCT RN555P9BU7HH",
+          "ticker": "NTCT RN555P9BU7HH",
+          "weight": 0.004500000000000001
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "sid": "NVR R735QTJ8XC9X",
+          "ticker": "NVR R735QTJ8XC9X",
+          "weight": 0.007999999999999887
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "ORCL R735QTJ8XC9X",
+          "ticker": "ORCL R735QTJ8XC9X",
+          "weight": 0.004500000000000001
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "OTEXF R735QTJ8XC9X",
+          "ticker": "OTEXF R735QTJ8XC9X",
+          "weight": 0.017000000000000258
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "sid": "PCLN RJG7T2VJICTH",
+          "ticker": "PCLN RJG7T2VJICTH",
+          "weight": 0.004500000000000003
+        },
+        {
+          "sector": "Health Care",
+          "sid": "PFE R735QTJ8XC9X",
+          "ticker": "PFE R735QTJ8XC9X",
+          "weight": 0.004500000000000056
+        },
+        {
+          "sector": "Consumer Staples",
+          "sid": "PG R735QTJ8XC9X",
+          "ticker": "PG R735QTJ8XC9X",
+          "weight": 0.01483733292050388
+        },
+        {
+          "sector": "Real Estate",
+          "sid": "PSA R735QTJ8XC9X",
+          "ticker": "PSA R735QTJ8XC9X",
+          "weight": 0.05
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "sid": "ROST R735QTJ8XC9X",
+          "ticker": "ROST R735QTJ8XC9X",
+          "weight": 0.004500000000000003
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "sid": "SBUX R735QTJ8XC9X",
+          "ticker": "SBUX R735QTJ8XC9X",
+          "weight": 0.004500000000000032
+        },
+        {
+          "sector": "Communication Services",
+          "sid": "SNI U3XA96N876G5",
+          "ticker": "SNI U3XA96N876G5",
+          "weight": 0.006499999999999874
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "SNPS R735QTJ8XC9X",
+          "ticker": "SNPS R735QTJ8XC9X",
+          "weight": 0.004500000000000001
+        },
+        {
+          "sector": "Multi-Sector ETF",
+          "sid": "SPY R735QTJ8XC9X",
+          "ticker": "SPY",
+          "weight": 0.3
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "ST UKTSIYPJHFMT",
+          "ticker": "ST UKTSIYPJHFMT",
+          "weight": 0.004500000000000001
+        },
+        {
+          "sector": "Health Care",
+          "sid": "SYK R735QTJ8XC9X",
+          "ticker": "SYK R735QTJ8XC9X",
+          "weight": 0.004500000000000057
+        },
+        {
+          "sector": "Health Care",
+          "sid": "TMO R735QTJ8XC9X",
+          "ticker": "TMO R735QTJ8XC9X",
+          "weight": 0.004500000000000011
+        },
+        {
+          "sector": "Communication Services",
+          "sid": "TTWO R735QTJ8XC9X",
+          "ticker": "TTWO R735QTJ8XC9X",
+          "weight": 0.004500000000000121
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "TYL R735QTJ8XC9X",
+          "ticker": "TYL R735QTJ8XC9X",
+          "weight": 0.004500000000000056
+        },
+        {
+          "sector": "Financials",
+          "sid": "V U12VRGLO8PR9",
+          "ticker": "V U12VRGLO8PR9",
+          "weight": 0.05
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "WDC R735QTJ8XC9X",
+          "ticker": "WDC R735QTJ8XC9X",
+          "weight": 0.004500000000000001
+        }
+      ]
+    },
+    {
+      "decision_date": "2018-10-31",
+      "known_at": "2018-10-31 13:26:00",
+      "holdings": [
+        {
+          "sector": "Information Technology",
+          "sid": "AAPL R735QTJ8XC9X",
+          "ticker": "AAPL R735QTJ8XC9X",
+          "weight": 0.0045000000000000005
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "ACN S6HA7SVNXLYD",
+          "ticker": "ACN S6HA7SVNXLYD",
+          "weight": 0.0045000000000000005
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "ADBE R735QTJ8XC9X",
+          "ticker": "ADBE R735QTJ8XC9X",
+          "weight": 0.0045000000000000005
+        },
+        {
+          "sector": "Financials",
+          "sid": "AJG R735QTJ8XC9X",
+          "ticker": "AJG R735QTJ8XC9X",
+          "weight": 0.004500000000000001
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "AKAM RP9Y0ZSHT205",
+          "ticker": "AKAM RP9Y0ZSHT205",
+          "weight": 0.004500000000000036
+        },
+        {
+          "sector": "Industrials",
+          "sid": "ALK R735QTJ8XC9X",
+          "ticker": "ALK R735QTJ8XC9X",
+          "weight": 0.004500000000000002
+        },
+        {
+          "sector": "Industrials",
+          "sid": "AME R735QTJ8XC9X",
+          "ticker": "AME R735QTJ8XC9X",
+          "weight": 0.004500000000000002
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "sid": "AMZN R735QTJ8XC9X",
+          "ticker": "AMZN R735QTJ8XC9X",
+          "weight": 0.007000000000000008
+        },
+        {
+          "sector": "Communication Services",
+          "sid": "BEL R735QTJ8XC9X",
+          "ticker": "BEL R735QTJ8XC9X",
+          "weight": 0.0294188625527273
+        },
+        {
+          "sector": "Consumer Staples",
+          "sid": "CHD R735QTJ8XC9X",
+          "ticker": "CHD R735QTJ8XC9X",
+          "weight": 0.05
+        },
+        {
+          "sector": "Financials",
+          "sid": "CMB R735QTJ8XC9X",
+          "ticker": "CMB R735QTJ8XC9X",
+          "weight": 0.004500000000000001
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "sid": "CMG TFNWQ96IBZ39",
+          "ticker": "CMG TFNWQ96IBZ39",
+          "weight": 0.019432201590824427
+        },
+        {
+          "sector": "Utilities",
+          "sid": "CMS R735QTJ8XC9X",
+          "ticker": "CMS R735QTJ8XC9X",
+          "weight": 0.04322786215759596
+        },
+        {
+          "sector": "Industrials",
+          "sid": "COL S60JM7NSMS85",
+          "ticker": "COL S60JM7NSMS85",
+          "weight": 0.004500000000000002
+        },
+        {
+          "sector": "Health Care",
+          "sid": "COO R735QTJ8XC9X",
+          "ticker": "COO R735QTJ8XC9X",
+          "weight": 0.007
+        },
+        {
+          "sector": "Industrials",
+          "sid": "CTAS R735QTJ8XC9X",
+          "ticker": "CTAS R735QTJ8XC9X",
+          "weight": 0.004500000000000002
+        },
+        {
+          "sector": "Health Care",
+          "sid": "DHR R735QTJ8XC9X",
+          "ticker": "DHR R735QTJ8XC9X",
+          "weight": 0.007
+        },
+        {
+          "sector": "Utilities",
+          "sid": "DTE R735QTJ8XC9X",
+          "ticker": "DTE R735QTJ8XC9X",
+          "weight": 0.03316461185504976
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "EEFT R735QTJ8XC9X",
+          "ticker": "EEFT R735QTJ8XC9X",
+          "weight": 0.0045000000000000005
+        },
+        {
+          "sector": "Consumer Staples",
+          "sid": "EL R735QTJ8XC9X",
+          "ticker": "EL R735QTJ8XC9X",
+          "weight": 0.04999999999999992
+        },
+        {
+          "sector": "Industrials",
+          "sid": "ENS T0RA3ATIMSMD",
+          "ticker": "ENS T0RA3ATIMSMD",
+          "weight": 0.004500000000000002
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "ESE R735QTJ8XC9X",
+          "ticker": "ESE R735QTJ8XC9X",
+          "weight": 0.004500000000000015
+        },
+        {
+          "sector": "Health Care",
+          "sid": "EW RTKJ7O7ZTI79",
+          "ticker": "EW RTKJ7O7ZTI79",
+          "weight": 0.007
+        },
+        {
+          "sector": "Financials",
+          "sid": "FDS R735QTJ8XC9X",
+          "ticker": "FDS R735QTJ8XC9X",
+          "weight": 0.004500000000000041
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "FLT USGI91RMTXET",
+          "ticker": "FLT USGI91RMTXET",
+          "weight": 0.004500000000000022
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "FTNT UHQJ0EDGU6HX",
+          "ticker": "FTNT UHQJ0EDGU6HX",
+          "weight": 0.004500000000000021
+        },
+        {
+          "sector": "Industrials",
+          "sid": "GGG R735QTJ8XC9X",
+          "ticker": "GGG R735QTJ8XC9X",
+          "weight": 0.004500000000000022
+        },
+        {
+          "sector": "Industrials",
+          "sid": "HEI R735QTJ8XC9X",
+          "ticker": "HEI R735QTJ8XC9X",
+          "weight": 0.00450000000000003
+        },
+        {
+          "sector": "Industrials",
+          "sid": "IEX R735QTJ8XC9X",
+          "ticker": "IEX R735QTJ8XC9X",
+          "weight": 0.004500000000000103
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "INTU R735QTJ8XC9X",
+          "ticker": "INTU R735QTJ8XC9X",
+          "weight": 0.004500000000000058
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "IPHI URJ11VBW89YD",
+          "ticker": "IPHI URJ11VBW89YD",
+          "weight": 0.004500000000000131
+        },
+        {
+          "sector": "Communication Services",
+          "sid": "JFAX RMLG7TXYB49X",
+          "ticker": "JFAX RMLG7TXYB49X",
+          "weight": 0.007
+        },
+        {
+          "sector": "Health Care",
+          "sid": "JNJ R735QTJ8XC9X",
+          "ticker": "JNJ R735QTJ8XC9X",
+          "weight": 0.04315669543630703
+        },
+        {
+          "sector": "Health Care",
+          "sid": "LH R735QTJ8XC9X",
+          "ticker": "LH R735QTJ8XC9X",
+          "weight": 0.007
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "LOGIY R735QTJ8XC9X",
+          "ticker": "LOGIY R735QTJ8XC9X",
+          "weight": 0.004500000000000017
+        },
+        {
+          "sector": "Materials",
+          "sid": "LYB UQRGJ93635GL",
+          "ticker": "LYB UQRGJ93635GL",
+          "weight": 0.04999999999999998
+        },
+        {
+          "sector": "Financials",
+          "sid": "MA TIX2XDPLFR6T",
+          "ticker": "MA TIX2XDPLFR6T",
+          "weight": 0.004500000000000077
+        },
+        {
+          "sector": "Financials",
+          "sid": "MORN T8C0X759TS2T",
+          "ticker": "MORN T8C0X759TS2T",
+          "weight": 0.00799999999999998
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "MPWR T3TK5RSF7ALH",
+          "ticker": "MPWR T3TK5RSF7ALH",
+          "weight": 0.004500000000000108
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "MSFT R735QTJ8XC9X",
+          "ticker": "MSFT R735QTJ8XC9X",
+          "weight": 0.0045000000000000005
+        },
+        {
+          "sector": "Financials",
+          "sid": "NOB R735QTJ8XC9X",
+          "ticker": "NOB R735QTJ8XC9X",
+          "weight": 0.004500000000000015
+        },
+        {
+          "sector": "Industrials",
+          "sid": "NOC R735QTJ8XC9X",
+          "ticker": "NOC R735QTJ8XC9X",
+          "weight": 0.009500000000000038
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "sid": "NVR R735QTJ8XC9X",
+          "ticker": "NVR R735QTJ8XC9X",
+          "weight": 0.011599766407495703
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "ONNN RU95E0D7QD7P",
+          "ticker": "ONNN RU95E0D7QD7P",
+          "weight": 0.004500000000000031
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "OTEXF R735QTJ8XC9X",
+          "ticker": "OTEXF R735QTJ8XC9X",
+          "weight": 0.016000000000000014
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "PANL R735QTJ8XC9X",
+          "ticker": "PANL R735QTJ8XC9X",
+          "weight": 0.0045000000000000135
+        },
+        {
+          "sector": "Health Care",
+          "sid": "PFE R735QTJ8XC9X",
+          "ticker": "PFE R735QTJ8XC9X",
+          "weight": 0.007000000000000012
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "PSTG W4IIPBH79IED",
+          "ticker": "PSTG W4IIPBH79IED",
+          "weight": 0.0045000000000000005
+        },
+        {
+          "sector": "Health Care",
+          "sid": "RESM R735QTJ8XC9X",
+          "ticker": "RESM R735QTJ8XC9X",
+          "weight": 0.0070000000000000175
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "ROP R735QTJ8XC9X",
+          "ticker": "ROP R735QTJ8XC9X",
+          "weight": 0.004500000000000092
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "sid": "ROST R735QTJ8XC9X",
+          "ticker": "ROST R735QTJ8XC9X",
+          "weight": 0.007000000000000042
+        },
+        {
+          "sector": "Industrials",
+          "sid": "SNA R735QTJ8XC9X",
+          "ticker": "SNA R735QTJ8XC9X",
+          "weight": 0.004500000000000002
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "SNPS R735QTJ8XC9X",
+          "ticker": "SNPS R735QTJ8XC9X",
+          "weight": 0.004500000000000037
+        },
+        {
+          "sector": "Multi-Sector ETF",
+          "sid": "SPY R735QTJ8XC9X",
+          "ticker": "SPY",
+          "weight": 0.3
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "TDY RQ5GBZHW9751",
+          "ticker": "TDY RQ5GBZHW9751",
+          "weight": 0.004500000000000014
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "sid": "TJX R735QTJ8XC9X",
+          "ticker": "TJX R735QTJ8XC9X",
+          "weight": 0.05
+        },
+        {
+          "sector": "Health Care",
+          "sid": "TMO R735QTJ8XC9X",
+          "ticker": "TMO R735QTJ8XC9X",
+          "weight": 0.007
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "TSS R735QTJ8XC9X",
+          "ticker": "TSS R735QTJ8XC9X",
+          "weight": 0.0045000000000000005
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "TYL R735QTJ8XC9X",
+          "ticker": "TYL R735QTJ8XC9X",
+          "weight": 0.0045000000000000005
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "UBNT V0QUPDLS0J1H",
+          "ticker": "UBNT V0QUPDLS0J1H",
+          "weight": 0.0045000000000000005
+        },
+        {
+          "sector": "Financials",
+          "sid": "V U12VRGLO8PR9",
+          "ticker": "V U12VRGLO8PR9",
+          "weight": 0.004500000000000016
+        },
+        {
+          "sector": "Materials",
+          "sid": "WLK T133GF7JJUJP",
+          "ticker": "WLK T133GF7JJUJP",
+          "weight": 0.05
+        }
+      ]
+    },
+    {
+      "decision_date": "2019-10-31",
+      "known_at": "2019-10-31 13:35:00",
+      "holdings": [
+        {
+          "sector": "Information Technology",
+          "sid": "AAPL R735QTJ8XC9X",
+          "ticker": "AAPL R735QTJ8XC9X",
+          "weight": 0.0045000000000000005
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "ADBE R735QTJ8XC9X",
+          "ticker": "ADBE R735QTJ8XC9X",
+          "weight": 0.004500000000000051
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "ADI R735QTJ8XC9X",
+          "ticker": "ADI R735QTJ8XC9X",
+          "weight": 0.004500000000000004
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "AKAM RP9Y0ZSHT205",
+          "ticker": "AKAM RP9Y0ZSHT205",
+          "weight": 0.004500000000000008
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "AMAT R735QTJ8XC9X",
+          "ticker": "AMAT R735QTJ8XC9X",
+          "weight": 0.004500000000000102
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "sid": "AMZN R735QTJ8XC9X",
+          "ticker": "AMZN R735QTJ8XC9X",
+          "weight": 0.007000000000000023
+        },
+        {
+          "sector": "Materials",
+          "sid": "APD R735QTJ8XC9X",
+          "ticker": "APD R735QTJ8XC9X",
+          "weight": 0.009293707925068128
+        },
+        {
+          "sector": "Utilities",
+          "sid": "ATO R735QTJ8XC9X",
+          "ticker": "ATO R735QTJ8XC9X",
+          "weight": 0.05
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "CACI R735QTJ8XC9X",
+          "ticker": "CACI R735QTJ8XC9X",
+          "weight": 0.0045000000000000985
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "CDN R735QTJ8XC9X",
+          "ticker": "CDN R735QTJ8XC9X",
+          "weight": 0.0045000000000000005
+        },
+        {
+          "sector": "Financials",
+          "sid": "CMB R735QTJ8XC9X",
+          "ticker": "CMB R735QTJ8XC9X",
+          "weight": 0.007
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "sid": "CMG TFNWQ96IBZ39",
+          "ticker": "CMG TFNWQ96IBZ39",
+          "weight": 0.007533646840667596
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "COUP WEHWVFZT6VZ9",
+          "ticker": "COUP WEHWVFZT6VZ9",
+          "weight": 0.004500000000000059
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "CRM SZQUJUA9SVOL",
+          "ticker": "CRM SZQUJUA9SVOL",
+          "weight": 0.004500000000000026
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "CY R735QTJ8XC9X",
+          "ticker": "CY R735QTJ8XC9X",
+          "weight": 0.004500000000000034
+        },
+        {
+          "sector": "Health Care",
+          "sid": "DHR R735QTJ8XC9X",
+          "ticker": "DHR R735QTJ8XC9X",
+          "weight": 0.007000000000000029
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "DIO R735QTJ8XC9X",
+          "ticker": "DIO R735QTJ8XC9X",
+          "weight": 0.0045000000000000005
+        },
+        {
+          "sector": "Communication Services",
+          "sid": "DIS R735QTJ8XC9X",
+          "ticker": "DIS R735QTJ8XC9X",
+          "weight": 0.005500000000000023
+        },
+        {
+          "sector": "Consumer Staples",
+          "sid": "EL R735QTJ8XC9X",
+          "ticker": "EL R735QTJ8XC9X",
+          "weight": 0.007
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "EVBG WDY7XKOFNSRP",
+          "ticker": "EVBG WDY7XKOFNSRP",
+          "weight": 0.0045000000000000005
+        },
+        {
+          "sector": "Health Care",
+          "sid": "EW RTKJ7O7ZTI79",
+          "ticker": "EW RTKJ7O7ZTI79",
+          "weight": 0.007000000000000052
+        },
+        {
+          "sector": "Industrials",
+          "sid": "EXPD R735QTJ8XC9X",
+          "ticker": "EXPD R735QTJ8XC9X",
+          "weight": 0.026566845832983445
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "FLT USGI91RMTXET",
+          "ticker": "FLT USGI91RMTXET",
+          "weight": 0.009985833385120962
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "FTNT UHQJ0EDGU6HX",
+          "ticker": "FTNT UHQJ0EDGU6HX",
+          "weight": 0.0045000000000000534
+        },
+        {
+          "sector": "Industrials",
+          "sid": "GGG R735QTJ8XC9X",
+          "ticker": "GGG R735QTJ8XC9X",
+          "weight": 0.007000000000000154
+        },
+        {
+          "sector": "Industrials",
+          "sid": "HRS R735QTJ8XC9X",
+          "ticker": "HRS R735QTJ8XC9X",
+          "weight": 0.04999999999999997
+        },
+        {
+          "sector": "Industrials",
+          "sid": "HXL R735QTJ8XC9X",
+          "ticker": "HXL R735QTJ8XC9X",
+          "weight": 0.007
+        },
+        {
+          "sector": "Health Care",
+          "sid": "IDPH R735QTJ8XC9X",
+          "ticker": "IDPH R735QTJ8XC9X",
+          "weight": 0.007
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "INTC R735QTJ8XC9X",
+          "ticker": "INTC R735QTJ8XC9X",
+          "weight": 0.004500000000000035
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "INTU R735QTJ8XC9X",
+          "ticker": "INTU R735QTJ8XC9X",
+          "weight": 0.0045000000000000005
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "ITRI R735QTJ8XC9X",
+          "ticker": "ITRI R735QTJ8XC9X",
+          "weight": 0.0045000000000000005
+        },
+        {
+          "sector": "Health Care",
+          "sid": "JNJ R735QTJ8XC9X",
+          "ticker": "JNJ R735QTJ8XC9X",
+          "weight": 0.012616034571092241
+        },
+        {
+          "sector": "Industrials",
+          "sid": "LMT R735QTJ8XC9X",
+          "ticker": "LMT R735QTJ8XC9X",
+          "weight": 0.04999999999999998
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "LOGIY R735QTJ8XC9X",
+          "ticker": "LOGIY R735QTJ8XC9X",
+          "weight": 0.0045000000000000005
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "LSCC R735QTJ8XC9X",
+          "ticker": "LSCC R735QTJ8XC9X",
+          "weight": 0.0045000000000000005
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "sid": "LULU TUPGLODCEXD1",
+          "ticker": "LULU TUPGLODCEXD1",
+          "weight": 0.007000000000000133
+        },
+        {
+          "sector": "Financials",
+          "sid": "MA TIX2XDPLFR6T",
+          "ticker": "MA TIX2XDPLFR6T",
+          "weight": 0.007000000000000072
+        },
+        {
+          "sector": "Financials",
+          "sid": "MORN T8C0X759TS2T",
+          "ticker": "MORN T8C0X759TS2T",
+          "weight": 0.02347567827175942
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "MSFT R735QTJ8XC9X",
+          "ticker": "MSFT R735QTJ8XC9X",
+          "weight": 0.0045000000000000005
+        },
+        {
+          "sector": "Industrials",
+          "sid": "NDSN R735QTJ8XC9X",
+          "ticker": "NDSN R735QTJ8XC9X",
+          "weight": 0.007000000000000174
+        },
+        {
+          "sector": "Materials",
+          "sid": "NUE R735QTJ8XC9X",
+          "ticker": "NUE R735QTJ8XC9X",
+          "weight": 0.007
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "sid": "NVR R735QTJ8XC9X",
+          "ticker": "NVR R735QTJ8XC9X",
+          "weight": 0.007
+        },
+        {
+          "sector": "Financials",
+          "sid": "PBR R735QTJ8XC9X",
+          "ticker": "PBR R735QTJ8XC9X",
+          "weight": 0.041619896048197276
+        },
+        {
+          "sector": "Consumer Staples",
+          "sid": "PG R735QTJ8XC9X",
+          "ticker": "PG R735QTJ8XC9X",
+          "weight": 0.0499999999999999
+        },
+        {
+          "sector": "Industrials",
+          "sid": "RHI R735QTJ8XC9X",
+          "ticker": "RHI R735QTJ8XC9X",
+          "weight": 0.007
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "sid": "ROL R735QTJ8XC9X",
+          "ticker": "ROL R735QTJ8XC9X",
+          "weight": 0.012060117123506608
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "ROP R735QTJ8XC9X",
+          "ticker": "ROP R735QTJ8XC9X",
+          "weight": 0.0045000000000000005
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "SEDG VZ6IJ35ACE3P",
+          "ticker": "SEDG VZ6IJ35ACE3P",
+          "weight": 0.0045000000000000005
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "SNPS R735QTJ8XC9X",
+          "ticker": "SNPS R735QTJ8XC9X",
+          "weight": 0.0045000000000000005
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "SNX STZ3843NNOTH",
+          "ticker": "SNX STZ3843NNOTH",
+          "weight": 0.004500000000000061
+        },
+        {
+          "sector": "Multi-Sector ETF",
+          "sid": "SPY R735QTJ8XC9X",
+          "ticker": "SPY",
+          "weight": 0.3
+        },
+        {
+          "sector": "Health Care",
+          "sid": "SYK R735QTJ8XC9X",
+          "ticker": "SYK R735QTJ8XC9X",
+          "weight": 0.007000000000000037
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "TDY RQ5GBZHW9751",
+          "ticker": "TDY RQ5GBZHW9751",
+          "weight": 0.004500000000000041
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "sid": "TJX R735QTJ8XC9X",
+          "ticker": "TJX R735QTJ8XC9X",
+          "weight": 0.007
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "sid": "TOL R735QTJ8XC9X",
+          "ticker": "TOL R735QTJ8XC9X",
+          "weight": 0.007
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "TYL R735QTJ8XC9X",
+          "ticker": "TYL R735QTJ8XC9X",
+          "weight": 0.00450000000000001
+        },
+        {
+          "sector": "Financials",
+          "sid": "V U12VRGLO8PR9",
+          "ticker": "V U12VRGLO8PR9",
+          "weight": 0.007
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "VSAT R735QTJ8XC9X",
+          "ticker": "VSAT R735QTJ8XC9X",
+          "weight": 0.012514166614879054
+        },
+        {
+          "sector": "Consumer Staples",
+          "sid": "WMT R735QTJ8XC9X",
+          "ticker": "WMT R735QTJ8XC9X",
+          "weight": 0.0458340733867247
+        },
+        {
+          "sector": "Utilities",
+          "sid": "WR R735QTJ8XC9X",
+          "ticker": "WR R735QTJ8XC9X",
+          "weight": 0.049999999999999996
+        },
+        {
+          "sector": "Communication Services",
+          "sid": "WWFE RP03K24T1IED",
+          "ticker": "WWFE RP03K24T1IED",
+          "weight": 0.0045000000000000005
+        }
+      ]
+    },
+    {
+      "decision_date": "2020-10-30",
+      "known_at": "2020-10-30 13:49:00",
+      "holdings": [
+        {
+          "sector": "Information Technology",
+          "sid": "AAPL R735QTJ8XC9X",
+          "ticker": "AAPL R735QTJ8XC9X",
+          "weight": 0.005971559757548568
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "ADBE R735QTJ8XC9X",
+          "ticker": "ADBE R735QTJ8XC9X",
+          "weight": 0.005971559757548568
+        },
+        {
+          "sector": "Health Care",
+          "sid": "ALGN S1PYFJ8AMC11",
+          "ticker": "ALGN S1PYFJ8AMC11",
+          "weight": 0.00688060261590915
+        },
+        {
+          "sector": "Health Care",
+          "sid": "AMED R735QTJ8XC9X",
+          "ticker": "AMED R735QTJ8XC9X",
+          "weight": 0.00688060261590915
+        },
+        {
+          "sector": "Industrials",
+          "sid": "AMSC R735QTJ8XC9X",
+          "ticker": "AMSC R735QTJ8XC9X",
+          "weight": 0.007
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "sid": "AMZN R735QTJ8XC9X",
+          "ticker": "AMZN R735QTJ8XC9X",
+          "weight": 0.02051315442028853
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "AVGO UEW4IOBWVPT1",
+          "ticker": "AVGO UEW4IOBWVPT1",
+          "weight": 0.005971559757548568
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "AVLR WVDFP4OYEE05",
+          "ticker": "AVLR WVDFP4OYEE05",
+          "weight": 0.005971559757548592
+        },
+        {
+          "sector": "Industrials",
+          "sid": "BIN UD72SVNG4XUT",
+          "ticker": "BIN UD72SVNG4XUT",
+          "weight": 0.05
+        },
+        {
+          "sector": "Health Care",
+          "sid": "BMY R735QTJ8XC9X",
+          "ticker": "BMY R735QTJ8XC9X",
+          "weight": 0.006880602615909418
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "CACI R735QTJ8XC9X",
+          "ticker": "CACI R735QTJ8XC9X",
+          "weight": 0.005971559757548568
+        },
+        {
+          "sector": "Health Care",
+          "sid": "CHE R735QTJ8XC9X",
+          "ticker": "CHE R735QTJ8XC9X",
+          "weight": 0.006880602615909188
+        },
+        {
+          "sector": "Communication Services",
+          "sid": "CMCSA SJTSDFE19S9X",
+          "ticker": "CMCSA SJTSDFE19S9X",
+          "weight": 0.005500000000000044
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "sid": "COLM R9DVAO9FCPR9",
+          "ticker": "COLM R9DVAO9FCPR9",
+          "weight": 0.02741485304765312
+        },
+        {
+          "sector": "Health Care",
+          "sid": "CRL RVSAF8UO0M79",
+          "ticker": "CRL RVSAF8UO0M79",
+          "weight": 0.00688060261590915
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "CRM SZQUJUA9SVOL",
+          "ticker": "CRM SZQUJUA9SVOL",
+          "weight": 0.0059715597575486935
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "EVBG WDY7XKOFNSRP",
+          "ticker": "EVBG WDY7XKOFNSRP",
+          "weight": 0.005971559757548568
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "FSLR TNQDLU3AWJFP",
+          "ticker": "FSLR TNQDLU3AWJFP",
+          "weight": 0.005971559757548669
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "FTNT UHQJ0EDGU6HX",
+          "ticker": "FTNT UHQJ0EDGU6HX",
+          "weight": 0.005971559757548629
+        },
+        {
+          "sector": "Industrials",
+          "sid": "GNRC UK280CGTCB51",
+          "ticker": "GNRC UK280CGTCB51",
+          "weight": 0.007
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "IPHI URJ11VBW89YD",
+          "ticker": "IPHI URJ11VBW89YD",
+          "weight": 0.005971559757548628
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "JKHY R735QTJ8XC9X",
+          "ticker": "JKHY R735QTJ8XC9X",
+          "weight": 0.022559225750738574
+        },
+        {
+          "sector": "Health Care",
+          "sid": "JNJ R735QTJ8XC9X",
+          "ticker": "JNJ R735QTJ8XC9X",
+          "weight": 0.014525716633585753
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "KLAC R735QTJ8XC9X",
+          "ticker": "KLAC R735QTJ8XC9X",
+          "weight": 0.005971559757548583
+        },
+        {
+          "sector": "Industrials",
+          "sid": "LMT R735QTJ8XC9X",
+          "ticker": "LMT R735QTJ8XC9X",
+          "weight": 0.007
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "sid": "LULU TUPGLODCEXD1",
+          "ticker": "LULU TUPGLODCEXD1",
+          "weight": 0.007000000000000125
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "MANH RA4GD74ZF339",
+          "ticker": "MANH RA4GD74ZF339",
+          "weight": 0.005971559757548689
+        },
+        {
+          "sector": "Materials",
+          "sid": "MLM R735QTJ8XC9X",
+          "ticker": "MLM R735QTJ8XC9X",
+          "weight": 0.004500000000000132
+        },
+        {
+          "sector": "Financials",
+          "sid": "MORN T8C0X759TS2T",
+          "ticker": "MORN T8C0X759TS2T",
+          "weight": 0.006000000000000157
+        },
+        {
+          "sector": "Health Care",
+          "sid": "MRK R735QTJ8XC9X",
+          "ticker": "MRK R735QTJ8XC9X",
+          "weight": 0.00688060261590915
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "MSFT R735QTJ8XC9X",
+          "ticker": "MSFT R735QTJ8XC9X",
+          "weight": 0.005971559757548597
+        },
+        {
+          "sector": "Industrials",
+          "sid": "MYRG U5U7JQ91JZOL",
+          "ticker": "MYRG U5U7JQ91JZOL",
+          "weight": 0.007
+        },
+        {
+          "sector": "Industrials",
+          "sid": "NOC R735QTJ8XC9X",
+          "ticker": "NOC R735QTJ8XC9X",
+          "weight": 0.007
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "NVDA RHM8UTD8DT2D",
+          "ticker": "NVDA RHM8UTD8DT2D",
+          "weight": 0.005971559757548568
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "OTEXF R735QTJ8XC9X",
+          "ticker": "OTEXF R735QTJ8XC9X",
+          "weight": 0.005971559757548899
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "PANL R735QTJ8XC9X",
+          "ticker": "PANL R735QTJ8XC9X",
+          "weight": 0.005971559757548646
+        },
+        {
+          "sector": "Financials",
+          "sid": "PBR R735QTJ8XC9X",
+          "ticker": "PBR R735QTJ8XC9X",
+          "weight": 0.0045
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "PFPT V5WY71QOH4DH",
+          "ticker": "PFPT V5WY71QOH4DH",
+          "weight": 0.005971559757548568
+        },
+        {
+          "sector": "Consumer Staples",
+          "sid": "PG R735QTJ8XC9X",
+          "ticker": "PG R735QTJ8XC9X",
+          "weight": 0.05
+        },
+        {
+          "sector": "Materials",
+          "sid": "PX R735QTJ8XC9X",
+          "ticker": "PX R735QTJ8XC9X",
+          "weight": 0.005499999999999869
+        },
+        {
+          "sector": "Health Care",
+          "sid": "RESM R735QTJ8XC9X",
+          "ticker": "RESM R735QTJ8XC9X",
+          "weight": 0.0068806026159091566
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "sid": "ROL R735QTJ8XC9X",
+          "ticker": "ROL R735QTJ8XC9X",
+          "weight": 0.05
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "RP UP1FDD1J9MCL",
+          "ticker": "RP UP1FDD1J9MCL",
+          "weight": 0.005971559757548845
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "SNPS R735QTJ8XC9X",
+          "ticker": "SNPS R735QTJ8XC9X",
+          "weight": 0.005971559757548568
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "SNX STZ3843NNOTH",
+          "ticker": "SNX STZ3843NNOTH",
+          "weight": 0.005971559757548568
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "SPWR TDQZFPKOZ5UT",
+          "ticker": "SPWR TDQZFPKOZ5UT",
+          "weight": 0.005971559757548763
+        },
+        {
+          "sector": "Multi-Sector ETF",
+          "sid": "SPY R735QTJ8XC9X",
+          "ticker": "SPY",
+          "weight": 0.3
+        },
+        {
+          "sector": "Health Care",
+          "sid": "STRL R735QTJ8XC9X",
+          "ticker": "STRL R735QTJ8XC9X",
+          "weight": 0.0068806026159093855
+        },
+        {
+          "sector": "Health Care",
+          "sid": "SYK R735QTJ8XC9X",
+          "ticker": "SYK R735QTJ8XC9X",
+          "weight": 0.006880602615909264
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "TDY RQ5GBZHW9751",
+          "ticker": "TDY RQ5GBZHW9751",
+          "weight": 0.005971559757548607
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "sid": "TSLA UNU3P8Y3WFAD",
+          "ticker": "TSLA UNU3P8Y3WFAD",
+          "weight": 0.007
+        },
+        {
+          "sector": "Industrials",
+          "sid": "TTC R735QTJ8XC9X",
+          "ticker": "TTC R735QTJ8XC9X",
+          "weight": 0.018744192423385778
+        },
+        {
+          "sector": "Communication Services",
+          "sid": "TTWO R735QTJ8XC9X",
+          "ticker": "TTWO R735QTJ8XC9X",
+          "weight": 0.0045000000000000005
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "TYL R735QTJ8XC9X",
+          "ticker": "TYL R735QTJ8XC9X",
+          "weight": 0.005971559757548608
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "sid": "ULTA TX34HT712KBP",
+          "ticker": "ULTA TX34HT712KBP",
+          "weight": 0.007000000000000076
+        },
+        {
+          "sector": "Financials",
+          "sid": "V U12VRGLO8PR9",
+          "ticker": "V U12VRGLO8PR9",
+          "weight": 0.004500000000000048
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "VMW TV48B2UVK8RP",
+          "ticker": "VMW TV48B2UVK8RP",
+          "weight": 0.00597155975754867
+        },
+        {
+          "sector": "Consumer Staples",
+          "sid": "WMT R735QTJ8XC9X",
+          "ticker": "WMT R735QTJ8XC9X",
+          "weight": 0.04999999999999993
+        },
+        {
+          "sector": "Utilities",
+          "sid": "WPH R735QTJ8XC9X",
+          "ticker": "WPH R735QTJ8XC9X",
+          "weight": 0.05
+        },
+        {
+          "sector": "Utilities",
+          "sid": "WR R735QTJ8XC9X",
+          "ticker": "WR R735QTJ8XC9X",
+          "weight": 0.04999999999999999
+        }
+      ]
+    },
+    {
+      "decision_date": "2021-10-29",
+      "known_at": "2021-10-29 14:26:00",
+      "holdings": [
+        {
+          "sector": "Information Technology",
+          "sid": "AAPL R735QTJ8XC9X",
+          "ticker": "AAPL R735QTJ8XC9X",
+          "weight": 0.004500000000000074
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "ACN S6HA7SVNXLYD",
+          "ticker": "ACN S6HA7SVNXLYD",
+          "weight": 0.006076735845919545
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "ADBE R735QTJ8XC9X",
+          "ticker": "ADBE R735QTJ8XC9X",
+          "weight": 0.004500000000000014
+        },
+        {
+          "sector": "Utilities",
+          "sid": "AEE R735QTJ8XC9X",
+          "ticker": "AEE R735QTJ8XC9X",
+          "weight": 0.041457144299021094
+        },
+        {
+          "sector": "Industrials",
+          "sid": "AEIS R735QTJ8XC9X",
+          "ticker": "AEIS R735QTJ8XC9X",
+          "weight": 0.006414744460581267
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "AMAT R735QTJ8XC9X",
+          "ticker": "AMAT R735QTJ8XC9X",
+          "weight": 0.00450000000000013
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "sid": "AMZN R735QTJ8XC9X",
+          "ticker": "AMZN R735QTJ8XC9X",
+          "weight": 0.004500000000000166
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "AOSL UM61FJMT8EHX",
+          "ticker": "AOSL UM61FJMT8EHX",
+          "weight": 0.004500000000000001
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "AVT R735QTJ8XC9X",
+          "ticker": "AVT R735QTJ8XC9X",
+          "weight": 0.004500000000000001
+        },
+        {
+          "sector": "Health Care",
+          "sid": "BMY R735QTJ8XC9X",
+          "ticker": "BMY R735QTJ8XC9X",
+          "weight": 0.04999999999999998
+        },
+        {
+          "sector": "Financials",
+          "sid": "CBOE UNGBFXTQTV1H",
+          "ticker": "CBOE UNGBFXTQTV1H",
+          "weight": 0.05
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "CDN R735QTJ8XC9X",
+          "ticker": "CDN R735QTJ8XC9X",
+          "weight": 0.00450000000000005
+        },
+        {
+          "sector": "Financials",
+          "sid": "CMB R735QTJ8XC9X",
+          "ticker": "CMB R735QTJ8XC9X",
+          "weight": 0.009378854587254105
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "sid": "COH RYMOWYW7Z2W5",
+          "ticker": "COH RYMOWYW7Z2W5",
+          "weight": 0.004500000000000013
+        },
+        {
+          "sector": "Health Care",
+          "sid": "CRL RVSAF8UO0M79",
+          "ticker": "CRL RVSAF8UO0M79",
+          "weight": 0.007000000000000003
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "CRM SZQUJUA9SVOL",
+          "ticker": "CRM SZQUJUA9SVOL",
+          "weight": 0.004500000000000001
+        },
+        {
+          "sector": "Industrials",
+          "sid": "DCI R735QTJ8XC9X",
+          "ticker": "DCI R735QTJ8XC9X",
+          "weight": 0.006414744460581326
+        },
+        {
+          "sector": "Health Care",
+          "sid": "DGX R735QTJ8XC9X",
+          "ticker": "DGX R735QTJ8XC9X",
+          "weight": 0.049999999999999926
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "sid": "DKS SIWB68YAO4TH",
+          "ticker": "DKS SIWB68YAO4TH",
+          "weight": 0.004500000000000071
+        },
+        {
+          "sector": "Health Care",
+          "sid": "EGG R735QTJ8XC9X",
+          "ticker": "EGG R735QTJ8XC9X",
+          "weight": 0.007
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "EVBG WDY7XKOFNSRP",
+          "ticker": "EVBG WDY7XKOFNSRP",
+          "weight": 0.004500000000000008
+        },
+        {
+          "sector": "Industrials",
+          "sid": "EXPD R735QTJ8XC9X",
+          "ticker": "EXPD R735QTJ8XC9X",
+          "weight": 0.006414744460581274
+        },
+        {
+          "sector": "Utilities",
+          "sid": "FE R735QTJ8XC9X",
+          "ticker": "FE R735QTJ8XC9X",
+          "weight": 0.012762219744690148
+        },
+        {
+          "sector": "Industrials",
+          "sid": "GNRC UK280CGTCB51",
+          "ticker": "GNRC UK280CGTCB51",
+          "weight": 0.006414744460581301
+        },
+        {
+          "sector": "Consumer Staples",
+          "sid": "HELE R735QTJ8XC9X",
+          "ticker": "HELE R735QTJ8XC9X",
+          "weight": 0.005
+        },
+        {
+          "sector": "Health Care",
+          "sid": "HOLX R735QTJ8XC9X",
+          "ticker": "HOLX R735QTJ8XC9X",
+          "weight": 0.007000000000000032
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "INTC R735QTJ8XC9X",
+          "ticker": "INTC R735QTJ8XC9X",
+          "weight": 0.004500000000000012
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "INTU R735QTJ8XC9X",
+          "ticker": "INTU R735QTJ8XC9X",
+          "weight": 0.004500000000000115
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "JBIL R735QTJ8XC9X",
+          "ticker": "JBIL R735QTJ8XC9X",
+          "weight": 0.004500000000000001
+        },
+        {
+          "sector": "Communication Services",
+          "sid": "JFAX RMLG7TXYB49X",
+          "ticker": "JFAX RMLG7TXYB49X",
+          "weight": 0.004500000000000131
+        },
+        {
+          "sector": "Health Care",
+          "sid": "JNJ R735QTJ8XC9X",
+          "ticker": "JNJ R735QTJ8XC9X",
+          "weight": 0.05
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "KOPN R735QTJ8XC9X",
+          "ticker": "KOPN R735QTJ8XC9X",
+          "weight": 0.004500000000000001
+        },
+        {
+          "sector": "Health Care",
+          "sid": "LH R735QTJ8XC9X",
+          "ticker": "LH R735QTJ8XC9X",
+          "weight": 0.007
+        },
+        {
+          "sector": "Industrials",
+          "sid": "LMT R735QTJ8XC9X",
+          "ticker": "LMT R735QTJ8XC9X",
+          "weight": 0.014254987690180515
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "LOGIY R735QTJ8XC9X",
+          "ticker": "LOGIY R735QTJ8XC9X",
+          "weight": 0.004500000000000108
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "sid": "LULU TUPGLODCEXD1",
+          "ticker": "LULU TUPGLODCEXD1",
+          "weight": 0.004500000000000013
+        },
+        {
+          "sector": "Industrials",
+          "sid": "MMS R735QTJ8XC9X",
+          "ticker": "MMS R735QTJ8XC9X",
+          "weight": 0.006414744460581272
+        },
+        {
+          "sector": "Financials",
+          "sid": "MORN T8C0X759TS2T",
+          "ticker": "MORN T8C0X759TS2T",
+          "weight": 0.05
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "MSFT R735QTJ8XC9X",
+          "ticker": "MSFT R735QTJ8XC9X",
+          "weight": 0.004500000000000129
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "MXL UL6LC6GQH8PX",
+          "ticker": "MXL UL6LC6GQH8PX",
+          "weight": 0.004500000000000001
+        },
+        {
+          "sector": "Industrials",
+          "sid": "NOC R735QTJ8XC9X",
+          "ticker": "NOC R735QTJ8XC9X",
+          "weight": 0.006414744460581267
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "NVDA RHM8UTD8DT2D",
+          "ticker": "NVDA RHM8UTD8DT2D",
+          "weight": 0.00450000000000025
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "OTEXF R735QTJ8XC9X",
+          "ticker": "OTEXF R735QTJ8XC9X",
+          "weight": 0.013423264154080083
+        },
+        {
+          "sector": "Financials",
+          "sid": "PBR R735QTJ8XC9X",
+          "ticker": "PBR R735QTJ8XC9X",
+          "weight": 0.04999999999999997
+        },
+        {
+          "sector": "Industrials",
+          "sid": "POOL R735QTJ8XC9X",
+          "ticker": "POOL R735QTJ8XC9X",
+          "weight": 0.006414744460581324
+        },
+        {
+          "sector": "Health Care",
+          "sid": "RESM R735QTJ8XC9X",
+          "ticker": "RESM R735QTJ8XC9X",
+          "weight": 0.016462722412775847
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "SMAR WU16SJRONF51",
+          "ticker": "SMAR WU16SJRONF51",
+          "weight": 0.0045000000000001185
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "SNPS R735QTJ8XC9X",
+          "ticker": "SNPS R735QTJ8XC9X",
+          "weight": 0.004500000000000001
+        },
+        {
+          "sector": "Multi-Sector ETF",
+          "sid": "SPY R735QTJ8XC9X",
+          "ticker": "SPY",
+          "weight": 0.2999999999999998
+        },
+        {
+          "sector": "Health Care",
+          "sid": "TMO R735QTJ8XC9X",
+          "ticker": "TMO R735QTJ8XC9X",
+          "weight": 0.007000000000000063
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "sid": "TSCO R735QTJ8XC9X",
+          "ticker": "TSCO R735QTJ8XC9X",
+          "weight": 0.008000000000000066
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "sid": "TSLA UNU3P8Y3WFAD",
+          "ticker": "TSLA UNU3P8Y3WFAD",
+          "weight": 0.004500000000000013
+        },
+        {
+          "sector": "Industrials",
+          "sid": "TTC R735QTJ8XC9X",
+          "ticker": "TTC R735QTJ8XC9X",
+          "weight": 0.006414744460581267
+        },
+        {
+          "sector": "Communication Services",
+          "sid": "TTWO R735QTJ8XC9X",
+          "ticker": "TTWO R735QTJ8XC9X",
+          "weight": 0.005499999999999871
+        },
+        {
+          "sector": "Health Care",
+          "sid": "UNH R735QTJ8XC9X",
+          "ticker": "UNH R735QTJ8XC9X",
+          "weight": 0.00700000000000007
+        },
+        {
+          "sector": "Financials",
+          "sid": "V U12VRGLO8PR9",
+          "ticker": "V U12VRGLO8PR9",
+          "weight": 0.02703000174682132
+        },
+        {
+          "sector": "Industrials",
+          "sid": "WCC RKMK13LSSSPX",
+          "ticker": "WCC RKMK13LSSSPX",
+          "weight": 0.006414744460581302
+        },
+        {
+          "sector": "Information Technology",
+          "sid": "WDAY VAP9FER7V5GL",
+          "ticker": "WDAY VAP9FER7V5GL",
+          "weight": 0.0045000000000001185
+        },
+        {
+          "sector": "Industrials",
+          "sid": "WMS VSI9G9W3OAXX",
+          "ticker": "WMS VSI9G9W3OAXX",
+          "weight": 0.006414744460581276
+        },
+        {
+          "sector": "Consumer Discretionary",
+          "sid": "WSGC R735QTJ8XC9X",
+          "ticker": "WSGC R735QTJ8XC9X",
+          "weight": 0.004500000000000019
+        },
+        {
+          "sector": "Health Care",
+          "sid": "WST R735QTJ8XC9X",
+          "ticker": "WST R735QTJ8XC9X",
+          "weight": 0.017506624913444235
+        }
+      ]
+    }
+  ]
+}

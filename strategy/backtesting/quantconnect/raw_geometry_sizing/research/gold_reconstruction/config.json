@@ -1,0 +1,29 @@
+{
+  "results_file": "strategy/backtesting/quantconnect/qc_exports/smooth_blue_cormorant.json",
+  "insights_file": "strategy/backtesting/quantconnect/qc_exports/smooth_blue_cormorant_insights.json",
+  "gold_file": "strategy/projections/data/external/yahoo_cache/GLD.csv",
+  "gold_date_column": "Date",
+  "gold_price_column": "Close",
+  "benchmark_file": "strategy/projections/data/external/yahoo_cache/SPY.csv",
+  "benchmark_date_column": "Date",
+  "benchmark_price_column": "Close",
+  "control_series": "annual_control",
+  "bil_series": "raw_bil_35",
+  "cash_series": "raw_cash_35",
+  "benchmark_series": "SPY",
+  "retention": 0.35,
+  "cash_buffer": 0.02,
+  "annual_decision_dates": [
+    "2016-10-31",
+    "2017-10-31",
+    "2018-10-31",
+    "2019-10-31",
+    "2020-10-30",
+    "2021-10-29",
+    "2022-11-01",
+    "2023-10-31",
+    "2024-10-31",
+    "2025-10-31"
+  ],
+  "output_results_file": "strategy/backtesting/quantconnect/raw_geometry_sizing/research/gold_reconstruction/reconstructed_nav.json"
+}

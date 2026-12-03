@@ -1,0 +1,14 @@
+{
+  "from_sid": "DV R735QTJ8XC9X",
+  "from_label": "DV",
+  "to_sid": "CVSA 2T",
+  "to_label": "CVSA",
+  "announced_date": "2026-02-05",
+  "effective_date": "2026-02-24",
+  "share_ratio": 1.0,
+  "issuer_cik": "730464",
+  "evidence_url": "https://www.sec.gov/Archives/edgar/data/730464/000110465926011611/atge-20260205xex99d1.htm",
+  "cash_tolerance_usd": 0.01,
+  "nav_tolerance_usd": 0.01,
+  "quantity_tolerance": 1e-08
+}

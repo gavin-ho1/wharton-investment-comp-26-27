@@ -1,0 +1,30 @@
+{
+  "yahoo_cache_dir": "strategy/projections/data/external/yahoo_cache_holdings",
+  "allocation_glob": "strategy/backtesting/quantconnect/raw_geometry_sizing/upload/allocation_[0-9]*.py",
+  "qc_results_file": "strategy/backtesting/quantconnect/qc_exports/smooth_blue_cormorant.json",
+  "qc_insights_file": "strategy/backtesting/quantconnect/qc_exports/smooth_blue_cormorant_insights.json",
+  "ticker_renames": {"PKI": "RVTY", "FLT": "CPAY", "HRS": "LHX", "JFAX": "ZD", "LOGIY": "LOGI", "ONNN": "ON",
+                     "OTEXF": "OTEX", "ZMH": "ZBH", "UBNT": "UI", "WSGC": "WSM", "COH": "TPR", "CDN": "CDNS",
+                     "DIO": "DIOD", "IDPH": "BIIB", "JBIL": "JBL", "ATGE": "CVSA"},
+  "assets": ["SPY", "BIL", "IEF", "TLT", "GLD"],
+  "retention": 0.35,
+  "cash_buffer": 0.02,
+  "cost_bps": 10.0,
+  "max_gap_days": 5,
+  "tech_sector": "Information Technology",
+  "rules": ["proportional", "drop_tech", "drop_tech_then_35"],
+  "parkings": {
+    "bil": {"BIL": 1.0},
+    "ief": {"IEF": 1.0},
+    "tlt": {"TLT": 1.0},
+    "gld": {"GLD": 1.0},
+    "bil_gld": {"BIL": 0.5, "GLD": 0.5}
+  },
+  "window_start": "2020-09-04",
+  "window_end": "2026-09-04",
+  "deposit_date": "2021-09-03",
+  "initial_cash": 300000,
+  "deposit": 150000,
+  "rf_file": "strategy/projections/data/external/ff3_daily.csv",
+  "output_dir": "strategy/backtesting/local_yahoo/results"
+}

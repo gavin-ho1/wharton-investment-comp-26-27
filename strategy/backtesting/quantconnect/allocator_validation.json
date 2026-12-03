@@ -1,0 +1,52 @@
+{
+  "cloud_incident": {
+    "backtest_id": "c42f2e558cdab935ea62652da4d41808",
+    "formation": "2016-10-31",
+    "queued_candidates": 209,
+    "eligible_selected_stocks": 39,
+    "elapsed_seconds_until_failure": 1378.1,
+    "failed_phase": "EP_and_joint_allocation",
+    "error": "CORRELATION_EIGENVALUE_FLOOR not defined",
+    "allocation_completed": false,
+    "performance_result": false
+  },
+  "fix": "Explicit required config argument through all EP helper calls; no module setting injection or calibration monkeypatch. Startup settings-plumbing checks before screening.",
+  "fresh_process_synthetic_production_size_runs": [
+    {
+      "synthetic_stocks": 27,
+      "status": "PASSED",
+      "elapsed_seconds": 4.857085208990611
+    },
+    {
+      "synthetic_stocks": 39,
+      "status": "PASSED",
+      "elapsed_seconds": 6.673894292034674
+    },
+    {
+      "synthetic_stocks": 40,
+      "status": "PASSED",
+      "elapsed_seconds": 6.905281582963653
+    }
+  ],
+  "synthetic_results_are_not_historical_performance": true,
+  "cloud_preflight": {
+    "source": "user-supplied QuantConnect logs",
+    "backtest_name": "Calculating Blue Galago",
+    "backtest_id": "5846d60ae52fef4f77d64b48abfaf7b8",
+    "queued_candidates": 209,
+    "selected_stocks": 39,
+    "formation_date": "2016-10-31",
+    "allocation_completed": true,
+    "submitted_formations": 1,
+    "execution_time": "2016-11-01 10:00:00",
+    "aligned_close_recorded": "2016-11-01 16:00:00",
+    "completion_marker": "REPLAY_PREFLIGHT_COMPLETE",
+    "elapsed_seconds": 1342.05,
+    "bayes_stein_phi": 0.21557374677247396,
+    "effective_scenarios": 7771.31368482613,
+    "holding_observations": 1748,
+    "lw_shrinkage": 0.12259570539204645,
+    "ten_year_performance_completed": false,
+    "order_details_independently_reviewed": false
+  }
+}

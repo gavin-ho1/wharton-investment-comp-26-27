@@ -1,0 +1,97 @@
+{
+  "copied": {
+    "01_portfolio/holding_weights_current.csv": {
+      "export_sha256": "2506837f5161b07304e654a50e41712d250404c87336d8f4112f859eeee38c97",
+      "source": "strategy/projections/research/joint_allocation_comparison/weights.csv",
+      "source_sha256": "2506837f5161b07304e654a50e41712d250404c87336d8f4112f859eeee38c97"
+    },
+    "01_portfolio/holding_weights_submitted.csv": {
+      "export_sha256": "655ab1b3dd7e7a5cab726953de7461bbed8e9345e3a956f9219fe8e15d73204a",
+      "source": "strategy/projections/data/wharton/weights.csv",
+      "source_sha256": "655ab1b3dd7e7a5cab726953de7461bbed8e9345e3a956f9219fe8e15d73204a"
+    },
+    "01_portfolio/holding_weights_submitted_vs_current.csv": {
+      "export_sha256": "a8f8d414efec3d605f9da47fd7f89a3a4a4fdac14224be8de60021740c627dff",
+      "source": "strategy/projections/research/joint_allocation_comparison/weight_comparison.csv",
+      "source_sha256": "a8f8d414efec3d605f9da47fd7f89a3a4a4fdac14224be8de60021740c627dff"
+    },
+    "01_portfolio/sector_weights.csv": {
+      "export_sha256": "382edebe8a8b3c4031f9baba6f764eb06d8de1f413166fa26239b4c885391a27",
+      "source": "strategy/projections/research/joint_allocation_comparison/sector_check.csv",
+      "source_sha256": "382edebe8a8b3c4031f9baba6f764eb06d8de1f413166fa26239b4c885391a27"
+    },
+    "02_backtest/alternatives_yahoo_replay_daily_value.csv": {
+      "export_sha256": "a6c0b311a2572b3ecc9d2582353e2a47e07cfb6e91b4a440f5ed86ed018049bf",
+      "source": "strategy/backtesting/local_yahoo/results/nav.csv",
+      "source_sha256": "a6c0b311a2572b3ecc9d2582353e2a47e07cfb6e91b4a440f5ed86ed018049bf"
+    },
+    "02_backtest/alternatives_yahoo_replay_stats.csv": {
+      "export_sha256": "c50c3d648c7c1d1da5c8d488db39e697253a34173b223ef43b9b4ce59c41b818",
+      "source": "strategy/backtesting/local_yahoo/results/six_year_stats.csv",
+      "source_sha256": "c50c3d648c7c1d1da5c8d488db39e697253a34173b223ef43b9b4ce59c41b818"
+    },
+    "02_backtest/six_year_all_qc_strategies.csv": {
+      "export_sha256": "1be6d3db275abddfe789199047b1724486034a00e0b8608929af0a7bf139ff92",
+      "source": "strategy/backtesting/quantconnect/raw_geometry_sizing/research/latest_six_years/comparison.csv",
+      "source_sha256": "1be6d3db275abddfe789199047b1724486034a00e0b8608929af0a7bf139ff92"
+    },
+    "02_backtest/six_year_daily_value_qc_strategies.csv": {
+      "export_sha256": "5dbec58c53b89d574351b657885699e27524097fa420777819213d49d446abf9",
+      "source": "strategy/backtesting/quantconnect/raw_geometry_sizing/research/latest_six_years/rebased_nav.csv",
+      "source_sha256": "5dbec58c53b89d574351b657885699e27524097fa420777819213d49d446abf9"
+    },
+    "02_backtest/six_year_daily_value_with_gold.csv": {
+      "export_sha256": "57164116fb7d620b00bfeaf35d60ef94d024487c933e52b610a398263a907b77",
+      "source": "strategy/backtesting/quantconnect/raw_geometry_sizing/research/gold_reconstruction/latest_six_years/rebased_nav.csv",
+      "source_sha256": "57164116fb7d620b00bfeaf35d60ef94d024487c933e52b610a398263a907b77"
+    },
+    "02_backtest/six_year_with_gold.csv": {
+      "export_sha256": "4ebe7148190ead740083327b247d6a2a52c75b82d9bcaa23b7985d8785d33c86",
+      "source": "strategy/backtesting/quantconnect/raw_geometry_sizing/research/gold_reconstruction/latest_six_years/comparison.csv",
+      "source_sha256": "4ebe7148190ead740083327b247d6a2a52c75b82d9bcaa23b7985d8785d33c86"
+    },
+    "03_monte_carlo/all_metrics.csv": {
+      "export_sha256": "52e57e365ba4f6639de849286e4922595d92ffa4c02bcfa1f729fa29af702258",
+      "source": "strategy/projections/research/geometry_droptech_gold_6y/geometry_forecast_metrics.csv",
+      "source_sha256": "52e57e365ba4f6639de849286e4922595d92ffa4c02bcfa1f729fa29af702258"
+    },
+    "03_monte_carlo/ending_wealth_per_path_bates.csv": {
+      "export_sha256": "3b0d86b9f2095c1329f52e8632e299a3fdc73d0e6f6b47bc219f43cb0125c577",
+      "source": "strategy/projections/research/geometry_droptech_gold_6y/terminal_wealth/terminal_wealth_bates.csv",
+      "source_sha256": "3b0d86b9f2095c1329f52e8632e299a3fdc73d0e6f6b47bc219f43cb0125c577"
+    },
+    "03_monte_carlo/ending_wealth_per_path_gaussian.csv": {
+      "export_sha256": "b50cabd4c7ea03cf21de964caa854a284df8be38296f88d03e0000a2b4770bd8",
+      "source": "strategy/projections/research/geometry_droptech_gold_6y/terminal_wealth/terminal_wealth_gaussian.csv",
+      "source_sha256": "b50cabd4c7ea03cf21de964caa854a284df8be38296f88d03e0000a2b4770bd8"
+    },
+    "03_monte_carlo/ending_wealth_per_path_ms_t_factor.csv": {
+      "export_sha256": "3cc7aca5212cf73ce7d1ca1d9ea3f4f831b334da5743389447484e51370e6d55",
+      "source": "strategy/projections/research/geometry_droptech_gold_6y/terminal_wealth/terminal_wealth_ms_t_factor.csv",
+      "source_sha256": "3cc7aca5212cf73ce7d1ca1d9ea3f4f831b334da5743389447484e51370e6d55"
+    },
+    "03_monte_carlo/run_config.yaml": {
+      "export_sha256": "b438bebc3900bafe89cc80541456b2b15e2338aa1332a4996edea1658cc759e0",
+      "source": "strategy/projections/research/geometry_droptech_gold_6y/resolved_config.yaml",
+      "source_sha256": "b438bebc3900bafe89cc80541456b2b15e2338aa1332a4996edea1658cc759e0"
+    }
+  },
+  "generated": {
+    "02_backtest/HEADLINE_six_year_backtest.csv": {
+      "export_sha256": "5b6de1a9b51645b292e40cb42fa71c6fd2b4f93c1a3a2a148af4f1bc1f7e831d",
+      "source": "strategy/backtesting/quantconnect/raw_geometry_sizing/research/gold_reconstruction/latest_six_years/comparison.csv",
+      "source_sha256": "4ebe7148190ead740083327b247d6a2a52c75b82d9bcaa23b7985d8785d33c86"
+    },
+    "02_backtest/risk_off_periods.csv": {
+      "export_sha256": "e9bd9c06ba8ad4205e018dac37b5732b627e291e20723062183954546e0e5e40",
+      "source": "strategy/backtesting/quantconnect/raw_geometry_sizing/research/gold_reconstruction/reconstructed_nav.json",
+      "source_sha256": "76756cca03fb27aa0c1d006253915e375c7d30df263fabe7db38855b972af480"
+    },
+    "03_monte_carlo/HEADLINE_bates.csv": {
+      "export_sha256": "d2e5ad3315cb0886a5feb68d3d3bfdc323eeb554955a33c868dcb67519fd00b3",
+      "source": "strategy/projections/research/geometry_droptech_gold_6y/geometry_forecast_metrics.csv",
+      "source_sha256": "52e57e365ba4f6639de849286e4922595d92ffa4c02bcfa1f729fa29af702258"
+    }
+  },
+  "schema_version": 1
+}

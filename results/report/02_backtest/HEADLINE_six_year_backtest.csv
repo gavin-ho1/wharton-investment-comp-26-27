@@ -1,0 +1,6 @@
+strategy,total_return,annual_return,volatility,sharpe,sortino,max_drawdown,ending_value_300k_plus_150k,beta_to_spy,alpha_per_year,alpha_t_stat
+"Our strategy (35% retention, 50/50 BIL/gold)",0.9665,0.1193,0.1198,0.7439,1.0726,-0.1660,817509.6965,0.6129,0.0081,0.3659
+"35% retention, BIL only",0.9023,0.1132,0.1169,0.7123,1.0250,-0.1660,790847.8587,0.6057,0.0032,0.1395
+"35% retention, all gold",1.0267,0.1250,0.1276,0.7459,1.0795,-0.1729,842551.4577,0.6210,0.0131,0.5199
+"Same portfolio, no risk overlay",0.8556,0.1086,0.1424,0.5787,0.8247,-0.2110,770561.8806,0.8115,-0.0249,-1.6555
+S&P 500,1.4413,0.1604,0.1676,0.7891,1.1404,-0.2450,1005222.6681,1.0000,,

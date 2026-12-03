@@ -1,0 +1,31 @@
+"""User-editable configuration. Upload this file unchanged as probe_config.py."""
+
+CONFIG = {
+    "start_date": "2016-10-31",
+    "end_date": "2016-11-02",
+    "initial_cash": 300000,
+    "benchmark": "SPY",
+    "time_zone": "America/New_York",
+    "fields": {
+        "market_cap": {"path": "MarketCap", "period": None},
+        "normalized_income_ttm": {"path": "FinancialStatements.IncomeStatement.NormalizedIncome", "period": "TwelveMonths"},
+        "reported_income_ttm": {"path": "FinancialStatements.IncomeStatement.NetIncome", "period": "TwelveMonths"},
+        "revenue_ttm": {"path": "FinancialStatements.IncomeStatement.TotalRevenue", "period": "TwelveMonths"},
+        "gross_profit_ttm": {"path": "FinancialStatements.IncomeStatement.GrossProfit", "period": "TwelveMonths"},
+        "operating_cash_flow_ttm": {"path": "FinancialStatements.CashFlowStatement.OperatingCashFlow", "period": "TwelveMonths"},
+        "capital_expenditure_ttm": {"path": "FinancialStatements.CashFlowStatement.CapitalExpenditure", "period": "TwelveMonths"},
+        "diluted_eps_ttm": {"path": "EarningReports.DilutedEPS", "period": "TwelveMonths"},
+        "assets_quarter": {"path": "FinancialStatements.BalanceSheet.TotalAssets", "period": "ThreeMonths"},
+        "equity_quarter": {"path": "FinancialStatements.BalanceSheet.TotalEquity", "period": "ThreeMonths"},
+        "debt_quarter": {"path": "FinancialStatements.BalanceSheet.TotalDebt", "period": "ThreeMonths"},
+        "cash_quarter": {"path": "FinancialStatements.BalanceSheet.CashAndCashEquivalents", "period": "ThreeMonths"},
+        "short_investments_quarter": {"path": "FinancialStatements.BalanceSheet.OtherShortTermInvestments", "period": "ThreeMonths"},
+        "current_assets_quarter": {"path": "FinancialStatements.BalanceSheet.CurrentAssets", "period": "ThreeMonths"},
+        "inventory_quarter": {"path": "FinancialStatements.BalanceSheet.Inventory", "period": "ThreeMonths"},
+        "current_liabilities_quarter": {"path": "FinancialStatements.BalanceSheet.CurrentLiabilities", "period": "ThreeMonths"},
+        "tangible_book_quarter": {"path": "FinancialStatements.BalanceSheet.TangibleBookValue", "period": "ThreeMonths"},
+        "ebitda_ttm": {"path": "FinancialStatements.IncomeStatement.EBITDA", "period": "TwelveMonths"},
+        "reported_roe_5y_diagnostic_only": {"path": "OperationRatios.ROE5YrAvg", "period": "OneYear"},
+    },
+    "required_fields": ["market_cap", "normalized_income_ttm", "revenue_ttm", "operating_cash_flow_ttm"],
+}

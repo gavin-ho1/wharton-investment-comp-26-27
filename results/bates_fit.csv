@@ -1,0 +1,19 @@
+parameter,value
+current_v0,0.011561328007430796
+current_vol_annual,0.10752361604517771
+feller_condition_met,False
+jump_intensity_multiplier,1.0
+jump_lambda_per_year_estimated,1.7030905915407397
+jump_lambda_per_year_used,1.7030905915407397
+jump_mean,-0.02052956177158697
+jump_sd,0.03797818335013478
+kappa,5.9024622648814224
+long_run_vol_annual,0.16550282156982143
+measure,"PHYSICAL (estimated from historical returns, not option-implied)"
+mu_annual,0.10899146348264267
+residual_nu,4.799361035385423
+rho,-0.20274882767966967
+scope,market-factor Bates only; other factors and stocks follow through static factor exposures - NOT a multivariate Bates model for every stock
+sigma_v,1.1147171494473485
+theta,0.027391183947572152
+variance_half_life_months,1.409202768852677

@@ -1,0 +1,12 @@
+{
+  "as_of_date": "2026-11-06",
+  "scheduled_review_date": "2026-10-30",
+  "weights_sources": {
+    "corrected_joint": "../../../projections/research/joint_allocation_comparison/weights.csv",
+    "submitted": "../../../projections/data/wharton/weights.csv"
+  },
+  "prices_directory": "../../../projections/data/external/yahoo_cache",
+  "market_ticker": "SPY",
+  "mode": "portfolio_geometry",
+  "output_directory": "../../outputs/current_geometry_2026-11-06"
+}

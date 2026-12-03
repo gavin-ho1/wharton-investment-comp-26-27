@@ -1,0 +1,54 @@
+{
+  "start_date": "2020-09-04",
+  "end_date": "2026-09-04",
+  "initial_cash": 300000,
+  "contribution": {
+    "date": "2021-09-03",
+    "amount": 150000
+  },
+  "rf_file": "strategy/projections/data/external/ff3_daily.csv",
+  "rf_date_column": "date",
+  "rf_value_column": "RF",
+  "rf_units": "percent",
+  "trading_days_per_year": 252,
+  "hac_lags": 21,
+  "benchmark": "SPY",
+  "series": [
+    {
+      "name": "annual_control",
+      "file": "strategy/backtesting/quantconnect/raw_geometry_sizing/research/gold_reconstruction/reconstructed_nav.json",
+      "chart_series": "annual_control"
+    },
+    {
+      "name": "raw_bil_35",
+      "file": "strategy/backtesting/quantconnect/raw_geometry_sizing/research/gold_reconstruction/reconstructed_nav.json",
+      "chart_series": "raw_bil_35"
+    },
+    {
+      "name": "raw_bilgld_35_est",
+      "file": "strategy/backtesting/quantconnect/raw_geometry_sizing/research/gold_reconstruction/reconstructed_nav.json",
+      "chart_series": "raw_bilgld_35_est"
+    },
+    {
+      "name": "raw_gld_35_est",
+      "file": "strategy/backtesting/quantconnect/raw_geometry_sizing/research/gold_reconstruction/reconstructed_nav.json",
+      "chart_series": "raw_gld_35_est"
+    },
+    {
+      "name": "raw_cash_35",
+      "file": "strategy/backtesting/quantconnect/raw_geometry_sizing/research/gold_reconstruction/reconstructed_nav.json",
+      "chart_series": "raw_cash_35"
+    },
+    {
+      "name": "raw_cash_35_rebuilt_check",
+      "file": "strategy/backtesting/quantconnect/raw_geometry_sizing/research/gold_reconstruction/reconstructed_nav.json",
+      "chart_series": "raw_cash_35_rebuilt_check"
+    },
+    {
+      "name": "SPY",
+      "file": "strategy/backtesting/quantconnect/raw_geometry_sizing/research/gold_reconstruction/reconstructed_nav.json",
+      "chart_series": "SPY"
+    }
+  ],
+  "output_dir": "strategy/backtesting/quantconnect/raw_geometry_sizing/research/gold_reconstruction/latest_six_years"
+}

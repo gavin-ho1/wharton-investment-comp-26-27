@@ -1,0 +1,255 @@
+{
+  "config": {
+    "start_date": "2020-09-04",
+    "end_date": "2026-09-04",
+    "initial_cash": 300000,
+    "contribution": {
+      "date": "2021-09-03",
+      "amount": 150000
+    },
+    "rf_file": "strategy/projections/data/external/ff3_daily.csv",
+    "rf_date_column": "date",
+    "rf_value_column": "RF",
+    "rf_units": "percent",
+    "trading_days_per_year": 252,
+    "hac_lags": 21,
+    "benchmark": "SPY",
+    "series": [
+      {
+        "name": "annual_control",
+        "file": "strategy/backtesting/quantconnect/raw_geometry_sizing/research/gold_reconstruction/reconstructed_nav.json",
+        "chart_series": "annual_control"
+      },
+      {
+        "name": "raw_bil_35",
+        "file": "strategy/backtesting/quantconnect/raw_geometry_sizing/research/gold_reconstruction/reconstructed_nav.json",
+        "chart_series": "raw_bil_35"
+      },
+      {
+        "name": "raw_bilgld_35_est",
+        "file": "strategy/backtesting/quantconnect/raw_geometry_sizing/research/gold_reconstruction/reconstructed_nav.json",
+        "chart_series": "raw_bilgld_35_est"
+      },
+      {
+        "name": "raw_gld_35_est",
+        "file": "strategy/backtesting/quantconnect/raw_geometry_sizing/research/gold_reconstruction/reconstructed_nav.json",
+        "chart_series": "raw_gld_35_est"
+      },
+      {
+        "name": "raw_cash_35",
+        "file": "strategy/backtesting/quantconnect/raw_geometry_sizing/research/gold_reconstruction/reconstructed_nav.json",
+        "chart_series": "raw_cash_35"
+      },
+      {
+        "name": "raw_cash_35_rebuilt_check",
+        "file": "strategy/backtesting/quantconnect/raw_geometry_sizing/research/gold_reconstruction/reconstructed_nav.json",
+        "chart_series": "raw_cash_35_rebuilt_check"
+      },
+      {
+        "name": "SPY",
+        "file": "strategy/backtesting/quantconnect/raw_geometry_sizing/research/gold_reconstruction/reconstructed_nav.json",
+        "chart_series": "SPY"
+      }
+    ],
+    "output_dir": "strategy/backtesting/quantconnect/raw_geometry_sizing/research/gold_reconstruction/latest_six_years"
+  },
+  "first_close": "2020-09-04",
+  "last_close": "2026-09-04",
+  "rows": [
+    {
+      "name": "annual_control",
+      "observations": 1506,
+      "total_return": 0.8556044718770117,
+      "cagr": 0.10855636550132841,
+      "annualized_volatility": 0.14240957608454327,
+      "sharpe": 0.5786502030665933,
+      "sortino": 0.8247268297328267,
+      "max_drawdown": -0.21097340610017568,
+      "unfunded_rebased_final_value": 556681.3415631035,
+      "funded_approx_final_value": 770561.8805948639,
+      "active_mean_hac_t": -2.750027136478909,
+      "active_mean_hac_p": 0.005959032953989737,
+      "capm_alpha_annual": -0.02488652954926071,
+      "capm_alpha_hac_t": -1.655515697254048,
+      "capm_alpha_hac_p": 0.09781993495901745,
+      "beta": 0.811537137672864
+    },
+    {
+      "name": "raw_bil_35",
+      "observations": 1506,
+      "total_return": 0.9023189455333713,
+      "cagr": 0.11316064704533368,
+      "annualized_volatility": 0.11685235045742737,
+      "sharpe": 0.7123473326085176,
+      "sortino": 1.0250424817672106,
+      "max_drawdown": -0.166036298342487,
+      "unfunded_rebased_final_value": 570695.6836600114,
+      "funded_approx_final_value": 790847.8586956803,
+      "active_mean_hac_t": -1.5243584333520224,
+      "active_mean_hac_p": 0.12741919762057166,
+      "capm_alpha_annual": 0.0031797551698535625,
+      "capm_alpha_hac_t": 0.13948341494537625,
+      "capm_alpha_hac_p": 0.8890681607799227,
+      "beta": 0.6056531075494216
+    },
+    {
+      "name": "raw_bilgld_35_est",
+      "observations": 1506,
+      "total_return": 0.9664594403087938,
+      "cagr": 0.11933135369125325,
+      "annualized_volatility": 0.11983298674244162,
+      "sharpe": 0.7439295120256347,
+      "sortino": 1.0726263596181267,
+      "max_drawdown": -0.16598512646175667,
+      "unfunded_rebased_final_value": 589937.8320926381,
+      "funded_approx_final_value": 817509.6964847208,
+      "active_mean_hac_t": -1.4230314461591733,
+      "active_mean_hac_p": 0.1547270395456674,
+      "capm_alpha_annual": 0.00812277329142773,
+      "capm_alpha_hac_t": 0.36586325095748057,
+      "capm_alpha_hac_p": 0.7144671194712856,
+      "beta": 0.6129183998503596
+    },
+    {
+      "name": "raw_gld_35_est",
+      "observations": 1506,
+      "total_return": 1.0267034441959453,
+      "cagr": 0.12497629037833846,
+      "annualized_volatility": 0.12757741691586372,
+      "sharpe": 0.7458970654991423,
+      "sortino": 1.0795170381941328,
+      "max_drawdown": -0.17288574426770964,
+      "unfunded_rebased_final_value": 608011.0332587836,
+      "funded_approx_final_value": 842551.4577396419,
+      "active_mean_hac_t": -1.1975198881697269,
+      "active_mean_hac_p": 0.2311039804567695,
+      "capm_alpha_annual": 0.013067761154874211,
+      "capm_alpha_hac_t": 0.5199461866702525,
+      "capm_alpha_hac_p": 0.6031010827037055,
+      "beta": 0.620955600106103
+    },
+    {
+      "name": "raw_cash_35",
+      "observations": 1506,
+      "total_return": 0.8740063712973165,
+      "cagr": 0.11038150283608861,
+      "annualized_volatility": 0.11679916459191672,
+      "sharpe": 0.691125873712022,
+      "sortino": 0.9943036217741079,
+      "max_drawdown": -0.16593395255492527,
+      "unfunded_rebased_final_value": 562201.9113891949,
+      "funded_approx_final_value": 779071.4544210717,
+      "active_mean_hac_t": -1.594359015506916,
+      "active_mean_hac_p": 0.11085564648943648,
+      "capm_alpha_annual": 0.0006820363563861883,
+      "capm_alpha_hac_t": 0.029828445419742586,
+      "capm_alpha_hac_p": 0.9762038726916251,
+      "beta": 0.6055114599880391
+    },
+    {
+      "name": "raw_cash_35_rebuilt_check",
+      "observations": 1506,
+      "total_return": 0.8761579834748761,
+      "cagr": 0.11059392769557341,
+      "annualized_volatility": 0.11704005786419357,
+      "sharpe": 0.6915772088554335,
+      "sortino": 0.9946276478864507,
+      "max_drawdown": -0.16594657144878966,
+      "unfunded_rebased_final_value": 562847.3950424629,
+      "funded_approx_final_value": 779096.9713373746,
+      "active_mean_hac_t": -1.585471141434272,
+      "active_mean_hac_p": 0.11285932867716215,
+      "capm_alpha_annual": 0.0006117279387362419,
+      "capm_alpha_hac_t": 0.02679532224137456,
+      "capm_alpha_hac_p": 0.9786229841905566,
+      "beta": 0.6077101421706855
+    },
+    {
+      "name": "SPY",
+      "observations": 1506,
+      "total_return": 1.4413464673357015,
+      "cagr": 0.16043186576697033,
+      "annualized_volatility": 0.16756644449250638,
+      "sharpe": 0.7890671452798665,
+      "sortino": 1.1403585573501556,
+      "max_drawdown": -0.2449639566009052,
+      "unfunded_rebased_final_value": 732403.9402007106,
+      "funded_approx_final_value": 1005222.6681440884,
+      "active_mean_hac_t": null,
+      "active_mean_hac_p": null,
+      "capm_alpha_annual": null,
+      "capm_alpha_hac_t": null,
+      "capm_alpha_hac_p": null,
+      "beta": 1.0
+    }
+  ],
+  "unavailable": [],
+  "sources": {
+    "annual_control": {
+      "file": "strategy/backtesting/quantconnect/raw_geometry_sizing/research/gold_reconstruction/reconstructed_nav.json",
+      "sha256": "76756cca03fb27aa0c1d006253915e375c7d30df263fabe7db38855b972af480",
+      "chart_series": "annual_control",
+      "platform_status": "OFFLINE ESTIMATE from smooth_blue_cormorant.json + Yahoo GLD/SPY closes; not a QC run",
+      "available_first": "2016-10-31",
+      "available_last": "2026-09-04"
+    },
+    "raw_bil_35": {
+      "file": "strategy/backtesting/quantconnect/raw_geometry_sizing/research/gold_reconstruction/reconstructed_nav.json",
+      "sha256": "76756cca03fb27aa0c1d006253915e375c7d30df263fabe7db38855b972af480",
+      "chart_series": "raw_bil_35",
+      "platform_status": "OFFLINE ESTIMATE from smooth_blue_cormorant.json + Yahoo GLD/SPY closes; not a QC run",
+      "available_first": "2016-10-31",
+      "available_last": "2026-09-04"
+    },
+    "raw_bilgld_35_est": {
+      "file": "strategy/backtesting/quantconnect/raw_geometry_sizing/research/gold_reconstruction/reconstructed_nav.json",
+      "sha256": "76756cca03fb27aa0c1d006253915e375c7d30df263fabe7db38855b972af480",
+      "chart_series": "raw_bilgld_35_est",
+      "platform_status": "OFFLINE ESTIMATE from smooth_blue_cormorant.json + Yahoo GLD/SPY closes; not a QC run",
+      "available_first": "2016-10-31",
+      "available_last": "2026-09-04"
+    },
+    "raw_gld_35_est": {
+      "file": "strategy/backtesting/quantconnect/raw_geometry_sizing/research/gold_reconstruction/reconstructed_nav.json",
+      "sha256": "76756cca03fb27aa0c1d006253915e375c7d30df263fabe7db38855b972af480",
+      "chart_series": "raw_gld_35_est",
+      "platform_status": "OFFLINE ESTIMATE from smooth_blue_cormorant.json + Yahoo GLD/SPY closes; not a QC run",
+      "available_first": "2016-10-31",
+      "available_last": "2026-09-04"
+    },
+    "raw_cash_35": {
+      "file": "strategy/backtesting/quantconnect/raw_geometry_sizing/research/gold_reconstruction/reconstructed_nav.json",
+      "sha256": "76756cca03fb27aa0c1d006253915e375c7d30df263fabe7db38855b972af480",
+      "chart_series": "raw_cash_35",
+      "platform_status": "OFFLINE ESTIMATE from smooth_blue_cormorant.json + Yahoo GLD/SPY closes; not a QC run",
+      "available_first": "2016-10-31",
+      "available_last": "2026-09-04"
+    },
+    "raw_cash_35_rebuilt_check": {
+      "file": "strategy/backtesting/quantconnect/raw_geometry_sizing/research/gold_reconstruction/reconstructed_nav.json",
+      "sha256": "76756cca03fb27aa0c1d006253915e375c7d30df263fabe7db38855b972af480",
+      "chart_series": "raw_cash_35_rebuilt_check",
+      "platform_status": "OFFLINE ESTIMATE from smooth_blue_cormorant.json + Yahoo GLD/SPY closes; not a QC run",
+      "available_first": "2016-10-31",
+      "available_last": "2026-09-04"
+    },
+    "SPY": {
+      "file": "strategy/backtesting/quantconnect/raw_geometry_sizing/research/gold_reconstruction/reconstructed_nav.json",
+      "sha256": "76756cca03fb27aa0c1d006253915e375c7d30df263fabe7db38855b972af480",
+      "chart_series": "SPY",
+      "platform_status": "OFFLINE ESTIMATE from smooth_blue_cormorant.json + Yahoo GLD/SPY closes; not a QC run",
+      "available_first": "2016-10-31",
+      "available_last": "2026-09-04"
+    }
+  },
+  "rf_sha256": "8fa2bf32870d9773f928f73ee481d7106514264032631f5920ef503afd7d4e44",
+  "methodology": [
+    "Ongoing strategy NAV slice rebased to the requested capital; not a fresh screen/launch replay.",
+    "All series use exactly the same close dates; daily returns start after the first close.",
+    "Sharpe uses the repo FF daily RF series, not the unexported QC InterestRateProvider series.",
+    "Funded value is a pro-rata deposit reconstruction; extra contribution costs/target-weight effects are omitted.",
+    "CAPM intercept and active-mean t statistics use daily OLS with HAC covariance and the configured lag count.",
+    "T statistics are descriptive in an already viewed/multiply tested sample; they are not independent strategy validation.",
+    "Historical missing-review retention and stale-mark policies remain embedded in exported NAVs."
+  ]
+}

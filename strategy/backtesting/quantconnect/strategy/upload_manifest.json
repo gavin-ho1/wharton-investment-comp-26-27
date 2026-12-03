@@ -1,0 +1,59 @@
+{
+  "status": "cloud_first_formation_preflight_passed; full_ten_year_proxy_backtest_not_yet_completed",
+  "window": [
+    "2016-10-31",
+    "2026-10-30"
+  ],
+  "run_mode": "backtest",
+  "client_selection": "SPY_placeholder; historical_HRC_agreed_but_not_implemented",
+  "nlp": "deferred_not_implemented",
+  "local_tests": "103 passed across backtesting; full configured synthetic allocations passed in a fresh process for 27/39/40 stocks plus 3 proxies; cloud preflight rerun required",
+  "upload_files": {
+    "bs_math.py": {
+      "bytes": 9312,
+      "sha256": "0d3170f7394d98e966d9495b1e6f6ff8890693ba72dd31419affeda887729733"
+    },
+    "config_validation.py": {
+      "bytes": 12678,
+      "sha256": "3b79f757a3494babd8927229f1b30d9308bd969e94571da75d5bb5822cb278b1"
+    },
+    "ep_math.py": {
+      "bytes": 12814,
+      "sha256": "bb5f0a0af5535fafa5f4ff50d66fd3b2e85759389a50a810515fee3a6603b65f"
+    },
+    "execution.py": {
+      "bytes": 2024,
+      "sha256": "c27bdbbe55b5e76f48921d3bfd6fd06c4eb1d9914231d4926d837c3dd30edc98"
+    },
+    "factor_math.py": {
+      "bytes": 3410,
+      "sha256": "f019e9ee51eb58ca227b2b63b0246df376c304b7534cac92c20f6977cbea31aa"
+    },
+    "fundamentals.py": {
+      "bytes": 14762,
+      "sha256": "61999d19208c59bc591efd99d6013a3af49025f485a8556ed77a124cbcca44ab"
+    },
+    "main.py": {
+      "bytes": 26308,
+      "sha256": "ed34550a32743db36675e62d6b593a45329bb16a771a03b19dcd4b243b56a6cf"
+    },
+    "performance.py": {
+      "bytes": 1160,
+      "sha256": "6c5040d10cb76d16fb112410014bf361bb785c422e117f600c2743550de94539"
+    },
+    "portfolio.py": {
+      "bytes": 8730,
+      "sha256": "e4ad3aa66369944fbd18ca43dd8c7ceaf15748473579b8a36f7aa93667bd77ef"
+    },
+    "strategy_config.py": {
+      "bytes": 7038,
+      "sha256": "75fc74a292aa3a707d04718fee06c393a67aa12e175f78826dfcbf8a4eb36af5"
+    }
+  },
+  "financial_basis": "reported_twelve_month_feed_with_matching_balance",
+  "universe_policy": "historical_fundamental_universe_no_reference_filters",
+  "cloud_preflight_backtest_id": "5846d60ae52fef4f77d64b48abfaf7b8",
+  "next_upload_files": [
+    "strategy_config.py"
+  ]
+}

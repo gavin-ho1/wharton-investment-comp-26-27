@@ -1,0 +1,130 @@
+{
+  "release_id": "2026-12-01-management1",
+  "baseline_commit": "1c0f892",
+  "books": 12,
+  "requested_window": [
+    "2016-10-31",
+    "2026-10-30"
+  ],
+  "selection_and_allocation": "once per annual decision, shared exactly",
+  "native_account": "annual_control",
+  "other_accounts": "simulated shadow books, reconciled native control",
+  "files": {
+    "ablation.py": {
+      "bytes": 24555,
+      "sha256": "f2ba0194ff92c122e95d2b6c3803ee924265a0293138a09300e61426b7248dac"
+    },
+    "allocation_capture.py": {
+      "bytes": 11721,
+      "sha256": "83ee360d461857fd4415920d26815bc4d3b3f8f3c6de3f4c63e56a103258c69f"
+    },
+    "bs_math.py": {
+      "bytes": 9312,
+      "sha256": "0d3170f7394d98e966d9495b1e6f6ff8890693ba72dd31419affeda887729733"
+    },
+    "config_validation.py": {
+      "bytes": 25334,
+      "sha256": "4d504e8e9922d4e7286ae7b54a3698afc52ef988614ef3de5df3f7f81e93e7d4"
+    },
+    "ep_math.py": {
+      "bytes": 13811,
+      "sha256": "f1ea9e57a5c8c63b9ae242ad53f75cac9b62afc082a0013e705621d7dc7c373f"
+    },
+    "execution.py": {
+      "bytes": 14712,
+      "sha256": "f810031fe38a0dae044b6ba6d4eaaa398aa7771deaf6880bf44645f38a165343"
+    },
+    "experiment_config.py": {
+      "bytes": 3589,
+      "sha256": "28b96b933f09486733861fe621c863e7b79f81421cbdbb4bd89faa7390f517cb"
+    },
+    "factor_math.py": {
+      "bytes": 3410,
+      "sha256": "f019e9ee51eb58ca227b2b63b0246df376c304b7534cac92c20f6977cbea31aa"
+    },
+    "fundamentals.py": {
+      "bytes": 14762,
+      "sha256": "61999d19208c59bc591efd99d6013a3af49025f485a8556ed77a124cbcca44ab"
+    },
+    "hrc.py": {
+      "bytes": 2680,
+      "sha256": "0f183e8ee303f46160296b2ee6df95fd0fd916e481dc6c033351f23425cccc4e"
+    },
+    "hrc_2016.py": {
+      "bytes": 13724,
+      "sha256": "00e47d0bebe8c0c0eeda886144df1f30b380cc89c0b6282cb2dadea5592205cd"
+    },
+    "hrc_2017.py": {
+      "bytes": 17117,
+      "sha256": "adbd059492939c38ff7d013066cc453658a4ddaf987402b7fd7632e8c7518c54"
+    },
+    "hrc_2018.py": {
+      "bytes": 20086,
+      "sha256": "f95c86074e75745f088a456165dad299088b3629b481b9323896482457eb7c00"
+    },
+    "hrc_2019.py": {
+      "bytes": 18800,
+      "sha256": "b60c7df690d9bb62a11ca63edca28fd7ecc9c7452da5a4cd2445a6046af27ab4"
+    },
+    "hrc_2020.py": {
+      "bytes": 22672,
+      "sha256": "683c2e4c5f22b5f13bb8c1923703333f9bb344937d336cd07ed7a3486f1fd66e"
+    },
+    "hrc_2021.py": {
+      "bytes": 25124,
+      "sha256": "387dddf5dbf751f3fb639b4b9263d810a748558644acd693f1aa075d3d3f7d06"
+    },
+    "hrc_2022.py": {
+      "bytes": 27616,
+      "sha256": "50f65c07b1568e765900bb0f96dc622e9b7a6b2ccce36c5bc51c3c579b117ca8"
+    },
+    "hrc_2024.py": {
+      "bytes": 19501,
+      "sha256": "005553ac496c9658bbb6d93d40a10864f5ecc5da4a188910917de380dbfece57"
+    },
+    "hrc_2025.py": {
+      "bytes": 25008,
+      "sha256": "0d174333097c1a9bfccb2c2ae1eb08a43da965f8d1a64f2dd01e892eb4b866fc"
+    },
+    "hrc_data.py": {
+      "bytes": 923,
+      "sha256": "dcf02d166e5803cc473cf015772f640a768ff5f23ad4303d8f3a751a53be42c9"
+    },
+    "main.py": {
+      "bytes": 27206,
+      "sha256": "86fc19f052877bed26416d9bb31d143a8a42a20c86e7963d5d0cf827dc816ee0"
+    },
+    "management.py": {
+      "bytes": 17102,
+      "sha256": "9bc05edb236802df559362b8b5d38b53acb0acd5325790ef834e67df2272a320"
+    },
+    "performance.py": {
+      "bytes": 1200,
+      "sha256": "c8463a4a274f219f1742b190b5f7bc843203af105cf73a718dd4c34ebb52f21c"
+    },
+    "portfolio.py": {
+      "bytes": 9931,
+      "sha256": "de22689d6ea639545bb106d6fd92a0f5d5644cbf86f144dc7a8f57a8f220abc8"
+    },
+    "risk_math.py": {
+      "bytes": 5866,
+      "sha256": "35a8935a58c6c8d06ad8d591e773965f7df8f49c2da94da9c7ace76a9cad7ab4"
+    },
+    "selection_engine.py": {
+      "bytes": 30345,
+      "sha256": "de2a1238b00876d0b7c231e79be17ccf656933f89ecf568435b1822502f53b7b"
+    },
+    "shadow_ledger.py": {
+      "bytes": 4710,
+      "sha256": "35e0f46e2051d7452ecb11a42fa0fcddd2d5b3c7bc863d7a5461e1c7b84c0395"
+    },
+    "strategy_config.py": {
+      "bytes": 9687,
+      "sha256": "fcddd6e56db966a85ae32711144790793b8c0bbe389a29ddd898139525dd9228"
+    },
+    "thematic.py": {
+      "bytes": 8115,
+      "sha256": "7c2e4c68436ce6eef33643b437eb946821f919f17635373f8aa167f1bd0c2ebb"
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "vintage_policy": "max_release_date_and_pdf_revision_date_plus_one_day_not_independently_web_archive_certified",
+  "reports": [
+    {
+      "year": 2016,
+      "published_at": "2015-11-18",
+      "available_at": "2015-12-19",
+      "source_url": "https://sc.edu/study/colleges_schools/moore/internal/documents/cei2016report.pdf",
+      "release_url": "https://www.hrc.org/press-releases/hrc-releases-first-corporate-equality-index-to-rate-global-lgbt-workplace-i",
+      "pdf_sha256": "ff38aec4131d45ec390f77f0f5b065f028b0a14d1fe430dc39b4da775f5c0fc1",
+      "top_score": 100,
+      "pdf_filename": "hrc_2016.pdf"
+    },
+    {
+      "year": 2017,
+      "published_at": "2016-12-05",
+      "available_at": "2017-06-27",
+      "source_url": "https://hrc-prod-requests.s3-us-west-2.amazonaws.com/files/assets/resources/CEI-2017-Final.pdf",
+      "release_url": "https://www.hrc.org/press-releases/record-number-of-top-u-s-companies-embracing-inclusive-policies-for-lgbtq",
+      "pdf_sha256": "7a523beadaa8a9562d9b7b04e7efd46c4f0435cf586b23825912397829321b97",
+      "top_score": 100,
+      "pdf_filename": "hrc_2017.pdf"
+    },
+    {
+      "year": 2018,
+      "published_at": "2017-11-09",
+      "available_at": "2018-10-02",
+      "source_url": "https://hrc-prod-requests.s3-us-west-2.amazonaws.com/files/assets/resources/CEI-2018-FullReport.pdf",
+      "release_url": "https://www.hrc.org/news/hrc-releases-annual-corporate-equality-index-609-companies-earn-perfect-sco",
+      "pdf_sha256": "e67dce22c7d60f7540aa0dc42a95eadea814ea55fefe219a48afc4af9949ff46",
+      "top_score": 100,
+      "pdf_filename": "hrc_2018.pdf"
+    },
+    {
+      "year": 2019,
+      "published_at": "2019-03-28",
+      "available_at": "2019-07-30",
+      "source_url": "https://hrc-prod-requests.s3-us-west-2.amazonaws.com/files/assets/resources/CEI-2019-FullReport.pdf",
+      "release_url": "https://www.hrc.org/news/companies-take-to-twitter-to-celebrate-commitment-to-workplace-equality",
+      "pdf_sha256": "f1e6bd817288bd67e196616f45052c96ec1ebb81ff599a1e324e3a8014f5019e",
+      "top_score": 100,
+      "pdf_filename": "hrc_2019.pdf"
+    },
+    {
+      "year": 2020,
+      "published_at": "2020-01-21",
+      "available_at": "2020-04-29",
+      "source_url": "https://hrc-prod-requests.s3-us-west-2.amazonaws.com/CEI-2020.pdf",
+      "release_url": "https://www.hrc.org/news/hrc-president-alphonso-david-releases-corporate-equality-index-at-world-eco",
+      "pdf_sha256": "e88ea848ac91250b7ed0ea45a18455de85c92338b586c4de663d107a7dcc9cfc",
+      "top_score": 100,
+      "pdf_filename": "hrc_2020.pdf"
+    },
+    {
+      "year": 2021,
+      "published_at": "2021-01-28",
+      "available_at": "2021-03-17",
+      "source_url": "https://hrc-prod-requests.s3-us-west-2.amazonaws.com/cei-appentix-employer-ratings.pdf",
+      "release_url": "https://www.hrc.org/press-releases/the-human-rights-campaign-releases-annual-corporate-equality-index",
+      "pdf_sha256": "498acc92fec66fe209f20c60cd6e34cb3508e39a47ae06f1cf6bc798a8af0446",
+      "top_score": 100,
+      "pdf_filename": "hrc_2021.pdf"
+    },
+    {
+      "year": 2022,
+      "published_at": "2022-01-27",
+      "available_at": "2022-09-02",
+      "source_url": "https://hrc-prod-requests.s3-us-west-2.amazonaws.com/CEI-2022-Appendices-G.pdf",
+      "release_url": "https://www.hrc.org/press-releases/the-human-rights-campaign-foundation-releases-20th-corporate-equality-index-announces-new-robust-criteria",
+      "pdf_sha256": "b9c09525a19e53f9e7c585d3e4d9bfad7c6537e1b507ee0ac2a13222f75f1ab6",
+      "top_score": 100,
+      "pdf_filename": "hrc_2022.pdf"
+    },
+    {
+      "year": 2024,
+      "published_at": "2023-11-30",
+      "available_at": "2024-02-10",
+      "source_url": "https://hrc-prod-requests.s3-us-west-2.amazonaws.com/CEI-2023-Appendices-Updated-020924.pdf",
+      "release_url": "https://www.hrc.org/press-releases/hrc-foundations-2023-2024-corporate-equality-index-shows-record-breaking-business-support-for-lgbtq-community",
+      "pdf_sha256": "be33fc45ef241ee2a1f227188495d9b6d75bff5706820ffc56dbc08b209fbaad",
+      "top_score": 100,
+      "pdf_filename": "hrc_2024.pdf"
+    },
+    {
+      "year": 2025,
+      "published_at": "2025-01-07",
+      "available_at": "2025-01-09",
+      "source_url": "https://hrc-prod-requests.s3-us-west-2.amazonaws.com/Report-Design-Graphics/CEI-images/CEI-2024/CEI-2025-Appendix-A-Company-7.pdf",
+      "release_url": "https://www.hrc.org/press-releases/hrc-foundations-2025-corporate-equality-index-shows-record-gains-in-business-support-for-lgbtq-inclusion-benefits",
+      "pdf_sha256": "162b3681e41bc2ea7da19ba5af2eeb423eb132a8b32aedc2280a45aa446042a9",
+      "top_score": 100,
+      "pdf_filename": "hrc_2025.pdf"
+    }
+  ]
+}

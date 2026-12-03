@@ -1,0 +1,341 @@
+{
+  "settings": {
+    "source": "backtesting/quantconnect/qc_exports/hyper_active_blue_badger_partial.json",
+    "periods_per_year": 252,
+    "initial_cash": 300000.0,
+    "constant_cash_rate_sensitivity": [
+      0.0,
+      0.02,
+      0.03,
+      0.04,
+      0.05
+    ],
+    "return_convention": "simple session-close NAV returns, including initial zero-return observation",
+    "status": "Exploratory reconstruction of saved running snapshot; not a validated full-run comparison"
+  },
+  "source_sha256": "a9574c0d6e1df70c8be06a385f31f431dcc61f7adc5d9622c0be5d9579a6858a",
+  "exported_state": {
+    "StartTime": "2026-12-02T14:59:59Z",
+    "EndTime": "",
+    "RuntimeError": "",
+    "StackTrace": "",
+    "LogCount": "957",
+    "OrderCount": "841",
+    "InsightCount": "0",
+    "Name": "Hyper Active Blue Badger",
+    "Hostname": "BACKTESTING-com-8b6ef47f4331c85230bbd688b930b0b9",
+    "Status": "Running"
+  },
+  "window": [
+    "2016-10-31",
+    "2025-09-29"
+  ],
+  "observations": 2240,
+  "metrics": {
+    "quarterly_portfolio_hmm": {
+      "final_value": 709422.0823,
+      "total_return": 1.3647402743333332,
+      "CAGR": 0.10139469767917308,
+      "annualized_volatility": 0.10690940739642746,
+      "max_drawdown": -0.187160729963731,
+      "Calmar": 0.5417519887789596,
+      "illustrative_Sharpe_by_constant_cash_rate": {
+        "0.0": 0.9594202939711377,
+        "0.02": 0.7741849076528944,
+        "0.03": 0.6829195013264956,
+        "0.04": 0.592532417790571,
+        "0.05": 0.5030068796852785
+      },
+      "maximum_drawdown_peak": "2021-12-29",
+      "maximum_drawdown_trough": "2023-03-13",
+      "recovery": "2024-03-01",
+      "calendar_year_returns": {
+        "2016": null,
+        "2017": 0.2035384555510169,
+        "2018": 0.045340387814964744,
+        "2019": 0.13123059089089817,
+        "2020": 0.0416660261581534,
+        "2021": 0.19759043694901424,
+        "2022": -0.16610852742194082,
+        "2023": 0.12983297587407394,
+        "2024": 0.1498487338697463,
+        "2025": 0.15721391725445866
+      },
+      "last_year_is_partial": true
+    },
+    "portfolio_hmm": {
+      "final_value": 713286.4998,
+      "total_return": 1.377621666,
+      "CAGR": 0.10206630240486403,
+      "annualized_volatility": 0.10720946105281488,
+      "max_drawdown": -0.1834788731051905,
+      "Calmar": 0.5562836782104513,
+      "illustrative_Sharpe_by_constant_cash_rate": {
+        "0.0": 0.9627356835170118,
+        "0.02": 0.7780187267702944,
+        "0.03": 0.6870087505020359,
+        "0.04": 0.5968746388086972,
+        "0.05": 0.5075996612862556
+      },
+      "maximum_drawdown_peak": "2020-02-19",
+      "maximum_drawdown_trough": "2020-03-23",
+      "recovery": "2021-04-09",
+      "calendar_year_returns": {
+        "2016": null,
+        "2017": 0.20204458664435454,
+        "2018": 0.044828969751479875,
+        "2019": 0.13215408166488785,
+        "2020": 0.04059092519174179,
+        "2021": 0.19811225522170917,
+        "2022": -0.16150499055253809,
+        "2023": 0.12981060115914822,
+        "2024": 0.15152554625989012,
+        "2025": 0.1572162752869548
+      },
+      "last_year_is_partial": true
+    },
+    "quarterly_volatility": {
+      "final_value": 707074.6959,
+      "total_return": 1.3569156530000002,
+      "CAGR": 0.10098515342007941,
+      "annualized_volatility": 0.13116085377472508,
+      "max_drawdown": -0.2804673778572122,
+      "Calmar": 0.36006024726159636,
+      "illustrative_Sharpe_by_constant_cash_rate": {
+        "0.0": 0.8013009922099209,
+        "0.02": 0.6503153527435526,
+        "0.03": 0.575924784023195,
+        "0.04": 0.5022501375184222,
+        "0.05": 0.4292777379782211
+      },
+      "maximum_drawdown_peak": "2020-02-19",
+      "maximum_drawdown_trough": "2020-03-23",
+      "recovery": "2021-07-09",
+      "calendar_year_returns": {
+        "2016": null,
+        "2017": 0.2035384555510169,
+        "2018": 0.010611618275931267,
+        "2019": 0.21833474147540732,
+        "2020": -0.03377402162866272,
+        "2021": 0.22261752277791524,
+        "2022": -0.10872250544278095,
+        "2023": 0.1310187620392269,
+        "2024": 0.14868973726484636,
+        "2025": 0.09440656491138277
+      },
+      "last_year_is_partial": true
+    },
+    "volatility": {
+      "final_value": 707747.4063,
+      "total_return": 1.3591580210000003,
+      "CAGR": 0.10110264322977858,
+      "annualized_volatility": 0.1315943028780904,
+      "max_drawdown": -0.2807524872053242,
+      "Calmar": 0.3601130812274466,
+      "illustrative_Sharpe_by_constant_cash_rate": {
+        "0.0": 0.7999084301145115,
+        "0.02": 0.6494201114942314,
+        "0.03": 0.5752745725707986,
+        "0.04": 0.5018425977377458,
+        "0.05": 0.4291105567879954
+      },
+      "maximum_drawdown_peak": "2020-02-19",
+      "maximum_drawdown_trough": "2020-03-23",
+      "recovery": "2021-07-07",
+      "calendar_year_returns": {
+        "2016": null,
+        "2017": 0.20204458664435454,
+        "2018": 0.009413003843415257,
+        "2019": 0.221831297882078,
+        "2020": -0.03182656363021208,
+        "2021": 0.22037012894255992,
+        "2022": -0.10922824238472995,
+        "2023": 0.130492982936679,
+        "2024": 0.15026780944540152,
+        "2025": 0.09440648575082711
+      },
+      "last_year_is_partial": true
+    },
+    "quarterly_portfolio_geometry": {
+      "final_value": 795722.7431,
+      "total_return": 1.6524091436666666,
+      "CAGR": 0.11567458969304156,
+      "annualized_volatility": 0.11622049123993583,
+      "max_drawdown": -0.18318532665868925,
+      "Calmar": 0.6314620925319328,
+      "illustrative_Sharpe_by_constant_cash_rate": {
+        "0.0": 1.0025881651516015,
+        "0.02": 0.8321930380199516,
+        "0.03": 0.7482394219058536,
+        "0.04": 0.6650937611534185,
+        "0.05": 0.5827406225324185
+      },
+      "maximum_drawdown_peak": "2020-02-19",
+      "maximum_drawdown_trough": "2020-03-23",
+      "recovery": "2020-12-07",
+      "calendar_year_returns": {
+        "2016": null,
+        "2017": 0.2035384555510169,
+        "2018": -0.014237121176711276,
+        "2019": 0.18965229093238145,
+        "2020": 0.09915276663812622,
+        "2021": 0.24741240338223247,
+        "2022": -0.09407653862163579,
+        "2023": 0.14041808499154973,
+        "2024": 0.14921511494725448,
+        "2025": 0.08658409638274134
+      },
+      "last_year_is_partial": true
+    },
+    "portfolio_geometry": {
+      "final_value": 796050.7099,
+      "total_return": 1.6535023663333335,
+      "CAGR": 0.11572617968275045,
+      "annualized_volatility": 0.11678363044468953,
+      "max_drawdown": -0.18347843596129565,
+      "Calmar": 0.6307345006317943,
+      "illustrative_Sharpe_by_constant_cash_rate": {
+        "0.0": 0.9987133834348197,
+        "0.02": 0.8291399140648047,
+        "0.03": 0.7455911284259598,
+        "0.04": 0.6628464021289492,
+        "0.05": 0.5808903763637101
+      },
+      "maximum_drawdown_peak": "2020-02-19",
+      "maximum_drawdown_trough": "2020-03-23",
+      "recovery": "2020-12-08",
+      "calendar_year_returns": {
+        "2016": null,
+        "2017": 0.20204458664435454,
+        "2018": -0.015374972142901955,
+        "2019": 0.1905564814477032,
+        "2020": 0.09801765959109421,
+        "2021": 0.24591601734012536,
+        "2022": -0.08936579876034623,
+        "2023": 0.14425561740969628,
+        "2024": 0.15085397875541307,
+        "2025": 0.08042108673499393
+      },
+      "last_year_is_partial": true
+    },
+    "quarterly": {
+      "final_value": 923885.4881,
+      "total_return": 2.0796182936666665,
+      "CAGR": 0.13452796191233007,
+      "annualized_volatility": 0.16568016078541434,
+      "max_drawdown": -0.311779510516058,
+      "Calmar": 0.43148429378716757,
+      "illustrative_Sharpe_by_constant_cash_rate": {
+        "0.0": 0.8470166984513323,
+        "0.02": 0.7274887761807797,
+        "0.03": 0.6685974130876045,
+        "0.04": 0.6102728104839609,
+        "0.05": 0.5525041423446326
+      },
+      "maximum_drawdown_peak": "2020-02-19",
+      "maximum_drawdown_trough": "2020-03-23",
+      "recovery": "2020-08-17",
+      "calendar_year_returns": {
+        "2016": null,
+        "2017": 0.2035384555510169,
+        "2018": -0.0007023680611057959,
+        "2019": 0.3160137633926061,
+        "2020": 0.17399131890352248,
+        "2021": 0.24741440641620982,
+        "2022": -0.1635713375311605,
+        "2023": 0.1404962227917248,
+        "2024": 0.14983483733253933,
+        "2025": 0.14011358434678467
+      },
+      "last_year_is_partial": true
+    },
+    "annual_control": {
+      "final_value": 929405.1985,
+      "total_return": 2.0980173283333334,
+      "CAGR": 0.13528654580396826,
+      "annualized_volatility": 0.1651647833063385,
+      "max_drawdown": -0.3123135972923571,
+      "Calmar": 0.4331753307472117,
+      "illustrative_Sharpe_by_constant_cash_rate": {
+        "0.0": 0.8531998153309702,
+        "0.02": 0.7332989200935065,
+        "0.03": 0.674223793357485,
+        "0.04": 0.6157171956211246,
+        "0.05": 0.557768267077858
+      },
+      "maximum_drawdown_peak": "2020-02-19",
+      "maximum_drawdown_trough": "2020-03-23",
+      "recovery": "2020-08-17",
+      "calendar_year_returns": {
+        "2016": null,
+        "2017": 0.20204458664435454,
+        "2018": -0.0014979447822276448,
+        "2019": 0.31421981280085953,
+        "2020": 0.1807909017452225,
+        "2021": 0.24590291743066772,
+        "2022": -0.15275482098025395,
+        "2023": 0.14460564145218258,
+        "2024": 0.15153414830457823,
+        "2025": 0.1252464039145793
+      },
+      "last_year_is_partial": true
+    },
+    "SPY matched": {
+      "final_value": 1086680.5427,
+      "total_return": 2.622268475666667,
+      "CAGR": 0.15537861490652616,
+      "annualized_volatility": 0.18492548814013607,
+      "max_drawdown": -0.3369866145000784,
+      "Calmar": 0.46108245319189084,
+      "illustrative_Sharpe_by_constant_cash_rate": {
+        "0.0": 0.8759304420204816,
+        "0.02": 0.7688418758130764,
+        "0.03": 0.7160793788512972,
+        "0.04": 0.6638246592109505,
+        "0.05": 0.6120680175389805
+      },
+      "maximum_drawdown_peak": "2020-02-19",
+      "maximum_drawdown_trough": "2020-03-23",
+      "recovery": "2020-08-10",
+      "calendar_year_returns": {
+        "2016": null,
+        "2017": 0.21694363148858797,
+        "2018": -0.045534753335897515,
+        "2019": 0.31217993032754654,
+        "2020": 0.18377201251306685,
+        "2021": 0.2874860322149728,
+        "2022": -0.18169791565667204,
+        "2023": 0.2619139420375485,
+        "2024": 0.24886083828940442,
+        "2025": 0.1423233670477544
+      },
+      "last_year_is_partial": true
+    }
+  },
+  "missed_reviews": {
+    "A": 0,
+    "Q": 0,
+    "V": 3,
+    "QV": 3,
+    "H": 0,
+    "QH": 0,
+    "G": 0,
+    "QG": 0,
+    "PH": 5,
+    "QPH": 5,
+    "PG": 5,
+    "QPG": 5
+  },
+  "unavailable_variants": [
+    "hmm",
+    "quarterly_hmm",
+    "geometry",
+    "quarterly_geometry"
+  ],
+  "limits": [
+    "Only eight plotted books and SPY available in this snapshot; four unplotted books have no terminal metrics.",
+    "Exact cloud risk-free series was not exported; illustrative Sharpe uses explicit constant cash rates and is not native/QC Sharpe.",
+    "Final website totals through 2026-09-03 must not be mixed with snapshot NAVs ending 2025-09-29.",
+    "Missed signal reviews and stale-mark policy are part of the recorded simulation; this is not evidence of future outperformance."
+  ]
+}

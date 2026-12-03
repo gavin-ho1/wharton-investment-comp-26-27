@@ -1,0 +1,42 @@
+{
+  "input": "backtesting/quantconnect/experiments/recovered_allocations_2016_2021.json",
+  "input_sha256": "2025b965f8364feced82d8faf3d99eb9c8033e8529cea04b6be9081c1348d8eb",
+  "payload_sha256": "22f331ff06343a0868a341f106d4f1f3fd85f31c663c82becc7daabe83bc10cc",
+  "source_run_id": "9e8e412dc82f23b2cdfb34092b4b78b6",
+  "cached_dates": [
+    "2016-10-31",
+    "2017-10-31",
+    "2018-10-31",
+    "2019-10-31",
+    "2020-10-30",
+    "2021-10-29"
+  ],
+  "screen_remaining": [
+    "2022-10-31",
+    "2023-10-31",
+    "2024-10-31",
+    "2025-10-31"
+  ],
+  "replace_existing": [
+    "main.py",
+    "selection_engine.py",
+    "allocation_capture.py"
+  ],
+  "add_new": [
+    "prefix_replay.py",
+    "recovered_1.py",
+    "recovered_2.py",
+    "recovered_3.py",
+    "recovered_allocations.py"
+  ],
+  "patch_sha256": {
+    "prefix_replay.py": "05364d99a8d5c9691b698d76418fe39e23046f2670e214a3fc72ab68d96cff02",
+    "allocation_capture.py": "83ee360d461857fd4415920d26815bc4d3b3f8f3c6de3f4c63e56a103258c69f",
+    "recovered_1.py": "04a9d6abfde4ef304ce3ce833ce5a0ec0ce1fc47c0af988888422bad60d344f4",
+    "recovered_2.py": "7113b4e03a505dd48ee784035c05bf3c4d13da1a3c08c7837002b9797e3f32c0",
+    "recovered_3.py": "a50641807b35ca9ff7c7b35d05ef9a88d7a091dd3a95cc661662b5409bcfb321",
+    "recovered_allocations.py": "3cc3832c9456427ae6aab732a09b75b661371212d34757f4fdddec8fe9faab64",
+    "main.py": "3cf372dc6b00b0167682e36be0476c60182e72ec43548ecbf31ba1ee3cd90cc2",
+    "selection_engine.py": "560c835354d29ef162b3d31a830bb7ca88fafe813963b95cf6d18b2973b6eb7c"
+  }
+}

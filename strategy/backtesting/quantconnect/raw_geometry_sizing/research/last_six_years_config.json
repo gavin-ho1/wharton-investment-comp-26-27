@@ -1,0 +1,89 @@
+{
+  "start_date": "2020-09-04",
+  "end_date": "2026-09-04",
+  "initial_cash": 300000,
+  "contribution": {
+    "date": "2021-09-03",
+    "amount": 150000
+  },
+  "rf_file": "strategy/projections/data/external/ff3_daily.csv",
+  "rf_date_column": "date",
+  "rf_value_column": "RF",
+  "rf_units": "percent",
+  "trading_days_per_year": 252,
+  "hac_lags": 21,
+  "benchmark": "SPY",
+  "series": [
+    {
+      "name": "annual_control",
+      "file": "strategy/backtesting/quantconnect/qc_exports/smooth_blue_cormorant.json",
+      "chart_series": "annual_control"
+    },
+    {
+      "name": "raw_bil_00",
+      "file": "strategy/backtesting/quantconnect/qc_exports/smooth_blue_cormorant.json",
+      "chart_series": "raw_bil_00"
+    },
+    {
+      "name": "raw_bil_15",
+      "file": "strategy/backtesting/quantconnect/qc_exports/smooth_blue_cormorant.json",
+      "chart_series": "raw_bil_15"
+    },
+    {
+      "name": "raw_bil_35",
+      "file": "strategy/backtesting/quantconnect/qc_exports/smooth_blue_cormorant.json",
+      "chart_series": "raw_bil_35"
+    },
+    {
+      "name": "raw_bil_65",
+      "file": "strategy/backtesting/quantconnect/qc_exports/smooth_blue_cormorant.json",
+      "chart_series": "raw_bil_65"
+    },
+    {
+      "name": "raw_bil_85",
+      "file": "strategy/backtesting/quantconnect/qc_exports/smooth_blue_cormorant.json",
+      "chart_series": "raw_bil_85"
+    },
+    {
+      "name": "raw_cash_35",
+      "file": "strategy/backtesting/quantconnect/qc_exports/smooth_blue_cormorant.json",
+      "chart_series": "raw_cash_35"
+    },
+    {
+      "name": "fixed_bil_65",
+      "file": "strategy/backtesting/quantconnect/qc_exports/smooth_blue_cormorant.json",
+      "chart_series": "fixed_bil_65"
+    },
+    {
+      "name": "fixed_bil_84",
+      "file": "strategy/backtesting/quantconnect/qc_exports/smooth_blue_cormorant.json",
+      "chart_series": "fixed_bil_84"
+    },
+    {
+      "name": "SPY",
+      "file": "strategy/backtesting/quantconnect/raw_geometry_sizing/research/gold_reconstruction/reconstructed_nav.json",
+      "chart_series": "SPY"
+    },
+    {
+      "name": "geometry_lw",
+      "file": "strategy/backtesting/quantconnect/qc_exports/calm_light_brown_gaur.json",
+      "chart_series": "geometry_lw"
+    },
+    {
+      "name": "quarterly_geometry_lw",
+      "file": "strategy/backtesting/quantconnect/qc_exports/calm_light_brown_gaur.json",
+      "chart_series": "quarterly_geometry_lw"
+    },
+    {
+      "name": "quarterly",
+      "file": "strategy/backtesting/quantconnect/qc_exports/upgraded_asparagus_giraffe.json",
+      "chart_series": "quarterly"
+    },
+    {
+      "name": "quarterly_portfolio_geometry",
+      "file": "strategy/backtesting/quantconnect/qc_exports/upgraded_asparagus_giraffe.json",
+      "chart_series": "quarterly_portfolio_geometry"
+    }
+  ],
+  "output_dir": "strategy/backtesting/quantconnect/raw_geometry_sizing/research/latest_six_years"
+}

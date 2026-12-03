@@ -1,0 +1,35 @@
+{
+  "source": "User supplied dv_feed_recheck.py QuantConnect logs; received 2026-12-01",
+  "sid": "DV R735QTJ8XC9X",
+  "aliases": [
+    "held_sid",
+    "ATGE",
+    "CVSA",
+    "DV"
+  ],
+  "aliases_all_resolve_to_same_sid": true,
+  "native_symbol_change": {
+    "time": "2026-02-24 00:00:00",
+    "old_ticker": "ATGE",
+    "new_ticker": "CVSA",
+    "sid": "DV R735QTJ8XC9X"
+  },
+  "first_post_rename_bar": {
+    "time": "2026-02-24 10:00:00",
+    "ticker": "CVSA",
+    "sid": "DV R735QTJ8XC9X",
+    "close": 97.725,
+    "volume": 9035.0,
+    "fill_forward": false
+  },
+  "further_fresh_bars": [
+    "2026-02-25 10:00:00",
+    "2026-02-26 10:00:00"
+  ],
+  "history_on_original_sid_includes": [
+    "2026-02-24",
+    "2026-02-25"
+  ],
+  "decision": "Disable experimental manual bridge; rely on native same-SID rename. Require revised twelve-book accounting probe before full replay.",
+  "does_not_establish": "This diagnostic does not establish strategy performance or native/simulated twelve-book accounting agreement."
+}

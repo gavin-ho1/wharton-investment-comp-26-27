@@ -1,0 +1,190 @@
+{
+  "status": "Identity guards and local tests passed; original transfer core native PASS; revised full cloud replay pending",
+  "baseline_commit": "137b177",
+  "funding_assumption": "150000 USD at 2018-10-31 close; 450000 total contributions",
+  "assumption_status": "provisional year-two interpretation; user can change explicit config",
+  "funding_timing": "formation close then next annual execution; benchmark same timing",
+  "return_basis": "time_weighted_end_of_session_flows",
+  "withdrawals_implemented": false,
+  "local_tests": "292 passed in 46.19s",
+  "changed_from_checkpoint": [
+    "main.py",
+    "strategy_config.py",
+    "config_validation.py",
+    "performance.py"
+  ],
+  "added": [
+    "funding.py"
+  ],
+  "upload_files": {
+    "bs_math.py": {
+      "bytes": 9312,
+      "sha256": "0d3170f7394d98e966d9495b1e6f6ff8890693ba72dd31419affeda887729733"
+    },
+    "config_validation.py": {
+      "bytes": 25507,
+      "sha256": "ddb6ae73a81241ecc24d6751a05c581b0ae3976384b572d490f5e1598991bbff"
+    },
+    "ep_math.py": {
+      "bytes": 13816,
+      "sha256": "feb8c771b4021f1006b2dffa065f5deba21cde1d9ff15522d7494f4fd5308821"
+    },
+    "execution.py": {
+      "bytes": 14716,
+      "sha256": "751ba163d4db455991c3a7d9265daa55efacd3b0e632695cd5ab37cf7d43603b"
+    },
+    "factor_math.py": {
+      "bytes": 3410,
+      "sha256": "f019e9ee51eb58ca227b2b63b0246df376c304b7534cac92c20f6977cbea31aa"
+    },
+    "fundamentals.py": {
+      "bytes": 14762,
+      "sha256": "61999d19208c59bc591efd99d6013a3af49025f485a8556ed77a124cbcca44ab"
+    },
+    "funding.py": {
+      "bytes": 4136,
+      "sha256": "f3e3209caca33884a19a4aab2c22dc69390c3254165211e42aaa31130090cfd7"
+    },
+    "hrc.py": {
+      "bytes": 2679,
+      "sha256": "8cff64ebfe19cd449e0c1da91b17aab9d2ae99a2b932c3649af18dbf3fcd292b"
+    },
+    "hrc_2016.py": {
+      "bytes": 13724,
+      "sha256": "00e47d0bebe8c0c0eeda886144df1f30b380cc89c0b6282cb2dadea5592205cd"
+    },
+    "hrc_2017.py": {
+      "bytes": 17117,
+      "sha256": "adbd059492939c38ff7d013066cc453658a4ddaf987402b7fd7632e8c7518c54"
+    },
+    "hrc_2018.py": {
+      "bytes": 20086,
+      "sha256": "f95c86074e75745f088a456165dad299088b3629b481b9323896482457eb7c00"
+    },
+    "hrc_2019.py": {
+      "bytes": 18800,
+      "sha256": "b60c7df690d9bb62a11ca63edca28fd7ecc9c7452da5a4cd2445a6046af27ab4"
+    },
+    "hrc_2020.py": {
+      "bytes": 22672,
+      "sha256": "683c2e4c5f22b5f13bb8c1923703333f9bb344937d336cd07ed7a3486f1fd66e"
+    },
+    "hrc_2021.py": {
+      "bytes": 25124,
+      "sha256": "387dddf5dbf751f3fb639b4b9263d810a748558644acd693f1aa075d3d3f7d06"
+    },
+    "hrc_2022.py": {
+      "bytes": 27616,
+      "sha256": "50f65c07b1568e765900bb0f96dc622e9b7a6b2ccce36c5bc51c3c579b117ca8"
+    },
+    "hrc_2024.py": {
+      "bytes": 19501,
+      "sha256": "005553ac496c9658bbb6d93d40a10864f5ecc5da4a188910917de380dbfece57"
+    },
+    "hrc_2025.py": {
+      "bytes": 25008,
+      "sha256": "0d174333097c1a9bfccb2c2ae1eb08a43da965f8d1a64f2dd01e892eb4b866fc"
+    },
+    "hrc_data.py": {
+      "bytes": 923,
+      "sha256": "dcf02d166e5803cc473cf015772f640a768ff5f23ad4303d8f3a751a53be42c9"
+    },
+    "main.py": {
+      "bytes": 21372,
+      "sha256": "547d23a62a827eb97df919946b51e36fdfdeead2509f74a6edf9a1304b7c382b"
+    },
+    "performance.py": {
+      "bytes": 2272,
+      "sha256": "978fd4c64eb6774b28711b2af0d80b02b8d9f242697ae92baa64e149b1e9df0f"
+    },
+    "portfolio.py": {
+      "bytes": 9936,
+      "sha256": "76f43775dbe27b57dc1925ebba160850365809b24f7abde13cb30b3bd563e7ad"
+    },
+    "selection_engine.py": {
+      "bytes": 30060,
+      "sha256": "425e1e1ead8ca0b79f57438e56daf33d2fad4d112bf65eaeb63ebc28c3baad0c"
+    },
+    "strategy_config.py": {
+      "bytes": 10251,
+      "sha256": "a6ec0590da05423c20437577ee18cb03246564e2304793478ae1d1a40a1d9dad"
+    },
+    "thematic.py": {
+      "bytes": 8120,
+      "sha256": "9b3c38858d8d12ddbbc08c0395e4ca12be94cd86537eb3846e71a13931063d0f"
+    }
+  },
+  "valuation_policy": {
+    "policy": "corporate_action_aware_observed_close_with_staleness_audit",
+    "max_calendar_hours": 120.0,
+    "final_max_calendar_hours": 8.0,
+    "benchmark": "fresh close required",
+    "execution": "fresh common hourly bars required",
+    "no_history_fill_forward": true,
+    "stale_corporate_actions": "observed close split/distribution adjusted; verify LEAN mark and correct recorded NAV"
+  },
+  "required_updates_from_previous_bundle": {
+    "replace": [
+      "main.py",
+      "execution.py",
+      "selection_engine.py",
+      "thematic.py",
+      "portfolio.py",
+      "ep_math.py",
+      "config_validation.py",
+      "performance.py",
+      "strategy_config.py",
+      "funding.py"
+    ],
+    "note": "Update runtime files together for next deployment; current healthy deployed run can continue."
+  },
+  "created_at": "2026-12-01T00:38:24.835303+00:00",
+  "full_size_synthetic_allocations": [
+    {
+      "stocks": 39,
+      "status": "PASSED",
+      "elapsed_seconds": 6.094441999972332,
+      "joint_observations": 1825,
+      "bayes_stein_phi": 0.9993458646635917
+    },
+    {
+      "stocks": 59,
+      "status": "PASSED",
+      "elapsed_seconds": 8.624956957995892,
+      "joint_observations": 608,
+      "bayes_stein_phi": 0.9998585831176968
+    }
+  ],
+  "quantity_policy": {
+    "mode": "whole_shares",
+    "step": 1.0,
+    "cash_buffer": 0.02,
+    "fee_bps": 5.0,
+    "slippage_bps": 5.0,
+    "native_fractional_support_claimed": false,
+    "probe_required": false
+  },
+  "initial_benchmark_timing": "same first annual execution time as strategy",
+  "bayes_stein_units": "daily-scaled moments with daily T; annualize afterward; material correction versus checkpoint",
+  "membership_policy": "latest nonempty pre-publication-buffer snapshot, existing max age unchanged",
+  "native_fractional_probe": "user reported PASS: fractional buy and exit",
+  "release_id": "2026-11-30-identity-bridge2",
+  "cloud_evidence": {
+    "latest_known_partial_run": "7b17b9c4fd232f3e22a8a6e8f149a7c5",
+    "submitted_formations": 3,
+    "failed_at": "2019-10-31 before parser fix",
+    "fractional_probe": "user reported PASS",
+    "2019_parser_probe": "user reported good",
+    "newer_run": "user shows progress into 2021; full completion unverified",
+    "chart_gap": "user confirmed live chart corrected itself"
+  },
+  "identity_bridge": {
+    "source": "strategy_config.py identity_bridges",
+    "native_verified": false,
+    "probe": "../dv_identity_bridge_probe.py",
+    "known_data_boundary": "2026-02-23 DV old SID to 2026-02-24 CVSA 2T",
+    "native_trade_statistics_limitation": true,
+    "native_evidence": "../identity_bridge_native_verification.json",
+    "verification_scope": "Transfer core native PASS in prior probe; new audit guards locally tested, revised native run pending"
+  }
+}

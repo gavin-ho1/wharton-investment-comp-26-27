@@ -1,0 +1,224 @@
+{
+  "source": "Final runtime statistics pasted by user on 2026-12-03; not reconstructed from the stale Download Results JSON",
+  "source_run_id": "672d1a532ddbe2a8f92313c9b04f5d89",
+  "replay_status": "PARTIAL WINDOW \u2014 requested end not reached",
+  "ablation_status": "PARTIAL WINDOW \u2014 requested end not reached; MISSING SIGNAL REVIEWS",
+  "actual_last_close": "2026-09-04",
+  "requested_end": "2026-10-30",
+  "observations": 2475,
+  "annual_executions": 10,
+  "native_equity_exact": 1002904.29,
+  "metric_precision": "Values preserved at the reported runtime-stat precision; book metrics rounded by QC export.",
+  "results": {
+    "annual_control": {
+      "CAGR": 0.1304521,
+      "Sharpe": 0.6785028,
+      "max_drawdown": -0.3123136,
+      "final_value": 1002904.0,
+      "fees": 2895.606,
+      "extra_rebalances": 0,
+      "mean_risky_weight": 0.9678309,
+      "risk_off_session_fraction": 0
+    },
+    "quarterly": {
+      "CAGR": 0.1297549,
+      "Sharpe": 0.6725507,
+      "max_drawdown": -0.3117795,
+      "final_value": 996833.0,
+      "fees": 3589.883,
+      "extra_rebalances": 31,
+      "mean_risky_weight": 0.9728632,
+      "risk_off_session_fraction": 0
+    },
+    "geometry": {
+      "CAGR": 0.1126939,
+      "Sharpe": 0.7314274,
+      "max_drawdown": -0.1834784,
+      "final_value": 858178.6,
+      "fees": 6303.942,
+      "extra_rebalances": 12,
+      "mean_risky_weight": 0.8367894,
+      "risk_off_session_fraction": 0.2129293
+    },
+    "quarterly_geometry": {
+      "CAGR": 0.113245,
+      "Sharpe": 0.7379937,
+      "max_drawdown": -0.1831853,
+      "final_value": 862371.3,
+      "fees": 6756.704,
+      "extra_rebalances": 38,
+      "mean_risky_weight": 0.8390093,
+      "risk_off_session_fraction": 0.2129293
+    },
+    "portfolio_geometry": {
+      "CAGR": 0.1126072,
+      "Sharpe": 0.7495273,
+      "max_drawdown": -0.1834784,
+      "final_value": 857520.6,
+      "fees": 6297.822,
+      "extra_rebalances": 11,
+      "mean_risky_weight": 0.8189989,
+      "risk_off_session_fraction": 0.2375758
+    },
+    "quarterly_portfolio_geometry": {
+      "CAGR": 0.1127408,
+      "Sharpe": 0.7518599,
+      "max_drawdown": -0.1831853,
+      "final_value": 858534.4,
+      "fees": 6749.684,
+      "extra_rebalances": 39,
+      "mean_risky_weight": 0.8227441,
+      "risk_off_session_fraction": 0.2375758
+    },
+    "hmm": {
+      "CAGR": 0.1016985,
+      "Sharpe": 0.7260797,
+      "max_drawdown": -0.1834789,
+      "final_value": 778264.3,
+      "fees": 7144.161,
+      "extra_rebalances": 17,
+      "mean_risky_weight": 0.769342,
+      "risk_off_session_fraction": 0.32
+    },
+    "quarterly_hmm": {
+      "CAGR": 0.1007983,
+      "Sharpe": 0.7187612,
+      "max_drawdown": -0.1831853,
+      "final_value": 772027.9,
+      "fees": 7494.093,
+      "extra_rebalances": 43,
+      "mean_risky_weight": 0.7709045,
+      "risk_off_session_fraction": 0.32
+    },
+    "portfolio_hmm": {
+      "CAGR": 0.1008126,
+      "Sharpe": 0.7010772,
+      "max_drawdown": -0.1834789,
+      "final_value": 772126.5,
+      "fees": 8393.369,
+      "extra_rebalances": 20,
+      "mean_risky_weight": 0.7975706,
+      "risk_off_session_fraction": 0.2755556
+    },
+    "quarterly_portfolio_hmm": {
+      "CAGR": 0.09983101,
+      "Sharpe": 0.6933249,
+      "max_drawdown": -0.1871272,
+      "final_value": 765376.4,
+      "fees": 8729.035,
+      "extra_rebalances": 45,
+      "mean_risky_weight": 0.7991138,
+      "risk_off_session_fraction": 0.2755556
+    },
+    "volatility": {
+      "CAGR": 0.09997844,
+      "Sharpe": 0.5949557,
+      "max_drawdown": -0.2807525,
+      "final_value": 766386.8,
+      "fees": 5584.212,
+      "extra_rebalances": 44,
+      "mean_risky_weight": 0.8328239,
+      "risk_off_session_fraction": 0.480404
+    },
+    "quarterly_volatility": {
+      "CAGR": 0.09971639,
+      "Sharpe": 0.594095,
+      "max_drawdown": -0.2804674,
+      "final_value": 764591.7,
+      "fees": 5796.865,
+      "extra_rebalances": 63,
+      "mean_risky_weight": 0.8330363,
+      "risk_off_session_fraction": 0.480404
+    }
+  },
+  "SPY_matched": {
+    "CAGR": 0.1580376,
+    "Sharpe": 0.7558022,
+    "max_drawdown": -0.3369866,
+    "final_value": 1271500.0,
+    "annualized_volatility": 0.1805003
+  },
+  "missing_reviews": {
+    "A": 0,
+    "Q": 0,
+    "V": 3,
+    "QV": 3,
+    "H": 0,
+    "QH": 0,
+    "G": 0,
+    "QG": 0,
+    "PH": 5,
+    "QPH": 5,
+    "PG": 5,
+    "QPG": 5
+  },
+  "reconciliation": {
+    "sessions": 2475,
+    "max_cash_difference": 2.910383e-10,
+    "max_nav_difference": 8.1490725e-10
+  },
+  "allocation_capture": {
+    "portfolios": 10,
+    "holding_records": 611,
+    "packets": 621,
+    "checksums": "all verified",
+    "archive_sha256": "20b470676e86f6b6df1eb44876da39d16ae8be8f68347ff376070cd8220c6eab"
+  },
+  "stale_result_download": {
+    "path": "backtesting/quantconnect/qc_exports/upgraded_asparagus_giraffe_partial.json",
+    "state": "Running",
+    "reconciled_sessions_in_snapshot": "1978",
+    "charts": {
+      "quarterly_portfolio_hmm": {
+        "points": 1978,
+        "first": "2016-10-31T20:00:00+00:00",
+        "last": "2024-09-11T20:00:00+00:00"
+      },
+      "portfolio_hmm": {
+        "points": 1978,
+        "first": "2016-10-31T20:00:00+00:00",
+        "last": "2024-09-11T20:00:00+00:00"
+      },
+      "quarterly_volatility": {
+        "points": 1978,
+        "first": "2016-10-31T20:00:00+00:00",
+        "last": "2024-09-11T20:00:00+00:00"
+      },
+      "volatility": {
+        "points": 1978,
+        "first": "2016-10-31T20:00:00+00:00",
+        "last": "2024-09-11T20:00:00+00:00"
+      },
+      "portfolio_geometry": {
+        "points": 1978,
+        "first": "2016-10-31T20:00:00+00:00",
+        "last": "2024-09-11T20:00:00+00:00"
+      },
+      "quarterly_portfolio_geometry": {
+        "points": 1978,
+        "first": "2016-10-31T20:00:00+00:00",
+        "last": "2024-09-11T20:00:00+00:00"
+      },
+      "quarterly": {
+        "points": 1978,
+        "first": "2016-10-31T20:00:00+00:00",
+        "last": "2024-09-11T20:00:00+00:00"
+      },
+      "SPY matched": {
+        "points": 1978,
+        "first": "2016-10-31T20:00:00+00:00",
+        "last": "2024-09-11T20:00:00+00:00"
+      },
+      "annual_control": {
+        "points": 1978,
+        "first": "2016-10-31T20:00:00+00:00",
+        "last": "2024-09-11T20:00:00+00:00"
+      }
+    }
+  },
+  "limits": [
+    "Comparison ends September 4, not the requested October 30.",
+    "Unavailable signal reviews retained prior sizing under the declared policy.",
+    "Plotted paths in the downloaded JSON are an earlier snapshot; do not pair them with terminal stats as full-period curves."
+  ]
+}

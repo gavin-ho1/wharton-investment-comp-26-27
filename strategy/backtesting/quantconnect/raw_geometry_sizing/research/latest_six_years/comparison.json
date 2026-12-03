@@ -1,0 +1,472 @@
+{
+  "config": {
+    "start_date": "2020-09-04",
+    "end_date": "2026-09-04",
+    "initial_cash": 300000,
+    "contribution": {
+      "date": "2021-09-03",
+      "amount": 150000
+    },
+    "rf_file": "projections/data/external/ff3_daily.csv",
+    "rf_date_column": "date",
+    "rf_value_column": "RF",
+    "rf_units": "percent",
+    "trading_days_per_year": 252,
+    "hac_lags": 21,
+    "benchmark": "SPY",
+    "series": [
+      {
+        "name": "annual_control",
+        "file": "backtesting/quantconnect/qc_exports/smooth_blue_cormorant.json",
+        "chart_series": "annual_control"
+      },
+      {
+        "name": "raw_bil_00",
+        "file": "backtesting/quantconnect/qc_exports/smooth_blue_cormorant.json",
+        "chart_series": "raw_bil_00"
+      },
+      {
+        "name": "raw_bil_15",
+        "file": "backtesting/quantconnect/qc_exports/smooth_blue_cormorant.json",
+        "chart_series": "raw_bil_15"
+      },
+      {
+        "name": "raw_bil_35",
+        "file": "backtesting/quantconnect/qc_exports/smooth_blue_cormorant.json",
+        "chart_series": "raw_bil_35"
+      },
+      {
+        "name": "raw_bil_65",
+        "file": "backtesting/quantconnect/qc_exports/smooth_blue_cormorant.json",
+        "chart_series": "raw_bil_65"
+      },
+      {
+        "name": "raw_bil_85",
+        "file": "backtesting/quantconnect/qc_exports/smooth_blue_cormorant.json",
+        "chart_series": "raw_bil_85"
+      },
+      {
+        "name": "raw_cash_35",
+        "file": "backtesting/quantconnect/qc_exports/smooth_blue_cormorant.json",
+        "chart_series": "raw_cash_35"
+      },
+      {
+        "name": "fixed_bil_65",
+        "file": "backtesting/quantconnect/qc_exports/smooth_blue_cormorant.json",
+        "chart_series": "fixed_bil_65"
+      },
+      {
+        "name": "fixed_bil_84",
+        "file": "backtesting/quantconnect/qc_exports/smooth_blue_cormorant.json",
+        "chart_series": "fixed_bil_84"
+      },
+      {
+        "name": "SPY",
+        "file": "backtesting/quantconnect/raw_geometry_sizing/research/gold_reconstruction/reconstructed_nav.json",
+        "chart_series": "SPY"
+      },
+      {
+        "name": "geometry_lw",
+        "file": "backtesting/quantconnect/qc_exports/calm_light_brown_gaur.json",
+        "chart_series": "geometry_lw"
+      },
+      {
+        "name": "quarterly_geometry_lw",
+        "file": "backtesting/quantconnect/qc_exports/calm_light_brown_gaur.json",
+        "chart_series": "quarterly_geometry_lw"
+      },
+      {
+        "name": "quarterly",
+        "file": "backtesting/quantconnect/qc_exports/upgraded_asparagus_giraffe.json",
+        "chart_series": "quarterly"
+      },
+      {
+        "name": "quarterly_portfolio_geometry",
+        "file": "backtesting/quantconnect/qc_exports/upgraded_asparagus_giraffe.json",
+        "chart_series": "quarterly_portfolio_geometry"
+      }
+    ],
+    "output_dir": "backtesting/quantconnect/raw_geometry_sizing/research/latest_six_years"
+  },
+  "first_close": "2020-09-04",
+  "last_close": "2026-09-04",
+  "rows": [
+    {
+      "name": "annual_control",
+      "observations": 1506,
+      "total_return": 0.8556044718770117,
+      "cagr": 0.10855636550132841,
+      "annualized_volatility": 0.14240957608454327,
+      "sharpe": 0.5786502030665933,
+      "sortino": 0.8247268297328267,
+      "max_drawdown": -0.21097340610017568,
+      "unfunded_rebased_final_value": 556681.3415631035,
+      "funded_approx_final_value": 770561.8805948639,
+      "active_mean_hac_t": -2.750027136478909,
+      "active_mean_hac_p": 0.005959032953989737,
+      "capm_alpha_annual": -0.02488652954926071,
+      "capm_alpha_hac_t": -1.655515697254048,
+      "capm_alpha_hac_p": 0.09781993495901745,
+      "beta": 0.811537137672864
+    },
+    {
+      "name": "raw_bil_00",
+      "observations": 1506,
+      "total_return": 0.9152326739328087,
+      "cagr": 0.1144168187406287,
+      "annualized_volatility": 0.11343410324465533,
+      "sharpe": 0.740254379950999,
+      "sortino": 1.067475364336648,
+      "max_drawdown": -0.1660839233726754,
+      "unfunded_rebased_final_value": 574569.8021798426,
+      "funded_approx_final_value": 796227.7800759111,
+      "active_mean_hac_t": -1.1550512463881213,
+      "active_mean_hac_p": 0.24806944138725506,
+      "capm_alpha_annual": 0.01715388110646269,
+      "capm_alpha_hac_t": 0.5610535811253372,
+      "capm_alpha_hac_p": 0.574761010978107,
+      "beta": 0.5055469268196229
+    },
+    {
+      "name": "raw_bil_15",
+      "observations": 1506,
+      "total_return": 0.9109060100609283,
+      "cagr": 0.11399673461757964,
+      "annualized_volatility": 0.11402820731770713,
+      "sharpe": 0.7336998020631138,
+      "sortino": 1.0575594633714016,
+      "max_drawdown": -0.16606463422109463,
+      "unfunded_rebased_final_value": 573271.8030182784,
+      "funded_approx_final_value": 794425.6408790329,
+      "active_mean_hac_t": -1.2906495337333908,
+      "active_mean_hac_p": 0.19682523153957165,
+      "capm_alpha_annual": 0.011281807994420533,
+      "capm_alpha_hac_t": 0.4152602454260511,
+      "capm_alpha_hac_p": 0.677951400252198,
+      "beta": 0.5476085643409854
+    },
+    {
+      "name": "raw_bil_35",
+      "observations": 1506,
+      "total_return": 0.9023189455333713,
+      "cagr": 0.11316064704533368,
+      "annualized_volatility": 0.11685235045742737,
+      "sharpe": 0.7123473326085176,
+      "sortino": 1.0250424817672106,
+      "max_drawdown": -0.166036298342487,
+      "unfunded_rebased_final_value": 570695.6836600114,
+      "funded_approx_final_value": 790847.8586956803,
+      "active_mean_hac_t": -1.5243584333520224,
+      "active_mean_hac_p": 0.12741919762057166,
+      "capm_alpha_annual": 0.0031797551698535625,
+      "capm_alpha_hac_t": 0.13948341494537625,
+      "capm_alpha_hac_p": 0.8890681607799227,
+      "beta": 0.6056531075494216
+    },
+    {
+      "name": "raw_bil_65",
+      "observations": 1506,
+      "total_return": 0.8846659840001527,
+      "cagr": 0.11143192414172565,
+      "annualized_volatility": 0.1255889170914314,
+      "sharpe": 0.6588581148525154,
+      "sortino": 0.9439116675508009,
+      "max_drawdown": -0.1659963586207357,
+      "unfunded_rebased_final_value": 565399.7952000458,
+      "funded_approx_final_value": 783511.0449462894,
+      "active_mean_hac_t": -2.0297711789843986,
+      "active_mean_hac_p": 0.0423798038415071,
+      "capm_alpha_annual": -0.009415760000527117,
+      "capm_alpha_hac_t": -0.545454740599068,
+      "capm_alpha_hac_p": 0.585440800388054,
+      "beta": 0.6971311615075237
+    },
+    {
+      "name": "raw_bil_85",
+      "observations": 1506,
+      "total_return": 0.8692416766690563,
+      "cagr": 0.10991036866014636,
+      "annualized_volatility": 0.13438438117437493,
+      "sharpe": 0.6140428218577976,
+      "sortino": 0.8767253636981113,
+      "max_drawdown": -0.1813789228213758,
+      "unfunded_rebased_final_value": 560772.5030007169,
+      "funded_approx_final_value": 777098.4923914887,
+      "active_mean_hac_t": -2.471621074322713,
+      "active_mean_hac_p": 0.013450199754418402,
+      "capm_alpha_annual": -0.01814623523355171,
+      "capm_alpha_hac_t": -1.1971659001482402,
+      "capm_alpha_hac_p": 0.23124189810036577,
+      "beta": 0.7614165150037591
+    },
+    {
+      "name": "raw_cash_35",
+      "observations": 1506,
+      "total_return": 0.8740063712973165,
+      "cagr": 0.11038150283608861,
+      "annualized_volatility": 0.11679916459191672,
+      "sharpe": 0.691125873712022,
+      "sortino": 0.9943036217741079,
+      "max_drawdown": -0.16593395255492527,
+      "unfunded_rebased_final_value": 562201.9113891949,
+      "funded_approx_final_value": 779071.4544210717,
+      "active_mean_hac_t": -1.594359015506916,
+      "active_mean_hac_p": 0.11085564648943648,
+      "capm_alpha_annual": 0.0006820363563861883,
+      "capm_alpha_hac_t": 0.029828445419742586,
+      "capm_alpha_hac_p": 0.9762038726916251,
+      "beta": 0.6055114599880391
+    },
+    {
+      "name": "fixed_bil_65",
+      "observations": 1506,
+      "total_return": 0.6101638513948233,
+      "cagr": 0.082645346633887,
+      "annualized_volatility": 0.09258341590407479,
+      "sharpe": 0.5703988987409164,
+      "sortino": 0.809708087513626,
+      "max_drawdown": -0.13736480971634635,
+      "unfunded_rebased_final_value": 483049.15541844704,
+      "funded_approx_final_value": 684988.7350349226,
+      "active_mean_hac_t": -2.749682650804408,
+      "active_mean_hac_p": 0.005965300658732531,
+      "capm_alpha_annual": -0.01675874217807728,
+      "capm_alpha_hac_t": -1.6404245324412696,
+      "capm_alpha_hac_p": 0.10091692795668672,
+      "beta": 0.5262002009291261
+    },
+    {
+      "name": "fixed_bil_84",
+      "observations": 1506,
+      "total_return": 0.7423862074812195,
+      "cagr": 0.09698302998107788,
+      "annualized_volatility": 0.11957579288765258,
+      "sharpe": 0.5760340716354236,
+      "sortino": 0.8194872935368979,
+      "max_drawdown": -0.1776129690733783,
+      "unfunded_rebased_final_value": 522715.86224436585,
+      "funded_approx_final_value": 731252.8986741587,
+      "active_mean_hac_t": -2.8775703768207195,
+      "active_mean_hac_p": 0.004007505086910473,
+      "capm_alpha_annual": -0.021116691537278673,
+      "capm_alpha_hac_t": -1.642429396184665,
+      "capm_alpha_hac_p": 0.10050104699457255,
+      "beta": 0.6807178268114552
+    },
+    {
+      "name": "SPY",
+      "observations": 1506,
+      "total_return": 1.4413464673357015,
+      "cagr": 0.16043186576697033,
+      "annualized_volatility": 0.16756644449250638,
+      "sharpe": 0.7890671452798665,
+      "sortino": 1.1403585573501556,
+      "max_drawdown": -0.2449639566009052,
+      "unfunded_rebased_final_value": 732403.9402007106,
+      "funded_approx_final_value": 1005222.6681440884,
+      "active_mean_hac_t": null,
+      "active_mean_hac_p": null,
+      "capm_alpha_annual": null,
+      "capm_alpha_hac_t": null,
+      "capm_alpha_hac_p": null,
+      "beta": 1.0
+    },
+    {
+      "name": "geometry_lw",
+      "observations": 1506,
+      "total_return": 1.0064502891221885,
+      "cagr": 0.12309433527435898,
+      "annualized_volatility": 0.11641771665412552,
+      "sharpe": 0.7912282642011044,
+      "sortino": 1.143998310277586,
+      "max_drawdown": -0.16603336162589333,
+      "unfunded_rebased_final_value": 601935.0867366565,
+      "funded_approx_final_value": 834149.7077677952,
+      "active_mean_hac_t": -1.2543995638218104,
+      "active_mean_hac_p": 0.20969681102231785,
+      "capm_alpha_annual": 0.012505840455630133,
+      "capm_alpha_hac_t": 0.5635754669993495,
+      "capm_alpha_hac_p": 0.5730430868863539,
+      "beta": 0.6022077780914525
+    },
+    {
+      "name": "quarterly_geometry_lw",
+      "observations": 1506,
+      "total_return": 0.998920870351101,
+      "cagr": 0.12239065206849498,
+      "annualized_volatility": 0.11587459482990037,
+      "sharpe": 0.7889641195419353,
+      "sortino": 1.1412452985953927,
+      "max_drawdown": -0.16180444817805062,
+      "unfunded_rebased_final_value": 599676.2611053303,
+      "funded_approx_final_value": 829978.3594929586,
+      "active_mean_hac_t": -1.288102941293473,
+      "active_mean_hac_p": 0.19771013161709095,
+      "capm_alpha_annual": 0.011839917280680267,
+      "capm_alpha_hac_t": 0.54898319476369,
+      "capm_alpha_hac_p": 0.5830169827198803,
+      "beta": 0.6020063100795165
+    },
+    {
+      "name": "quarterly",
+      "observations": 1506,
+      "total_return": 0.8413719079434787,
+      "cagr": 0.107134378769981,
+      "annualized_volatility": 0.14359521804290362,
+      "sharpe": 0.5660937150133697,
+      "sortino": 0.8059369523579963,
+      "max_drawdown": -0.21996731458990515,
+      "unfunded_rebased_final_value": 552411.5723830436,
+      "funded_approx_final_value": 764553.7948577636,
+      "active_mean_hac_t": -2.7871717957763384,
+      "active_mean_hac_p": 0.005317028310491497,
+      "capm_alpha_annual": -0.026454600566530553,
+      "capm_alpha_hac_t": -1.6862570588235049,
+      "capm_alpha_hac_p": 0.09174629806156773,
+      "beta": 0.8149384888043161
+    },
+    {
+      "name": "quarterly_portfolio_geometry",
+      "observations": 1506,
+      "total_return": 0.8994892637206604,
+      "cagr": 0.1128844434792684,
+      "annualized_volatility": 0.11658014982441377,
+      "sharpe": 0.7116054137235206,
+      "sortino": 1.0244039196246248,
+      "max_drawdown": -0.16180422525247673,
+      "unfunded_rebased_final_value": 569846.7791161982,
+      "funded_approx_final_value": 788689.8144782593,
+      "active_mean_hac_t": -1.5501713884384254,
+      "active_mean_hac_p": 0.12110038515735591,
+      "capm_alpha_annual": 0.0027136120475025802,
+      "capm_alpha_hac_t": 0.1222612799029406,
+      "capm_alpha_hac_p": 0.9026920960547339,
+      "beta": 0.6070533226417822
+    }
+  ],
+  "unavailable": [],
+  "sources": {
+    "annual_control": {
+      "file": "backtesting/quantconnect/qc_exports/smooth_blue_cormorant.json",
+      "sha256": "adafa0aaedf1d3a29413fa24ff53cb8a6e2e48d10c5d87e0bb42dcc710be593a",
+      "chart_series": "annual_control",
+      "platform_status": "Completed",
+      "available_first": "2016-10-31",
+      "available_last": "2026-09-04"
+    },
+    "raw_bil_00": {
+      "file": "backtesting/quantconnect/qc_exports/smooth_blue_cormorant.json",
+      "sha256": "adafa0aaedf1d3a29413fa24ff53cb8a6e2e48d10c5d87e0bb42dcc710be593a",
+      "chart_series": "raw_bil_00",
+      "platform_status": "Completed",
+      "available_first": "2016-10-31",
+      "available_last": "2026-09-04"
+    },
+    "raw_bil_15": {
+      "file": "backtesting/quantconnect/qc_exports/smooth_blue_cormorant.json",
+      "sha256": "adafa0aaedf1d3a29413fa24ff53cb8a6e2e48d10c5d87e0bb42dcc710be593a",
+      "chart_series": "raw_bil_15",
+      "platform_status": "Completed",
+      "available_first": "2016-10-31",
+      "available_last": "2026-09-04"
+    },
+    "raw_bil_35": {
+      "file": "backtesting/quantconnect/qc_exports/smooth_blue_cormorant.json",
+      "sha256": "adafa0aaedf1d3a29413fa24ff53cb8a6e2e48d10c5d87e0bb42dcc710be593a",
+      "chart_series": "raw_bil_35",
+      "platform_status": "Completed",
+      "available_first": "2016-10-31",
+      "available_last": "2026-09-04"
+    },
+    "raw_bil_65": {
+      "file": "backtesting/quantconnect/qc_exports/smooth_blue_cormorant.json",
+      "sha256": "adafa0aaedf1d3a29413fa24ff53cb8a6e2e48d10c5d87e0bb42dcc710be593a",
+      "chart_series": "raw_bil_65",
+      "platform_status": "Completed",
+      "available_first": "2016-10-31",
+      "available_last": "2026-09-04"
+    },
+    "raw_bil_85": {
+      "file": "backtesting/quantconnect/qc_exports/smooth_blue_cormorant.json",
+      "sha256": "adafa0aaedf1d3a29413fa24ff53cb8a6e2e48d10c5d87e0bb42dcc710be593a",
+      "chart_series": "raw_bil_85",
+      "platform_status": "Completed",
+      "available_first": "2016-10-31",
+      "available_last": "2026-09-04"
+    },
+    "raw_cash_35": {
+      "file": "backtesting/quantconnect/qc_exports/smooth_blue_cormorant.json",
+      "sha256": "adafa0aaedf1d3a29413fa24ff53cb8a6e2e48d10c5d87e0bb42dcc710be593a",
+      "chart_series": "raw_cash_35",
+      "platform_status": "Completed",
+      "available_first": "2016-10-31",
+      "available_last": "2026-09-04"
+    },
+    "fixed_bil_65": {
+      "file": "backtesting/quantconnect/qc_exports/smooth_blue_cormorant.json",
+      "sha256": "adafa0aaedf1d3a29413fa24ff53cb8a6e2e48d10c5d87e0bb42dcc710be593a",
+      "chart_series": "fixed_bil_65",
+      "platform_status": "Completed",
+      "available_first": "2016-10-31",
+      "available_last": "2026-09-04"
+    },
+    "fixed_bil_84": {
+      "file": "backtesting/quantconnect/qc_exports/smooth_blue_cormorant.json",
+      "sha256": "adafa0aaedf1d3a29413fa24ff53cb8a6e2e48d10c5d87e0bb42dcc710be593a",
+      "chart_series": "fixed_bil_84",
+      "platform_status": "Completed",
+      "available_first": "2016-10-31",
+      "available_last": "2026-09-04"
+    },
+    "SPY": {
+      "file": "backtesting/quantconnect/raw_geometry_sizing/research/gold_reconstruction/reconstructed_nav.json",
+      "sha256": "76756cca03fb27aa0c1d006253915e375c7d30df263fabe7db38855b972af480",
+      "chart_series": "SPY",
+      "platform_status": "OFFLINE ESTIMATE from smooth_blue_cormorant.json + Yahoo GLD/SPY closes; not a QC run",
+      "available_first": "2016-10-31",
+      "available_last": "2026-09-04"
+    },
+    "geometry_lw": {
+      "file": "backtesting/quantconnect/qc_exports/calm_light_brown_gaur.json",
+      "sha256": "6df495c51c5080e45eb9733f9077230be6338f3e0f1d3f304f9244aa52d87695",
+      "chart_series": "geometry_lw",
+      "platform_status": "Completed",
+      "available_first": "2016-10-31",
+      "available_last": "2026-09-04"
+    },
+    "quarterly_geometry_lw": {
+      "file": "backtesting/quantconnect/qc_exports/calm_light_brown_gaur.json",
+      "sha256": "6df495c51c5080e45eb9733f9077230be6338f3e0f1d3f304f9244aa52d87695",
+      "chart_series": "quarterly_geometry_lw",
+      "platform_status": "Completed",
+      "available_first": "2016-10-31",
+      "available_last": "2026-09-04"
+    },
+    "quarterly": {
+      "file": "backtesting/quantconnect/qc_exports/upgraded_asparagus_giraffe.json",
+      "sha256": "44e63502cd5a486e0eb368771e2900cd1d09f1854ae0582bfa6eae038e89c0d6",
+      "chart_series": "quarterly",
+      "platform_status": "Completed",
+      "available_first": "2016-10-31",
+      "available_last": "2026-09-04"
+    },
+    "quarterly_portfolio_geometry": {
+      "file": "backtesting/quantconnect/qc_exports/upgraded_asparagus_giraffe.json",
+      "sha256": "44e63502cd5a486e0eb368771e2900cd1d09f1854ae0582bfa6eae038e89c0d6",
+      "chart_series": "quarterly_portfolio_geometry",
+      "platform_status": "Completed",
+      "available_first": "2016-10-31",
+      "available_last": "2026-09-04"
+    }
+  },
+  "rf_sha256": "8fa2bf32870d9773f928f73ee481d7106514264032631f5920ef503afd7d4e44",
+  "methodology": [
+    "Ongoing strategy NAV slice rebased to the requested capital; not a fresh screen/launch replay.",
+    "All series use exactly the same close dates; daily returns start after the first close.",
+    "Sharpe uses the repo FF daily RF series, not the unexported QC InterestRateProvider series.",
+    "Funded value is a pro-rata deposit reconstruction; extra contribution costs/target-weight effects are omitted.",
+    "CAPM intercept and active-mean t statistics use daily OLS with HAC covariance and the configured lag count.",
+    "T statistics are descriptive in an already viewed/multiply tested sample; they are not independent strategy validation.",
+    "Historical missing-review retention and stale-mark policies remain embedded in exported NAVs."
+  ]
+}

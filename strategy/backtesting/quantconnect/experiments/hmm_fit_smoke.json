@@ -1,0 +1,15 @@
+{
+  "tests": 121,
+  "failures": [],
+  "max_iterations": 62,
+  "elapsed": 4.866928332998214,
+  "purpose": "Numerical convergence smoke test only; no strategy returns or thresholds were selected.",
+  "source_file": "allocation-and-forecasting/data/external/yahoo_cache/SPY.csv",
+  "source_sha256": "78d8ff5c826baff083781d871b0fc739a322dc0b1c90bf8214817c653b250157",
+  "config_sha256": "1bcf8d292a86516f1c2f560e3fced80b99d82fa159776a69b8ed279f1576e421",
+  "cutoff_range": [
+    "2016-10-31",
+    "2026-10-31"
+  ],
+  "uses_only_prices_before_each_cutoff": true
+}

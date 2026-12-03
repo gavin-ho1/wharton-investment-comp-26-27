@@ -1,0 +1,416 @@
+{
+  "source_file": "backtesting/quantconnect/qc_exports/calm_light_brown_gaur.json",
+  "source_sha256": "ee6144a4b019dff805190a51f89bfe6968035088ffe7f21ac2c7982e8356bf3c",
+  "state": {
+    "StartTime": "2026-12-03T20:06:34Z",
+    "EndTime": "2026-12-03T21:57:01Z",
+    "RuntimeError": "",
+    "StackTrace": "",
+    "LogCount": "290",
+    "OrderCount": "938",
+    "InsightCount": "621",
+    "Name": "Calm Light Brown Gaur",
+    "Hostname": "BACKTESTING-com-3f87e284afce1023eafcaaea544112cd",
+    "Status": "Completed"
+  },
+  "runtime_statistics": {
+    "Ablation export": "metrics + selected NAV curves; native orders are annual control only",
+    "Ablation extra history requests": "31",
+    "Ablation hourly repairs": "0",
+    "Ablation max cash difference": "2.910383e-10",
+    "Ablation max NAV difference": "8.1490725e-10",
+    "Ablation missed reviews": "{\"B0\":0,\"B1\":5,\"B2\":5,\"B3\":5,\"B4\":5,\"B5\":5,\"B6\":5,\"B7\":5,\"B8\":0,\"B9\":5,\"B10\":5,\"B11\":5,\"B12\":5,\"B13\":5,\"B14\":5,\"B15\":5}",
+    "Ablation native control": "annual_control",
+    "Ablation observations": "2475",
+    "Ablation reconciled sessions": "2475",
+    "Ablation status": "PARTIAL WINDOW \u2014 requested end not reached; MISSING SIGNAL REVIEWS",
+    "Ablation unexecuted final decisions": "none",
+    "absorption metrics": "{\"cagr\":0.09814569,\"sharpe\":0.551224,\"max_dd\":-0.3123117,\"value\":753910.7,\"fees\":6219.344,\"extra\":12.0,\"mean_risk\":0.8199828,\"off_frac\":0.24}",
+    "adcc_geometry metrics": "{\"cagr\":0.1133407,\"sharpe\":0.7505812,\"max_dd\":-0.1834784,\"value\":863100.9,\"fees\":6269.521,\"extra\":11.0,\"mean_risk\":0.8252147,\"off_frac\":0.229899}",
+    "Allocation archive": "10 dates; 621 packets; v2; Download Insights",
+    "Allocation timing": "2022-10-31 scheduled; 2022-11-01 actual (preserved)",
+    "annual_control metrics": "{\"cagr\":0.1304521,\"sharpe\":0.6785028,\"max_dd\":-0.3123136,\"value\":1002904.0,\"fees\":2895.606,\"extra\":0.0,\"mean_risk\":0.9678309,\"off_frac\":0.0}",
+    "Equity": "$1,002,904.29",
+    "Fees": "-$2,895.61",
+    "geometry_lw metrics": "{\"cagr\":0.1088436,\"sharpe\":0.6233379,\"max_dd\":-0.3123117,\"value\":829393.0,\"fees\":6024.66,\"extra\":11.0,\"mean_risk\":0.8259814,\"off_frac\":0.2290909}",
+    "geometry_raw metrics": "{\"cagr\":0.1126072,\"sharpe\":0.7495273,\"max_dd\":-0.1834784,\"value\":857520.6,\"fees\":6297.822,\"extra\":11.0,\"mean_risk\":0.8189989,\"off_frac\":0.2375758}",
+    "Holdings": "$973,335.64",
+    "kelly_full metrics": "{\"cagr\":0.1011792,\"sharpe\":0.5397272,\"max_dd\":-0.3123126,\"value\":774661.3,\"fees\":5654.985,\"extra\":17.0,\"mean_risk\":0.9007025,\"off_frac\":0.1684848}",
+    "kelly_half metrics": "{\"cagr\":0.08797155,\"sharpe\":0.4807399,\"max_dd\":-0.3123128,\"value\":687910.7,\"fees\":4891.424,\"extra\":23.0,\"mean_risk\":0.8305771,\"off_frac\":0.2444444}",
+    "Management progress": "quarterly_kelly_half | Research reviews | 115",
+    "Net Profit": "$433,619.50",
+    "Probabilistic Sharpe Ratio": "3.139%",
+    "quarterly metrics": "{\"cagr\":0.1297549,\"sharpe\":0.6725507,\"max_dd\":-0.3117795,\"value\":996833.0,\"fees\":3589.883,\"extra\":31.0,\"mean_risk\":0.9728632,\"off_frac\":0.0}",
+    "quarterly_absorption metrics": "{\"cagr\":0.09802954,\"sharpe\":0.552652,\"max_dd\":-0.3117795,\"value\":753126.3,\"fees\":6609.143,\"extra\":39.0,\"mean_risk\":0.82164,\"off_frac\":0.24}",
+    "quarterly_adcc_geometry metrics": "{\"cagr\":0.1135772,\"sharpe\":0.7556805,\"max_dd\":-0.1831853,\"value\":864907.1,\"fees\":6720.947,\"extra\":38.0,\"mean_risk\":0.8277076,\"off_frac\":0.229899}",
+    "quarterly_geometry_lw metrics": "{\"cagr\":0.1080965,\"sharpe\":0.6202648,\"max_dd\":-0.3117795,\"value\":823909.0,\"fees\":6451.728,\"extra\":39.0,\"mean_risk\":0.8285779,\"off_frac\":0.2290909}",
+    "quarterly_geometry_raw metrics": "{\"cagr\":0.1127408,\"sharpe\":0.7518599,\"max_dd\":-0.1831853,\"value\":858534.4,\"fees\":6749.684,\"extra\":39.0,\"mean_risk\":0.8227441,\"off_frac\":0.2375758}",
+    "quarterly_kelly_full metrics": "{\"cagr\":0.1022634,\"sharpe\":0.5466429,\"max_dd\":-0.3117795,\"value\":782200.6,\"fees\":6157.826,\"extra\":43.0,\"mean_risk\":0.9034012,\"off_frac\":0.1684848}",
+    "quarterly_kelly_half metrics": "{\"cagr\":0.08849317,\"sharpe\":0.4846026,\"max_dd\":-0.3117795,\"value\":691163.8,\"fees\":5265.952,\"extra\":47.0,\"mean_risk\":0.8327984,\"off_frac\":0.2444444}",
+    "quarterly_riemannian metrics": "{\"cagr\":0.1016891,\"sharpe\":0.5765343,\"max_dd\":-0.2699282,\"value\":778198.9,\"fees\":9506.28,\"extra\":46.0,\"mean_risk\":0.8022751,\"off_frac\":0.2707071}",
+    "Replay status": "PARTIAL WINDOW \u2014 requested end not reached",
+    "Research annual executions": "10",
+    "Research failure": "None",
+    "Research last close": "2026-09-04",
+    "Research requested end": "2026-10-30",
+    "Return": "234.30 %",
+    "riemannian metrics": "{\"cagr\":0.1022664,\"sharpe\":0.5797727,\"max_dd\":-0.2699249,\"value\":782221.7,\"fees\":9035.424,\"extra\":18.0,\"mean_risk\":0.8014676,\"off_frac\":0.2707071}",
+    "SPY matched annualized_volatility": "0.1805003",
+    "SPY matched CAGR": "0.1580376",
+    "SPY matched final_value": "1271500",
+    "SPY matched max_drawdown": "-0.3369866",
+    "SPY matched Sharpe": "0.7558022",
+    "Study provenance": "retrospective research protocol designed December 2026",
+    "Unrealized": "$268,477.49",
+    "Valuation max_mark_age_hours": "96.0",
+    "Valuation stale_marks": "10",
+    "Valuation stale_sessions": "10",
+    "Volume": "$5,849,325.65"
+  },
+  "platform_statistics": {
+    "Total Orders": "938",
+    "Average Win": "0.33%",
+    "Average Loss": "-0.22%",
+    "Compounding Annual Return": "13.033%",
+    "Drawdown": "31.200%",
+    "Expectancy": "0.774",
+    "Start Equity": "300000",
+    "End Equity": "1002904.29",
+    "Net Profit": "234.301%",
+    "Sharpe Ratio": "0.536",
+    "Sortino Ratio": "0.546",
+    "Probabilistic Sharpe Ratio": "3.139%",
+    "Loss Rate": "30%",
+    "Win Rate": "70%",
+    "Profit-Loss Ratio": "1.55",
+    "Alpha": "-0.008",
+    "Beta": "0.858",
+    "Annual Standard Deviation": "0.133",
+    "Annual Variance": "0.018",
+    "Information Ratio": "-0.516",
+    "Tracking Error": "0.041",
+    "Treynor Ratio": "0.083",
+    "Total Fees": "$2895.61",
+    "Estimated Strategy Capacity": "$6000000.00",
+    "Lowest Capacity Asset": "SGH WKSDOY4MSEW5",
+    "Portfolio Turnover": "0.28%",
+    "Drawdown Recovery": "769"
+  },
+  "nav_diagnostics": {
+    "source_name": "Calm Light Brown Gaur",
+    "platform_status": "Completed",
+    "research_status": "PARTIAL WINDOW \u2014 requested end not reached; MISSING SIGNAL REVIEWS",
+    "first_close": "2016-10-31",
+    "last_close": "2026-09-04",
+    "observations": 2475,
+    "config": {
+      "results": "backtesting/quantconnect/qc_exports/calm_light_brown_gaur.json",
+      "output": "backtesting/outputs/calm_light_brown_gaur_2026_12_03/nav_diagnostics.json",
+      "baseline": "annual_control",
+      "series": [
+        "annual_control",
+        "geometry_raw",
+        "geometry_lw",
+        "adcc_geometry",
+        "SPY matched"
+      ],
+      "episode_drawdown_threshold": 0.1
+    },
+    "limitations": [
+      "Descriptive analysis of an already viewed historical sample, not out-of-sample validation.",
+      "NAV paths cannot identify exact signal dates, thresholds, false alarms or missed-review reasons.",
+      "Drawdown episodes use the baseline, not an independent definition of market stress.",
+      "First and final calendar years are partial; calendar returns are not annualized.",
+      "Within-episode drawdown starts its running peak at the episode start."
+    ],
+    "drawdown_episodes": [
+      {
+        "baseline_peak": "2018-09-20",
+        "baseline_trough": "2018-12-24",
+        "episode_end": "2019-02-22",
+        "baseline_recovered": true,
+        "methods": {
+          "annual_control": {
+            "peak_to_baseline_trough_return": -0.1645172453585605,
+            "baseline_trough_to_episode_end_return": 0.20105261183763412,
+            "whole_episode_return": 0.003458744607402142,
+            "within_episode_max_drawdown": -0.1645172453585605
+          },
+          "geometry_raw": {
+            "peak_to_baseline_trough_return": -0.163905627814126,
+            "baseline_trough_to_episode_end_return": 0.10571347721073643,
+            "whole_episode_return": -0.07551918445402961,
+            "within_episode_max_drawdown": -0.163905627814126
+          },
+          "geometry_lw": {
+            "peak_to_baseline_trough_return": -0.163905627814126,
+            "baseline_trough_to_episode_end_return": 0.10571347721073643,
+            "whole_episode_return": -0.07551918445402961,
+            "within_episode_max_drawdown": -0.163905627814126
+          },
+          "adcc_geometry": {
+            "peak_to_baseline_trough_return": -0.163905627814126,
+            "baseline_trough_to_episode_end_return": 0.10571347721073643,
+            "whole_episode_return": -0.07551918445402961,
+            "within_episode_max_drawdown": -0.163905627814126
+          },
+          "SPY matched": {
+            "peak_to_baseline_trough_return": -0.19337941863424168,
+            "baseline_trough_to_episode_end_return": 0.19117521526308678,
+            "whole_episode_return": -0.03917355535600664,
+            "within_episode_max_drawdown": -0.19337941863424168
+          }
+        }
+      },
+      {
+        "baseline_peak": "2020-02-19",
+        "baseline_trough": "2020-03-23",
+        "episode_end": "2020-08-17",
+        "baseline_recovered": true,
+        "methods": {
+          "annual_control": {
+            "peak_to_baseline_trough_return": -0.3123135972923571,
+            "baseline_trough_to_episode_end_return": 0.457126058578305,
+            "whole_episode_return": 0.0020457775152809,
+            "within_episode_max_drawdown": -0.3123135972923571
+          },
+          "geometry_raw": {
+            "peak_to_baseline_trough_return": -0.18347843596129565,
+            "baseline_trough_to_episode_end_return": 0.14685336615118505,
+            "whole_episode_return": -0.06356949574718163,
+            "within_episode_max_drawdown": -0.18347843596129565
+          },
+          "geometry_lw": {
+            "peak_to_baseline_trough_return": -0.312311713288691,
+            "baseline_trough_to_episode_end_return": 0.2486950527970604,
+            "whole_episode_return": -0.14128703851710211,
+            "within_episode_max_drawdown": -0.312311713288691
+          },
+          "adcc_geometry": {
+            "peak_to_baseline_trough_return": -0.18347843596129565,
+            "baseline_trough_to_episode_end_return": 0.14685336615118505,
+            "whole_episode_return": -0.06356949574718163,
+            "within_episode_max_drawdown": -0.18347843596129565
+          },
+          "SPY matched": {
+            "peak_to_baseline_trough_return": -0.3369866145000784,
+            "baseline_trough_to_episode_end_return": 0.522358935095115,
+            "whole_episode_return": 0.009344351503467685,
+            "within_episode_max_drawdown": -0.3369866145000784
+          }
+        }
+      },
+      {
+        "baseline_peak": "2021-12-29",
+        "baseline_trough": "2022-10-12",
+        "episode_end": "2024-02-07",
+        "baseline_recovered": true,
+        "methods": {
+          "annual_control": {
+            "peak_to_baseline_trough_return": -0.21097340610017568,
+            "baseline_trough_to_episode_end_return": 0.2753406783374541,
+            "whole_episode_return": 0.006277711490493054,
+            "within_episode_max_drawdown": -0.21097340610017568
+          },
+          "geometry_raw": {
+            "peak_to_baseline_trough_return": -0.07633227749021176,
+            "baseline_trough_to_episode_end_return": 0.17055770439013473,
+            "whole_episode_return": 0.08120636888032173,
+            "within_episode_max_drawdown": -0.10795514486473712
+          },
+          "geometry_lw": {
+            "peak_to_baseline_trough_return": -0.07636276721397162,
+            "baseline_trough_to_episode_end_return": 0.22594644993532076,
+            "whole_episode_return": 0.13232978656211491,
+            "within_episode_max_drawdown": -0.09148089711603102
+          },
+          "adcc_geometry": {
+            "peak_to_baseline_trough_return": -0.11931261879989774,
+            "baseline_trough_to_episode_end_return": 0.22686517096226622,
+            "whole_episode_return": 0.08048467450037378,
+            "within_episode_max_drawdown": -0.11931261879989774
+          },
+          "SPY matched": {
+            "peak_to_baseline_trough_return": -0.24458800833461602,
+            "baseline_trough_to_episode_end_return": 0.42495438551411513,
+            "whole_episode_return": 0.07642763039354117,
+            "within_episode_max_drawdown": -0.24495171172752372
+          }
+        }
+      },
+      {
+        "baseline_peak": "2024-12-04",
+        "baseline_trough": "2025-04-08",
+        "episode_end": "2025-06-30",
+        "baseline_recovered": true,
+        "methods": {
+          "annual_control": {
+            "peak_to_baseline_trough_return": -0.16594657144878966,
+            "baseline_trough_to_episode_end_return": 0.19938915487097808,
+            "whole_episode_return": 0.00035463678727776227,
+            "within_episode_max_drawdown": -0.16594657144878966
+          },
+          "geometry_raw": {
+            "peak_to_baseline_trough_return": -0.166036298342487,
+            "baseline_trough_to_episode_end_return": 0.1486989626426567,
+            "whole_episode_return": -0.04202676102438474,
+            "within_episode_max_drawdown": -0.166036298342487
+          },
+          "geometry_lw": {
+            "peak_to_baseline_trough_return": -0.16603336162589333,
+            "baseline_trough_to_episode_end_return": 0.14869897907848784,
+            "whole_episode_return": -0.04202337391414512,
+            "within_episode_max_drawdown": -0.16603336162589333
+          },
+          "adcc_geometry": {
+            "peak_to_baseline_trough_return": -0.16603386814704313,
+            "baseline_trough_to_episode_end_return": 0.1486990809043447,
+            "whole_episode_return": -0.04202387083515691,
+            "within_episode_max_drawdown": -0.16603386814704313
+          },
+          "SPY matched": {
+            "peak_to_baseline_trough_return": -0.17777040469893624,
+            "baseline_trough_to_episode_end_return": 0.24814656015093028,
+            "whole_episode_return": 0.026263041029314094,
+            "within_episode_max_drawdown": -0.18754746008763357
+          }
+        }
+      }
+    ],
+    "calendar_returns": [
+      {
+        "year": "2016",
+        "start": "2016-10-31",
+        "end": "2016-12-30",
+        "returns": {
+          "annual_control": 0.06242834266666675,
+          "geometry_raw": 0.06242834266666675,
+          "geometry_lw": 0.06242834266666675,
+          "adcc_geometry": 0.06242834266666675,
+          "SPY matched": 0.058521211666666684
+        }
+      },
+      {
+        "year": "2017",
+        "start": "2016-12-30",
+        "end": "2017-12-29",
+        "returns": {
+          "annual_control": 0.20204458664435454,
+          "geometry_raw": 0.20204458664435454,
+          "geometry_lw": 0.20204458664435454,
+          "adcc_geometry": 0.20204458664435454,
+          "SPY matched": 0.21694363148858797
+        }
+      },
+      {
+        "year": "2018",
+        "start": "2017-12-29",
+        "end": "2018-12-31",
+        "returns": {
+          "annual_control": -0.0014979447822276448,
+          "geometry_raw": -0.015374972142901955,
+          "geometry_lw": -0.015374972142901955,
+          "adcc_geometry": -0.015374972142901955,
+          "SPY matched": -0.045534753335897515
+        }
+      },
+      {
+        "year": "2019",
+        "start": "2018-12-31",
+        "end": "2019-12-31",
+        "returns": {
+          "annual_control": 0.31421981280085953,
+          "geometry_raw": 0.1905564814477032,
+          "geometry_lw": 0.1905564814477032,
+          "adcc_geometry": 0.1905564814477032,
+          "SPY matched": 0.31217993032754654
+        }
+      },
+      {
+        "year": "2020",
+        "start": "2019-12-31",
+        "end": "2020-12-31",
+        "returns": {
+          "annual_control": 0.1807909017452225,
+          "geometry_raw": 0.09801765959109421,
+          "geometry_lw": 0.006875623425591115,
+          "adcc_geometry": 0.09801765959109421,
+          "SPY matched": 0.18377201251306685
+        }
+      },
+      {
+        "year": "2021",
+        "start": "2020-12-31",
+        "end": "2021-12-31",
+        "returns": {
+          "annual_control": 0.24590291743066772,
+          "geometry_raw": 0.24591601734012536,
+          "geometry_lw": 0.24582830459125082,
+          "adcc_geometry": 0.24591601734012536,
+          "SPY matched": 0.2874860322149728
+        }
+      },
+      {
+        "year": "2022",
+        "start": "2021-12-31",
+        "end": "2022-12-30",
+        "returns": {
+          "annual_control": -0.15274296129762754,
+          "geometry_raw": -0.0893809053724891,
+          "geometry_lw": -0.05075293381647106,
+          "adcc_geometry": -0.0942243013342311,
+          "SPY matched": -0.18169791565667204
+        }
+      },
+      {
+        "year": "2023",
+        "start": "2022-12-30",
+        "end": "2023-12-29",
+        "returns": {
+          "annual_control": 0.14494276509234094,
+          "geometry_raw": 0.14459774986931628,
+          "geometry_lw": 0.14993875161987602,
+          "adcc_geometry": 0.14995008976589563,
+          "SPY matched": 0.2619139420375485
+        }
+      },
+      {
+        "year": "2024",
+        "start": "2023-12-29",
+        "end": "2024-12-31",
+        "returns": {
+          "annual_control": 0.1515335487830538,
+          "geometry_raw": 0.15085445208532877,
+          "geometry_lw": 0.1591237770666183,
+          "adcc_geometry": 0.15910664701618216,
+          "SPY matched": 0.24886083828940442
+        }
+      },
+      {
+        "year": "2025",
+        "start": "2024-12-31",
+        "end": "2025-12-31",
+        "returns": {
+          "annual_control": 0.11984737266555912,
+          "geometry_raw": 0.0734025718224609,
+          "geometry_lw": 0.07341041272674809,
+          "adcc_geometry": 0.07340795971543557,
+          "SPY matched": 0.17714985572896613
+        }
+      },
+      {
+        "year": "2026",
+        "start": "2025-12-31",
+        "end": "2026-09-04",
+        "returns": {
+          "annual_control": 0.08395047781977216,
+          "geometry_raw": 0.08395541515704452,
+          "geometry_lw": 0.08396290378891891,
+          "adcc_geometry": 0.0839600427551408,
+          "SPY matched": 0.1354596451036676
+        }
+      }
+    ],
+    "source_sha256": "ee6144a4b019dff805190a51f89bfe6968035088ffe7f21ac2c7982e8356bf3c"
+  }
+}

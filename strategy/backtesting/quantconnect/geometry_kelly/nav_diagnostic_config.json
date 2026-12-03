@@ -1,0 +1,12 @@
+{
+  "results": "strategy/backtesting/quantconnect/qc_exports/calm_light_brown_gaur.json",
+  "output": "strategy/backtesting/outputs/calm_light_brown_gaur_2026_12_03/nav_diagnostics.json",
+  "baseline": "annual_control",
+  "series": [
+    "annual_control",
+    "geometry_raw",
+    "geometry_lw",
+    "adcc_geometry"
+  ],
+  "episode_drawdown_threshold": 0.1
+}
