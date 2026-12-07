@@ -1,29 +1,4 @@
-"""Portfolio construction layer (R11).
-
-The ranking answers "which funds look best on the factors". It does not
-answer "how much of each, given that the top of the list might all be the
-same bet?". Those are different questions and the second one needs a
-different tool.
-
-Two things motivated this module:
-
-1. **Liquidity is an implementation constraint, not a selection signal.**
-   Bid-ask spread and market impact do not change a fund's expected
-   return; they change what you actually get paid. Scoring them inside
-   the ranking (which V5 does, via `all_in_cost_bps`) is a reasonable
-   compromise, but the hard constraint belongs here: a fund you cannot
-   trade is not a candidate, no matter how it scores.
-
-2. **The top of a factor ranking is usually one bet.** A screen that
-   returns four S&P 500 clones is not a portfolio. This module walks the
-   ranked list greedily and accepts a fund only if it adds something
-   new: a different category, and not a near-duplicate of a fund already
-   picked.
-
-The output is a shortlist with target weights, and the reason each fund
-was accepted or skipped — so the user can disagree with a constraint
-rather than guess why a fund is missing.
-"""
+"""Build ETF portfolios with clone filtering and covariance shrinkage."""
 from __future__ import annotations
 
 import logging
@@ -40,14 +15,6 @@ logger = logging.getLogger(__name__)
 
 
 def _clean_category(value) -> str:
-    """A category label, or "" when it is missing.
-
-    `str(value or "")` is WRONG here: NaN is truthy, so a missing category
-    becomes the literal string "nan" and every fund with a missing
-    category lands in the SAME bucket — which then hits the per-category
-    weight cap and starts rejecting funds for a reason that has nothing to
-    do with their exposure.
-    """
     if value is None:
         return ""
     try:
@@ -59,12 +26,6 @@ def _clean_category(value) -> str:
 
 
 def _clean_float(value) -> float:
-    """A float, or NaN when the value is missing.
-
-    `float(value or nan)` is WRONG for a genuine 0.0: `0.0 or nan` evaluates
-    to nan, so a fund with ZERO median dollar volume would be treated as
-    "volume unknown" and skip the liquidity floor entirely.
-    """
     if value is None:
         return float("nan")
     try:
@@ -126,12 +87,7 @@ def build_portfolio(scored: pd.DataFrame,
                     max_per_category: float = PORTFOLIO_MAX_PER_CATEGORY,
                     fill_residual: bool = True,
                     n_picks: int = 8) -> PortfolioResult:
-    """Greedy diversified shortlist from the ranked list.
-
-    ``scored`` must have `ticker`, `rank`, `composite_score` and ideally
-    `category` and `median_dollar_volume` columns. ``price_map`` maps
-    ticker -> monthly price Series and is used for the correlation screen.
-    """
+    """Greedy diversified shortlist from the ranked list."""
     result = PortfolioResult()
     if scored is None or scored.empty:
         return result
@@ -143,7 +99,6 @@ def build_portfolio(scored: pd.DataFrame,
         df = df.sort_values(["composite_score", "ticker"], ascending=False,
                             na_position="last")
 
-    # Correlations among the candidates, computed once.
     corr: Optional[pd.DataFrame] = None
     if price_map:
         rets = {}
@@ -178,7 +133,6 @@ def build_portfolio(scored: pd.DataFrame,
             if vals:
                 max_corr = float(max(vals))
 
-        # --- constraints, in order of how binding they usually are ---
         if np.isfinite(mdv) and mdv < min_dollar_volume:
             rows.append(PortfolioPick(t, 0.0, row.get("rank"), cat,
                                       median_dollar_volume=mdv,
@@ -215,11 +169,6 @@ def build_portfolio(scored: pd.DataFrame,
                                    max_corr_to_picks=max_corr,
                                    median_dollar_volume=mdv))
 
-    # Second pass: if the first pass left a lot unallocated (usually
-    # because every remaining candidate was too correlated with a pick),
-    # fill the residual with the LEAST-correlated rejected fund rather than
-    # handing back a portfolio that is 25% cash. The correlation screen is
-    # a preference, not a hard constraint, when there is nothing else left.
     if fill_residual and remaining > 1e-6 and corr_rejected:
         by_ticker = {r.ticker: r for r in rows}
         candidates = sorted(

@@ -1,9 +1,5 @@
 #!/usr/bin/env python3
-"""Run V3 on every CSV in a directory. One output folder per CSV.
-
-v1.1: added --retry-on-rate-limit and sleep between CSVs. yfinance throttles
-~50 requests/min; running 11 sectors back-to-back was hitting it.
-"""
+"""Run V3 on every CSV in a directory. One output folder per CSV."""
 from __future__ import annotations
 
 import argparse
@@ -48,7 +44,7 @@ def main():
     print(f"Found {len(csvs)} CSV file(s) in {in_dir}")
     overall_rc = 0
     for csv in csvs:
-        sector = csv.stem                              # e.g. "Communications"
+        sector = csv.stem
         sub = out_root / sector
         sub.mkdir(parents=True, exist_ok=True)
         rankings_csv = sub / f"{sector}_rankings.csv"

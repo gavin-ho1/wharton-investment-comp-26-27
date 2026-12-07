@@ -1,61 +1,4 @@
-"""
-fundamental_screening.py
-========================
-
-Phase 2 of the FactorModel pipeline (stocks only).
-
-Version 2 — institutional-grade rewrite following the 2026-10-30 audit.
-
-What changed and why
---------------------
-1.  **Statement-first metrics.** Every fundamental metric is computed from the
-    raw statements by `metrics.py`, with ONE documented definition each. The
-    previous version published Yahoo's undocumented precomputed fields
-    (`info.trailingPE`, `info.enterpriseToEbitda`, `info.returnOnEquity`,
-    `info.debtToEquity`, `info.pegRatio`) for 95%+ of the universe and kept its
-    own statement-based code as an unused fallback. The published P/E was not
-    reproducible from the file that contained its inputs: 10 of 141 names
-    differed by more than 25%, and MLM was off by +125%.
-    Vendor fields are now a CROSS-CHECK, recorded in the provenance table with
-    the percentage difference, never the published value.
-
-2.  **One vintage per metric.** Balance-sheet metrics use the latest quarterly
-    balance sheet (the collector now fetches `quarterly_balance_sheet`) and
-    record its as-of date. Previously `Debt/Equity` came from a latest-quarter
-    vendor field while `Equity Multiplier` was computed from a fiscal-year-old
-    balance sheet — two quarters apart, inside one score.
-
-3.  **Normalized earnings.** Where one-off items exceed 30% of net income the
-    multiples are computed on `Normalized Income`. WDC was ranked #1 on a P/E of
-    13.53 when 62% of its net income was a special income charge; on normalized
-    earnings the same P/E is 45.
-
-4.  **Exact TTM.** A trailing figure requires exactly four populated quarters.
-    Two or three quarters is refused with a reason instead of being relabelled
-    as TTM.
-
-5.  **Explicit CAGR windows.** Every CAGR reports the years it spans and when
-    it starts. A 3-year CAGR is never published as a 5-year CAGR, and the
-    negative-start anchoring that silently collapsed six names' windows to
-    1-2 years is refused.
-
-6.  **Sign validation.** A cash-flow outflow row carrying a positive value
-    inside a TTM window is a source-side sign error and invalidates the sum.
-
-7.  **Winsorized z-scores** instead of raw percentile ranks, so a P/E of 850
-    cannot distort the composite.
-
-8.  **New metrics:** Gross Margin, Sloan Accruals, ROA, Gross Profitability,
-    Earnings Yield, FCF Yield, Net Debt/EBITDA.
-
-Outputs
--------
-- data/fundamental_scores.csv    — metrics, winsorized z-scores, ranks, composite
-- data/metric_provenance.csv     — (ticker, metric, value, source, definition, as_of)
-- data/fundamental_quality.csv   — per-ticker data-quality flags
-- data/reconciliation.csv        — published vs vendor field, % difference
-- data/screened_tickers.txt      — universe handed to Phase 3
-"""
+"""Screen stocks and score value, growth, quality and balance-sheet risk."""
 from __future__ import annotations
 
 import os
@@ -63,7 +6,7 @@ from glob import glob
 
 import numpy as np
 import pandas as pd
-import yaml
+from config_loader import load_config
 
 from metrics import (
     METRIC_DEFINITIONS,
@@ -71,9 +14,7 @@ from metrics import (
 )
 
 
-# --------------------------------------------------------------------------- #
-# Metric grouping and direction                                               #
-# --------------------------------------------------------------------------- #
+
 
 # direction: 'higher' = higher raw value is better, 'lower' = lower is better.
 METRIC_DIRECTION: dict[str, str] = {
@@ -103,7 +44,7 @@ METRIC_TRANSFORM: dict[str, str] = {
 }
 
 # EV/EBITDA, PEG and Debt/Equity are computed and reported as diagnostics but
-# are NOT in the composite: their rank correlations with a metric that is
+# are not in the composite: their rank correlations with a metric that is
 # already scored are 0.93 (EV/EBITDA vs Earnings Yield), 0.88 (PEG vs EPS CAGR)
 # and 0.85 (Debt/Equity vs Equity Multiplier) respectively. Scoring them would
 # double-count those signals.
@@ -115,9 +56,7 @@ DEFAULT_CATEGORIES: dict[str, list[str]] = {
 }
 
 
-# --------------------------------------------------------------------------- #
-# Data loading                                                                #
-# --------------------------------------------------------------------------- #
+
 
 def _normalize_ticker(ticker: str) -> str:
     """Rewrite class-share tickers (BF.A, BRK.B, HEI.A) to yfinance's preferred form."""
@@ -127,11 +66,7 @@ def _normalize_ticker(ticker: str) -> str:
 
 
 def load_latest_fundamental_data(data_dir: str) -> dict:
-    """Load the most recent `fundamentals_*.pkl` file in `data_dir`.
-
-    SECURITY: `pd.read_pickle` can execute arbitrary code on load. Only point
-    this at .pkl files produced by your own `data_collection.py` run.
-    """
+    """Load the most recent `fundamentals_*.pkl` file in `data_dir`."""
     print("Loading latest fundamental data...")
     files = glob(os.path.join(data_dir, "fundamentals_*.pkl"))
     if not files:
@@ -153,9 +88,7 @@ def load_price_data(data_dir: str, prices_filename: str) -> pd.DataFrame:
     return df
 
 
-# --------------------------------------------------------------------------- #
-# Metric computation                                                          #
-# --------------------------------------------------------------------------- #
+
 
 def calculate_all_metrics(
     tickers,
@@ -163,17 +96,7 @@ def calculate_all_metrics(
     *,
     min_cagr_years: float = 3.0,
 ) -> tuple[pd.DataFrame, pd.DataFrame, pd.DataFrame]:
-    """Compute fundamental metrics for every eligible ticker.
-
-    Returns (metrics_df, provenance_df, quality_df).
-
-    A ticker is EXCLUDED when it is not a security we want to score:
-      * no fundamentals packet
-      * `quoteType` is not EQUITY (ETFs, funds, warrants)
-      * no balance sheet at all (nothing can be computed)
-    A ticker whose metrics are individually missing is KEPT with NaN for those
-    metrics; `data_coverage` and the quality table make the gaps explicit.
-    """
+    """Compute fundamental metrics for every eligible ticker."""
     metric_rows: dict[str, dict] = {}
     prov_rows: list[dict] = []
     qual_rows: list[dict] = []
@@ -250,9 +173,7 @@ def calculate_all_metrics(
     return metrics_df, prov_df, qual_df
 
 
-# --------------------------------------------------------------------------- #
-# Scaling                                                                     #
-# --------------------------------------------------------------------------- #
+
 
 def _transform(series: pd.Series, kind: str) -> pd.Series:
     if kind == "log":
@@ -288,13 +209,7 @@ def scale_metrics(
     winsor_lower: float = 0.01,
     winsor_upper: float = 0.99,
 ) -> pd.DataFrame:
-    """Produce winsorized z-scores and percentile ranks for every metric.
-
-    The composite is built from the z-scores: a winsorized z-score keeps a
-    pathological multiple (PANW P/E 850, LSCC 429) from dominating a category
-    the way a raw value would. Percentile ranks are kept alongside because they
-    are easier to read and to audit.
-    """
+    """Produce winsorized z-scores and percentile ranks for every metric."""
     z = pd.DataFrame(index=metrics_df.index)
     ranks = pd.DataFrame(index=metrics_df.index)
     for metric in metrics_df.columns:
@@ -314,9 +229,7 @@ def scale_metrics(
     return z, ranks
 
 
-# --------------------------------------------------------------------------- #
-# Composite                                                                   #
-# --------------------------------------------------------------------------- #
+
 
 def calculate_composite_score(
     zscore_df: pd.DataFrame,
@@ -326,20 +239,7 @@ def calculate_composite_score(
     min_coverage: int = 6,
     min_per_category: int = 1,
 ) -> pd.DataFrame:
-    """Combine winsorized z-scores into `Fundamental_Score`.
-
-    Category scores are the mean of the available member z-scores, so a ticker
-    missing one Quality metric is not punished for it — the old code filled
-    every missing metric with a neutral 0.5, which meant a category with one
-    real metric (ROE) contributed an unblended score while a category with
-    four (Value) contributed a diluted one, for no reason connected to the
-    business.
-
-    Category weights are renormalised over the categories that actually have
-    data for each ticker, so a missing Risk block does not mechanically punish
-    a name. The score is published only when the ticker clears `min_coverage`
-    real metrics.
-    """
+    """Combine winsorized z-scores into `Fundamental_Score`."""
     scored = zscore_df.copy()
     scored["Fundamental_Score"] = np.nan
     scored["data_coverage"] = 0
@@ -360,7 +260,7 @@ def calculate_composite_score(
         scored[f"{category}_coverage"] = n_avail
         scored["data_coverage"] = scored["data_coverage"] + n_avail
 
-        w = float(weights.get(category, 0.0))
+        w = float(weights[category])
         usable = n_avail >= min_per_category
         contributions = contributions.add(
             pd.Series(np.where(usable, w * cat_score, 0.0), index=zscore_df.index), fill_value=0.0
@@ -376,15 +276,13 @@ def calculate_composite_score(
         final = contributions / usable_weight.replace(0.0, np.nan)
     scored["Fundamental_Score"] = final.clip(-3, 3)
 
-    # Enforce coverage: a score built from too few real metrics is not a score.
+    # Drop scores built from too few metrics.
     scored.loc[scored["data_coverage"] < min_coverage, "Fundamental_Score"] = np.nan
     scored["weight_coverage"] = usable_weight
     return scored
 
 
-# --------------------------------------------------------------------------- #
-# Price filter                                                                #
-# --------------------------------------------------------------------------- #
+
 
 def filter_by_price(
     prices_df: pd.DataFrame,
@@ -416,9 +314,7 @@ def filter_by_price(
     return to_keep
 
 
-# --------------------------------------------------------------------------- #
-# Reporting                                                                   #
-# --------------------------------------------------------------------------- #
+
 
 def print_reconciliation(prov_df: pd.DataFrame, quality_df: pd.DataFrame) -> pd.DataFrame:
     """Print and return the published-vs-vendor reconciliation table."""
@@ -466,21 +362,16 @@ def print_quality_summary(quality_df: pd.DataFrame) -> None:
           f"{int((quality_df['eps_cagr_status'] == 'window_short').sum())}")
 
 
-# --------------------------------------------------------------------------- #
-# Phase 2 entrypoint                                                          #
-# --------------------------------------------------------------------------- #
+
 
 def run_fundamental_screening(
     config_path: str = "config.yaml", data_dir: str = None
 ) -> list[str]:
     """Run Phase 2 end-to-end. Returns the list of tickers with a score."""
     print("\n--- Phase 2: Fundamental Screening (stocks only, statement-first) ---")
-    with open(config_path, "r") as f:
-        cfg = yaml.safe_load(f)
+    cfg = load_config(config_path, data_dir)
     data_cfg = cfg["data_collection"]
     screen_cfg = cfg["fundamental_screening"]
-    if data_dir is not None:
-        data_cfg["output_dir"] = data_dir
 
     out_dir = data_cfg["output_dir"]
     fundamentals = load_latest_fundamental_data(out_dir)
@@ -490,7 +381,7 @@ def run_fundamental_screening(
         prices, fundamentals, data_cfg["min_stock_price"]
     )
 
-    min_cagr_years = float(screen_cfg.get("min_cagr_years", 3.0))
+    min_cagr_years = float(screen_cfg["min_cagr_years"])
     metrics_df, prov_df, qual_df = calculate_all_metrics(
         survivors, fundamentals, min_cagr_years=min_cagr_years
     )
@@ -499,16 +390,16 @@ def run_fundamental_screening(
 
     z, ranks = scale_metrics(
         metrics_df,
-        winsor_lower=float(screen_cfg.get("winsorize_lower", 0.01)),
-        winsor_upper=float(screen_cfg.get("winsorize_upper", 0.99)),
+        winsor_lower=float(screen_cfg["winsorize_lower"]),
+        winsor_upper=float(screen_cfg["winsorize_upper"]),
     )
 
-    categories = screen_cfg.get("categories") or DEFAULT_CATEGORIES
+    categories = screen_cfg["categories"]
     weights = screen_cfg["score_weights"]
     scored = calculate_composite_score(
         z, weights, categories,
-        min_coverage=int(screen_cfg.get("min_metric_coverage", 6)),
-        min_per_category=int(screen_cfg.get("min_category_coverage", 1)),
+        min_coverage=int(screen_cfg["min_metric_coverage"]),
+        min_per_category=int(screen_cfg["min_category_coverage"]),
     )
 
     scored_out = scored.rename(columns={c: f"{c}_Z" for c in z.columns})
@@ -520,19 +411,16 @@ def run_fundamental_screening(
           f"({int(full['Fundamental_Score'].notna().sum())} scored).")
 
     if not prov_df.empty:
-        prov_df.to_csv(os.path.join(out_dir, screen_cfg.get("output_provenance_filename",
-                                                            "metric_provenance.csv")), index=False)
+        prov_df.to_csv(os.path.join(out_dir, screen_cfg["output_provenance_filename"]), index=False)
         print(f"  - Provenance written for {len(prov_df)} (ticker, metric) cells.")
     if not qual_df.empty:
-        qual_df.to_csv(os.path.join(out_dir, screen_cfg.get("output_quality_filename",
-                                                            "fundamental_quality.csv")))
+        qual_df.to_csv(os.path.join(out_dir, screen_cfg["output_quality_filename"]))
         print(f"  - Data-quality flags written for {len(qual_df)} tickers.")
 
     print_quality_summary(qual_df)
     recon = print_reconciliation(prov_df, qual_df)
     if not recon.empty:
-        recon.to_csv(os.path.join(out_dir, screen_cfg.get("output_reconciliation_filename",
-                                                           "reconciliation.csv")), index=False)
+        recon.to_csv(os.path.join(out_dir, screen_cfg["output_reconciliation_filename"]), index=False)
 
     scored_tickers = full.index[full["Fundamental_Score"].notna()].tolist()
     with open(os.path.join(out_dir, screen_cfg["output_tickers_filename"]), "w") as f:

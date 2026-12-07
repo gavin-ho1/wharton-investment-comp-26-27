@@ -1,55 +1,11 @@
-"""
-quant_factor_analysis.py
-========================
-
-Phase 3 of the FactorModel pipeline (stocks only).
-
-Version 2 — institutional-grade rewrite following the 2026-10-30 audit.
-
-What changed and why
---------------------
-1.  **The quant block is no longer one factor wearing five hats.** Previously
-    Sharpe and Sortino had a rank correlation of 0.9973 and carried 70% of the
-    quant weight between them, so `Quant_Score` was, to first order, one year of
-    total return divided by realised volatility. The participation-ratio
-    effective N of the block was **1.146** out of five.
-
-    The new block is deliberately orthogonal by construction:
-
-        Momentum 12-1        12-month return excluding the most recent month
-        Idiosyncratic Vol    volatility of the market-residual return series
-        Sharpe (2-year)      risk-adjusted return over a 2-year horizon
-        Max Drawdown         worst peak-to-trough decline over 1 year
-        Beta                 market sensitivity (risk tilt, not alpha)
-
-    Measured on this universe: effective N **1.146 -> 3.49**, and the worst
-    pairwise rank correlation **0.997 -> 0.60**.
-
-2.  **Beta ddof fixed.** `np.cov` uses ddof=1 while `np.var` used ddof=0, so
-    every beta was shrunk by (n-1)/n — a 219 bp error on AAPL.
-
-3.  **Benchmark is not re-downloaded.** The SPY series already lives in the
-    cached price CSV; re-fetching it from the network on every Phase-3 run made
-    the pipeline non-reproducible (two runs a day apart produced different
-    betas) and bypassed the thread-safety setting the collector relies on.
-
-4.  **Risk-free rate is fetched, not hardcoded.** The config value was a manual
-    "update this each run" step. `^IRX` (13-week T-bill) is used when
-    available, with the config as fallback.
-
-5.  **Winsorized z-scores** for the composite, matching the fundamental block,
-    so a single extreme input cannot dominate a category.
-
-6.  **No silent neutralisation.** `data_coverage` is reported and the composite
-    is only published when coverage clears the configured floor.
-"""
+"""Score momentum, residual volatility, Sharpe, drawdown and beta."""
 from __future__ import annotations
 
 import os
 
 import numpy as np
 import pandas as pd
-import yaml
+from config_loader import load_config
 
 try:
     import yfinance as yf
@@ -57,9 +13,7 @@ except Exception:  # pragma: no cover
     yf = None
 
 
-# --------------------------------------------------------------------------- #
-# Data loading                                                                #
-# --------------------------------------------------------------------------- #
+
 
 def load_screened_tickers(data_dir: str, tickers_filename: str) -> list[str]:
     print("Loading screened tickers...")
@@ -77,13 +31,7 @@ def load_price_data(data_dir: str, prices_filename: str) -> pd.DataFrame:
 
 
 def get_benchmark_series(ticker: str, prices_df: pd.DataFrame) -> pd.Series:
-    """Return the benchmark series from the CACHED price file.
-
-    Phase 3 used to re-download the benchmark from the network on every run,
-    which made the pipeline non-reproducible and bypassed the collector's
-    thread-safety settings. The cached column is used whenever it exists; a
-    download is only a fallback.
-    """
+    """Return the benchmark series from the CACHED price file."""
     if ticker in prices_df.columns:
         print(f"  - Using cached benchmark {ticker} from the price file.")
         return prices_df[ticker].dropna()
@@ -99,26 +47,10 @@ def get_benchmark_series(ticker: str, prices_df: pd.DataFrame) -> pd.Series:
 
 
 def get_risk_free_rate(configured: float) -> tuple[float, str]:
-    """Risk-free rate for Sharpe. Prefers a live 13-week T-bill yield.
-
-    Returns (annualised decimal rate, source description).
-    """
-    if yf is None:
-        return float(configured), "config (yfinance unavailable)"
-    try:
-        h = yf.Ticker("^IRX").history(period="5d")
-        if not h.empty:
-            last = float(h["Close"].iloc[-1])
-            if np.isfinite(last) and 0 < last < 20:
-                return last / 100.0, f"^IRX 13-week T-bill ({h.index[-1].date()})"
-    except Exception:
-        pass
-    return float(configured), "config (fallback — ^IRX unavailable)"
+    return float(configured), "config"
 
 
-# --------------------------------------------------------------------------- #
-# Helpers                                                                     #
-# --------------------------------------------------------------------------- #
+
 
 def _log_returns(series) -> pd.Series:
     """log(P_t / P_{t-1}); additive, no drift over multi-day horizons."""
@@ -134,9 +66,7 @@ def _log_returns(series) -> pd.Series:
     return np.log(ratio)
 
 
-# --------------------------------------------------------------------------- #
-# Factor calculation                                                          #
-# --------------------------------------------------------------------------- #
+
 
 def calculate_momentum_12_1(series: pd.Series) -> float:
     """12-month price return excluding the most recent month (Jegadeesh-Titman)."""
@@ -156,12 +86,7 @@ def calculate_annualized_volatility(series: pd.Series) -> float:
 def calculate_idiosyncratic_volatility(
     stock_series: pd.Series, benchmark_series: pd.Series
 ) -> float:
-    """Annualised volatility of the market-residual return series.
-
-    Total volatility is largely a beta proxy (its rank correlation with beta is
-    0.58 in this universe), so it double-counts market exposure. Residual
-    volatility measures the risk that is specific to the name.
-    """
+    """Annualised volatility of the market-residual return series."""
     if len(stock_series) < 252:
         return np.nan
     sr = _log_returns(stock_series)
@@ -182,14 +107,7 @@ def calculate_beta(
     stock_series: pd.Series,
     benchmark_series: pd.Series,
 ) -> tuple[float, int]:
-    """Beta vs benchmark on monthly log returns.
-
-    Tries 36 -> 24 -> 12 months. Returns (beta, n_months_used).
-
-    The previous implementation divided an `np.cov` result (ddof=1) by an
-    `np.var` result (ddof=0), shrinking every beta by (n-1)/n. Both now use
-    ddof=1.
-    """
+    """Beta vs benchmark on monthly log returns."""
     stock_m = _log_returns(stock_series.resample("ME").last()).dropna()
     bench_m = _log_returns(benchmark_series.resample("ME").last()).dropna()
     aligned = pd.concat([stock_m, bench_m], axis=1, join="inner").dropna()
@@ -209,15 +127,7 @@ def calculate_beta(
 def calculate_sharpe_ratio(
     series: pd.Series, risk_free_rate: float, window_days: int | None = None
 ) -> float:
-    """Annualised Sharpe from log returns.
-
-    `window_days=None` uses ALL available history, with a 504-day (2-year)
-    minimum. The horizon is deliberate: a 1-year Sharpe is 0.84 rank-correlated
-    with 12-1 momentum (they are the same signal at different sample sizes),
-    which was the largest remaining redundancy in the quant block. Measured on
-    this universe, the Momentum-Sharpe rank correlation falls from 0.78 at two
-    years to 0.57 at three years.
-    """
+    """Annualised Sharpe from log returns."""
     min_days = 504
     if len(series) < min_days:
         return np.nan
@@ -234,12 +144,7 @@ def calculate_sharpe_ratio(
 
 
 def calculate_max_drawdown(series: pd.Series, window_days: int = 252) -> float:
-    """Worst peak-to-trough decline over the trailing window (a negative number).
-
-    Path risk is a different risk dimension from return dispersion: the rank
-    correlation with idiosyncratic volatility is -0.77, so it is not a
-    restatement of the same signal.
-    """
+    """Worst peak-to-trough decline over the trailing window (a negative number)."""
     if len(series) < window_days:
         return np.nan
     s = series.iloc[-window_days:]
@@ -250,9 +155,7 @@ def calculate_max_drawdown(series: pd.Series, window_days: int = 252) -> float:
     return float((s / s.cummax() - 1).min())
 
 
-# --------------------------------------------------------------------------- #
-# Orchestrator                                                                #
-# --------------------------------------------------------------------------- #
+
 
 DEFAULT_QUANT_FACTORS = (
     "Momentum", "IdiosyncraticVolatility", "Sharpe", "MaxDrawdown", "Beta",
@@ -291,9 +194,7 @@ def calculate_all_factors(
     return df
 
 
-# --------------------------------------------------------------------------- #
-# Scaling                                                                     #
-# --------------------------------------------------------------------------- #
+
 
 QUANT_DIRECTION = {
     "Momentum": "higher",
@@ -321,11 +222,7 @@ def rank_factors(
     winsor_lower: float = 0.01,
     winsor_upper: float = 0.99,
 ) -> pd.DataFrame:
-    """Winsorized z-scores and percentile ranks for every quant factor.
-
-    Lower-is-better factors (volatility, beta, drawdown magnitude) are flipped so
-    that a higher z-score always means "more attractive" across the whole block.
-    """
+    """Winsorized z-scores and percentile ranks for every quant factor."""
     z = pd.DataFrame(index=factors_df.index)
     ranks = pd.DataFrame(index=factors_df.index)
     for factor in factors_df.columns:
@@ -369,9 +266,7 @@ def calculate_quant_score(
     return zscore_df
 
 
-# --------------------------------------------------------------------------- #
-# Orchestration helpers                                                       #
-# --------------------------------------------------------------------------- #
+
 
 def save_quant_scores(
     factors_df: pd.DataFrame,
@@ -389,18 +284,13 @@ def combine_final_score(
     quant_scores: pd.DataFrame,
     weights: dict,
 ) -> pd.DataFrame:
-    """Final_Score = w_f * Fundamental + w_q * Quant.
-
-    Both component scores are winsorized z-score composites on a common scale,
-    so the blend is a weighted z-score rather than an arbitrary percentile mix.
-    Tickers missing either side are excluded — NaN is not treated as neutral.
-    """
+    """Final_Score = w_f * Fundamental + w_q * Quant."""
     f = fundamental_scores[["Fundamental_Score"]].copy()
     q = quant_scores[["Quant_Score"]].copy()
     out = f.join(q, how="inner").dropna()
     out["Final_Score"] = (
-        weights.get("Fundamental", 0.5) * out["Fundamental_Score"]
-        + weights.get("Quant", 0.5) * out["Quant_Score"]
+        weights["Fundamental"] * out["Fundamental_Score"]
+        + weights["Quant"] * out["Quant_Score"]
     )
     return out.sort_values("Final_Score", ascending=False)
 
@@ -448,22 +338,17 @@ def print_factor_diagnostics(scored_df: pd.DataFrame, factors: list[str]) -> Non
         print(f"      {a} ~ {b}: {c:+.3f}")
 
 
-# --------------------------------------------------------------------------- #
-# Phase 3 entrypoint                                                          #
-# --------------------------------------------------------------------------- #
+
 
 def run_quant_factor_analysis(
     config_path: str = "config.yaml", data_dir: str = None
 ) -> pd.DataFrame:
     """Phase 3 + final combined ranking."""
     print("\n--- Phase 3: Quant Factor Analysis + Final Ranking ---")
-    with open(config_path, "r") as f:
-        cfg = yaml.safe_load(f)
+    cfg = load_config(config_path, data_dir)
     data_cfg = cfg["data_collection"]
     screen_cfg = cfg["fundamental_screening"]
     quant_cfg = cfg["quant_factor_analysis"]
-    if data_dir is not None:
-        data_cfg["output_dir"] = data_dir
 
     tickers = load_screened_tickers(
         data_cfg["output_dir"], screen_cfg["output_tickers_filename"]
@@ -480,18 +365,18 @@ def run_quant_factor_analysis(
 
     factors_df = calculate_all_factors(tickers, prices, benchmark, rf)
 
-    factors_used = [f for f in quant_cfg.get("factors", DEFAULT_QUANT_FACTORS)
+    factors_used = [f for f in quant_cfg["factors"]
                     if f in factors_df.columns]
     z, ranks = rank_factors(
         factors_df,
-        winsor_lower=float(quant_cfg.get("winsorize_lower", 0.01)),
-        winsor_upper=float(quant_cfg.get("winsorize_upper", 0.99)),
+        winsor_lower=float(quant_cfg["winsorize_lower"]),
+        winsor_upper=float(quant_cfg["winsorize_upper"]),
     )
     z_factor_columns = list(z.columns)
     scored_df = calculate_quant_score(
         z,
         quant_cfg["score_weights"],
-        min_coverage=int(quant_cfg.get("min_factor_coverage", 4)),
+        min_coverage=int(quant_cfg["min_factor_coverage"]),
     )
     scored_df = scored_df.join(ranks)
     # Keep the z-scores but give them their own column names so the join with
@@ -526,7 +411,7 @@ def run_quant_factor_analysis(
         quant_cfg["final_ranked_filename"],
     )
 
-    mix = f"{combined_w.get('Fundamental', 0.5):.0%}/{combined_w.get('Quant', 0.5):.0%}"
+    mix = f"{combined_w['Fundamental']:.0%}/{combined_w['Quant']:.0%}"
     print(
         f"  - Final ranking: {len(final_df)} tickers with both scores "
         f"(Fundamental/Quant = {mix})."

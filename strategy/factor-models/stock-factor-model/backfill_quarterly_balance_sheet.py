@@ -1,33 +1,5 @@
 #!/usr/bin/env python3
-"""
-backfill_quarterly_balance_sheet.py
-====================================
-
-Adds `quarterly_balance_sheet` to an existing fundamentals pickle.
-
-Why this exists
----------------
-yfinance's `.balance_sheet` property returns the **last fiscal year only**, while
-its `info.*` fields reflect the **latest quarter**. Before the v2 rewrite the
-pipeline therefore mixed two vintages inside a single score: `Debt/Equity` came
-from a current vendor field while `Equity Multiplier` was computed from a
-balance sheet up to two quarters old. Measured on the 141-name universe, the
-vendor D/E and the model's own D/E disagreed by more than 10% for 54% of names
-and more than 100% for 6%.
-
-`data_collection.py` now fetches `quarterly_balance_sheet` on every run. This
-script exists for the one-time upgrade of an existing cache: it fetches only
-the missing statement and rewrites the pickle, instead of re-downloading every
-statement for every ticker.
-
-Usage
------
-    python3 backfill_quarterly_balance_sheet.py                    # newest pickle
-    python3 backfill_quarterly_balance_sheet.py --pickle data/fundamentals_2026-10-20.pkl
-    python3 backfill_quarterly_balance_sheet.py --throttle 1.5
-
-The original pickle is copied to `<name>.bak.pkl` before it is rewritten.
-"""
+"""Add quarterly balance sheets to a saved fundamentals cache."""
 from __future__ import annotations
 
 import argparse

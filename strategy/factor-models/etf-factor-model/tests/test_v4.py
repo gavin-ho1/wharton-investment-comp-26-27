@@ -1,9 +1,4 @@
-"""V4 unit tests: expense ratio, expected return, alpha scale, redundancy.
-
-    python -m unittest discover -s tests -v
-
-All offline — no network, no pytest needed.
-"""
+"""V4 unit tests: expense ratio, expected return, alpha scale, redundancy."""
 import sys
 import unittest
 from pathlib import Path
@@ -19,9 +14,6 @@ from factor_engine import (compute_expected_returns, expected_factor_returns,  #
                            gross_alpha, significance_shrink)
 
 
-# ---------------------------------------------------------------------------
-# Expense ratio
-# ---------------------------------------------------------------------------
 class TestExpenseRatio(unittest.TestCase):
     """yfinance 1.0 reports `netExpenseRatio` in PERCENT units."""
 
@@ -68,7 +60,6 @@ class TestExpenseRatio(unittest.TestCase):
             "all_in_cost_bps": [10.0, 5.0, 20.0],
         })
         out = sel.compute_all_metric_scores(df, ["cost"])
-        # A has a higher all-in cost than B -> must score lower
         a = out.loc[out["ticker"] == "A", "score_cost__all_in_cost_bps"].iloc[0]
         b = out.loc[out["ticker"] == "B", "score_cost__all_in_cost_bps"].iloc[0]
         self.assertLess(a, b)
@@ -92,11 +83,8 @@ class TestExpenseRatio(unittest.TestCase):
         self.assertGreater(liquid, 0.0)
 
 
-# ---------------------------------------------------------------------------
-# Alpha scaling
-# ---------------------------------------------------------------------------
 class TestAlphaScale(unittest.TestCase):
-    """V4: the alpha metric must live on the SAME scale as every other
+    """V4: the alpha metric must live on the same scale as every other
     dimension. V3 fed a raw [-3, +3] t-stat score into a composite whose
     other dimensions were percentile ranks spanning [-0.5, +0.5]."""
 
@@ -156,9 +144,6 @@ class TestAlphaScale(unittest.TestCase):
         self.assertEqual(significance_shrink(float("nan")), 0.0)
 
 
-# ---------------------------------------------------------------------------
-# Expected return
-# ---------------------------------------------------------------------------
 class TestExpectedReturn(unittest.TestCase):
     def _factors(self):
         idx = pd.period_range("2000-01", periods=120, freq="M")
@@ -208,7 +193,6 @@ class TestExpectedReturn(unittest.TestCase):
         fr = pd.DataFrame(rows)
         full = compute_expected_returns(fr, f, shrink=1.0)
         half = compute_expected_returns(fr, f, shrink=0.5)
-        # With shrinkage the spread across funds must narrow.
         self.assertLess(float(half.max() - half.min()), float(full.max() - full.min()))
 
     def test_noisy_alpha_is_not_capitalized(self):
@@ -225,9 +209,6 @@ class TestExpectedReturn(unittest.TestCase):
         self.assertLess(got, exp["RF"] + 0.10 * 0.1 + exp["Mkt-RF"])
 
 
-# ---------------------------------------------------------------------------
-# Gross alpha
-# ---------------------------------------------------------------------------
 class TestGrossAlpha(unittest.TestCase):
     def test_fee_is_added_back(self):
         a = pd.Series([0.01, -0.02])
@@ -243,9 +224,6 @@ class TestGrossAlpha(unittest.TestCase):
         self.assertAlmostEqual(g.iloc[0], 0.01, places=10)
 
 
-# ---------------------------------------------------------------------------
-# Redundancy
-# ---------------------------------------------------------------------------
 class TestRedundancy(unittest.TestCase):
     def _scores(self):
         return pd.DataFrame({
@@ -286,8 +264,8 @@ class TestRedundancy(unittest.TestCase):
         base = pd.Series(rng.normal(0.001, 0.02, 30), index=idx)
         pm = {
             "A": base,
-            "B": base * 1.0 + 1e-9,          # effectively identical
-            "C": pd.Series(rng.normal(0.001, 0.02, 30), index=idx),   # unrelated
+            "B": base * 1.0 + 1e-9,
+            "C": pd.Series(rng.normal(0.001, 0.02, 30), index=idx),
         }
         corr = correlation_matrix(pm)
         self.assertGreater(corr.loc["A", "B"], 0.999)
@@ -302,9 +280,6 @@ class TestRedundancy(unittest.TestCase):
         self.assertTrue(np.isnan(corr.loc["A", "B"]))
 
 
-# ---------------------------------------------------------------------------
-# Validation helpers
-# ---------------------------------------------------------------------------
 class TestValidationHelpers(unittest.TestCase):
     def test_spearman_detects_monotone_relationship(self):
         from validation import spearman
@@ -361,10 +336,11 @@ class TestValidationHelpers(unittest.TestCase):
         self.assertIn("ic_mkt_smb_neutral", ic.columns)
 
     def test_missing_control_raises_instead_of_silently_degrading(self):
-        """A missing control must NOT fall back to a plain de-mean: that
-        residual is a monotone transform of the target, so the 'neutralised'
-        IC would come back identical to the raw IC and the check would look
-        like it worked while measuring nothing."""
+        """A missing control must not fall back to a plain de-mean: that residual is a
+        monotone transform of the target, so the 'neutralised' IC would come back
+        identical to the raw IC and the check would look like it worked while measuring
+        nothing.
+        """
         from validation import cross_sectional_residual
         frame = pd.DataFrame({
             "date": list(pd.period_range("2020-01", periods=2, freq="M")) * 2,

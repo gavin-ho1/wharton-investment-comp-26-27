@@ -1,20 +1,5 @@
 #!/usr/bin/env python3
-"""What does the top-N basket actually HOLD?
-
-The breadth sweep says the composite beats the equal-weight universe by
-~19 bp/month at top-14 but beats SPY by ~2 bp/month. That gap means the
-"edge" is mostly a market tilt, not selection. This file quantifies the
-tilt:
-
-  * beta and R-squared of the basket's monthly return against SPY,
-  * the share of basket names that are broad-market funds,
-  * the basket's weighted expense ratio against SPY's.
-
-A basket with beta 1.0, R-squared 0.95 and 70% broad-market names is a
-levered SPY proxy. That is a perfectly good thing to own -- but it is
-not what a "factor model" sounds like, and it should be bought as a
-market position rather than marketed as selection.
-"""
+"""Inspect holdings and factor tilts in top-N ETF baskets."""
 from __future__ import annotations
 
 import os
@@ -39,8 +24,6 @@ def main() -> None:
     w = {name: normalize_weights(ws) for name, ws in WEIGHT_SETS.items()}
     dates = sorted(frame["date"].unique())
 
-    # Monthly return series per fund (from the forward returns we already
-    # have) so we can build a basket return series and regress it on SPY.
     fwd_by_date = {d: frame[frame["date"] == d].set_index("ticker")["fwd_1m"]
                    for d in dates}
     spy_ret = pd.Series({d: fwd_by_date[d].get("SPY", np.nan) for d in dates})

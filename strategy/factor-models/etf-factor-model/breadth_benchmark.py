@@ -1,24 +1,5 @@
 #!/usr/bin/env python3
-"""Top-N basket performance against a REAL benchmark (SPY), not just the
-equal-weight universe.
-
-The breadth sweep measures active return vs the equal-weight UNIVERSE.
-That is the right denominator for "did the ranking pick better funds than
-a random pick from the shelf", but it is the wrong one for a buy-and-hold
-user, because the universe average is itself a portfolio of 55 funds and
-the basket's weights are nowhere near it.
-
-Here the basket is measured against:
-  * SPY (the default benchmark everyone actually compares to), and
-  * the "broad market" cluster (SPY/IVV/VOO/VTI/SCHB/SCHX/ITOT/IWV/SPLR),
-    because a low-cost, low-volatility ranking will naturally load up on
-    exactly those funds -- and against SPY alone that looks like leverage
-    on the mega-cap, not skill.
-
-The point of this file is the SECOND benchmark: if the top-5% basket only
-beats SPY, and does not beat the broad-market cluster, then the model is
-making a sector/size bet rather than a selection bet.
-"""
+"""Compare top-N ETF baskets with SPY and the equal-weight universe."""
 from __future__ import annotations
 
 import os

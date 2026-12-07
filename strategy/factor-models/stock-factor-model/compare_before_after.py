@@ -1,18 +1,5 @@
 #!/usr/bin/env python3
-"""
-compare_before_after.py
-=======================
-
-Rigorous before/after comparison of the FactorModel rewrite.
-
-Compares the committed `v0-baseline` outputs against the current run and
-reports, for every audit finding that was addressed, the measured change.
-
-Usage:
-    python3 compare_before_after.py --baseline /tmp/baseline --current data
-
-Read-only. Prints a report and writes a summary CSV.
-"""
+"""Compare saved baseline and current factor-model results."""
 from __future__ import annotations
 
 import argparse
@@ -87,18 +74,12 @@ def main() -> int:
     print(f"  baseline : {args.baseline}  ({len(bfin)} tickers)")
     print(f"  current  : {args.current}  ({len(cfin)} tickers)")
 
-    # ------------------------------------------------------------------ #
-    # D0 — balance-sheet vintage                                          #
-    # ------------------------------------------------------------------ #
     print("\n--- D0  balance-sheet vintage (model D/E vs the model's own statements) ---")
     qpath = os.path.join(args.current, "fundamental_quality.csv")
-    # Baseline vintage: the baseline pickle had no quarterly_balance_sheet key at
-    # all, so every name was scored on a fiscal-year balance sheet.
     import glob as _glob
     pk_all = sorted(_glob.glob(os.path.join(args.current, "fundamentals_*.pkl")))
     b_stale = 0
     if pk_all:
-        # Use the pre-backfill backup if it exists: that is the true baseline.
         bak = pk_all[-1].replace(".pkl", ".bak.pkl")
         bpk = pd.read_pickle(bak if os.path.exists(bak) else pk_all[-1])
         b_stale = sum(
@@ -119,9 +100,6 @@ def main() -> int:
         print("\n--- published metric vs vendor field (cross-check) ---")
         print(r.to_string(index=False))
 
-    # ------------------------------------------------------------------ #
-    # D1 / D1b — statement-first metrics                                  #
-    # ------------------------------------------------------------------ #
     print("\n--- D1/D1b  are the published metrics reproducible from the inputs? ---")
     prov = os.path.join(args.current, "metric_provenance.csv")
     if os.path.exists(prov):
@@ -135,7 +113,6 @@ def main() -> int:
                 print(f"  {metric:12s} median |published - vendor| = {med:6.2f}%   "
                       f">5% disagreements: {n5}/{len(s)}")
 
-    # D1 — how many published metrics come from a vendor precomputed field?
     print("\n--- D1  metrics sourced from an undocumented vendor field ---")
     vendor_fields = {"P/E": "trailingPE", "EV/EBITDA": "enterpriseToEbitda",
                      "PEG": "pegRatio", "ROE": "returnOnEquity",
@@ -188,7 +165,6 @@ def main() -> int:
                 better="lower")
             print(f"\n  baseline published P/E (= vendor field) vs a clean TTM recompute: "
                   f"median |diff| {med:.2f}%, {n25} names >25% apart")
-            # CURRENT: is the published P/E reproducible from the statements?
             if "P/E" in cf.columns:
                 pub = cf["P/E"].reindex(x.index)
                 z = (pub - x["recomputed"]) / x["recomputed"] * 100
@@ -200,9 +176,6 @@ def main() -> int:
                 rec("D1b", "published P/E reproducible from the statements (within 1%)",
                     0, ok, better="higher")
 
-    # ------------------------------------------------------------------ #
-    # D4 / D5 / D17 / D18 — TTM and CAGR hygiene                           #
-    # ------------------------------------------------------------------ #
     if os.path.exists(qpath):
         q = pd.read_csv(qpath, index_col=0)
         print("\n--- D4/D5/D17  TTM and CAGR hygiene ---")
@@ -214,13 +187,9 @@ def main() -> int:
         rec("D17", "tickers whose collapsed CAGR window is refused", 6, short, better="higher")
         print("  (baseline published those 6 collapsed windows as if they were 5-year CAGRs)")
 
-    # ------------------------------------------------------------------ #
-    # M1 / M1b — quant block redundancy                                   #
-    # ------------------------------------------------------------------ #
     print("\n--- M1/M1b  quant block redundancy ---")
     cfg = yaml.safe_load(open(os.path.join(args.model_dir, "config.yaml")))
     q_factors = cfg["quant_factor_analysis"]["factors"]
-    # The baseline block: Momentum, Volatility, Beta, Sharpe, Sortino.
     b_rk = [f"{f}_Rank" for f in ("Momentum", "Volatility", "Beta", "Sharpe", "Sortino")
             if f"{f}_Rank" in bq.columns]
     c_rk = [f"{f}_Rank" for f in q_factors if f"{f}_Rank" in cq.columns]
@@ -241,9 +210,6 @@ def main() -> int:
                         key=lambda x: -abs(cc.loc[x[0], x[1]]))[:3]:
         print(f"      {a} ~ {bb}: {cc.loc[a, bb]:+.3f}")
 
-    # ------------------------------------------------------------------ #
-    # Fundamental block redundancy                                        #
-    # ------------------------------------------------------------------ #
     print("\n--- M2  fundamental block redundancy ---")
     b_frk = [c for c in bf.columns if c.endswith("_Rank") and c != "data_coverage"]
     cats = cfg["fundamental_screening"]["categories"]
@@ -263,9 +229,6 @@ def main() -> int:
     print(f"  effective N              : {b_feff:.3f} -> {c_feff:.3f}")
     print(f"  worst pairwise rank corr : {b_fmx:.3f} -> {c_fmx:.3f}")
 
-    # ------------------------------------------------------------------ #
-    # Coverage                                                            #
-    # ------------------------------------------------------------------ #
     print("\n--- coverage (non-null metrics per ticker) ---")
     b_cov = bf[[c for c in bf.columns if c in
                 ["P/E", "P/FCF", "EV/EBITDA", "PEG", "Revenue CAGR (5Y)", "EPS CAGR (5Y)",
@@ -277,9 +240,6 @@ def main() -> int:
     print(f"  baseline: {b_cov:.2f} of {n_b} composite metrics per ticker")
     print(f"  current : {c_cov:.2f} of {n_c} composite metrics per ticker")
 
-    # ------------------------------------------------------------------ #
-    # Ranking changes                                                     #
-    # ------------------------------------------------------------------ #
     print("\n--- ranking changes ---")
     b_top = list(bfin.index[:20])
     c_top = list(cfin.index[:20])
@@ -294,7 +254,6 @@ def main() -> int:
     print(f"  Spearman rank correlation of the full ranking: {spearman:.3f}")
     print("  (the ranking SHOULD change: the inputs changed)")
 
-    # WDC: the baseline #1 on a one-off.
     if "WDC" in bfin.index and "WDC" in cfin.index:
         b_w = int(b_rank["WDC"])
         c_w = int(c_rank["WDC"])

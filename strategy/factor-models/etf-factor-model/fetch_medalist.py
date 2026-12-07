@@ -1,24 +1,5 @@
 #!/usr/bin/env python3
-"""Fetch Morningstar Medalist Ratings for a list of ETFs.
-
-Morningstar renders the current rating behind a login for anonymous
-visitors ("medalist-rating--locked", aria-label="Locked"), but the page's
-serialized React state still carries a `medalistRating` object. The
-`previous` field inside it holds the rating tier as a plain string.
-
-What is verifiable:
-  * the `previous` tier string, and
-  * the `asOfDate` the rating is dated to.
-
-What is NOT verifiable from an anonymous fetch: the CURRENT tier, which is
-locked. For a fund whose rating has been stable, `previous` equals the
-current tier; for a fund that has just been upgraded it does not. The
-output therefore records the tier and flags it as "previous", and the
-cross-check in medalist_check.py treats it accordingly.
-
-Usage:
-    python3 fetch_medalist.py SPY IVV SCHD ... --out medalist.csv
-"""
+"""Fetch Morningstar Medalist Ratings for a list of ETFs."""
 from __future__ import annotations
 
 import argparse
@@ -53,7 +34,7 @@ def fetch_html(ticker: str, *, timeout: int = 60, retries: int = 2) -> Optional[
         try:
             with urllib.request.urlopen(req, timeout=timeout) as resp:
                 return resp.read().decode("utf-8", errors="ignore")
-        except Exception as exc:  # noqa: BLE001
+        except Exception as exc:
             if attempt >= retries:
                 print(f"  {ticker}: fetch failed ({exc})", file=sys.stderr)
                 return None
@@ -66,8 +47,6 @@ def parse_rating(html: str) -> Optional[Dict[str, str]]:
     if not html:
         return None
 
-    # 1) The structured object: medalistRating:{isLocked:..,properties:{..
-    #       previous:{value:"Gold"} ...
     out: Dict[str, str] = {}
     for m in re.finditer(r"medalistRating\s*:\s*\{", html):
         i = m.end()
@@ -79,7 +58,6 @@ def parse_rating(html: str) -> Optional[Dict[str, str]]:
                    "as_of": asof.group(1) if asof else ""}
             break
 
-    # 2) Fallback: a bare medalistRating with a direct value string.
     if not out:
         for m in re.finditer(r"\"?medalistRating\"?\s*:\s*\{", html):
             window = html[m.end():m.end() + 500]

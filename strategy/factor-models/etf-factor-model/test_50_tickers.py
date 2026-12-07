@@ -1,12 +1,4 @@
-"""Live stress test: 50 diverse tickers through screen -> regression -> fundamentals.
-
-V3 changes:
-  * EXPECT_KEPT updated: EEM/IEMG/EFA/IEFA/VEA/VWO are now correctly excluded
-    by the CATEGORY-based domestic filter (Foreign Large Blend / Emerging Mkts).
-    Use `--include-international` to keep them.
-  * Asserts factors_unreliable flag is set for ESPO/GAMR/FMET (heavy non-US
-    holdings + US FF regression; user should not over-interpret their betas).
-"""
+"""Live stress test: 50 diverse tickers through screen -> regression -> fundamentals."""
 from __future__ import annotations
 
 import json
@@ -30,36 +22,25 @@ from fundamental_engine import compute_fundamentals  # noqa: E402
 from screener import classify  # noqa: E402
 
 UNIVERSE: List[str] = [
-    # Broad market (7)
     "SPY", "IVV", "VTI", "VOO", "SCHB", "ITOT", "VTV",
-    # Style boxes (6)
     "VUG", "IUSG", "QUAL", "MTUM", "USMV", "SIZE",
-    # Value & dividend (5)
     "IWD", "SCHD", "DGRO", "VYM", "DVY",
-    # Sectors (11)
     "XLK", "XLF", "XLE", "XLV", "XLY", "XLP", "XLI", "XLU", "XLB", "XLRE", "XLC",
-    # International developed (4) — V3: these EXCLUDE by default (category)
     "EFA", "IEFA", "VEA", "IXUS",
-    # Emerging markets (3) — V3: these EXCLUDE by default (category)
     "EEM", "IEMG", "VWO",
-    # Bonds (6)
     "AGG", "BND", "TLT", "IEF", "LQD", "HYG",
-    # Commodity / real estate / vol (4)
     "GLD", "SLV", "VNQ", "VXX",
-    # Crypto / thematic (2)
     "IBIT", "ARKK",
-    # Leveraged (2)
     "TQQQ", "SSO",
 ]
 assert len(UNIVERSE) == 50 and len(set(UNIVERSE)) == 50
 
 EXPECT_ACTIVE = {"ARKK"}
 EXPECT_NON_EQUITY = {"AGG", "BND", "TLT", "IEF", "LQD", "HYG", "GLD", "SLV", "VXX", "IBIT", "TQQQ", "SSO"}
-# V3: foreign funds (EFA/IEFA/VEA/IXUS/EEM/IEMG/VWO) are excluded by the
+# foreign funds (EFA/IEFA/VEA/IXUS/EEM/IEMG/VWO) are excluded by the
 # CATEGORY-based filter. Drop them from EXPECT_KEPT.
 EXPECT_KEPT = {"SPY", "IVV", "VTI", "XLY", "XLK", "VNQ", "SCHD", "QUAL"}
-# V3: funds with heavy non-US holdings (US FF regression is unreliable)
-EXPECT_FACTORS_UNRELIABLE = set()  # ESPO/GAMR/FMET/BNGE not in the V2 50-list, dynamic check below
+EXPECT_FACTORS_UNRELIABLE = set()
 
 
 def analyze_one(ticker: str, factors: pd.DataFrame, rf: float) -> Dict:
@@ -72,7 +53,7 @@ def analyze_one(ticker: str, factors: pd.DataFrame, rf: float) -> Dict:
         eq = classify(ticker, equity_only=True)
         out.update(screen_passive=base.passive, equity_screen_passive=eq.passive,
                    screen_reason=eq.exclusion_reason)
-    except Exception as exc:  # noqa: BLE001
+    except Exception as exc:
         out["errors"].append(f"screen: {type(exc).__name__}: {exc}")
         return out
     if not base.passive:
@@ -81,17 +62,14 @@ def analyze_one(ticker: str, factors: pd.DataFrame, rf: float) -> Dict:
     try:
         prices = fetch_etf_prices(ticker)
         out.update(prices_loaded=True, n_months=len(prices))
-    except Exception as exc:  # noqa: BLE001
+    except Exception as exc:
         out["errors"].append(f"prices: {type(exc).__name__}: {exc}")
         return out
 
     try:
         res = regress_etf(ticker, prices, factors)
         if res is None:
-            # A fund younger than the regression window (48 months) cannot
-            # produce FF betas. That is the model correctly declining to
-            # score an insufficient history, not a failure — classify it as
-            # a skip so the exit code reflects real problems.
+            # A fund younger than the 48-month regression window is a skip, not a failure.
             out["insufficient_history"] = True
             out["warnings"].append("regression returned None (insufficient overlap)")
         else:
@@ -99,7 +77,7 @@ def analyze_one(ticker: str, factors: pd.DataFrame, rf: float) -> Dict:
             d = res.as_dict()
             out["factors_unreliable"] = d.pop("factors_unreliable", False)
             out.update(d)
-    except Exception as exc:  # noqa: BLE001
+    except Exception as exc:
         out["errors"].append(f"regression: {type(exc).__name__}: {exc}")
 
     try:
@@ -117,9 +95,8 @@ def analyze_one(ticker: str, factors: pd.DataFrame, rf: float) -> Dict:
         if np.isfinite(f.pe_ratio) and not (2 <= f.pe_ratio <= 200):
             out["warnings"].append(f"P/E={f.pe_ratio:.1f} implausible")
         if len(prices) and out["n_obs"] != len(factors) and out["regression_ok"]:
-            # sanity: n_obs in fundamentals should equal regression n_obs
-            pass  # no warning; V3 truncates to common window so they match
-    except Exception as exc:  # noqa: BLE001
+            pass
+    except Exception as exc:
         out["errors"].append(f"fundamentals: {type(exc).__name__}: {exc}")
 
     out["warnings"] += regression_sanity(out)
@@ -155,7 +132,6 @@ def check_expectations(results: List[Dict]) -> List[str]:
     for t in EXPECT_KEPT:
         if not by[t]["equity_screen_passive"]:
             bad.append(f"{t}: expected KEPT, excluded: {by[t]['screen_reason']}")
-    # V3: foreign-domiciled funds should be excluded by the CATEGORY filter
     for t in ("EFA", "IEFA", "VEA", "IXUS", "EEM", "IEMG", "VWO"):
         if by[t]["equity_screen_passive"]:
             bad.append(f"{t}: expected to be EXCLUDED by the V3 category-based international filter")
@@ -190,7 +166,6 @@ def main() -> int:
     for r in warned:
         print(f"  WARN {r['ticker']:5s} {' / '.join(r['warnings'])}")
 
-    # V3: report funds with factors_unreliable
     unreliable = [r["ticker"] for r in results if r["factors_unreliable"]]
     if unreliable:
         print(f"\nFF regression flagged unreliable (heavy non-US holdings): {', '.join(unreliable)}")

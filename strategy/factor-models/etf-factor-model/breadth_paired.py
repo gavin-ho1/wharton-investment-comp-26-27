@@ -1,15 +1,5 @@
 #!/usr/bin/env python3
-"""Paired comparison of the top-N baskets: V5 vs the alternatives.
-
-Two IRs computed on the same 132 dates are NOT independent, so comparing
-IR +0.141 against IR +0.141 tells you nothing. The right statistic is the
-PER-DATE difference in active return: same universe, same dates, same
-forward returns, two different rankings. Paired difference, one standard
-error, one t-stat.
-
-Also reports the bootstrap confidence interval on the IR difference,
-because the IR of a 132-observation series is itself noisy.
-"""
+"""Compare top-N rankings using paired forward returns."""
 from __future__ import annotations
 
 import math

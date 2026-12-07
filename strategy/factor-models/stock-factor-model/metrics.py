@@ -1,45 +1,4 @@
-"""
-metrics.py
-==========
-
-Statement-first fundamentals engine for the FactorModel pipeline.
-
-This module is the fix for the audit's core finding: the pipeline used to publish
-Yahoo's *undocumented precomputed* fields (`info.trailingPE`, `info.enterpriseToEbitda`,
-`info.returnOnEquity`, `info.debtToEquity`, `info.pegRatio`) for 95%+ of the universe,
-with its own statement-based implementations relegated to rarely-taken fallbacks.
-
-Design rules enforced here:
-
-  1. **Statement-first.** Every metric has exactly ONE documented definition and is
-     computed from the raw statements. Vendor fields are used only as a *cross-check*,
-     never as the published value. Every metric carries a `MetricRecord` with its
-     source, definition id, as-of date and quality status.
-
-  2. **One vintage per metric.** Balance-sheet metrics use the latest available
-     balance sheet (quarterly preferred) and record its as-of date. Mixing a
-     latest-quarter D/E with a fiscal-year Equity Multiplier inside one score was
-     the single worst defect (audit D0).
-
-  3. **No partial TTM.** A trailing-twelve-month figure requires EXACTLY four
-     populated quarters. Two or three quarters returns NaN with a reason
-     (audit D4) — it is never silently relabelled as TTM.
-
-  4. **Normalized earnings.** Where the data exists, multiples use `Normalized
-     Income` / `Normalized EBITDA` so one-off gains are not scored as recurring
-     earnings (audit D16). Reported-basis multiples are still emitted alongside.
-
-  5. **Sign sanity on cash flows.** Capex and other outflow rows must be <= 0;
-     a positive value inside a TTM window is a source sign error and invalidates
-     the sum (audit D18).
-
-  6. **CAGR windows are explicit.** A CAGR reports how many years it actually
-     spans and when it starts (audit D5/D17). Windows shorter than
-     `min_cagr_years` are refused rather than presented as a 5-year figure.
-
-Public surface:
-    MetricRecord, compute_ttm, compute_cagr, compute_all_metrics, METRIC_DEFINITIONS
-"""
+"""Statement-based metrics with source dates, units and vendor cross-checks."""
 from __future__ import annotations
 
 import math
@@ -50,27 +9,10 @@ import numpy as np
 import pandas as pd
 
 
-# --------------------------------------------------------------------------- #
-# Metric records                                                              #
-# --------------------------------------------------------------------------- #
 
 @dataclass
 class MetricRecord:
-    """One computed metric with full provenance.
-
-    Attributes
-    ----------
-    name       : output column name
-    value      : the metric (NaN if not computable)
-    source     : 'statement' | 'vendor' | 'derived'
-    definition : id into METRIC_DEFINITIONS
-    as_of      : date the underlying statement(s) are dated, or None
-    status     : 'ok' | 'missing' | 'partial_ttm' | 'sign_error' | 'window_short'
-                 | 'pro_forma_mismatch' | 'not_meaningful'
-    detail     : free-text explanation
-    vendor_value : the vendor field for comparison (None if no vendor equivalent)
-    vendor_pct_diff : 100 * (value - vendor) / vendor, when both exist
-    """
+    """One computed metric with full provenance."""
 
     name: str
     value: float = float("nan")
@@ -86,9 +28,6 @@ class MetricRecord:
         return asdict(self)
 
 
-# --------------------------------------------------------------------------- #
-# Metric dictionary — one row per published metric                            #
-# --------------------------------------------------------------------------- #
 
 METRIC_DEFINITIONS: dict[str, dict] = {
     "Earnings Yield": dict(
@@ -245,9 +184,6 @@ METRIC_DEFINITIONS: dict[str, dict] = {
 }
 
 
-# --------------------------------------------------------------------------- #
-# Row-label resolvers                                                         #
-# --------------------------------------------------------------------------- #
 
 NET_INCOME_ROWS = (
     "Net Income Common Stockholders",
@@ -294,12 +230,11 @@ TANGIBLE_BOOK_ROWS = ("Tangible Book Value", "Net Tangible Assets")
 EPS_ROWS = ("Diluted EPS", "Basic EPS")
 
 # Cash-flow rows whose sign must be non-positive. A positive value inside a TTM
-# window is a source-side sign error (audit D18).
+# window is a source-side sign error.
 NEGATIVE_SIGN_ROWS = frozenset(CAPEX_ROWS)
 
 
 def _first_row(df: pd.DataFrame | None, labels, iloc: int = 0) -> tuple[str | None, float]:
-    """Return (label, value) for the first non-null candidate row."""
     if df is None or getattr(df, "empty", True):
         return None, float("nan")
     for label in labels:
@@ -325,9 +260,6 @@ def _series(df: pd.DataFrame | None, label: str) -> pd.Series:
     return pd.to_numeric(s, errors="coerce")
 
 
-# --------------------------------------------------------------------------- #
-# TTM                                                                         #
-# --------------------------------------------------------------------------- #
 
 @dataclass
 class TTMResult:
@@ -345,16 +277,7 @@ def compute_ttm(
     require_exact: bool = True,
     sign_check: bool = True,
 ) -> TTMResult:
-    """Trailing-N-quarter sum of a statement row.
-
-    With `require_exact=True` (the default) a value is returned ONLY when all
-    `n_quarters` periods are populated. A 2- or 3-quarter sum is refused and
-    reported with status='partial_ttm'. This is the fix for audit D4.
-
-    `sign_check` rejects a window in which a cash-flow OUTflow row carries a
-    positive value — a source-side sign error that would otherwise inflate the
-    sum (audit D18).
-    """
+    """Trailing-N-quarter sum of a statement row."""
     if df is None or getattr(df, "empty", True):
         return TTMResult(status="missing", detail="statement empty")
     label, _ = _first_row(df, labels if isinstance(labels, (tuple, list)) else (labels,))
@@ -388,9 +311,6 @@ def compute_ttm(
                       detail=f"{label}: {n}/{n_quarters} quarters")
 
 
-# --------------------------------------------------------------------------- #
-# CAGR                                                                       #
-# --------------------------------------------------------------------------- #
 
 @dataclass
 class CAGRResult:
@@ -409,17 +329,7 @@ def compute_cagr(
     max_years: int | None = None,
     allow_negative_anchor: bool = False,
 ) -> CAGRResult:
-    """Compound annual growth rate with an EXPLICIT window.
-
-    `series` must be newest-first (yfinance convention). The result carries the
-    number of years actually spanned and the window start date, so a 3-year
-    number can never masquerade as a 5-year one (audit D5).
-
-    Negative-start anchoring (anchor on the first positive value) is DISABLED by
-    default: it silently collapses a 5-year window to 1-2 years for companies
-    that only recently turned profitable (audit D17). When a negative start is
-    encountered the result is refused with status='window_short'.
-    """
+    """Compound annual growth rate with an explicit window."""
     s = pd.to_numeric(series, errors="coerce").dropna()
     if len(s) < 2:
         return CAGRResult(status="missing", detail="fewer than 2 observations")
@@ -427,7 +337,7 @@ def compute_cagr(
     if max_years is not None:
         s = s.iloc[::-1].tail(max_years + 1).iloc[::-1]
 
-    s_chrono = s.iloc[::-1]  # oldest -> newest
+    s_chrono = s.iloc[::-1]
     start_val = float(s_chrono.iloc[0])
     end_val = float(s_chrono.iloc[-1])
     end_label = s_chrono.index[-1]
@@ -476,24 +386,16 @@ def compute_cagr(
     )
 
 
-# --------------------------------------------------------------------------- #
-# Balance-sheet resolution                                                    #
-# --------------------------------------------------------------------------- #
 
 @dataclass
 class BalanceSheetView:
     df: pd.DataFrame | None
     as_of: str | None
-    kind: str  # 'quarterly' | 'annual' | 'none'
+    kind: str
 
 
 def resolve_balance_sheet(packet: dict) -> BalanceSheetView:
-    """Prefer the LATEST quarterly balance sheet; fall back to the annual one.
-
-    This is the fix for audit D0. The annual fallback is allowed but explicitly
-    labelled so the caller can flag a stale balance sheet instead of silently
-    scoring a two-quarter-old balance sheet next to a current vendor field.
-    """
+    """Prefer the LATEST quarterly balance sheet; fall back to the annual one."""
     q = packet.get("quarterly_balance_sheet")
     if q is not None and not getattr(q, "empty", True):
         try:
@@ -511,17 +413,10 @@ def resolve_balance_sheet(packet: dict) -> BalanceSheetView:
     return BalanceSheetView(df=None, as_of=None, kind="none")
 
 
-# --------------------------------------------------------------------------- #
-# Pro-forma detection                                                         #
-# --------------------------------------------------------------------------- #
 
 def detect_pro_forma(packet: dict, bs: BalanceSheetView) -> dict:
-    """Detect a post-acquisition / share-issuance mismatch between the vendor
-    snapshot and the financial statements (audit D15).
-
-    Yahoo's `info.*` reflects the current (possibly pro-forma combined) entity
-    while the statements are the standalone historical company. Dividing one by
-    the other is meaningless, so we flag it.
+    """Detect a post-acquisition / share-issuance mismatch between the vendor snapshot and
+    the financial statements (audit D15).
     """
     info = packet.get("info") or {}
     vendor_shares = info.get("sharesOutstanding")
@@ -544,25 +439,7 @@ def resolve_net_income(
     conflict_threshold: float = 0.25,
     allow_annual_fallback: bool = True,
 ) -> tuple[TTMResult, dict]:
-    """Resolve trailing net income across candidate rows, detecting conflicts.
-
-    yfinance can carry several net-income rows that disagree materially. ARES
-    is the canonical example in this universe: `Net Income Common Stockholders`
-    sums to $17.9M over the trailing four quarters while `Net Income` sums to
-    $636.4M for the same window — a 35x disagreement that silently turns a P/E
-    of ~61 into ~2152.
-
-    Policy:
-      * compute the TTM for every candidate row;
-      * if the candidates disagree by more than `conflict_threshold`, record a
-        conflict and resolve it by CONSENSUS: the value supported by the most
-        independent candidate rows wins. For ARES, `Net Income` and
-        `Net Income From Continuing Operation Net Minority Interest` agree at
-        $636.4M (two rows) while `Net Income Common Stockholders` reports
-        $17.9M (one row) — consensus picks the two-row value, which is also the
-        one consistent with the filed annual figure;
-      * report the conflict in the flags so it is visible, not silent.
-    """
+    """Resolve trailing net income across candidate rows, detecting conflicts."""
     candidates: dict[str, TTMResult] = {}
     if qfin is not None and not getattr(qfin, "empty", True):
         for label in NET_INCOME_ROWS:
@@ -575,10 +452,8 @@ def resolve_net_income(
 
     finite = {k: v for k, v in candidates.items() if math.isfinite(v.value)}
     if not finite:
-        # No quarterly row produced a complete 4-quarter TTM. Fall back to the
-        # most recent ANNUAL figure, but LABEL it: the metric is then a
-        # last-fiscal-year figure, not a trailing-twelve-month figure, and the
-        # provenance table records the period it actually covers.
+        # No complete 4-quarter TTM: fall back to the latest annual figure and label
+        # it as such in the provenance table.
         label, ann = _first_row(fin, NET_INCOME_ROWS)
         if allow_annual_fallback and math.isfinite(ann):
             return TTMResult(
@@ -624,7 +499,6 @@ def resolve_net_income(
         chosen_value = float(finite[chosen_label].value)
         votes = 1
 
-    # Prefer the most-populated label inside the winning group for the record.
     if conflict:
         for label, v in max(groups, key=len):
             chosen_label = label
@@ -652,18 +526,8 @@ def resolve_net_income(
     return chosen, info
 
 
-# --------------------------------------------------------------------------- #
-# Metric computation                                                          #
-# --------------------------------------------------------------------------- #
 
 def _status_for(source: str, quarterly_status: str, value: float) -> str:
-    """Resolve the status label for a metric that may have used a fallback.
-
-    When the quarterly TTM failed and the most recent ANNUAL figure was used
-    instead, the status must say so. Reporting the quarterly failure code
-    ('partial_ttm') on a value that came from the annual statement would be a
-    mislabelled metric.
-    """
     if not math.isfinite(value):
         return "missing"
     if source == "annual_fallback":
@@ -685,13 +549,7 @@ def compute_all_metrics(
     *,
     min_cagr_years: float = 3.0,
 ) -> tuple[dict[str, MetricRecord], dict]:
-    """Compute every fundamental metric for one ticker.
-
-    Returns (records, flags) where `records` maps metric name -> MetricRecord
-    and `flags` carries the data-quality facts that the caller must surface:
-    balance-sheet vintage, pro-forma status, TTM completeness, one-off share,
-    vendor reconciliation failures.
-    """
+    """Compute every fundamental metric for one ticker."""
     info = packet.get("info") or {}
     fin = packet.get("financials")
     qfin = packet.get("quarterly_financials")
@@ -702,7 +560,6 @@ def compute_all_metrics(
     records: dict[str, MetricRecord] = {}
     mc = _market_cap(info)
 
-    # ---------------- shared inputs ---------------- #
     ni_rep, ni_row_info = resolve_net_income(qfin, fin)
     ni_norm = compute_ttm(qfin, NORMALIZED_INCOME_ROWS, sign_check=False)
     # Normalized income is usually annual-only in yfinance; fall back to annual.
@@ -749,7 +606,6 @@ def compute_all_metrics(
     else:
         ebitda_norm_value, ebitda_norm_source = ebitda_norm.value, "quarterly_ttm"
 
-    # ---------------- balance sheet items ---------------- #
     debt_label, total_debt = _first_row(bs.df, TOTAL_DEBT_ROWS)
     if not math.isfinite(total_debt):
         debt_label, total_debt = _first_row(bs.df, ("Long Term Debt And Capital Lease Obligation",))
@@ -760,7 +616,7 @@ def compute_all_metrics(
         cash_label, cash = _first_row(bs.df, ("Cash And Cash Equivalents",))
     _, prior_assets = _first_row(bs.df, TOTAL_ASSETS_ROWS, iloc=1)
 
-    # ---------------- value multiples ---------------- #
+    # value multiples
     # One-off materiality decides the earnings basis.
     _, ni_annual = _first_row(fin, NET_INCOME_ROWS)
     _, special = _first_row(fin, SPECIAL_ITEMS_ROWS)
@@ -852,7 +708,6 @@ def compute_all_metrics(
         detail=f"market cap / tangible book {tangible_book:,.0f}",
     )
 
-    # ---------------- growth ---------------- #
     rev_series = _series(fin, REVENUE_ROWS[0]) if fin is not None else pd.Series(dtype=float)
     if rev_series.empty and fin is not None:
         for lab in REVENUE_ROWS:
@@ -891,7 +746,6 @@ def compute_all_metrics(
                f"(EPS CAGR window {eps_cagr.years:g}y); vendor pegRatio is NOT comparable",
     )
 
-    # ---------------- quality ---------------- #
     roa = np.nan
     if math.isfinite(earnings_value) and math.isfinite(total_assets) and total_assets > 0:
         roa = earnings_value / total_assets
@@ -953,7 +807,6 @@ def compute_all_metrics(
         detail=accrual_detail,
     )
 
-    # ---------------- risk / leverage ---------------- #
     em = np.nan
     if math.isfinite(total_assets) and math.isfinite(equity) and equity > 0:
         em = total_assets / equity
@@ -986,7 +839,6 @@ def compute_all_metrics(
         vendor_value=_vendor(info, "debtToEquity", scale=0.01),
     )
 
-    # ---------------- vendor reconciliation ---------------- #
     recon_failures = []
     for name, rec in records.items():
         if rec.vendor_value is not None and math.isfinite(rec.value):
@@ -996,7 +848,6 @@ def compute_all_metrics(
         elif rec.vendor_value is not None and not math.isfinite(rec.value):
             rec.vendor_pct_diff = None
 
-    # ---------------- one-off share (audit D16) ---------------- #
     flags = {
         "balance_sheet_kind": bs.kind,
         "balance_sheet_as_of": bs.as_of,

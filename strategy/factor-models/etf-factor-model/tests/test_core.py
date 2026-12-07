@@ -6,6 +6,7 @@ import io
 import sys
 import tempfile
 import unittest
+from unittest.mock import patch
 import zipfile
 from datetime import datetime
 from pathlib import Path
@@ -49,50 +50,46 @@ class TestScreener(unittest.TestCase):
         self.assertIsNone(sc._non_equity_reason("SPDR S&P 500 ETF Trust", "Large Blend"))
 
     def test_non_domestic_detection_category_based(self):
-        """V3: domestic filter is CATEGORY-based, not name-based."""
-        # Real foreign categories should match
         for cat in [
-            "Foreign Large Blend",                          # EFA / VEA / IEFA
+            "Foreign Large Blend",
             "Foreign Large Growth",
             "Foreign Small/Mid Blend",
-            "Diversified Emerging Markets",                 # VWO / IEMG / EEM
+            "Diversified Emerging Markets",
             "Emerging Markets Stock",
-            "World Large Stock",                            # IXUS / VT
+            "World Large Stock",
             "World Stock",
-            "Japan Stock",                                  # EWJ
+            "Japan Stock",
             "China Region",
             "India Equity",
             "Europe Stock",
-            "Pacific/Asia ex-Japan Stk",                    # EAFA-like
+            "Pacific/Asia ex-Japan Stk",
         ]:
             self.assertIsNotNone(
                 sc._non_domestic_reason(cat),
                 f"expected international category hit for {cat!r}",
             )
-        # Domestic categories must survive
         for cat in [
             "Large Blend",
             "Large Growth",
             "Large Value",
             "Mid Blend",
             "Small Blend",
-            "Communications",                                # XLC / FCOM / VOX
-            "Technology",                                    # XLK
-            "Consumer Discretionary",                        # XLY
-            "Real Estate",                                   # VNQ
+            "Communications",
+            "Technology",
+            "Consumer Discretionary",
+            "Real Estate",
         ]:
             self.assertIsNone(
                 sc._non_domestic_reason(cat),
                 f"false-positive international hit for {cat!r}",
             )
 
-    def test_non_domestic_decoupled_from_name_filter(self):
-        """V3: include_international flag is INDEPENDENT of name_filter.
-
-        A bond fund with 'Foreign' in its category should still be excluded
-        for being a bond fund, not for being international.
-        """
-        # bond via category, regardless of intl setting
+    @patch.object(sc, "get_ticker_info", return_value={
+        "longName": "iShares Core U.S. Aggregate Bond ETF",
+        "quoteType": "ETF",
+        "category": "Foreign Intermediate Core Bond",
+    })
+    def test_non_domestic_decoupled_from_name_filter(self, _info):
         r = sc.classify("AGG", equity_only=True, name_filter=False, include_international=False)
         self.assertFalse(r.passive); self.assertIn("non-equity", (r.exclusion_reason or "").lower())
         r2 = sc.classify("AGG", equity_only=True, name_filter=False, include_international=True)
@@ -180,28 +177,22 @@ class TestSelector(unittest.TestCase):
         s = pd.Series([1.0, 2.0, 3.0])
         p_up = sel._percentile_rank(s, invert=False)
         p_down = sel._percentile_rank(s, invert=True)
-        self.assertAlmostEqual(p_up.iloc[2], 0.5)        # max rank
-        self.assertAlmostEqual(p_down.iloc[2], -0.5)     # inverted: max rank = worst
+        self.assertAlmostEqual(p_up.iloc[2], 0.5)
+        self.assertAlmostEqual(p_down.iloc[2], -0.5)
 
     def test_alpha_dimension_not_rerestandardized(self):
-        """V3: alpha dimension must NOT be re-standardized (the V2 bug).
-
-        With three funds having identical but tiny alpha scores, the dimension
-        should keep the raw scores. With re-standardization the dimension would
-        be all zeros (constant -> 0)."""
         df = pd.DataFrame({
             "ticker": list("ABC"),
             "alpha_score": [0.001, 0.001, 0.001],
             "beta_mkt": [1.0, 1.0, 1.0],
         })
         out = sel.compute_dimension_score(df, "alpha", restandardize=True)
-        # Constant input: every fund should get the SAME score (its input)
         self.assertTrue(np.allclose(out, 0.001, atol=1e-6),
                         "alpha dim should NOT be re-standardized (constant stays at constant)")
 
     def test_scoring_method_flip_below_threshold(self):
         self.assertEqual(sel._scoring_method(20), "zscore")
-        self.assertEqual(sel._scoring_method(15), "percentile")   # threshold boundary
+        self.assertEqual(sel._scoring_method(15), "percentile")
         self.assertEqual(sel._scoring_method(10), "percentile")
 
     def test_metric_weight_coverage_not_unity(self):
@@ -228,8 +219,6 @@ class TestSelector(unittest.TestCase):
             "alpha": 0.10, "return": 0.18, "sharpe": 0.12, "quality": 0.10,
             "value": 0.10, "momentum": 0.15, "low_volatility": 0.10, "yield": 0.15,
         })
-        # Every fund has the same metric set here, so coverage should be uniform
-        # but the rank should be based on the composite, not on coverage.
         self.assertEqual(scored["rank"].notna().sum(), n)
         # All funds have same metrics -> coverage identical
         self.assertAlmostEqual(scored["metric_weight_coverage"].iloc[0],
@@ -239,8 +228,6 @@ class TestSelector(unittest.TestCase):
         """V3: composite uses METRIC-LEVEL scores. A fund with one metric NaN
         and another non-NaN gets its composite from the non-NaN metric only,
         not averaged with a fake 0."""
-        # Build a DataFrame with the V3 metric-level column names. Quality
-        # has only beta_rmw; value has only beta_hml.
         df = pd.DataFrame({
             "ticker": list("ABCD"),
             "score_quality__beta_rmw":  [1.0, np.nan, np.nan, 0.0],
@@ -254,7 +241,6 @@ class TestSelector(unittest.TestCase):
         self.assertAlmostEqual(comp.iloc[1], 1.0)
         # C: nothing -> NaN
         self.assertTrue(np.isnan(comp.iloc[2]))
-        # Below strict threshold -> NaN
         strict, _ = sel.composite_score(df, {"quality": 0.5, "value": 0.5}, min_coverage=0.6)
         self.assertTrue(np.isnan(strict.iloc[1]))
 
@@ -334,9 +320,7 @@ class TestRegression(unittest.TestCase):
         self.assertIsNotNone(res)
         self.assertAlmostEqual(res.beta_mkt, 1.1, delta=0.1)
         self.assertAlmostEqual(res.alpha_annualized, 0.012, delta=0.01)
-        # V3: factors_unreliable default False when no top_holdings
         self.assertFalse(res.factors_unreliable)
-        # V3.1: alpha_tstat is exposed and finite
         self.assertTrue(np.isfinite(res.alpha_tstat))
 
     def test_too_few_observations_returns_none(self):
@@ -344,12 +328,12 @@ class TestRegression(unittest.TestCase):
         idx = pd.period_range("2022-01", periods=20, freq="M")
         f = pd.DataFrame(0.01, index=idx, columns=FACTOR_COLS)
         f["RF"] = 0.001
-        prices = pd.Series(np.linspace(100, 120, 21), index=pd.PeriodIndex(pd.date_range("2021-12", periods=21, freq="M")))
+        prices = pd.Series(np.linspace(100, 120, 21), index=pd.period_range("2021-12", periods=21, freq="M"))
         self.assertIsNone(regress_etf("X", prices, f))
 
 
 class TestRadarScoringMethodAware(unittest.TestCase):
-    """V3: the radar axis range MUST follow the scoring method. Plotting z-score
+    """V3: the radar axis range must follow the scoring method. Plotting z-score
     values on a percentile axis silently crushes everything into the centre."""
 
     def test_radar_runs_for_zscore_and_percentile(self):
@@ -422,7 +406,6 @@ class TestAlphaScaling(unittest.TestCase):
         rng = np.array(rng)
         self.assertGreaterEqual(rng.min(), -3.0)
         self.assertLessEqual(rng.max(), 3.0)
-        # And it's a *useful* range (not always ~0)
         self.assertGreater(rng.std(), 0.2)
 
 
@@ -432,10 +415,6 @@ class TestShortWindowGating(unittest.TestCase):
 
     def test_short_window_sets_metrics_to_nan(self):
         from config import MIN_FUNDAMENTAL_OBS
-        # Build a FF dataset spanning the first 13 months; a 60-month price
-        # history will produce only 13 common months. Then verify the return
-        # metrics come back NaN and the non-window metrics (aum) still
-        # populate.
         import fundamental_engine as fe
         idx = pd.period_range("2025-08", periods=13, freq="M")
         factors = pd.DataFrame({"RF": [0.002] * 13, "Mkt-RF": [0.01] * 13},
@@ -455,7 +434,6 @@ class TestShortWindowGating(unittest.TestCase):
         self.assertTrue(np.isnan(f.sortino_ratio))
         self.assertTrue(np.isnan(f.momentum_12_1))
         self.assertTrue(np.isnan(f.momentum_6))
-        # n_obs still reports the common-window length so callers can see why
         self.assertLess(f.n_obs, 36)
         self.assertGreater(f.n_obs, 0)
 

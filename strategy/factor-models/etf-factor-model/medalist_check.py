@@ -1,27 +1,4 @@
-"""Cross-check the model's ranking against Morningstar Medalist Ratings.
-
-Morningstar's Medalist Rating is the closest thing the industry has to an
-institutional standard for "is this a good ETF", and for PASSIVE strategies
-its inputs map almost one-for-one onto this model's dimensions:
-
-    Morningstar Medalist (passive)          This model
-    ---------------------------------       ----------------------------------
-    Price (fees vs category)                 `cost`   — expense ratio + all-in cost
-    Index quality                            `index_quality` — factor-model fit
-    Likelihood of beating category peers     `alpha` — implementation alpha
-                                             `tracking_quality` — cash drag, TE
-
-Morningstar's own wording for passive vehicles: funds and ETFs with the top
-ratings are "expected to deliver alpha that exceeds the lesser of the
-category median net alpha, or zero, over the long term".
-
-This module compares the two rankings. It is a sanity check on whether the
-model agrees with how the industry actually distinguishes good ETFs from
-mediocre ones — not a claim that either is right.
-
-Usage:
-    python3 medalist_check.py --medalist medalist.csv --csv-out rankings.csv
-"""
+"""Compare model rankings with Morningstar Medalist ratings."""
 from __future__ import annotations
 
 import argparse
@@ -78,7 +55,6 @@ def load_medalist(path: Path) -> Dict[str, str]:
 
 
 def _ticker_col(df: pd.DataFrame) -> str:
-    """Find the ticker column whatever case the file uses."""
     for c in df.columns:
         if str(c).strip().lower() in ("ticker", "symbol", "fund"):
             return c
@@ -119,7 +95,6 @@ def compare(rankings: pd.DataFrame, medalist: Dict[str, str], *,
         "spearman_agreement": (spearman(-both["rank"], both["medalist_score"])
                                 if len(both) >= 3 else np.nan),
     }
-    # Overlap of the model's top N with the Gold/Silver set.
     goldish = df[df["medalist"].isin(["gold", "silver"])]
     top = df[df["rank"].notna()].head(top_n)
     out["top_n"] = top_n
@@ -130,8 +105,6 @@ def compare(rankings: pd.DataFrame, medalist: Dict[str, str], *,
         out["model_top_n_with_gold_or_silver"] / max(len(top), 1))
     out["all_gold_or_silver_tickers"] = ", ".join(goldish["ticker"].tolist())
 
-    # The most interpretable statistic: does the model's TOP half contain
-    # more institutionally-liked funds than its bottom half?
     if len(both) >= 6:
         cut = both["rank"].median()
         hi = both[both["rank"] <= cut]

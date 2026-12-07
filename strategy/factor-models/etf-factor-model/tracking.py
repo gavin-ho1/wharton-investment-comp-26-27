@@ -1,41 +1,4 @@
-"""Tracking difference and tracking error, measured against a reference.
-
-**Why peer-relative.** R1 asked for tracking difference and tracking error
-against the fund's stated benchmark index. yfinance does not expose
-benchmark index series for ETFs, and pulling them by hand from index
-providers is a large, brittle, per-fund maintenance burden. There is also a
-trap: index price series like ``^GSPC`` are PRICE-ONLY, while ETF returns
-are TOTAL RETURN. Comparing the two produces a spurious tracking
-difference of roughly the dividend yield (~1.3%/yr) — a number that looks
-like a finding and is entirely an artefact.
-
-So this module measures the fund against a **total-return reference built
-from other ETFs**, which is both computable and more directly useful:
-
-1. If another fund in the universe correlates ≥ ``SAME_INDEX_CORR`` with
-   this one, it is almost certainly tracking the same index, and it
-   becomes the reference. SPY / IVV / VOO / SCHB resolve to each other;
-   the tracking difference between them is pure implementation quality
-   (fees, cash drag, sampling error) with the index risk differenced out.
-2. Otherwise the reference is the **equal-weighted mean of the fund's
-   Morningstar-category peers**. For a category whose funds track the same
-   index this is a close proxy for the index total return.
-3. Otherwise there is no reference and the metric is NaN — the coverage
-   mechanism in ``selector.composite_score`` handles that, rather than the
-   metric being silently imputed.
-
-**What the numbers mean.**
-
-    tracking difference = mean(fund return - reference return) x 12
-                         -> negative means the fund lags its peers
-    tracking error     = std(fund return - reference return) x sqrt(12)
-                         -> how noisy the gap is; high means the fund does
-                            not behave like the thing it claims to track
-
-A fund with TD -0.05% and TE 1.2% is *worse* than one with TD -0.06% and
-TE 0.05%, even though the first has the better-looking average. Both
-numbers are needed; the model scores them separately.
-"""
+"""Measure tracking against a same-index ETF or category peer reference."""
 from __future__ import annotations
 
 import logging
@@ -50,7 +13,6 @@ logger = logging.getLogger(__name__)
 # index. Below this, "same index" is not a safe assumption.
 SAME_INDEX_CORR: float = 0.98
 
-# Minimum overlapping months for a tracking estimate.
 MIN_TRACKING_OBS: int = 24
 
 
@@ -64,12 +26,7 @@ def find_benchmark_references(categories: Dict[str, str],
                               corr: pd.DataFrame,
                               *, same_index_corr: float = SAME_INDEX_CORR
                               ) -> Dict[str, Tuple[str, str]]:
-    """Pick a reference fund for each fund.
-
-    Returns ``{ticker: (reference_ticker, kind)}`` where kind is
-    ``"same_index"`` or ``"category_peer"``. Funds with neither get
-    ``"none"`` as the kind.
-    """
+    """Pick a reference fund for each fund."""
     refs: Dict[str, Tuple[str, str]] = {}
     if not corr is None and len(corr):
         for t in corr.index:
@@ -80,7 +37,7 @@ def find_benchmark_references(categories: Dict[str, str],
                 c = corr.loc[t, other]
                 if not np.isfinite(c):
                     continue
-                if best_c != best_c or c > best_c:      # NaN-safe max
+                if best_c != best_c or c > best_c:
                     best, best_c = other, float(c)
             if best is not None and np.isfinite(best_c) and best_c >= same_index_corr:
                 refs[t] = (best, "same_index")
@@ -99,12 +56,7 @@ def find_benchmark_references(categories: Dict[str, str],
 
 def category_peer_returns(price_map: Dict[str, pd.Series],
                           categories: Dict[str, str]) -> Dict[str, pd.Series]:
-    """Equal-weighted monthly return of each fund's category peers.
-
-    The peer mean is computed month by month over whichever peers have
-    data for that month, so a fund that launched late does not poison the
-    reference for its peers.
-    """
+    """Equal-weighted monthly return of each fund's category peers."""
     rets = {t: _monthly_returns(p) for t, p in price_map.items()}
     out: Dict[str, pd.Series] = {}
     by_cat: Dict[str, List[str]] = {}
@@ -125,12 +77,7 @@ def compute_tracking_from_returns(rets: pd.DataFrame,
                                  categories: Dict[str, str],
                                  refs: Dict[str, Tuple[str, str]],
                                  *, min_obs: int = MIN_TRACKING_OBS) -> pd.DataFrame:
-    """Tracking difference / tracking error from a returns matrix.
-
-    ``rets`` is funds x months. Split out from `compute_tracking_metrics`
-    so the walk-forward harness can compute the SAME metric on a trailing
-    window at every rebalance date.
-    """
+    """Tracking difference / tracking error from a returns matrix."""
     tickers = [t for t in rets.columns if t in categories]
     if not tickers:
         return pd.DataFrame(columns=["tracking_ref", "tracking_ref_kind",
@@ -182,12 +129,7 @@ def compute_tracking_metrics(price_map: Dict[str, pd.Series],
                               corr: Optional[pd.DataFrame] = None,
                               *, min_obs: int = MIN_TRACKING_OBS
                               ) -> pd.DataFrame:
-    """Tracking difference / tracking error for every fund.
-
-    Returns a DataFrame indexed by ticker with columns
-    ``tracking_ref``, ``tracking_ref_kind``, ``tracking_diff_ann``,
-    ``tracking_error_ann`` and ``tracking_n_obs``.
-    """
+    """Tracking difference / tracking error for every fund."""
     tickers = [t for t in price_map if price_map[t] is not None]
     if not tickers:
         return pd.DataFrame(columns=["tracking_ref", "tracking_ref_kind",

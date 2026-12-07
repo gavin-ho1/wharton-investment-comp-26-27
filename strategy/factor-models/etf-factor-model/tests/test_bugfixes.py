@@ -1,32 +1,4 @@
-"""Regression tests for the 2026-10-30 defect sweep.
-
-Each test here pins a specific bug that was found by re-reading the code
-after the V5 release. If one of these fails, the defect it covers has
-come back.
-
-The bugs, in the order they were found:
-
-  1. `factor_engine.bl_expected_returns` built the BL *view* indexed by
-     the frame's ROW NUMBER while the prior was indexed by TICKER. The
-     view could therefore never be aligned, and
-     `black_litterman_expected_returns` silently returned the unblended
-     market prior. The `expected_return` dimension was measuring a
-     market-cap equilibrium return, not an expected return.
-  2. `main._compute_expected_return_bl` handed the BL engine the bare
-     `fundamentals` frame, which has neither the factor betas nor the
-     regression alpha, so the view would have been all zeros even once
-     (1) was fixed.
-  3. `validation.composite_ic` paired the composite score with the
-     forward return by INDEX LABEL, but `rank_etfs` re-sorts and resets
-     the index — so the best-ranked fund was paired with the first
-     fund's forward return.
-  4. `breadth_paired.py` hardcoded the universe size at 55.
-  5. `portfolio.py` turned a missing category into the literal string
-     "nan" and a genuine 0.0 volume into NaN, bypassing the liquidity
-     floor.
-  6. `selector.rank_stability` divided by the REQUESTED number of
-     bootstrap replicates rather than the number that succeeded.
-"""
+"""Regression tests for ETF scoring, units and data alignment."""
 from __future__ import annotations
 
 import os
@@ -48,12 +20,8 @@ from selector import (DIMENSION_METRICS, normalize_weights,  # noqa: E402
                       rank_etfs, rank_stability)
 
 
-# ---------------------------------------------------------------------------
-# Fixtures
-# ---------------------------------------------------------------------------
 
 def _synthetic_universe(n: int = 12, seed: int = 3) -> tuple:
-    """A small universe with a known factor structure."""
     rng = np.random.default_rng(seed)
     months = pd.period_range("2015-01", periods=80, freq="M")
     tickers = [f"F{i:02d}" for i in range(n)]
@@ -111,19 +79,10 @@ def _synthetic_universe(n: int = 12, seed: int = 3) -> tuple:
     return frame, factors, prices, aum
 
 
-# ---------------------------------------------------------------------------
-# 1 + 2. Black-Litterman
-# ---------------------------------------------------------------------------
 
 class TestBlackLitterman(unittest.TestCase):
     def test_posterior_is_not_the_bare_prior(self):
-        """The BL posterior must differ from the market prior.
-
-        Before the fix the view could never be aligned with the prior, so
-        `black_litterman_expected_returns` returned the prior untouched
-        and the "Black-Litterman" expected return was just the
-        market-implied equilibrium return.
-        """
+        """The BL posterior must differ from the market prior."""
         frame, factors, prices, aum = _synthetic_universe()
         rets = pd.DataFrame({t: p.pct_change().dropna() for t, p in prices.items()})
 
@@ -132,7 +91,6 @@ class TestBlackLitterman(unittest.TestCase):
         self.assertTrue(out.notna().all(), "BL expected returns should be finite")
 
         prior = black_litterman_prior(rets, aum)
-        # The BL output minus rf, reindexed onto the prior's tickers.
         implied = (out - 0.03).to_numpy()
         self.assertFalse(
             np.allclose(implied, prior.reindex(frame["ticker"]).to_numpy()),
@@ -159,11 +117,10 @@ class TestBlackLitterman(unittest.TestCase):
                         "posterior")
 
     def test_black_litterman_expected_returns_warns_on_unalignable_view(self):
-        """An unalignable view must not silently degrade to the prior."""
         frame, factors, prices, aum = _synthetic_universe()
         rets = pd.DataFrame({t: p.pct_change().dropna() for t, p in prices.items()})
         prior = black_litterman_prior(rets, aum)
-        bad_view = pd.Series(np.nan, index=prior.index)      # all-NaN view
+        bad_view = pd.Series(np.nan, index=prior.index)
         omega = pd.Series(1e-4, index=prior.index)
         with self.assertLogs("factor_engine", level="WARNING"):
             post = black_litterman_expected_returns(
@@ -190,7 +147,6 @@ class TestBlackLitterman(unittest.TestCase):
         rets = pd.DataFrame({t: p.pct_change().dropna() for t, p in prices.items()})
         shuffled = frame.sample(frac=1.0, random_state=5).reset_index(drop=True)
         out = bl_expected_returns(shuffled, factors, rets, aum, 0.03)
-        # Same ticker -> same number, regardless of row order.
         a = dict(zip(frame["ticker"], bl_expected_returns(
             frame, factors, rets, aum, 0.03)))
         b = dict(zip(shuffled["ticker"], out))
@@ -200,13 +156,9 @@ class TestBlackLitterman(unittest.TestCase):
 
 class TestProductionBLFrame(unittest.TestCase):
     def test_main_uses_the_scoring_frame_not_the_fundamentals_frame(self):
-        """`main._compute_expected_return_bl` must score the frame that
-        carries the betas. Regression: it used to pass `fundamentals`,
-        which has neither betas nor alpha, so the view was all zeros."""
         import main as main_mod
 
         frame, factors, prices, aum = _synthetic_universe()
-        # A `fundamentals`-like frame: no betas, no alpha.
         fundamentals = frame[["ticker", "expense_ratio", "ann_return"]].copy()
 
         bl = main_mod._compute_expected_return_bl(
@@ -223,8 +175,6 @@ class TestProductionBLFrame(unittest.TestCase):
                          "passing the scoring frame")
 
     def test_alpha_blend_uses_the_config_constant(self):
-        """main must not hardcode the alpha blend weight — it must go
-        through `blend_alpha`, whose default IS the config constant."""
         import inspect
 
         import main as main_mod
@@ -232,16 +182,12 @@ class TestProductionBLFrame(unittest.TestCase):
         self.assertNotIn("* 0.6)", src)
         self.assertNotIn("(1 - 0.6)", src)
         self.assertIn("blend_alpha(", src)
-        # The constant the helper defaults to is the config value.
         from factor_engine import blend_alpha
         self.assertAlmostEqual(blend_alpha.__kwdefaults__["weight"],
                                ALPHA_ROLLING_BLEND, places=10)
         self.assertAlmostEqual(ALPHA_ROLLING_BLEND, 0.60)
 
 
-# ---------------------------------------------------------------------------
-# 3. composite_ic alignment
-# ---------------------------------------------------------------------------
 
 class TestCompositeIcAlignment(unittest.TestCase):
     def test_composite_ic_matches_a_hand_computed_spearman(self):
@@ -266,12 +212,7 @@ class TestCompositeIcAlignment(unittest.TestCase):
                                places=10)
 
     def test_composite_ic_is_stable_under_row_reordering(self):
-        """Shuffling the rows of the frame must not change the IC.
-
-        Before the fix, `rank_etfs` reset the index to 0..n-1 in RANK
-        order while the frame kept its own row order, so the pairing was
-        wrong whenever the two orders differed.
-        """
+        """Shuffling the rows of the frame must not change the IC."""
         import validation as V
 
         frame, _, _, _ = _synthetic_universe(n=10)
@@ -309,13 +250,9 @@ class TestCompositeIcAlignment(unittest.TestCase):
         self.assertEqual(int(out.iloc[0]["n_periods"]), len(frames))
 
 
-# ---------------------------------------------------------------------------
-# 4. breadth_paired universe size
-# ---------------------------------------------------------------------------
 
 class TestBreadthUniverseSize(unittest.TestCase):
     def test_pct_universe_uses_the_measured_median(self):
-        """`% of universe` must come from the frame, not a constant."""
         import breadth_paired
         import breadth_sweep
 
@@ -348,9 +285,6 @@ class TestBreadthUniverseSize(unittest.TestCase):
         self.assertEqual(breadth_sweep.median_universe_size(frame), 5.0)
 
 
-# ---------------------------------------------------------------------------
-# 5. portfolio cleaning
-# ---------------------------------------------------------------------------
 
 class TestPortfolioCleaning(unittest.TestCase):
     def test_missing_category_is_not_the_string_nan(self):
@@ -388,8 +322,6 @@ class TestPortfolioCleaning(unittest.TestCase):
         self.assertIn("BBB", picked)
 
     def test_missing_category_does_not_create_a_shared_bucket(self):
-        """Funds with no category must not be capped together under a
-        bogus 'nan' category."""
         from portfolio import build_portfolio
 
         rows = []
@@ -404,16 +336,12 @@ class TestPortfolioCleaning(unittest.TestCase):
         scored = pd.DataFrame(rows)
         res = build_portfolio(scored, None, max_per_category=0.30,
                               max_weight=0.15, n_picks=6)
-        # With a real category of "" the cap does not apply (the code only
-        # caps a NON-empty category), so all six can be picked.
         self.assertEqual(len(res.picks), 6,
                          f"missing categories were grouped and capped: "
                          f"{[p.ticker for p in res.picks]}")
 
 
-# ---------------------------------------------------------------------------
 # 6. rank_stability denominator
-# ---------------------------------------------------------------------------
 
 class TestRankStabilityDenominator(unittest.TestCase):
     def test_frequency_is_over_successful_replicates(self):
@@ -425,13 +353,7 @@ class TestRankStabilityDenominator(unittest.TestCase):
         self.assertGreater(stab.max(), 0.0)
 
     def test_a_perfectly_selected_fund_reaches_one(self):
-        """The frequency must be over the replicates that SUCCEEDED.
-
-        Before the fix the denominator was the requested number of
-        replicates, so any replicate that failed silently depressed every
-        fund's stability. This test forces failures and checks the
-        denominator.
-        """
+        """The frequency must be over the replicates that SUCCEEDED."""
         import selector as selector_mod
 
         rng = np.random.default_rng(0)
@@ -448,7 +370,7 @@ class TestRankStabilityDenominator(unittest.TestCase):
 
         def flaky(*args, **kwargs):
             calls["n"] += 1
-            if calls["n"] % 2 == 0:          # every second replicate fails
+            if calls["n"] % 2 == 0:
                 raise RuntimeError("simulated replicate failure")
             return original(*args, **kwargs)
 
@@ -471,9 +393,6 @@ class TestRankStabilityDenominator(unittest.TestCase):
         self.assertLessEqual(stab.max(), 1.0)
 
 
-# ---------------------------------------------------------------------------
-# 7. Dimension bookkeeping
-# ---------------------------------------------------------------------------
 
 class TestDimensionBookkeeping(unittest.TestCase):
     def test_default_weights_cover_exactly_the_known_dimensions(self):
@@ -487,16 +406,13 @@ class TestDimensionBookkeeping(unittest.TestCase):
         self.assertAlmostEqual(float(g.iloc[1]), -0.0055, places=10)
 
 
-# ---------------------------------------------------------------------------
 # 8. Alpha standard error: a MEAN scales by x12, a VOLATILITY by sqrt(12)
-# ---------------------------------------------------------------------------
 
 class TestAlphaStandardError(unittest.TestCase):
     def test_alpha_se_is_linear_in_the_annualization_factor(self):
         """SE(12a) = 12*SE(a). sqrt(12) understated it by 3.46x."""
         import factor_engine as fe
 
-        # A monthly intercept with a known monthly HAC standard error.
         rng = np.random.default_rng(4)
         n = 80
         x = rng.normal(0.01, 0.04, n)
@@ -514,7 +430,7 @@ class TestAlphaStandardError(unittest.TestCase):
         se_ann = monthly_se * 12.0
         self.assertAlmostEqual(alpha_ann / se_ann, monthly_alpha / monthly_se,
                                places=10)
-        # And the sqrt(12) variant must NOT satisfy it.
+        # And the sqrt(12) variant must not satisfy it.
         se_wrong = monthly_se * np.sqrt(12.0)
         self.assertNotAlmostEqual(alpha_ann / se_wrong, monthly_alpha / monthly_se,
                                   places=3)
@@ -537,9 +453,6 @@ class TestAlphaStandardError(unittest.TestCase):
                                monthly_alpha / monthly_se, places=10)
 
 
-# ---------------------------------------------------------------------------
-# 9. rolling_alpha window layout: production and validation must agree
-# ---------------------------------------------------------------------------
 
 class TestRollingWindowLayout(unittest.TestCase):
     def _months(self, n=59):
@@ -552,7 +465,6 @@ class TestRollingWindowLayout(unittest.TestCase):
         step = ((ALPHA_ROLLING_SPAN_MONTHS - ALPHA_ROLLING_MONTHS)
                 // (ALPHA_ROLLING_WINDOWS - 1))
         self.assertEqual(step, 8)
-        # The union of the windows must fit inside the span.
         total = ALPHA_ROLLING_MONTHS + (ALPHA_ROLLING_WINDOWS - 1) * step
         self.assertLessEqual(total, ALPHA_ROLLING_SPAN_MONTHS)
 
@@ -628,9 +540,6 @@ class TestRollingWindowLayout(unittest.TestCase):
         self.assertEqual(ends[3], months[-25], "fourth window must end at T-24")
 
 
-# ---------------------------------------------------------------------------
-# 10. blend_alpha: the fee must be charged exactly ONCE
-# ---------------------------------------------------------------------------
 
 class TestBlendAlphaFeeAccounting(unittest.TestCase):
     def test_blend_is_gross_on_both_components(self):
@@ -668,9 +577,6 @@ class TestBlendAlphaFeeAccounting(unittest.TestCase):
         self.assertAlmostEqual(float(out.iloc[1]), 0.031, places=12)
 
 
-# ---------------------------------------------------------------------------
-# 11. All-in cost: an unknown fee must not read as "free"
-# ---------------------------------------------------------------------------
 
 class TestAllInCost(unittest.TestCase):
     def test_missing_fee_is_not_zero(self):
@@ -694,9 +600,6 @@ class TestAllInCost(unittest.TestCase):
         self.assertAlmostEqual(_all_in_cost_bps(0.0020, 4.0, 3.0), 25.0, places=6)
 
 
-# ---------------------------------------------------------------------------
-# 12. Expense ratio units
-# ---------------------------------------------------------------------------
 
 class TestExpenseRatioUnits(unittest.TestCase):
     def test_expense_ratio_decimal_key_is_not_divided_by_100(self):

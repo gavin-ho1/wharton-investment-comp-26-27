@@ -1,48 +1,4 @@
-"""Walk-forward validation of the ETF factor ranking.
-
-V4 addition.
-
-Everything else in this project measures the PAST: trailing CAGR, trailing
-Sharpe, trailing momentum, and a regression alpha estimated on the trailing
-window. A ranking built only from trailing statistics is, mechanically, a
-ranking of what already happened. That is not necessarily wrong (momentum
-is a real, well-documented effect) but it is unverifiable: nothing in the
-pipeline says whether the ranking would have picked winners.
-
-This module answers that question by replaying the model through time:
-
-    for every historical rebalance month T:
-        score every fund using ONLY data available at T
-        rank them
-        measure the forward return of the top N
-
-Two numbers come out:
-
-* **Information coefficient (IC)** per dimension — the cross-sectional
-  Spearman correlation between a dimension's score at T and the fund's
-  forward return. IC is the standard measure of whether a factor has any
-  predictive content at all, and comparing ICs across dimensions is the
-  only principled way to set the composite weights. A dimension with IC
-  ~0 should not carry weight, however intuitively appealing it looks.
-* **Information ratio (IR)** of the top-N basket versus the equal-weight
-  universe, using NON-OVERLAPPING one-month forward returns so the
-  statistic is not inflated by autocorrelation.
-
-Look-ahead discipline
-----------------------
-The scoring frame at date T is built exclusively from prices, dividends and
-Fama-French factors dated at or before T. Known, deliberate exceptions:
-
-* The **expense ratio** is the CURRENT value — historical fee schedules are
-  not available from yfinance. Fees change slowly, so the error is small,
-  but it is a look-ahead and it is disclosed rather than hidden.
-* The **universe** is fixed (screened today). The V3 screen reads today's
-  Morningstar category and today's business summary, so a fund that was
-  re-categorised or renamed would be judged by its current label. This is
-  the standard simplification in every backtest of this shape.
-
-Nothing here is used by the production ranking; it is a measurement tool.
-"""
+"""Walk-forward tests of ETF scores against forward factor-neutral returns."""
 from __future__ import annotations
 
 import logging
@@ -64,9 +20,6 @@ from data_loader import (fetch_etf_prices, fetch_etf_raw_history,
                          get_ticker_info)
 from factor_engine import (blend_alpha, compute_expected_returns, gross_alpha,
                            regress_etf, rolling_alpha)
-# The private helpers are imported deliberately: reusing them guarantees the
-# backtest exercises the SAME metric code path as the production ranking. A
-# re-implementation here would silently validate something else.
 from fundamental_engine import (_all_in_cost_bps, _annualized_return,
                                  _annualized_vol, _market_impact_bps,
                                  _max_drawdown, _momentum_6, _momentum_12_1,
@@ -77,9 +30,6 @@ from tracking import find_benchmark_references
 logger = logging.getLogger(__name__)
 
 
-# ---------------------------------------------------------------------------
-# Statistics helpers
-# ---------------------------------------------------------------------------
 def spearman(a: pd.Series, b: pd.Series) -> float:
     """Spearman rank correlation, NaN-safe. Implemented via ranks so we do
     not depend on scipy being installed."""
@@ -108,12 +58,7 @@ def _market_annual_return(factors: pd.DataFrame,
 
 
 def _ttm_yield_at(raw: Optional[pd.DataFrame], period: pd.Period) -> float:
-    """Trailing-12-month cash yield at `period`, from the RAW price series.
-
-    Uses raw (unadjusted) close and raw distributions, because an adjusted
-    price is scaled down by every dividend paid to date and would inflate
-    the yield by ~25% over a multi-year window.
-    """
+    """Trailing-12-month cash yield at `period`, from the RAW price series."""
     if raw is None or raw.empty:
         return float("nan")
     end_ts = period.to_timestamp() + pd.offsets.MonthEnd(0)
@@ -129,20 +74,16 @@ def _ttm_yield_at(raw: Optional[pd.DataFrame], period: pd.Period) -> float:
     return float(dist / price)
 
 
-# ---------------------------------------------------------------------------
 # Weight-set sensitivity
-# ---------------------------------------------------------------------------
 # Candidate weight sets used by `evaluate_weight_sets`. Each is a complete,
 # normalized weight vector over the model's dimensions.
 CANDIDATE_WEIGHT_SETS: Dict[str, Dict[str, float]] = {
-    # The RECOMMENDED set, as shipped in config.DEFAULT_WEIGHTS.
     "V5 (as shipped)": {
         "alpha": 0.1455, "tracking_quality": 0.1123, "low_volatility": 0.1123,
         "index_quality": 0.1021, "cost": 0.1021, "sharpe": 0.1021,
         "sortino": 0.0919, "return": 0.0817, "expected_return": 0.03,
         "momentum": 0.03, "quality": 0.03, "value": 0.03, "yield": 0.03,
     },
-    # V4 (previous release) for comparison.
     "V4.1 (previous)": {
         "alpha": 0.22, "cost": 0.20, "sharpe": 0.15, "return": 0.13,
         "low_volatility": 0.08, "value": 0.04, "momentum": 0.04,
@@ -150,26 +91,22 @@ CANDIDATE_WEIGHT_SETS: Dict[str, Dict[str, float]] = {
     },
     # V3's WEIGHTS, but scored with V5's metric definitions. The true V3
     # model (its own low-volatility triple, its own cost metric) measured
-    # IR -0.082 on the same walk-forward; see VALIDATION_RESULTS.md.
+    # IR -0.082 on the same walk-forward.
     "V3 weights (V5 metrics)": {
         "alpha": 0.10, "return": 0.18, "sharpe": 0.12, "quality": 0.10,
         "value": 0.10, "momentum": 0.15, "low_volatility": 0.10, "yield": 0.15,
     },
-    # Weight proportional to the RAW information coefficients (positive IC
-    # only, 3% floor on every dimension). Measured on the CORRECTED
-    # 2026-10-30 walk-forward (the previous table was measured on a
-    # Black-Litterman dimension that was silently returning its market
-    # prior instead of the posterior).
+    # Weights proportional to the raw information coefficients (positive IC only,
+    # 3% floor), measured on the 2026-10-30 walk-forward after the Black-Litterman
+    # dimension was fixed to return the posterior rather than the prior.
     "Raw-IC tilted": {
         "alpha": 0.1095, "tracking_quality": 0.1291, "low_volatility": 0.1317,
         "index_quality": 0.1301, "sortino": 0.0962, "sharpe": 0.0934,
         "cost": 0.0765, "return": 0.0836, "expected_return": 0.03,
         "momentum": 0.03, "quality": 0.03, "value": 0.03, "yield": 0.03,
     },
-    # Weight proportional to the MARKET-AND-SIZE-NEUTRALISED information
-    # coefficients (positive only, 3% floor). This is the "how much of
-    # each dimension is a genuine selection signal rather than a beta bet"
-    # version.
+    # Weights proportional to the market-and-size-neutralised ICs (positive only,
+    # 3% floor): selection signal net of beta.
     "Neutralised-IC tilted": {
         "alpha": 0.1225, "sortino": 0.1534, "sharpe": 0.1478,
         "low_volatility": 0.0951, "index_quality": 0.0733,
@@ -177,43 +114,36 @@ CANDIDATE_WEIGHT_SETS: Dict[str, Dict[str, float]] = {
         "quality": 0.007, "expected_return": 0.03, "momentum": 0.03,
         "value": 0.03, "yield": 0.03,
     },
-    # Only the dimensions with a positive IC, no floor.
     "IC-hard (no floor)": {
         "alpha": 0.1288, "tracking_quality": 0.1518, "low_volatility": 0.1549,
         "index_quality": 0.153, "sortino": 0.1131, "sharpe": 0.1099,
         "cost": 0.09, "return": 0.0983, "expected_return": 0.0,
         "momentum": 0.0, "quality": 0.0, "value": 0.0, "yield": 0.0,
     },
-    # Cost + alpha only: the two dimensions with the most robust signal.
     "Cost + alpha only": {
         "alpha": 0.45, "cost": 0.55, "return": 0.0, "sharpe": 0.0,
         "sortino": 0.0, "expected_return": 0.0, "momentum": 0.0,
         "low_volatility": 0.0, "value": 0.0, "quality": 0.0, "yield": 0.0,
         "tracking_quality": 0.0, "index_quality": 0.0,
     },
-    # Cost only: isolates how much of the signal is the expense ratio.
     "Cost only": {
         "alpha": 0.0, "cost": 1.0, "return": 0.0, "sharpe": 0.0,
         "sortino": 0.0, "expected_return": 0.0, "momentum": 0.0,
         "low_volatility": 0.0, "value": 0.0, "quality": 0.0, "yield": 0.0,
         "tracking_quality": 0.0, "index_quality": 0.0,
     },
-    # Alpha only: isolates the regression intercept.
     "Alpha only": {
         "alpha": 1.0, "cost": 0.0, "return": 0.0, "sharpe": 0.0,
         "sortino": 0.0, "expected_return": 0.0, "momentum": 0.0,
         "low_volatility": 0.0, "value": 0.0, "quality": 0.0, "yield": 0.0,
         "tracking_quality": 0.0, "index_quality": 0.0,
     },
-    # Trailing-performance only: the "sort of sharpe and sortino and past
-    # performance" the user described.
     "Trailing only": {
         "alpha": 0.0, "cost": 0.0, "return": 0.34, "sharpe": 0.33,
         "sortino": 0.33, "expected_return": 0.0, "momentum": 0.0,
         "low_volatility": 0.0, "value": 0.0, "quality": 0.0, "yield": 0.0,
         "tracking_quality": 0.0, "index_quality": 0.0,
     },
-    # Equal weight across all dimensions.
     "Equal weight": {
         "alpha": 1/13, "cost": 1/13, "return": 1/13, "sharpe": 1/13,
         "sortino": 1/13, "expected_return": 1/13, "momentum": 1/13,
@@ -224,17 +154,7 @@ CANDIDATE_WEIGHT_SETS: Dict[str, Dict[str, float]] = {
 
 def composite_ic(per_date_frames: List[pd.DataFrame],
                  weights: Dict[str, float], *, target: str = "fwd_h") -> pd.DataFrame:
-    """Information coefficient of the FULL composite ranking.
-
-    The IC table measures individual DIMENSIONS. This measures the ranking
-    the composite actually produces — which is the number that answers "does
-    the whole model order the universe better than its parts?". It is not
-    the same as the top-N active return: a concentrated basket is exposed
-    to much more idiosyncratic risk than a rank correlation is.
-
-    Uses the real `rank_etfs` path (including the per-dimension
-    re-standardization), so it is the shipped model, not an approximation.
-    """
+    """Information coefficient of the full composite ranking."""
     from selector import normalize_weights
     w = normalize_weights(weights)
     ics = []
@@ -243,13 +163,8 @@ def composite_ic(per_date_frames: List[pd.DataFrame],
             continue
         try:
             scored = rank_etfs(frame, w)
-        except Exception:  # noqa: BLE001
+        except Exception:
             continue
-        # `rank_etfs` re-sorts by rank and RESETS the index, so the row
-        # order of `scored` is the ranking order while `frame` is in its
-        # original order. Pairing them by index label silently matches the
-        # best-ranked fund with the FIRST fund's forward return. Align on
-        # ticker instead.
         sc = scored.set_index("ticker")["composite_score"]
         tgt = frame.set_index("ticker")[target]
         ics.append(spearman(sc, tgt))
@@ -271,15 +186,8 @@ def evaluate_weight_sets(per_date_frames: List[pd.DataFrame], *,
                           top_n: int = 3,
                           weight_sets: Optional[Dict[str, Dict[str, float]]] = None
                           ) -> pd.DataFrame:
-    """Re-rank the universe under each candidate weight set and measure the
-    top-N active return.
-
-    IMPORTANT CAVEAT: these weight sets were chosen AFTER looking at the
-    information coefficients measured on this same sample, so this table is
-    IN-SAMPLE. It is a decision aid, not evidence of out-of-sample skill.
-    The `ic_t` column in the IC table is likewise inflated: the 12-month
-    forward returns overlap, so 72 monthly observations contain far fewer
-    than 72 independent ones.
+    """Re-rank the universe under each candidate weight set and measure the top-N active
+    return.
     """
     from selector import normalize_weights
 
@@ -322,22 +230,17 @@ def evaluate_weight_sets(per_date_frames: List[pd.DataFrame], *,
         else pd.DataFrame()
 
 
-# ---------------------------------------------------------------------------
-# Walk-forward replay
-# ---------------------------------------------------------------------------
 @dataclass
 class ValidationOutput:
-    frame: pd.DataFrame          # one row per (rebalance date, fund)
-    ic_table: pd.DataFrame       # per-dimension information coefficient
-    active: pd.DataFrame         # per-date top-N vs universe active returns
+    frame: pd.DataFrame
+    ic_table: pd.DataFrame
+    active: pd.DataFrame
     summary: Dict[str, float]
-    weight_table: pd.DataFrame = None   # candidate weight sets vs active return
-    metric_ic: pd.DataFrame = None      # per-METRIC information coefficient
-    composite_ic: pd.DataFrame = None    # IC of the full composite ranking
+    weight_table: pd.DataFrame = None
+    metric_ic: pd.DataFrame = None
+    composite_ic: pd.DataFrame = None
 
 
-# Raw metric columns retained per date so alternative weight sets can be
-# re-scored without re-running the replay.
 RAW_METRIC_COLUMNS = [
     "ann_return", "ann_return_arithmetic", "ann_return_excess",
     "sharpe_ratio", "sortino_ratio", "beta_rmw", "beta_hml",
@@ -437,12 +340,12 @@ def walk_forward(tickers: List[str], factors: pd.DataFrame, weights: Dict[str, f
     for t in tickers:
         try:
             prices[t] = fetch_etf_prices(t, years=VALIDATION_PRICE_YEARS)
-        except Exception as exc:  # noqa: BLE001
+        except Exception as exc:
             logger.warning("no prices for %s: %s", t, exc)
             continue
         try:
             raws[t] = fetch_etf_raw_history(t, years=VALIDATION_PRICE_YEARS)
-        except Exception as exc:  # noqa: BLE001
+        except Exception as exc:
             logger.warning("no raw history for %s: %s", t, exc)
         expense[t] = fetch_expense_ratio(t)
         micro[t] = fetch_microstructure(t)
@@ -451,28 +354,20 @@ def walk_forward(tickers: List[str], factors: pd.DataFrame, weights: Dict[str, f
             info = get_ticker_info(t)
             categories[t] = info.get("category") or ""
             aum[t] = float(info.get("totalAssets") or info.get("netAssets") or 0.0)
-        except Exception:  # noqa: BLE001
+        except Exception:
             categories[t] = ""
             aum[t] = 0.0
 
     if len(prices) < 3:
         raise RuntimeError("fewer than 3 funds with usable price history")
 
-    # Returns matrix (funds x months) — used for the peer-relative tracking
-    # metrics at every rebalance date.
     rets_by_ticker = {}
     for t, p in prices.items():
         r = p.pct_change().dropna()
         if len(r):
             rets_by_ticker[t] = r
     returns_df = pd.DataFrame(rets_by_ticker)
-    # The reference map ("which index does this fund track?") is chosen by
-    # correlation, and that correlation is DATA: a fund's best-correlating
-    # peer can change as the sample grows. Resolving the map once on the
-    # FULL sample and then applying it at every historical date leaks
-    # future correlation into a score that has to be computable at T. It
-    # is therefore re-resolved at each rebalance date, using only the
-    # returns available up to that date.
+    # Resolve tracking references at each rebalance using only data available then.
     refs: Dict[str, Tuple[str, str]] = {t: ("", "none") for t in prices}
 
     months = sorted(set().union(*[set(p.index) for p in prices.values()]))
@@ -500,9 +395,6 @@ def walk_forward(tickers: List[str], factors: pd.DataFrame, weights: Dict[str, f
             continue
         frame = pd.DataFrame(recs)
 
-        # --- V5 metrics that need the trailing window or the cross-section ---
-        # Tracking difference / tracking error vs a total-return reference,
-        # computed on the SAME trailing window as everything else.
         try:
             from tracking import compute_tracking_from_returns
             win = returns_df[(returns_df.index <= T) &
@@ -517,25 +409,22 @@ def walk_forward(tickers: List[str], factors: pd.DataFrame, weights: Dict[str, f
                 frame = frame.merge(track.reset_index()[
                     ["ticker", "tracking_diff_ann", "tracking_error_ann",
                      "tracking_ref", "tracking_ref_kind"]], on="ticker", how="left")
-        except Exception as exc:  # noqa: BLE001
+        except Exception as exc:
             logger.debug("tracking metrics failed at %s: %s", T, exc)
 
-        # Rolling-window alpha (R8).
         roll_ann, roll_t = [], []
         for t in frame["ticker"]:
             try:
                 ra = rolling_alpha(t, prices[t][prices[t].index <= T], factors)
-            except Exception:  # noqa: BLE001
+            except Exception:
                 ra = None
             roll_ann.append(ra["rolling_alpha_annualized"] if ra else np.nan)
             roll_t.append(ra["rolling_alpha_t"] if ra else np.nan)
         frame["rolling_alpha_annualized"] = roll_ann
         frame["rolling_alpha_t"] = roll_t
 
-        # Gross alpha, then the rolling blend (R8). `blend_alpha` adds the
-        # fee back to BOTH components so the blended alpha is gross, the
-        # same convention the production path uses — the fee is then priced
-        # exactly once, in the cost dimension.
+        # `blend_alpha` adds the fee back to both components, so alpha is gross and the
+        # fee is priced once, in the cost dimension.
         frame["alpha_gross_annualized"] = gross_alpha(frame["alpha_annualized"],
                                                        frame["expense_ratio"])
         frame["alpha_blended_annualized"] = blend_alpha(
@@ -554,17 +443,14 @@ def walk_forward(tickers: List[str], factors: pd.DataFrame, weights: Dict[str, f
             _all_in_cost_bps(e, s, i) for e, s, i in
             zip(frame["expense_ratio"], spreads, impacts)]
 
-        # Trailing return net of market exposure (R6). The market return is
-        # measured over the SAME trailing window as the fund's own return —
+        # Trailing return net of market exposure. The market return is
+        # measured over the same trailing window as the fund's own return —
         # using the full factor history here would leak future returns into
         # a score that is supposed to be computable at T.
         mkt = _market_annual_return(factors, factors.index[factors.index <= T])
         frame["ann_return_excess"] = (frame["ann_return_arithmetic"]
                                        - frame["beta_mkt"].fillna(0.0) * mkt)
 
-        # Forward-looking expected return: the Black-Litterman posterior,
-        # using the SAME function the production pipeline uses so the
-        # validation measures exactly what ships.
         try:
             from factor_engine import bl_expected_returns
             win2 = returns_df[(returns_df.index <= T) &
@@ -578,7 +464,7 @@ def walk_forward(tickers: List[str], factors: pd.DataFrame, weights: Dict[str, f
                 er = compute_expected_returns(frame, factors,
                                                assumptions=EXPECTED_RETURN_ASSUMPTIONS)
                 frame["expected_return_annual"] = er
-        except Exception as exc:  # noqa: BLE001
+        except Exception as exc:
             logger.debug("BL expected return failed at %s: %s", T, exc)
             er = compute_expected_returns(frame, factors,
                                            assumptions=EXPECTED_RETURN_ASSUMPTIONS)
@@ -586,7 +472,6 @@ def walk_forward(tickers: List[str], factors: pd.DataFrame, weights: Dict[str, f
 
         scored = rank_etfs(frame, weights)
 
-        # Forward returns from the total-return (adjusted) price series.
         for t in scored["ticker"]:
             px = prices[t]
             fwd = px.loc[T + horizon_months] / px.loc[T] - 1.0 \
@@ -600,13 +485,8 @@ def walk_forward(tickers: List[str], factors: pd.DataFrame, weights: Dict[str, f
                 "fwd_h", "fwd_1m", "n_obs", "expense_ratio",
                 "expected_return_annual", "alpha_annualized", "alpha_pvalue",
                 "alpha_gross_annualized"]
-        # Raw metric columns are kept so a weight set can be re-evaluated
-        # later without re-running the whole replay.
         keep += [c for c in scored.columns if c.startswith("score_")]
         keep += [c for c in RAW_METRIC_COLUMNS if c in scored.columns]
-        # `keep` can name the same column twice (the explicit list and
-        # RAW_METRIC_COLUMNS overlap); duplicates would make `df[col]` return
-        # a DataFrame instead of a Series.
         keep = list(dict.fromkeys(c for c in keep if c in scored.columns))
         rows.append(scored[keep])
         per_date_frames.append(scored[keep])
@@ -629,31 +509,15 @@ def walk_forward(tickers: List[str], factors: pd.DataFrame, weights: Dict[str, f
                             metric_ic=metric_ic, composite_ic=comp_ic)
 
 
-# ---------------------------------------------------------------------------
-# Reporting
-# ---------------------------------------------------------------------------
 def cross_sectional_residual(frame: pd.DataFrame, target: str,
                             controls: List[str]) -> pd.Series:
-    """De-mean `target` on `controls` WITHIN each rebalance date.
-
-    A dimension that is really just a proxy for something else will look
-    predictive until you strip that something out. The cheapest test in an
-    equity-ETF universe is market exposure: the low-fee funds are mostly
-    broad-market mega-cap funds and the high-fee funds are mostly sector,
-    thematic, small-cap and dividend funds. A raw IC for `cost` may
-    therefore be a bet on the S&P 500 rather than a fee effect.
-
-    Returns a Series of residuals aligned to ``frame``; rows missing the
-    target or any control get NaN.
-    """
+    """De-mean `target` on `controls` WITHIN each rebalance date."""
     out = pd.Series(np.nan, index=frame.index, dtype=float)
     usable = [c for c in controls if c in frame.columns]
     missing = [c for c in controls if c not in frame.columns]
     if missing:
-        # Silently degrading to a plain de-mean would produce a residual
-        # that is a MONOTONE TRANSFORM of the target, so every "neutralised"
-        # IC would come back identical to the raw IC and the whole check
-        # would look like it worked while measuring nothing.
+        # A plain de-mean would leave a monotone transform of the target, making every
+        # neutralised IC equal the raw IC.
         raise KeyError(
             f"control column(s) {missing} not present in the frame; "
             f"available: {sorted(frame.columns)[:12]}...")
@@ -682,17 +546,7 @@ def compute_ic_table(frame: pd.DataFrame, dims: List[str],
                      *, target: str = "fwd_h",
                      control_sets: Optional[Dict[str, List[str]]] = None
                      ) -> pd.DataFrame:
-    """Per-dimension information coefficient vs the forward return.
-
-    IC is computed cross-sectionally at each rebalance date, then averaged
-    over dates. `ic_t` is the t-statistic of the MEAN IC across dates; it
-    is optimistic because the monthly ICs overlap (a 12-month forward
-    return shares 11 of its 12 months with the next), so `ic_ir`
-    (mean / std of the per-date ICs) is the more honest summary statistic.
-
-    The `neutral_*` columns repeat the calculation after removing market
-    exposure (and optionally size) from the forward return cross-section.
-    """
+    """Per-dimension information coefficient vs the forward return."""
     control_sets = control_sets or {"mkt": ["beta_mkt"],
                                      "mkt_smb": ["beta_mkt", "beta_smb"]}
     resid_targets = {}
@@ -736,14 +590,7 @@ def compute_ic_table(frame: pd.DataFrame, dims: List[str],
 
 def compute_metric_ic_table(frame: pd.DataFrame, dims: List[str], *,
                             target: str = "fwd_h") -> pd.DataFrame:
-    """Information coefficient for each INDIVIDUAL metric, not just each
-    dimension.
-
-    A dimension is the mean of its metrics' scores, so a dimension's IC can
-    hide a good metric dragged down by a bad one. This table shows the
-    components: e.g. whether `index_quality`'s negative IC comes from the
-    factor-fit term or from the concentration term.
-    """
+    """Information coefficient for each INDIVIDUAL metric, not just each dimension."""
     rows = []
     for d in dims:
         for c in frame.columns:
@@ -772,12 +619,7 @@ def compute_metric_ic_table(frame: pd.DataFrame, dims: List[str], *,
 
 
 def compute_active_returns(frame: pd.DataFrame, *, top_n: int = 3) -> pd.DataFrame:
-    """Top-N vs equal-weight universe active return at each rebalance date.
-
-    `fwd_1m` (non-overlapping) is the honest series for an information
-    ratio; `fwd_h` is reported alongside for reference but its 12-month
-    overlapping windows make any t-statistic too optimistic.
-    """
+    """Top-N vs equal-weight universe active return at each rebalance date."""
     rows = []
     for date, g in frame.groupby("date"):
         g = g.dropna(subset=["composite_score"])

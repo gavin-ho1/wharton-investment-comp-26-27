@@ -1,27 +1,4 @@
-"""Reporting & visualizations for the ranked ETF universe.
-
-V5 additions — the summary table now also exports:
-  * expense ratio, net expense ratio and all-in cost (bps)
-  * cash position, tracking difference / error and the reference fund
-  * rank stability (bootstrap selection frequency) and the BH-adjusted
-    alpha p-value
-  * the redundant-fund link (`redundant_with`)
-  * `alpha_score` (fixed-scale diagnostic) AND `alpha_score_xsec` (the
-    cross-sectionally standardized score the composite consumes) — two
-    different numbers that used to share one column name.
-
-V3 changes:
-  * Summary table now exports: alpha_score, n_obs, period, earnings_yield,
-    momentum_12_1, momentum_6, div_growth_3y, missing_fields, and the
-    factors_unreliable flag. V2 dropped most of these silently.
-  * "Ann. Return" displays as geometric CAGR; "Ann. Return (arith)" column
-    added so Sharpe × vol can be reconciled.
-  * Quality renamed to "Profitability Exposure" because the inputs are the
-    RMW factor loading (ROE/ROA/margin are NaN for most ETFs).
-  * FF-α label changed from "FF α (Laggard)" to "FF α (Abnormal Return)" —
-    "Laggard" suggested the dimension only punishes underperformers, but
-    positive alpha is rewarded by the same scaling.
-"""
+"""Tables and plots for ETF rankings and diagnostics."""
 from __future__ import annotations
 
 import logging
@@ -125,14 +102,6 @@ _RENAME = {
 
 
 def _coalesce_duplicate_columns(df: pd.DataFrame) -> pd.DataFrame:
-    """Collapse `col_x` / `col_y` pairs produced by a merge into one `col`.
-
-    A column can legitimately live on more than one of the merged frames
-    (e.g. `alpha_score` is computed on the scoring frame but is also
-    derived on the factor-results frame). pandas suffixes both, which
-    would show up as `alpha_score_x` / `alpha_score_y` in the output.
-    The later merge (the scored frame) wins where it has a value.
-    """
     out = df.copy()
     for col in list(out.columns):
         if not col.endswith("_x"):
@@ -152,12 +121,7 @@ def _coalesce_duplicate_columns(df: pd.DataFrame) -> pd.DataFrame:
 
 def build_summary_table(fundamentals: pd.DataFrame, factor_results: pd.DataFrame,
                         scored: pd.DataFrame) -> pd.DataFrame:
-    """Merge per-ETF signals into one numeric table sorted by rank.
-
-    V3 exports alpha_score + n_obs + period + earnings_yield + momentum_12_1
-    + momentum_6 + div_growth_3y + missing_fields + factors_unreliable so the
-    CSV is self-explanatory without the JSON intermediate file.
-    """
+    """Merge per-ETF signals into one numeric table sorted by rank."""
     fund_cols = ["ticker", "name", "ann_return", "ann_return_arithmetic",
                  "ann_return_excess", "ann_volatility", "sharpe_ratio",
                  "sortino_ratio", "max_drawdown", "ttm_yield", "earnings_yield",
@@ -167,17 +131,11 @@ def build_summary_table(fundamentals: pd.DataFrame, factor_results: pd.DataFrame
                  "premium_to_nav", "cash_position", "top10_weight",
                  "category", "fund_family",
                  "momentum_12_1", "momentum_6", "div_growth_3y", "missing_fields"]
-    # Columns that live on the FACTOR RESULTS frame.
     fac_cols = ["ticker", "alpha_annualized", "alpha_pvalue",
                 "alpha_se_annualized", "alpha_score",
                 "n_obs", "period", "factors_unreliable",
                 "r_squared_adj", "beta_mkt", "beta_smb", "beta_hml",
                 "beta_rmw", "beta_cma", "beta_mom", "residual_volatility_ann"]
-    # Columns computed on the SCORED frame (the merged scoring input).
-    # These must be listed explicitly: `pick` silently DROPS any column
-    # that is not present in the frame it is picking from, so a column
-    # that lives on `scored` but is only listed under fac_cols would
-    # vanish from the summary without warning.
     scored_extra = [
         "composite_score", "metric_weight_coverage", "rank", "redundant_with",
         "alpha_score", "alpha_score_xsec", "alpha_gross_annualized", "alpha_blended_annualized",
@@ -202,9 +160,6 @@ def build_summary_table(fundamentals: pd.DataFrame, factor_results: pd.DataFrame
     merged = merged.sort_values(["rank", "ticker"], na_position="last").reset_index(drop=True)
 
     rename_map = dict(_RENAME)
-    # V4: the dimension labels said "z" even when the model was running in
-    # percentile mode (n <= 15), which is the DEFAULT for a small universe.
-    # A percentile rank is not a z-score; label it honestly.
     prefix = "pct" if scored.attrs.get("scoring_method") == "percentile" else "z"
     for d in DIM_LABEL_MAP:
         rename_map[f"score_{d}"] = f"{prefix} {DIM_LABEL_MAP[d]}"
@@ -259,7 +214,6 @@ def print_summary(summary: pd.DataFrame) -> None:
 def write_excluded_csv(excluded: List, output_path: Path) -> None:
     """Write every excluded ticker + reason to CSV."""
     if not excluded:
-        # Still write a header so downstream tools see the file exists.
         pd.DataFrame(columns=["ticker", "name", "exclusion_reason"]).to_csv(output_path, index=False)
         return
     rows = [{"ticker": r.ticker, "name": r.name, "exclusion_reason": r.exclusion_reason}
@@ -267,24 +221,10 @@ def write_excluded_csv(excluded: List, output_path: Path) -> None:
     pd.DataFrame(rows).to_csv(output_path, index=False)
 
 
-# ---------------------------------------------------------------------------
-# Radar
-# ---------------------------------------------------------------------------
 def plot_factor_radar(scored: pd.DataFrame, *, dimensions: Optional[List[str]] = None,
                       top_n: int = TOP_N_FOR_PLOTS, output_path: Optional[Path] = None,
                       title: str = "Factor Scores — Top Ranked Passive ETFs") -> Path:
-    """Polar radar of the top-N ranked ETFs across the configured dimensions.
-
-    The radar uses a "diverging axis" trick (matplotlib polar can't have
-    negative radii): we SHIFT every score by +MAX so the natural origin
-    (raw 0) becomes radius MAX, and ticks read naturally as -3 ... 0 ... +3
-    for z-scores or -50% ... 0 ... +50% for percentile ranks. The first
-    dimension is placed at the top (12 o'clock) and axes proceed clockwise.
-
-    Reads ``scored.attrs['scoring_method']`` (set by `rank_etfs`) to pick
-    the right axis range — V3 flipped between z-score (`n_funds >= 15`) and
-    percentile rank (`n_funds < 15`), and the V2 radar didn't notice.
-    """
+    """Polar radar of the top-N ranked ETFs across the configured dimensions."""
     dims = [d for d in (dimensions or RADAR_DIMENSIONS) if f"score_{d}" in scored.columns]
     if not dims:
         raise ValueError("No scoring columns found in the ranked DataFrame")
@@ -309,8 +249,8 @@ def plot_factor_radar(scored: pd.DataFrame, *, dimensions: Optional[List[str]] =
     closed = np.append(angles, angles[0])
 
     fig, ax = plt.subplots(figsize=(11, 11), subplot_kw=dict(polar=True))
-    ax.set_theta_offset(math.pi / 2)          # first axis at 12 o'clock
-    ax.set_theta_direction(-1)                 # clockwise
+    ax.set_theta_offset(math.pi / 2)
+    ax.set_theta_direction(-1)
     cmap = plt.get_cmap("tab10")
     for i, (_, row) in enumerate(df.iterrows()):
         vals = [float(row[f"score_{d}"]) if not pd.isna(row[f"score_{d}"]) else 0.0
@@ -329,13 +269,11 @@ def plot_factor_radar(scored: pd.DataFrame, *, dimensions: Optional[List[str]] =
     ticks, labels = zip(*tick_specs)
     ax.set_yticks(list(ticks))
     ax.set_yticklabels(list(labels), fontsize=8)
-    # Bold gridline at the centre ("0") so the diverging axis is readable.
     for r, lbl in tick_specs:
         ls = "-" if lbl == "0" else "--"
         ax.grid(axis="y", linestyle=ls, alpha=0.45)
     ax.set_title(f"{title}\n(scoring: {score_label}; centre = universe average)",
                  fontsize=14, pad=24)
-    # Push the legend clear of the plot area on the right.
     ax.legend(loc="upper right", bbox_to_anchor=(1.32, 1.08), fontsize=9,
               frameon=False)
     output_path = output_path or Path("factor_radar.png")
@@ -344,9 +282,6 @@ def plot_factor_radar(scored: pd.DataFrame, *, dimensions: Optional[List[str]] =
     return output_path
 
 
-# ---------------------------------------------------------------------------
-# Risk / return scatter
-# ---------------------------------------------------------------------------
 def plot_risk_return_scatter(summary: pd.DataFrame, *, bubble_metric: str = "Div Yield",
                              output_path: Optional[Path] = None,
                              title: str = "Risk vs Return — Passive ETFs") -> Path:

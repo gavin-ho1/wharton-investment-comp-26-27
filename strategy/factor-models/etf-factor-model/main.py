@@ -1,12 +1,4 @@
-"""Command-line executable.
-
-    python main.py
-    python main.py --tickers SPY IVV QUAL MTUM VTI
-    python main.py --csv-in my_etfs.csv --csv-out rankings.csv
-    python main.py --weights '{"return":0.4,"sharpe":0.3,"value":0.15,"yield":0.15}'
-    python main.py --portfolio --csv-portfolio-out picks.csv
-    python main.py --validate --validation-universe
-"""
+"""Run ETF screening, ranking and optional portfolio construction."""
 from __future__ import annotations
 
 import argparse
@@ -25,6 +17,7 @@ from config import (ALPHA_SIGNIFICANCE_CAP,
                     CLOSURE_MIN_AUM_NICHE_USD,
                     CLOSURE_MIN_AUM_USD, DEFAULT_UNIVERSE, DEFAULT_WEIGHTS,
                     EXPECTED_RETURN_ASSUMPTIONS, MAX_ABS_PREMIUM_TO_NAV,
+                    MIN_AVERAGE_DAILY_VOLUME,
                     RANK_STABILITY_BOOTSTRAPS, RANK_STABILITY_TOP_N,
                     REDUNDANCY_CORR_THRESHOLD, TOP_N_FOR_PLOTS)
 from selector import normalize_weights
@@ -131,14 +124,7 @@ def parse_weights(spec: Optional[str]) -> Dict[str, float]:
 
 
 def _alpha_score(alpha_tstat: float, pvalue: float) -> float:
-    """FF alpha as a fixed-scale z-style score (diagnostic export).
-
-    The composite does NOT use this — it uses `selector.compute_alpha_score`,
-    which standardizes cross-sectionally and then applies the significance
-    shrink, so the dimension lands on the same scale as every other one.
-    This form is kept for the exported diagnostic column and for the
-    unit tests that pin its behaviour.
-    """
+    """FF alpha as a fixed-scale z-style score (diagnostic export)."""
     if not (np.isfinite(alpha_tstat) and np.isfinite(pvalue)) \
             or not (0.0 < pvalue <= 1.0):
         return np.nan
@@ -148,7 +134,6 @@ def _alpha_score(alpha_tstat: float, pvalue: float) -> float:
 
 
 def _safe_alpha_score(series_t: pd.Series, series_p: pd.Series, n: int) -> pd.Series:
-    """Vectorized alpha-score assignment that handles the empty-merger case."""
     if n == 0:
         return pd.Series([], dtype=float)
     if len(series_t) == 0 or len(series_p) == 0:
@@ -175,18 +160,7 @@ def _compute_expected_return_bl(scoring_input: pd.DataFrame,
                                 factors: pd.DataFrame,
                                 price_map: Dict[str, pd.Series],
                                 rf_annual: float) -> pd.Series:
-    """Black-Litterman posterior expected return per fund (R7).
-
-    Thin wrapper around `factor_engine.bl_expected_returns`, which is
-    shared with the walk-forward harness so the validation measures
-    exactly what ships.
-
-    The frame handed to the BL engine MUST be the one carrying the factor
-    betas and the regression alpha. Passing the bare `fundamentals` frame
-    (which has neither) silently produces a ZERO factor view, so the
-    posterior collapses to the market prior and the `expected_return`
-    dimension stops measuring an expected return at all.
-    """
+    """Black-Litterman posterior expected return per fund (R7)."""
     from factor_engine import bl_expected_returns
 
     if scoring_input is None or len(scoring_input) < 3:
@@ -240,7 +214,6 @@ def run_pipeline(tickers: List[str], weights: Dict[str, float], *, plot_dir: Pat
     min_aum = CLOSURE_MIN_AUM_USD if min_aum is None else float(min_aum)
     max_premium = MAX_ABS_PREMIUM_TO_NAV if max_premium is None else float(max_premium)
 
-    # 1. Screen
     kept, excluded = screen(tickers, equity_only=equity_only, strict=strict,
                             name_filter=name_filter,
                             include_international=include_international)
@@ -251,29 +224,26 @@ def run_pipeline(tickers: List[str], weights: Dict[str, float], *, plot_dir: Pat
         raise SystemExit("No passive ETFs survived the screen — nothing to analyze.")
     kept_tickers = [r.ticker for r in kept]
 
-    # 2. Rates + factors
     rf_annual = fetch_risk_free_rate()
     factors = fetch_fama_french_factors()
     log.info("Risk-free (10Y): %.2f%% | FF rows: %d (%s -> %s)", rf_annual * 100,
              len(factors), factors.index[0], factors.index[-1])
 
-    # 3. Regression
     factor_results = regress_universe(kept_tickers, factors)
     n_ok = int((factor_results["n_obs"] > 0).sum()) if "n_obs" in factor_results else 0
     log.info("Regression OK for %d/%d tickers", n_ok, len(kept_tickers))
 
-    # 3b. Rolling-window alpha (R8)
     price_map: Dict[str, pd.Series] = {}
     for t in kept_tickers:
         try:
             price_map[t] = fetch_etf_prices(t)
-        except Exception as exc:  # noqa: BLE001
+        except Exception as exc:
             logger.warning("no prices for %s: %s", t, exc)
     rolling_rows = []
     for t in kept_tickers:
         try:
             r = rolling_alpha(t, price_map.get(t), factors)
-        except Exception as exc:  # noqa: BLE001
+        except Exception as exc:
             logger.warning("rolling alpha failed for %s: %s", t, exc)
             r = None
         rolling_rows.append({"ticker": t, **(r or {
@@ -282,29 +252,29 @@ def run_pipeline(tickers: List[str], weights: Dict[str, float], *, plot_dir: Pat
             "rolling_alpha_windows": 0})})
     rolling_df = pd.DataFrame(rolling_rows)
 
-    # 4. Fundamentals
     fundamentals = compute_universe(kept_tickers, rf_annual=rf_annual,
                                      rf_monthly=factors["RF"], factors=factors)
 
-    # 4b. Closure-risk and NAV-premium screens (R3, R5)
     from fundamental_engine import _is_niche_category
+    from screener import liquidity_exclusion
+    log.info("Liquidity settings: min_aum=%s, average_daily_volume>%s shares",
+             min_aum, MIN_AVERAGE_DAILY_VOLUME)
     extra_excluded = []
     survivors = []
     for t in kept_tickers:
         row = fundamentals.loc[fundamentals["ticker"] == t]
         if row.empty:
-            survivors.append(t)
+            extra_excluded.append((t, "missing eligibility data"))
             continue
         r = row.iloc[0]
         aum = (r.get("aum_usd_m") or 0.0) * 1e6
-        # Niche and thematic funds get a higher bar: their closure risk is
-        # higher than a broad index's at the same AUM.
         floor = (CLOSURE_MIN_AUM_NICHE_USD
                  if _is_niche_category(str(r.get("category") or ""))
                  else min_aum)
-        if min_aum > 0 and np.isfinite(aum) and aum < floor:
-            extra_excluded.append((t, f"closure risk: AUM ${aum/1e6:.1f}M below the "
-                                      f"${floor/1e6:.0f}M floor"))
+        reason = liquidity_exclusion(aum, float(r.get("average_daily_volume", np.nan)),
+                                     floor if min_aum > 0 else 0, MIN_AVERAGE_DAILY_VOLUME)
+        if reason:
+            extra_excluded.append((t, reason))
             continue
         prem = r.get("premium_to_nav")
         if max_premium > 0 and np.isfinite(prem) and abs(prem) > max_premium:
@@ -324,13 +294,11 @@ def run_pipeline(tickers: List[str], weights: Dict[str, float], *, plot_dir: Pat
         if not kept_tickers:
             raise SystemExit("Every fund was excluded by the AUM / NAV-premium screens.")
 
-    # 5. Tracking metrics vs a total-return reference (R1)
     categories = dict(zip(fundamentals["ticker"], fundamentals.get("category", "")))
     corr_matrix = correlation_matrix({t: price_map[t] for t in kept_tickers
                                        if t in price_map})
     tracking = compute_tracking_metrics(price_map, categories, corr_matrix)
 
-    # 6. Merge + derived metrics
     fac_cols = ["ticker", "alpha_annualized", "alpha_pvalue", "alpha_tstat",
                 "alpha_se_annualized", "beta_mkt", "beta_smb", "beta_hml",
                 "beta_rmw", "beta_cma", "beta_mom", "r_squared_adj",
@@ -356,21 +324,18 @@ def run_pipeline(tickers: List[str], weights: Dict[str, float], *, plot_dir: Pat
         scoring_input["alpha_gross_annualized"] = gross_alpha(
             scoring_input.get("alpha_annualized", pd.Series(dtype=float)),
             scoring_input.get("expense_ratio", pd.Series(dtype=float)))
-        # Blended alpha: full-window estimate mixed with the rolling average.
-        # `blend_alpha` adds the fee back to BOTH components so the blended
-        # number is gross — the same convention as `alpha_gross_annualized`
-        # — and the fee is priced exactly once, in the cost dimension.
+        # Full-window alpha blended with the rolling average. `blend_alpha` adds the
+        # fee back to both, so the result is gross like `alpha_gross_annualized`.
         scoring_input["alpha_blended_annualized"] = blend_alpha(
             scoring_input.get("alpha_annualized", pd.Series(dtype=float)),
             scoring_input.get("rolling_alpha_annualized", pd.Series(dtype=float)),
             scoring_input.get("expense_ratio", pd.Series(dtype=float)))
-        # Trailing return net of market exposure (R6).
+        # Trailing return net of market exposure.
         mkt = _market_annual_return(factors)
         bm = scoring_input.get("beta_mkt", pd.Series(np.nan, index=scoring_input.index))
         ar = scoring_input.get("ann_return_arithmetic",
                                pd.Series(np.nan, index=scoring_input.index))
         scoring_input["ann_return_excess"] = ar - bm.fillna(0.0) * mkt
-        # Black-Litterman posterior expected return (R7).
         bl = _compute_expected_return_bl(scoring_input, factors, price_map, rf_annual)
         if bl.notna().any():
             scoring_input["expected_return_annual"] = bl
@@ -379,19 +344,10 @@ def run_pipeline(tickers: List[str], weights: Dict[str, float], *, plot_dir: Pat
     sp = scoring_input.get("alpha_pvalue", pd.Series(dtype=float))
     scoring_input["alpha_score"] = _safe_alpha_score(sa, sp, len(scoring_input))
 
-    # 7. Rank
     scored = rank_etfs(scoring_input, weights)
-    # Two different numbers live under the name "alpha score" and the
-    # overwrite used to hide one of them:
-    #   alpha_score      -- fixed-scale diagnostic: clipped t-stat x the
-    #                       significance shrink (what _alpha_score documents)
-    #   alpha_score_xsec -- the cross-sectionally standardized score the
-    #                       composite actually consumes
-    # Export both, under their own names.
     if "score_alpha__alpha_score" in scored.columns:
         scored["alpha_score_xsec"] = scored["score_alpha__alpha_score"]
 
-    # 7b. Multiple-testing defence (R9): rank stability + BH-adjusted p-values
     if rank_stability:
         from selector import rank_stability as _rank_stability
         stab = _rank_stability(scoring_input, weights,
@@ -402,7 +358,6 @@ def run_pipeline(tickers: List[str], weights: Dict[str, float], *, plot_dir: Pat
         scored["alpha_pvalue_bh"] = benjamini_hochberg(scored["alpha_pvalue"])
         scored["alpha_significant_bh"] = (scored["alpha_pvalue_bh"] <= 0.10).fillna(False)
 
-    # 8. Redundancy filter
     redundant: List = []
     if dedupe:
         threshold = dedupe_threshold if dedupe_threshold is not None else REDUNDANCY_CORR_THRESHOLD
@@ -418,7 +373,6 @@ def run_pipeline(tickers: List[str], weights: Dict[str, float], *, plot_dir: Pat
             scored = scored.sort_values(["rank", "ticker"],
                                         na_position="last").reset_index(drop=True)
 
-    # 9. Portfolio construction (R11)
     portfolio_result = None
     if build_portfolio:
         portfolio_result = build_portfolio_list(scored, price_map)
@@ -433,7 +387,6 @@ def run_pipeline(tickers: List[str], weights: Dict[str, float], *, plot_dir: Pat
                 print(f"  residual weight unallocated: "
                       f"{portfolio_result.residual_weight:.1%}")
 
-    # 10. Summary
     summary = build_summary_table(fundamentals, factor_results, scored)
     print("\n=== EXCLUDED ===")
     for r in excluded:
@@ -471,7 +424,6 @@ def run_pipeline(tickers: List[str], weights: Dict[str, float], *, plot_dir: Pat
         portfolio_result.to_frame().to_csv(csv_portfolio_out, index=False)
         log.info("Wrote portfolio shortlist to %s", csv_portfolio_out)
 
-    # 11. Plots
     if generate_plots:
         for label, fn, arg, fname in (
             ("radar", plot_factor_radar, scored, "factor_radar.png"),
@@ -480,7 +432,7 @@ def run_pipeline(tickers: List[str], weights: Dict[str, float], *, plot_dir: Pat
             try:
                 kwargs = {"top_n": TOP_N_FOR_PLOTS} if label == "radar" else {}
                 fn(arg, output_path=plot_dir / fname, **kwargs)
-            except Exception as exc:  # noqa: BLE001
+            except Exception as exc:
                 log.warning("Could not render %s chart: %s", label, exc)
     return summary
 

@@ -1,40 +1,5 @@
 #!/usr/bin/env python3
-"""Selection-breadth sweep: how does the top-N bet behave as N grows?
-
-WHY THIS EXISTS
----------------
-The validation harness reports a top-3 basket, because 3 is what a
-concentrated "pick my three best funds" use case looks like. Alex's actual
-use case is different: take the TOP 5% of the universe and buy all of
-them. In the 56-fund validation universe, 5% is 3 funds -- but in a real
-screening universe of several hundred ETFs, 5% is 15-25 funds, which is a
-very different bet: far less idiosyncratic risk, and far less exposure to
-the winner's curse (a fund that ranks first because it won a noise draw).
-
-So the top-3 number is the wrong statistic for that use case. This module
-sweeps the selection breadth and answers:
-
-  * at what basket size does the composite's ranking advantage (IC +0.182)
-    actually turn into basket performance?
-  * does the composite beat "cost alone" (IR +0.167 at top-3) once the
-    basket is broad enough to dilute single-name noise?
-
-It reuses the shipped `rank_etfs` path, so what is measured is what
-ships. The walk-forward frame is cached to `.cache/validation_frame.pkl`
-so the sweep itself is instant after the first (network-bound) run.
-
-NOTE ON "TOP 5%": in THIS validation universe the median cross-section is
-~53 funds, so the top 5% is ~3 funds — the same as the top-3 basket the
-harness already reports. A 5% breadth in a several-hundred-fund live
-universe maps to a much larger absolute basket than anything measured
-here; the honest reading of this sweep is the SHAPE of the curve (IR is
-flat in breadth, mean active return decays mechanically), not a specific
-column.
-
-Usage:
-    python3 breadth_sweep.py            # sweep (runs the replay if needed)
-    python3 breadth_sweep.py --refresh  # force a fresh walk-forward
-"""
+"""Compare top-N ETF baskets across selection sizes."""
 from __future__ import annotations
 
 import os
@@ -60,15 +25,14 @@ CACHE = os.path.join(HERE, ".cache", "validation_frame.pkl")
 # Breadth grid. The 56-fund validation universe means:
 #   1  fund  =  1.8%   3 funds =  5.4%   8 funds = 14%
 #   14 funds = 25%    22 funds = 39%     28 funds = 50%
-# Alex's real universe is larger, so "top 5%" there maps onto the
+# The live universe is larger, so "top 5%" there maps onto the
 # 14-22 fund columns here.
 TOP_N_GRID = [1, 2, 3, 5, 8, 11, 14, 17, 22, 28, 40]
 
 # The 57-ticker VALIDATION_UNIVERSE yields 56 funds with usable history and a
-# MEDIAN cross-section of ~53 per rebalance date (it ranges from 43 to 56 as
-# funds launch and close). Anything that expresses "how much of the universe is
-# this?" must use the measured median, not a hardcoded constant.
-# 5% of 53 is ~3 funds; 14 funds is ~26%. See `median_universe_size`.
+# median cross-section of ~53 per rebalance date (43 to 56 as funds launch and
+# close). Universe shares use that median: 5% of 53 is ~3 funds; 14 funds is
+# ~26%. See `median_universe_size`.
 
 WEIGHT_SETS: Dict[str, Dict[str, float]] = {
     "V5 as shipped": dict(DEFAULT_WEIGHTS),
@@ -100,9 +64,6 @@ WEIGHT_SETS: Dict[str, Dict[str, float]] = {
 }
 
 
-# ---------------------------------------------------------------------------
-# Frame acquisition
-# ---------------------------------------------------------------------------
 
 def get_frame(refresh: bool = False) -> pd.DataFrame:
     """The walk-forward frame (one row per rebalance date x fund).
@@ -126,18 +87,9 @@ def get_frame(refresh: bool = False) -> pd.DataFrame:
     return frame
 
 
-# ---------------------------------------------------------------------------
-# Sweep
-# ---------------------------------------------------------------------------
 
 def median_universe_size(frame: pd.DataFrame) -> float:
-    """Median number of funds in the cross-section on each rebalance date.
-
-    This is the denominator for "% of universe". It is MEASURED, not
-    assumed: the configured universe is 57 tickers, 56 have usable
-    history, and the per-date cross-section ranges from 43 to 56 as funds
-    launch and are screened out of the regression window.
-    """
+    """Median number of funds in the cross-section on each rebalance date."""
     sizes = [len(frame[frame["date"] == d]) for d in sorted(frame["date"].unique())]
     sizes = [s for s in sizes if s >= 5]
     return float(np.median(sizes)) if sizes else float("nan")

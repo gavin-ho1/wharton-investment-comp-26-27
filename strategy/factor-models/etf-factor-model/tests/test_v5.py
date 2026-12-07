@@ -1,9 +1,4 @@
-"""V5 unit tests: Black-Litterman, rolling alpha, tracking, portfolio, stability.
-
-    python -m unittest discover -s tests -v
-
-All offline — no network, no pytest needed.
-"""
+"""V5 unit tests: Black-Litterman, rolling alpha, tracking, portfolio, stability."""
 import sys
 import unittest
 from pathlib import Path
@@ -37,9 +32,6 @@ def _factors(seed=11, n=200):
     }, index=idx)
 
 
-# ---------------------------------------------------------------------------
-# Black-Litterman
-# ---------------------------------------------------------------------------
 class TestBlackLitterman(unittest.TestCase):
     def _universe(self, n=8, seed=5):
         idx = pd.period_range("2018-01", periods=120, freq="M")
@@ -114,9 +106,6 @@ class TestBlackLitterman(unittest.TestCase):
         self.assertTrue((out > -0.5).all())
 
 
-# ---------------------------------------------------------------------------
-# Rolling alpha
-# ---------------------------------------------------------------------------
 class TestRollingAlpha(unittest.TestCase):
     def test_fast_ols_matches_statsmodels(self):
         import statsmodels.api as sm
@@ -162,9 +151,6 @@ class TestRollingAlpha(unittest.TestCase):
         self.assertAlmostEqual(out.iloc[0], 0.6 * 0.05 + 0.4 * 0.01, places=10)
 
 
-# ---------------------------------------------------------------------------
-# Tracking
-# ---------------------------------------------------------------------------
 class TestTracking(unittest.TestCase):
     def _returns(self):
         idx = pd.period_range("2019-01", periods=60, freq="M")
@@ -172,8 +158,8 @@ class TestTracking(unittest.TestCase):
         base = rng.normal(0.006, 0.02, len(idx))
         return pd.DataFrame({
             "SPY": base,
-            "IVV": base * 1.0 + rng.normal(0, 1e-9, len(idx)),   # same index
-            "XLK": rng.normal(0.006, 0.02, len(idx)),             # different
+            "IVV": base * 1.0 + rng.normal(0, 1e-9, len(idx)),
+            "XLK": rng.normal(0.006, 0.02, len(idx)),
         }, index=idx)
 
     def test_same_index_twin_is_found(self):
@@ -209,9 +195,6 @@ class TestTracking(unittest.TestCase):
                                0.02, places=3)
 
 
-# ---------------------------------------------------------------------------
-# Rank stability + multiple testing
-# ---------------------------------------------------------------------------
 class TestRankStability(unittest.TestCase):
     def _frame(self, seed=1, n=20):
         rng = np.random.default_rng(seed)
@@ -234,7 +217,7 @@ class TestRankStability(unittest.TestCase):
         n = 25
         df = pd.DataFrame({
             "ticker": [f"T{i}" for i in range(n)],
-            "ann_return": np.linspace(0.02, 0.30, n),   # T24 is the best
+            "ann_return": np.linspace(0.02, 0.30, n),
         })
         stab = sel.rank_stability(df, {"return": 1.0}, n_bootstraps=300, top_n=3)
         self.assertGreater(float(stab["T24"]), float(stab["T12"]))
@@ -255,9 +238,6 @@ class TestRankStability(unittest.TestCase):
         self.assertTrue(np.isfinite(adj.iloc[0]))
 
 
-# ---------------------------------------------------------------------------
-# Portfolio construction
-# ---------------------------------------------------------------------------
 class TestPortfolio(unittest.TestCase):
     def _scored(self):
         return pd.DataFrame({
@@ -348,9 +328,6 @@ class TestPortfolio(unittest.TestCase):
         self.assertLessEqual(len(picked), 2)
 
 
-# ---------------------------------------------------------------------------
-# Microstructure
-# ---------------------------------------------------------------------------
 class TestMicrostructure(unittest.TestCase):
     def _with_info(self, info):
         orig = dl.get_ticker_info
@@ -369,7 +346,6 @@ class TestMicrostructure(unittest.TestCase):
         })
         self.assertAlmostEqual(out["premium_to_nav"],
                                (35.09 - 35.06) / 35.06, places=6)
-        # The intraday version is kept separately and IS large.
         self.assertGreater(abs(out["premium_intraday"]), 0.01)
 
     def test_crossed_quote_gives_no_spread(self):
@@ -392,7 +368,6 @@ class TestMicrostructure(unittest.TestCase):
         self.assertTrue(np.isnan(out["spread_bps"]))
 
     def test_stale_quote_is_rejected(self):
-        """A book whose midpoint has drifted from the last trade is stale."""
         out = self._with_info({"bid": 99.9, "ask": 100.1, "previousClose": 100.0,
                                "navPrice": 100.0, "regularMarketPrice": 105.0})
         self.assertTrue(np.isnan(out["spread_bps"]))

@@ -1,35 +1,4 @@
-"""Return/risk, yield, valuation, momentum metrics for one ETF.
-
-V5 additions:
-  * ALL-IN COST — fee + half the bid/ask spread + square-root-law market
-    impact for a $10k clip, in basis points. A cheap but illiquid fund is
-    not cheap. A missing FEE now yields NaN (unknown cost) rather than
-    0 bps, which in an inverted dimension made a fund with no fee data look
-    like the cheapest in the universe.
-  * LIQUIDITY — median daily dollar volume (from the price history).
-  * MICROSTRUCTURE — bid/ask spread, and the premium/discount to NAV. The
-    NAV comparison uses the PRIOR CLOSE because yfinance's `navPrice` is the
-    last PUBLISHED NAV, which is stale by a day.
-  * EXPENSE RATIO — `netExpenseRatio` (percent units). Each candidate key
-    has its own unit assumption: `expenseRatio` is already a FRACTION and
-    must not be divided by 100 again.
-  * CASH POSITION and FUND PROFILE (category, fund family) — the cash a fund
-    holds is a real drag, and the category is what the portfolio builder
-    caps on.
-
-V3 additions:
-  * Common-window truncation: keep only months where BOTH the price history
-    and the FF factors exist. The regression window lags the price window by
-    1-2 months; reporting on the FULL price window vs the truncated regression
-    window made Sharpe/vol differ from the model's residual vol, breaking
-    `Sharpe × vol ≈ Ann Return`.
-  * `ann_return_arithmetic`: arithmetic mean monthly return × 12, in addition
-    to the geometric CAGR (`ann_return`). Helpful for reconciling with Sharpe.
-  * `momentum_6`: now uses t-6 .. t-1 (skips the latest month) to match the
-    Jegadeesh-Titman convention used by momentum_12_1.
-  * Two-pass `_val` updated to `period_default=None` so the latest period is
-    discovered dynamically.
-"""
+"""ETF return, risk, yield, valuation, liquidity and cost metrics."""
 from __future__ import annotations
 
 import logging
@@ -58,7 +27,6 @@ class Fundamentals:
     ticker: str
     name: str = ""
 
-    # performance / risk (computed on the COMMON window with FF factors)
     ann_return: float = NAN          # geometric CAGR (compound)
     ann_return_arithmetic: float = NAN   # arithmetic mean monthly × 12
     ann_volatility: float = NAN
@@ -86,28 +54,27 @@ class Fundamentals:
 
     # size / momentum
     aum_usd_m: float = NAN
+    average_daily_volume: float = NAN
     momentum_12_1: float = NAN
     momentum_6: float = NAN
 
-    # cost (V4)
     expense_ratio: float = NAN        # annual, decimal (0.0003 == 0.03%)
     net_expense_ratio: float = NAN    # after the securities-lending offset
     expense_ratio_missing: bool = False
 
-    # cost, all-in (V5): fee + half-spread + market impact, in basis points
+    # cost, all-in: fee + half-spread + market impact, in basis points
     spread_bps: float = NAN
     impact_bps: float = NAN
     all_in_cost_bps: float = NAN
 
-    # liquidity (V5)
+    # liquidity
     median_dollar_volume: float = NAN
 
-    # tradability / health (V5)
+    # tradability / health
     premium_to_nav: float = NAN
     cash_position: float = NAN        # fraction of the portfolio in cash
     top10_weight: float = NAN         # combined weight of disclosed top-10
 
-    # fund identity (labels, not scores — R13)
     category: str = ""
     fund_family: str = ""
     inception_date: str = ""
@@ -120,9 +87,6 @@ class Fundamentals:
         return d
 
 
-# ---------------------------------------------------------------------------
-# Helpers (unit-tested)
-# ---------------------------------------------------------------------------
 def _safe(info: dict, *keys: str) -> Optional[float]:
     for k in keys:
         v = info.get(k)
@@ -191,8 +155,7 @@ def _momentum_12_1(r: pd.Series) -> float:
 
 
 def _momentum_6(r: pd.Series) -> float:
-    """Return over months t-6 .. t-1. V3: now also skips the latest month
-    so it matches the 12-1 convention (V2 used the most recent 6 months)."""
+    """Return over months t-6 .. t-1, skipping the latest month like 12-1."""
     if len(r) < 6:
         return NAN
     return float((1.0 + r.iloc[-7:-1]).prod() - 1.0)
@@ -244,22 +207,13 @@ def _holdings_multiples(ticker: str) -> dict:
                     v = 1.0 / v
                 out[key] = v
         return out
-    except Exception as exc:  # noqa: BLE001
+    except Exception as exc:
         logger.debug("funds_data unavailable for %s: %s", ticker, exc)
         return {}
 
 
-# ---------------------------------------------------------------------------
-# Common-window truncation
-# ---------------------------------------------------------------------------
 def _common_window_returns(prices: pd.Series, factors: pd.DataFrame) -> pd.Series:
-    """Returns indexed to months present in BOTH ``prices`` and ``factors``.
-
-    Factors are released 1-2 months after prices, so a 60-month price history
-    typically has only ~58 months of overlapping factor data. Computing Sharpe
-    on the full 60 vs the regression on 58 produces inconsistent numbers;
-    this helper keeps them in sync.
-    """
+    """Returns indexed to months present in BOTH `prices` and `factors`."""
     rets = compute_monthly_returns(prices)
     if rets.empty or factors.empty:
         return rets
@@ -267,23 +221,10 @@ def _common_window_returns(prices: pd.Series, factors: pd.DataFrame) -> pd.Serie
     return rets.loc[common]
 
 
-# ---------------------------------------------------------------------------
-# Core
-# ---------------------------------------------------------------------------
 def _market_impact_bps(ann_volatility: float, median_dollar_volume: float,
                        *, notional: float = COST_NOTIONAL_USD,
                        k: float = COST_IMPACT_K) -> float:
-    """Square-root-law market impact, in basis points.
-
-        impact = k * sigma_daily * sqrt(Q / ADV)
-
-    `sigma_daily` comes from the fund's own annualised volatility. A
-    $10,000 clip into a fund with $50M of daily volume moves the price by
-    almost nothing; the same clip into a $2M-volume fund does. This is
-    the part of "cost" that the expense ratio cannot see, and it is why
-    a ranking that only looks at the fee systematically overrates cheap
-    AND illiquid funds.
-    """
+    """Square-root-law market impact, in basis points."""
     if not (np.isfinite(ann_volatility) and np.isfinite(median_dollar_volume)):
         return NAN
     if median_dollar_volume <= 0 or ann_volatility < 0:
@@ -298,21 +239,7 @@ def _market_impact_bps(ann_volatility: float, median_dollar_volume: float,
 
 def _all_in_cost_bps(expense_ratio: float, spread_bps: float,
                      impact_bps: float) -> float:
-    """Fee + half the spread + impact, in basis points per year.
-
-    The fee is REQUIRED. A fund whose fee could not be determined has an
-    UNKNOWN cost, and defaulting it to 0 bps made such a fund score as the
-    CHEAPEST fund in the universe — the cost dimension is inverted, so a
-    zero cost is the best possible score. It is now NaN, which the
-    coverage mechanism in `selector.composite_score` handles (and the fee
-    is also a standalone metric of the dimension, so nothing is lost).
-
-    The spread and the impact degrade gracefully to 0 when missing: they
-    are secondary to the fee, and a fund with no microstructure snapshot
-    is not thereby known to be expensive. The cost of that choice is that
-    an illiquid fund with a missing snapshot can look cheaper than it is,
-    so both are recorded in `missing_fields` and the gap is visible.
-    """
+    """Fee + half the spread + impact, in basis points per year."""
     if not np.isfinite(expense_ratio):
         return NAN
     er_bps = expense_ratio * 10_000.0
@@ -343,7 +270,7 @@ def compute_fundamentals(ticker: str, *, prices: pd.Series, rf_annual: float,
         rets = compute_monthly_returns(prices)
         common_window = False
 
-    # V3: if the common window has too few obs, set every return-based metric
+    # if the common window has too few obs, set every return-based metric
     # to NaN. The fund still appears in the output (alpha / rank = NaN) but
     # cannot dominate comparisons with peers who have a full 60-month window.
     short_window = (common_window and 0 < len(rets) < MIN_FUNDAMENTAL_OBS)
@@ -352,7 +279,6 @@ def compute_fundamentals(ticker: str, *, prices: pd.Series, rf_annual: float,
                     ticker, len(rets), MIN_FUNDAMENTAL_OBS)
 
     def _gate(v):
-        """Return NaN if the window is too short; passthrough otherwise."""
         return float("nan") if short_window else v
 
     missing: List[str] = []
@@ -374,7 +300,6 @@ def compute_fundamentals(ticker: str, *, prices: pd.Series, rf_annual: float,
         period=f"{prices.index[0]} -> {prices.index[-1]}" if not prices.empty else "",
     )
 
-    # --- yield ---
     price = _safe(info, "regularMarketPrice", "navPrice", "previousClose")
     if price is None and not prices.empty:
         price = float(prices.iloc[-1])
@@ -385,12 +310,8 @@ def compute_fundamentals(ticker: str, *, prices: pd.Series, rf_annual: float,
             divs = divs_full[divs_full.index <= (last_month.to_timestamp() + pd.offsets.MonthEnd(0))]
         else:
             divs = divs_full
-        # The TTM yield is measured against the LIVE price above, so its
-        # dividend window has to end at the live date too. Using the
-        # truncated (common-window) dividends with a live denominator
-        # silently dropped 1-2 months of payments — the Fama-French
-        # factors lag prices — and understated every fund's yield by
-        # roughly 10%.
+        # Match the dividend window to the live price date, not the older factor-data
+        # cutoff.
         f.ttm_yield = _ttm_yield(divs_full, price or NAN)
         g = _dividend_growth_3y(divs)
     else:
@@ -401,7 +322,6 @@ def compute_fundamentals(ticker: str, *, prices: pd.Series, rf_annual: float,
     f.div_growth_3y = NAN if g is None else g
     if g is None: missing.append("div_growth_3y")
 
-    # --- quality (mostly empty for ETFs) ---
     for attr, keys in (("roe", ("returnOnEquity",)), ("roa", ("returnOnAssets",)),
                        ("operating_margin", ("operatingMargins",))):
         v = _safe(info, *keys)
@@ -411,7 +331,6 @@ def compute_fundamentals(ticker: str, *, prices: pd.Series, rf_annual: float,
     f.debt_to_equity = NAN if de is None else de / 100.0
     if de is None: missing.append("debt_to_equity")
 
-    # --- value ---
     pe = _safe(info, "trailingPE")
     pb = _safe(info, "priceToBook")
     if (pe is None or pb is None) and use_holdings:
@@ -425,27 +344,20 @@ def compute_fundamentals(ticker: str, *, prices: pd.Series, rf_annual: float,
     if np.isnan(f.pe_ratio): missing.append("pe_ratio")
     if np.isnan(f.pb_ratio): missing.append("pb_ratio")
 
-    # --- size ---
     aum = _safe(info, "totalAssets", "netAssets")
     f.aum_usd_m = NAN if aum is None else aum / 1e6
+    volume = _safe(info, "averageVolume")
+    f.average_daily_volume = NAN if volume is None else volume
     if aum is None: missing.append("aum")
 
-    # --- cost (V4: expense ratio) ---
     f.expense_ratio = fetch_expense_ratio(ticker)
     if np.isnan(f.expense_ratio):
         f.expense_ratio_missing = True
         f.net_expense_ratio = NAN
         missing.append("expense_ratio")
     else:
-        # Headline expense ratio is an UPPER BOUND on the true cost: large
-        # providers report that securities-lending revenue offsets a
-        # meaningful share of it. The offset is a global fraction (see
-        # config.SECURITIES_LENDING_OFFSET) because yfinance does not expose
-        # lending revenue per fund. It is monotone, so it never changes the
-        # ORDERING of the cost dimension.
         f.net_expense_ratio = f.expense_ratio * (1.0 - SECURITIES_LENDING_OFFSET)
 
-    # --- V5: all-in cost, liquidity, tradability, index implementation ---
     micro = fetch_microstructure(ticker)
     profile = fetch_fund_profile(ticker)
     f.spread_bps = micro.get("spread_bps", NAN)
@@ -464,7 +376,6 @@ def compute_fundamentals(ticker: str, *, prices: pd.Series, rf_annual: float,
     if np.isnan(f.cash_position): missing.append("cash_position")
     if np.isnan(f.top10_weight): missing.append("top10_weight")
 
-    # --- momentum ---
     f.momentum_12_1 = _momentum_12_1(rets) if not short_window else float("nan")
     f.momentum_6 = _momentum_6(rets) if not short_window else float("nan")
     if np.isnan(f.momentum_12_1): missing.append("momentum_12_1")
@@ -477,12 +388,7 @@ def compute_fundamentals(ticker: str, *, prices: pd.Series, rf_annual: float,
 def compute_universe(tickers: List[str], *, rf_annual: float,
                      rf_monthly: Optional[pd.Series] = None,
                      factors: Optional[pd.DataFrame] = None) -> pd.DataFrame:
-    """Fundamentals for every ticker.
-
-    Reports progress: on a several-hundred-name universe the network
-    fetches take many minutes, and a silent run is indistinguishable
-    from a hung one.
-    """
+    """Fundamentals for every ticker."""
     rows = []
     total = len(tickers)
     t0 = time.time()
@@ -492,10 +398,9 @@ def compute_universe(tickers: List[str], *, rf_annual: float,
                                      rf_annual=rf_annual, rf_monthly=rf_monthly,
                                      factors=factors)
             rows.append(f.as_dict())
-        except Exception as exc:  # noqa: BLE001
+        except Exception as exc:
             logger.warning("Fundamentals skipped for %s: %s", sym, exc)
             rows.append(Fundamentals(ticker=sym).as_dict())
-        # Every 5% (and always the last one) so the run is visibly alive.
         if total >= 20 and (i % max(1, total // 20) == 0 or i == total):
             logger.info("fundamentals %d/%d (%.0fs elapsed)", i, total,
                         time.time() - t0)

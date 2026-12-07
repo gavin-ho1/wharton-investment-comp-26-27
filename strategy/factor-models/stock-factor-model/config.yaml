@@ -1,42 +1,15 @@
-# FactorModel/config.yaml
-#
-# Configuration for the stock-only factor model pipeline.
-# ETF references removed — this pipeline is stocks only.
-#
-# v2 (2026-10-30) — institutional-grade rewrite. See FACTORMODEL_INSTITUTIONAL_PLAN.md.
-#   * Metrics are computed from the raw financial statements, not from Yahoo's
-#     precomputed fields. Vendor fields are a cross-check only.
-#   * Scores are winsorized z-scores, not percentile blends.
-#   * New metrics: Gross Margin, Sloan Accruals, ROA, Gross Profitability,
-#     Earnings Yield, FCF Yield, Net Debt/EBITDA.
-
 data_collection:
   output_dir: 'data'
   prices_filename: 'prices_adj_close_usd.csv'
   min_stock_price: 5.0
-  # Currency filter removed 2026-10-20 for the S&P 500 factor model run.
-  # (The `target_currency` knob was unreliable: yfinance's `currency` /
-  # `financialCurrency` fields are None for many S&P 500 names.)
 
 fundamental_screening:
-  # Category weights for the composite Fundamental_Score.
-  #   Value   — Earnings Yield, FCF Yield, P/TBV
-  #   Growth  — Revenue CAGR, EPS CAGR
-  #   Quality — ROA, Gross Profitability, Gross Margin, Sloan Accruals
-  #   Risk    — Net Debt/EBITDA, Equity Multiplier, Debt/Equity
-  #
-  # Quality is weighted highest deliberately: the two highest-value additions
-  # (Sloan Accruals and Gross Margin) live there, and they are the metrics
-  # that catch one-off earnings and weak pricing power.
   score_weights:
     Value: 0.28
     Growth: 0.22
     Quality: 0.30
     Risk: 0.20
 
-  # Which metrics belong to which category. Weights inside a category are
-  # equal; a metric that is missing for a ticker is simply omitted from that
-  # ticker's category mean rather than filled with a neutral 0.5.
   categories:
     Value:
       - Earnings Yield
@@ -54,18 +27,11 @@ fundamental_screening:
       - Net Debt/EBITDA
       - Equity Multiplier
 
-  # A CAGR is refused if it spans fewer than this many years. Refusing is the
-  # point: the old code anchored on the first positive value, which silently
-  # turned a 5-year window into a 1-year one for six names while still
-  # labelling the result "(5Y)".
   min_cagr_years: 3
 
-  # A ticker must have at least this many real metrics before a
-  # Fundamental_Score is published.
   min_metric_coverage: 8
   min_category_coverage: 1
 
-  # Winsorization bounds for the z-score transform.
   winsorize_lower: 0.01
   winsorize_upper: 0.99
 
@@ -77,18 +43,8 @@ fundamental_screening:
 
 quant_factor_analysis:
   benchmark_ticker: 'SPY'
-  # Fallback annualised risk-free rate (decimal). The pipeline now fetches the
-  # 13-week T-bill (^IRX) automatically and only falls back to this value.
   risk_free_rate: 0.052
 
-  # The five factors are deliberately close to orthogonal. Measured on the
-  # current universe: effective N 1.146 -> 3.49 and worst pairwise rank
-  # correlation 0.997 -> 0.60.
-  #   Momentum                 — 12-1 total return (Jegadeesh-Titman)
-  #   IdiosyncraticVolatility  — volatility of the market-residual returns
-  #   Sharpe                   — 2-year risk-adjusted return
-  #   MaxDrawdown              — worst 1-year peak-to-trough decline
-  #   Beta                     — market sensitivity (risk tilt, not alpha)
   factors:
     - Momentum
     - IdiosyncraticVolatility
@@ -103,8 +59,6 @@ quant_factor_analysis:
     MaxDrawdown: 0.20
     Beta: 0.15
 
-  # Final-score mix. Final_Score = w['Fundamental'] * F + w['Quant'] * Q.
-  # Both sides are winsorized z-score composites on a common scale.
   combined_score_weights:
     Fundamental: 0.7
     Quant: 0.3

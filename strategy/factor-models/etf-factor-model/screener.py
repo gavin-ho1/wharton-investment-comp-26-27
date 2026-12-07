@@ -1,18 +1,8 @@
-"""Active/passive (and equity-only / domestic-only) ETF classifier.
-
-V3 changes:
-  * Domestic-only filter is now CATEGORY-based (Morningstar via yfinance),
-    not NAME-based. The V2 name filter wrongly caught US-themed "Global X"
-    funds (IXP/SOCL/HERO/GXPC) but missed EFA/VEA/IEFA/EEM/IEMG/VWO which
-    have no international token in their names. The category filter reliably
-    excludes "Foreign ..." / "... Emerging Markets" / "World ..." categories.
-  * Domestic filter is decoupled from `--no-name-filter`: a new
-    `--include-international` flag controls it independently, so users can
-    keep the non-equity name check while passing a curated international list.
-"""
+"""Classify ETFs by management style, asset class and domestic exposure."""
 from __future__ import annotations
 
 import logging
+import math
 import re
 from dataclasses import dataclass
 from typing import Iterable, List, Optional, Tuple
@@ -97,7 +87,6 @@ def _active_hit_negation_aware(summary: str) -> Optional[str]:
 
 def _non_equity_reason(name: str, category: Optional[str], *,
                        name_filter: bool = True) -> Optional[str]:
-    """Heuristic: why this fund is not a plain long-only equity ETF (or None)."""
     if category and _NON_EQ_CAT_RE.search(category):
         return f"non-equity / leveraged / specialty category: '{category}'"
     if name_filter:
@@ -108,11 +97,7 @@ def _non_equity_reason(name: str, category: Optional[str], *,
 
 
 def _non_domestic_reason(category: Optional[str]) -> Optional[str]:
-    """CATEGORY-based international detection. Catches EFA/VEA/IEFA/EEM/IEMG/VWO.
-
-    The V2 name-based filter caught US-themed "Global X" funds but missed
-    these because the literal names don't carry "international"/"global" tokens.
-    """
+    """CATEGORY-based international detection. Catches EFA/VEA/IEFA/EEM/IEMG/VWO."""
     if not category:
         return None
     m = _NON_DOMESTIC_CAT_RE.search(category)
@@ -123,13 +108,7 @@ def _non_domestic_reason(category: Optional[str]) -> Optional[str]:
 
 def classify(ticker: str, *, equity_only: bool = True, strict: bool = False,
              name_filter: bool = True, include_international: bool = False) -> ScreenedETF:
-    """Classify one ticker. Never raises; failures become exclusions.
-
-    Args:
-      include_international: when True, the domestic-only filter is suppressed
-        (independent of ``name_filter``). Allows curated international lists to
-        keep their non-equity name checks while bypassing the domestic filter.
-    """
+    """Classify one ticker. Never raises; failures become exclusions."""
     sym = ticker.upper().strip()
     info = get_ticker_info(sym)
     if not info:
@@ -162,8 +141,6 @@ def classify(ticker: str, *, equity_only: bool = True, strict: bool = False,
         if why:
             return ScreenedETF(**base, passive_signal=passive_signal, exclusion_reason=why)
         if not include_international:
-            # V3: domestic-only filter is category-based and INDEPENDENT of
-            # name_filter (which only governs bond/leveraged name tokens).
             why = _non_domestic_reason(category)
             if why:
                 return ScreenedETF(**base, passive_signal=passive_signal, exclusion_reason=why)
@@ -191,3 +168,11 @@ def screen(universe: Iterable[str], *, equity_only: bool = True,
         logger.info("%s — %s%s", sym, "PASSIVE" if r.passive else "EXCLUDED",
                     f" ({r.exclusion_reason})" if r.exclusion_reason else "")
     return kept, excluded
+
+
+def liquidity_exclusion(aum: float, volume: float, min_aum: float, min_volume: float) -> Optional[str]:
+    if min_aum > 0 and (not math.isfinite(aum) or aum < min_aum):
+        return f"AUM must be at least ${min_aum:,.0f}; got {aum}"
+    if not math.isfinite(volume) or volume <= min_volume:
+        return f"average daily volume must exceed {min_volume:,.0f} shares; got {volume}"
+    return None
