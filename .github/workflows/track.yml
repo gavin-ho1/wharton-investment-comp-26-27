@@ -1,0 +1,51 @@
+name: Daily tracking
+
+on:
+  schedule:
+    - cron: '0 11 * * 2-6'  # 6-7am New York, Tuesday to Saturday: the previous weekday's close
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tracking
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+          cache: pip
+
+      - name: Install
+        run: pip install -r requirements.txt
+
+      - name: Annual rebalance (only when due)
+        run: python tracking/rebalance.py --config tracking/config.yaml --if-due
+
+      - name: Refresh Fama-French factors
+        run: python strategy/shared/fetch_factors.py --config strategy/shared/factors.yaml
+
+      - name: Append the latest close
+        run: python tracking/track.py --config tracking/config.yaml --update
+
+      - name: Test
+        run: pytest -q tracking strategy/shared
+
+      - name: Commit
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add tracking strategy/shared/data
+          if git diff --cached --quiet; then
+            echo 'No new close; nothing to commit.'
+            exit 0
+          fi
+          git commit -m "Update tracking through $(python -c "import json; print(json.load(open('tracking/results/state.json'))['last_date'])")"
+          git push

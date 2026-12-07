@@ -1,0 +1,38 @@
+weights_file: strategy/projections/research/joint_allocation_comparison/weights.csv
+returns_file: tracking/data/returns.csv
+state_file: tracking/results/state.json
+purchase_date: '2026-11-06'
+initial_value: 300000
+cash_buffer: 0.02
+retention: 0.35
+parking:
+  BIL: 0.5
+  GLD: 0.5
+benchmark: SPY
+risk_free_annual: 0.0415
+fee_bps: 5.0
+slippage_bps: 5.0
+initial_risk_off: false
+max_stale_days: 5
+geometry:
+  window: 60
+  reference_windows: 252
+  enter_quantile: 0.15
+  exit_quantile: 0.35
+  eigenvalue_floor: 1.0e-08
+rebalance:
+  month_day: '11-06'
+  sector_config: strategy/sector-allocation/config.yaml
+  asset_config: strategy/asset-allocation/config.yaml
+  sector_lookback_years: 10
+  dir: tracking/rebalances
+statistics:
+  hac_lags: newey_west_rule   # floor(4 (days / 100)^(2/9)); grows with the record
+  psr_benchmark_sharpe: 0.0
+  blume_raw_weight: 0.67
+  vasicek_prior_mean: 1.0
+  vasicek_prior_sd: 0.5       # assumed spread of betas across portfolios
+  factors_file: strategy/shared/data/french_factors_daily.csv
+  factors: [Mkt-RF, SMB, HML, RMW, CMA, Mom]
+  min_factor_days: 60
+output_dir: tracking/results
