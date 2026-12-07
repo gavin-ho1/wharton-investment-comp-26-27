@@ -1,0 +1,41 @@
+# Estimation error for the backtest: strategy/shared/significance.py, run by strategy/backtesting/significance.py.
+nav_file: strategy/backtesting/quantconnect/raw_geometry_sizing/research/gold_reconstruction/reconstructed_nav.json
+strategy: raw_bilgld_35_est
+no_overlay: annual_control
+benchmark: SPY
+risk_off_file: results/report/02_backtest/risk_off_periods.csv
+factors_file: strategy/shared/data/french_factors_daily.csv
+factors: [Mkt-RF, SMB, HML, RMW, CMA, Mom]
+periods_per_year: 252
+hac_lags: 21
+psr_benchmark_sharpe: 0.0
+blume_raw_weight: 0.67
+vasicek_prior_mean: 1.0
+vasicek_prior_sd: 0.5   # assumed spread of betas across portfolios
+windows:
+  six_year: {start: '2020-09-04', end: '2026-09-04'}
+  selection: {start: '2016-10-31', end: '2026-09-04'}
+bootstrap:
+  draws: 2000
+  mean_block: 21          # stationary bootstrap, trading days
+  sharpe_test_block: 21   # Ledoit-Wolf circular blocks, trading days
+  confidence: 0.95
+  seed: 20261207
+deflated_sharpe:
+  window: selection
+  # Every variant we backtested on the selection window. Identical return series are counted once.
+  nav_sources:
+    - {file: strategy/backtesting/quantconnect/qc_exports/smooth_blue_cormorant.json, format: qc_json, exclude: []}
+    - {file: strategy/backtesting/quantconnect/qc_exports/calm_light_brown_gaur.json, format: qc_json, exclude: []}
+    - {file: strategy/backtesting/quantconnect/qc_exports/upgraded_asparagus_giraffe.json, format: qc_json, exclude: []}
+    - {file: strategy/backtesting/quantconnect/raw_geometry_sizing/research/gold_reconstruction/reconstructed_nav.json,
+       format: qc_json, exclude: [SPY, raw_cash_35_rebuilt_check]}
+    - {file: strategy/backtesting/local_yahoo/results/nav.csv, format: csv, exclude: [SPY, annual_control]}
+  # Variants run without a saved daily series; their Sharpe ratios come from the results table.
+  table_trials:
+    file: results/regime_comparison.csv
+    case_column: case
+    sharpe_column: sharpe
+    cases: [geometry, quarterly_geometry, hmm, quarterly_hmm, quarterly_absorption, quarterly_adcc_geometry,
+            quarterly_kelly_full, quarterly_kelly_half, quarterly_riemannian]
+output_dir: results/significance

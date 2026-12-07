@@ -1,0 +1,7 @@
+window,comparison,observations,sharpe_difference,se_hac,hac_lags,p_hac,p_bootstrap,block,draws
+six_year,strategy - spy,1506,-0.0451526,0.189605,21,0.811772,0.816092,21,2000
+six_year,strategy - no_overlay,1506,0.165334,0.150484,21,0.271908,0.285857,21,2000
+six_year,no_overlay - spy,1506,-0.210487,0.111867,21,0.0598927,0.0689655,21,2000
+selection,strategy - spy,2474,0.0557065,0.15113,21,0.712426,0.710645,21,2000
+selection,strategy - no_overlay,2474,0.130659,0.134127,21,0.329987,0.362819,21,2000
+selection,no_overlay - spy,2474,-0.074952,0.0741348,21,0.312005,0.325837,21,2000
