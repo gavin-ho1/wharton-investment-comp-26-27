@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this codebase, please cite it as below."
+type: software
+repository-code: "https://github.com/gavin-ho1/wharton-investment-comp-26-27"
+title: "Wharton Investment Competition Codebase 2026–2027"
+authors:
+  - family-names: "Ho"
+    given-names: "Gavin"
+  - family-names: "Wang"
+    given-names: "Alex"
+  - family-names: "Keyoung"
+    given-names: "Ethan"
+  - family-names: "Pastella"
+    given-names: "Liam"
+license: MIT
+preferred-citation:
+  type: generic
+  title: "Wharton Investment Competition Codebase 2026–2027"
+  authors:
+    - family-names: "Ho"
+      given-names: "Gavin"
+    - family-names: "Wang"
+      given-names: "Alex"
+    - family-names: "Keyoung"
+      given-names: "Ethan"
+    - family-names: "Pastella"
+      given-names: "Liam"
+  year: 2026
+  notes: "GLANCE LLC"
