@@ -1,0 +1,213 @@
+{
+  "purchase_date": "2026-11-06",
+  "end_date": "2026-12-07",
+  "trading_days": 20,
+  "strategy": {
+    "ending_value": 306104.0427,
+    "total_return": 0.020346809000000077,
+    "sharpe": 1.0041261069336833,
+    "beta": 0.871295428930878,
+    "alpha_annual": 0.4731783265299292,
+    "alpha_period": 0.03755383543888327,
+    "max_drawdown": -0.09091826721179552
+  },
+  "no_overlay": {
+    "ending_value": 299097.1177,
+    "total_return": -0.0030096076666666916,
+    "sharpe": -0.13268476462325846,
+    "beta": 0.9043730723135686,
+    "alpha_annual": 0.19037687828176678,
+    "alpha_period": 0.015109276054108473,
+    "max_drawdown": -0.09091826721179552
+  },
+  "spy": {
+    "ending_value": 294226.7824,
+    "total_return": -0.019244058666666564,
+    "sharpe": -0.8895735645098365,
+    "beta": 1.0000000000000002,
+    "alpha_annual": 5.4643789493269423e-17,
+    "alpha_period": 4.336808689942018e-18,
+    "max_drawdown": -0.09212829555626156
+  },
+  "risk_off_now": true,
+  "weights_file": "strategy/projections/research/joint_allocation_comparison/weights.csv",
+  "next_rebalance": "2027-11-06",
+  "reviews": [
+    {
+      "review_date": "2026-11-30",
+      "score": -0.349079916602065,
+      "enter_threshold": -0.2748961302833383,
+      "exit_threshold": -0.2558440487867139,
+      "risk_off_before": false,
+      "risk_off_after": true,
+      "executed": "2026-12-01",
+      "traded_value": 386406.99550633726
+    }
+  ],
+  "rebalances": [],
+  "events": [],
+  "statistics": {
+    "trading_days": 20,
+    "hac_lags": 2,
+    "factors_through": "2026-09-30",
+    "strategy": {
+      "sharpe": {
+        "observations": 20,
+        "sharpe": 1.0041261069336833,
+        "skewness": 0.02127895955621817,
+        "kurtosis": 3.4310832194396323,
+        "se_iid_normal": 3.553196691848855,
+        "se_non_normal": 3.55157436797913,
+        "se_hac": 3.453824112312683,
+        "hac_lags": 2,
+        "psr_benchmark_sharpe": 0.0,
+        "psr": 0.6085601434430822
+      },
+      "capm": {
+        "observations": 20,
+        "hac_lags": 2,
+        "alpha_annual": 0.47317832652992897,
+        "alpha_t": 1.381530623711113,
+        "alpha_p": 0.1671158685940528,
+        "r_squared": 0.907412539482154,
+        "residual_vol_annual": 0.07989388896102931,
+        "loadings": {
+          "spy": {
+            "coef": 0.8712954289308779,
+            "se": 0.06482423462065463,
+            "t": 13.440890340312036
+          }
+        }
+      },
+      "adjusted_beta": {
+        "blume": 0.9137679373836881,
+        "vasicek": 0.873423026542051,
+        "vasicek_weight_on_raw": 0.9834691371604007
+      },
+      "fama_french": {
+        "status": "needs 60 days with factor data; have 0 (factors through 2026-09-30)"
+      }
+    },
+    "no_overlay": {
+      "sharpe": {
+        "observations": 20,
+        "sharpe": -0.13268476462325846,
+        "skewness": 0.19894485635779113,
+        "kurtosis": 3.294148258780514,
+        "se_iid_normal": 3.5497098657734094,
+        "se_non_normal": 3.552668967655278,
+        "se_hac": 3.3787093788002895,
+        "hac_lags": 2,
+        "psr_benchmark_sharpe": 0.0,
+        "psr": 0.4854808137209265
+      },
+      "capm": {
+        "observations": 20,
+        "hac_lags": 2,
+        "alpha_annual": 0.19037687828176672,
+        "alpha_t": 0.9415708363363785,
+        "alpha_p": 0.34641240673732177,
+        "r_squared": 0.9495872580503973,
+        "residual_vol_annual": 0.05981701971912101,
+        "loadings": {
+          "spy": {
+            "coef": 0.9043730723135681,
+            "se": 0.05818167286014278,
+            "t": 15.54395100476918
+          }
+        }
+      },
+      "adjusted_beta": {
+        "blume": 0.9359299584500906,
+        "vasicek": 0.9056506035445545,
+        "vasicek_weight_on_raw": 0.9866404655896142
+      },
+      "fama_french": {
+        "status": "needs 60 days with factor data; have 0 (factors through 2026-09-30)"
+      }
+    },
+    "spy": {
+      "sharpe": {
+        "observations": 20,
+        "sharpe": -0.8895735645098365,
+        "skewness": 0.7053284036669344,
+        "kurtosis": 4.418850004330628,
+        "se_iid_normal": 3.552433465691774,
+        "se_non_normal": 3.6237873434844525,
+        "se_hac": 3.1242833487978166,
+        "hac_lags": 2,
+        "psr_benchmark_sharpe": 0.0,
+        "psr": 0.4054496686128295
+      }
+    },
+    "overlay_gap": {
+      "observations": 20,
+      "mean_gap_annual": 0.2910229340148013,
+      "t": 1.3165341484841218,
+      "p": 0.18799482465679307,
+      "hac_lags": 2
+    },
+    "overlay_episodes": [
+      {
+        "risk_off_from": "2026-12-01",
+        "risk_on_again": null,
+        "trading_days": 4,
+        "overlay_return": 0.01145428398551629,
+        "base_return": -0.012958829020728757,
+        "gap": 0.024413113006245046
+      }
+    ]
+  },
+  "config": {
+    "weights_file": "strategy/projections/research/joint_allocation_comparison/weights.csv",
+    "returns_file": "tracking/data/returns.csv",
+    "state_file": "tracking/results/state.json",
+    "purchase_date": "2026-11-06",
+    "initial_value": 300000,
+    "cash_buffer": 0.02,
+    "retention": 0.35,
+    "parking": {
+      "BIL": 0.5,
+      "GLD": 0.5
+    },
+    "benchmark": "SPY",
+    "risk_free_annual": 0.0415,
+    "fee_bps": 5.0,
+    "slippage_bps": 5.0,
+    "initial_risk_off": false,
+    "max_stale_days": 5,
+    "geometry": {
+      "window": 60,
+      "reference_windows": 252,
+      "enter_quantile": 0.15,
+      "exit_quantile": 0.35,
+      "eigenvalue_floor": 1e-08
+    },
+    "rebalance": {
+      "month_day": "11-06",
+      "sector_config": "strategy/sector-allocation/config.yaml",
+      "asset_config": "strategy/asset-allocation/config.yaml",
+      "sector_lookback_years": 10,
+      "dir": "tracking/rebalances"
+    },
+    "statistics": {
+      "hac_lags": "newey_west_rule",
+      "psr_benchmark_sharpe": 0.0,
+      "blume_raw_weight": 0.67,
+      "vasicek_prior_mean": 1.0,
+      "vasicek_prior_sd": 0.5,
+      "factors_file": "strategy/shared/data/french_factors_daily.csv",
+      "factors": [
+        "Mkt-RF",
+        "SMB",
+        "HML",
+        "RMW",
+        "CMA",
+        "Mom"
+      ],
+      "min_factor_days": 60
+    },
+    "output_dir": "tracking/results"
+  },
+  "excess_return_vs_spy": 0.03959086766666664
+}
