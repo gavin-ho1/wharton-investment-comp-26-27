@@ -1,4 +1,4 @@
-# Wharton Investment Competition Codebase 2026–2027
+# 2026–2027 Wharton Investment Competition Codebase 
 
 <a href="tracking/results/performance.svg?raw=true">
 <picture>
