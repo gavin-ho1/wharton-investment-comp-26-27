@@ -280,7 +280,7 @@ def plot(daily, path, summary, theme):
     import matplotlib.dates as mdates
     import matplotlib.pyplot as plt
     from matplotlib.ticker import FuncFormatter
-    from matplotlib.transforms import blended_transform_factory
+    from matplotlib.transforms import blended_transform_factory, offset_copy
     t = THEMES[theme]
     ink, rule = t['ink'], t['rule']
     plt.rcParams.update({'font.family': 'sans-serif', 'font.sans-serif': FONTS, 'font.size': px(14),
@@ -289,7 +289,7 @@ def plot(daily, path, summary, theme):
                          'svg.fonttype': 'none', 'svg.hashsalt': 'tracking'})
     fig = plt.figure(figsize=(FIGURE_WIDTH, 6.7), dpi=180, facecolor='none')
     outer = fig.add_gridspec(2, 1, height_ratios=[3.2, 0.62], hspace=0.38, left=0.09, right=0.95)
-    grid = outer[0].subgridspec(2, 1, height_ratios=[1.8, 1], hspace=0.32)
+    grid = outer[0].subgridspec(2, 1, height_ratios=[1.8, 1], hspace=0.42)
     value_ax = fig.add_subplot(grid[0])
     dd_ax = fig.add_subplot(grid[1], sharex=value_ax)
     stats_ax = fig.add_subplot(outer[1])
@@ -308,11 +308,10 @@ def plot(daily, path, summary, theme):
         for ax in (value_ax, dd_ax):  # behind the grid; the lines carry no fills, so nothing blends
             ax.axvspan(s, e, color=t['band'], lw=0, zorder=0, gid=f'fade-risk-off-{s.date()}')
     percent = FuncFormatter(lambda v, _: f'{v:+g}%'.replace('-', '−') if v else '0%')
-    for ax, label in [(value_ax, 'Return'), (dd_ax, 'Drawdown')]:
+    for ax in (value_ax, dd_ax):
         ax.set_facecolor('none')
         ax.spines[['top', 'left', 'right']].set_visible(False)
         ax.yaxis.tick_right()  # values on the right, as financial publications place them
-        ax.text(-0.008, 1, label, transform=ax.transAxes, ha='right', va='top', fontsize=px(12))
         ax.tick_params(axis='y', length=0, pad=6)
         ax.yaxis.set_major_formatter(percent)
         ax.yaxis.grid(True, color=rule, lw=0.6)
@@ -337,9 +336,14 @@ def plot(daily, path, summary, theme):
     boxes = [ax.get_tightbbox(renderer) for ax in (value_ax, dd_ax)]
     left, right = min(b.x0 for b in boxes) / fig.bbox.width, max(b.x1 for b in boxes) / fig.bbox.width
     edge = blended_transform_factory(fig.transFigure, value_ax.transAxes)  # flush with the leftmost label
-    value_ax.legend(handles, labels, frameon=False, ncol=3, loc='lower left', bbox_to_anchor=(left, 1.07),
-                    bbox_transform=edge, borderaxespad=0, borderpad=0, handlelength=1.6, columnspacing=1.6)
-    lift = px(14) * 3.2
+    for ax, heading in [(value_ax, 'Equity Curve'), (dd_ax, 'Drawdown')]:
+        ax.annotate(heading, xy=(left, 1), xycoords=blended_transform_factory(fig.transFigure, ax.transAxes),
+                    xytext=(0, px(8)), textcoords='offset points', fontsize=px(16), fontweight='bold', va='bottom')
+    legend_lift = px(16) * 2.8  # clears the panel heading
+    value_ax.legend(handles, labels, frameon=False, ncol=3, loc='lower left', bbox_to_anchor=(left, 1),
+                    bbox_transform=offset_copy(edge, fig=fig, y=legend_lift, units='points'),
+                    borderaxespad=0, borderpad=0, handlelength=1.6, columnspacing=1.6)
+    lift = legend_lift + px(14) * 2.6
     value_ax.annotate(f'Our strategy and the S&P 500 since purchase on {start:%B} {start.day}, {start.year} '
                       f'({summary["trading_days"]} trading days)', xy=(left, 1), xycoords=edge,
                       xytext=(0, lift), textcoords='offset points', fontsize=px(16), color=t['muted'], va='bottom')
