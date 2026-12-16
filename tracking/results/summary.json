@@ -1,32 +1,32 @@
 {
   "purchase_date": "2026-11-06",
-  "end_date": "2026-12-11",
-  "trading_days": 24,
+  "end_date": "2026-12-14",
+  "trading_days": 25,
   "strategy": {
-    "ending_value": 302202.5683,
-    "total_return": 0.00734189433333321,
-    "sharpe": 0.30623645401296723,
-    "beta": 0.8664778661287029,
-    "alpha_annual": 0.459276049662221,
-    "alpha_period": 0.04374057615830677,
+    "ending_value": 299961.8988,
+    "total_return": -0.0001270039999998751,
+    "sharpe": -0.014571297796082171,
+    "beta": 0.8659425632547277,
+    "alpha_annual": 0.46299730473171047,
+    "alpha_period": 0.045932272294812546,
     "max_drawdown": -0.09091826721179552
   },
   "no_overlay": {
-    "ending_value": 292799.697,
-    "total_return": -0.0240010100000001,
-    "sharpe": -1.0002590182287001,
-    "beta": 0.9140559639813554,
-    "alpha_annual": 0.15013929567339912,
-    "alpha_period": 0.014298980540323726,
+    "ending_value": 290911.4001,
+    "total_return": -0.03029533299999987,
+    "sharpe": -1.245413529089659,
+    "beta": 0.9098468789159133,
+    "alpha_annual": 0.17939951432566512,
+    "alpha_period": 0.01779757086564138,
     "max_drawdown": -0.09091826721179552
   },
   "spy": {
-    "ending_value": 287759.9311,
-    "total_return": -0.04080022966666674,
-    "sharpe": -1.6302199204183108,
+    "ending_value": 284553.039,
+    "total_return": -0.05148987000000005,
+    "sharpe": -2.014463307762013,
     "beta": 0.9999999999999998,
     "alpha_annual": -1.0928757898653885e-16,
-    "alpha_period": -1.0408340855860843e-17,
+    "alpha_period": -1.0842021724855044e-17,
     "max_drawdown": -0.09212829555626156
   },
   "risk_off_now": true,
@@ -47,42 +47,42 @@
   "rebalances": [],
   "events": [],
   "statistics": {
-    "trading_days": 24,
+    "trading_days": 25,
     "hac_lags": 2,
     "factors_through": "2026-10-30",
     "strategy": {
       "sharpe": {
-        "observations": 24,
-        "sharpe": 0.30623645401296723,
-        "skewness": -0.012887235815969032,
-        "kurtosis": 3.461782141068767,
-        "se_iid_normal": 3.2406718078129213,
-        "se_non_normal": 3.241144128982191,
-        "se_hac": 3.0234506842371562,
+        "observations": 25,
+        "sharpe": -0.014571297796082171,
+        "skewness": 0.04415131009523043,
+        "kurtosis": 3.53457659869247,
+        "se_iid_normal": 3.174902242031145,
+        "se_non_normal": 3.174966754300918,
+        "se_hac": 2.9762627695794763,
         "hac_lags": 2,
         "psr_benchmark_sharpe": 0.0,
-        "psr": 0.536847498381288
+        "psr": 0.49820607917815396
       },
       "capm": {
-        "observations": 24,
+        "observations": 25,
         "hac_lags": 2,
-        "alpha_annual": 0.45927604966222113,
-        "alpha_t": 1.669871235446752,
-        "alpha_p": 0.09494484253326804,
-        "r_squared": 0.9018211955701528,
-        "residual_vol_annual": 0.07934883010906005,
+        "alpha_annual": 0.46299730473171047,
+        "alpha_t": 1.7588458228986148,
+        "alpha_p": 0.07860369929756265,
+        "r_squared": 0.9028281893771468,
+        "residual_vol_annual": 0.07761527137438357,
         "loadings": {
           "spy": {
-            "coef": 0.8664778661287029,
-            "se": 0.05631045358814321,
-            "t": 15.387513523974693
+            "coef": 0.865942563254728,
+            "se": 0.05506484338659467,
+            "t": 15.725869901693727
           }
         }
       },
       "adjusted_beta": {
-        "blume": 0.9105401703062309,
-        "vasicek": 0.868150179208195,
-        "vasicek_weight_on_raw": 0.987475386806624
+        "blume": 0.9101815173806678,
+        "vasicek": 0.8675490015351718,
+        "vasicek_weight_on_raw": 0.9880167910155083
       },
       "fama_french": {
         "status": "needs 60 days with factor data; have 0 (factors through 2026-10-30)"
@@ -90,37 +90,37 @@
     },
     "no_overlay": {
       "sharpe": {
-        "observations": 24,
-        "sharpe": -1.0002590182287001,
-        "skewness": 0.08533818446860597,
-        "kurtosis": 3.387435346261002,
-        "se_iid_normal": 3.243585073211006,
-        "se_non_normal": 3.2528975586155355,
-        "se_hac": 2.9959670844615336,
+        "observations": 25,
+        "sharpe": -1.245413529089659,
+        "skewness": 0.12815174465027707,
+        "kurtosis": 3.4997209711301323,
+        "se_iid_normal": 3.17978318398736,
+        "se_non_normal": 3.1968916338796207,
+        "se_hac": 2.961084114100485,
         "hac_lags": 2,
         "psr_benchmark_sharpe": 0.0,
-        "psr": 0.3816982912709539
+        "psr": 0.35134223669310655
       },
       "capm": {
-        "observations": 24,
+        "observations": 25,
         "hac_lags": 2,
-        "alpha_annual": 0.15013929567339923,
-        "alpha_t": 0.8531766919857827,
-        "alpha_p": 0.393561326806798,
-        "r_squared": 0.9521173734199505,
-        "residual_vol_annual": 0.05689196429125345,
+        "alpha_annual": 0.17939951432566512,
+        "alpha_t": 1.0278410922526724,
+        "alpha_p": 0.30402458314285785,
+        "r_squared": 0.9507974777487004,
+        "residual_vol_annual": 0.05654685866400628,
         "loadings": {
           "spy": {
-            "coef": 0.9140559639813558,
-            "se": 0.05485408548739252,
-            "t": 16.6634072167959
+            "coef": 0.9098468789159132,
+            "se": 0.05345935914862452,
+            "t": 17.019412379905475
           }
         }
       },
       "adjusted_beta": {
-        "blume": 0.9424174958675083,
-        "vasicek": 0.9150780743241264,
-        "vasicek_weight_on_raw": 0.9881072568834347
+        "blume": 0.9395974088736618,
+        "vasicek": 0.9108658262350648,
+        "vasicek_weight_on_raw": 0.9886975924194432
       },
       "fama_french": {
         "status": "needs 60 days with factor data; have 0 (factors through 2026-10-30)"
@@ -128,33 +128,33 @@
     },
     "spy": {
       "sharpe": {
-        "observations": 24,
-        "sharpe": -1.6302199204183108,
-        "skewness": 0.5668465558699,
-        "kurtosis": 4.50404246521612,
-        "se_iid_normal": 3.2489024332230545,
-        "se_non_normal": 3.3478692733220825,
-        "se_hac": 2.8235068878529175,
+        "observations": 25,
+        "sharpe": -2.014463307762013,
+        "skewness": 0.6291074900267679,
+        "kurtosis": 4.631395512196824,
+        "se_iid_normal": 3.1876576429043304,
+        "se_non_normal": 3.3214580699811505,
+        "se_hac": 2.8320661323323084,
         "hac_lags": 2,
         "psr_benchmark_sharpe": 0.0,
-        "psr": 0.3167914580246898
+        "psr": 0.2761738241269269
       }
     },
     "overlay_gap": {
-      "observations": 24,
-      "mean_gap_annual": 0.3301907772105886,
-      "t": 1.7894421295540486,
-      "p": 0.07354363956065078,
+      "observations": 25,
+      "mean_gap_annual": 0.30725237752397805,
+      "t": 1.7253608376316538,
+      "p": 0.08446246434275968,
       "hac_lags": 2
     },
     "overlay_episodes": [
       {
         "risk_off_from": "2026-12-01",
         "risk_on_again": null,
-        "trading_days": 8,
-        "overlay_return": -0.0014372902679061772,
-        "base_return": -0.033740752797445595,
-        "gap": 0.03230346252953942
+        "trading_days": 9,
+        "overlay_return": -0.008841095669430366,
+        "base_return": -0.039972263143198794,
+        "gap": 0.03113116747376843
       }
     ]
   },
@@ -209,5 +209,5 @@
     },
     "output_dir": "tracking/results"
   },
-  "excess_return_vs_spy": 0.04814212399999995
+  "excess_return_vs_spy": 0.051362866000000174
 }
