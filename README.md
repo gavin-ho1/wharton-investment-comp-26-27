@@ -12,9 +12,9 @@ and portfolio values.
 
 > [!NOTE]
 > The chart updates after every trading day, starting from our purchase on November 6,
-> 2026. With only weeks of data, the Sharpe ratio and alpha are not statistically
-> significant, and they won't be until we have several years of returns. For now they
-> are only a comparison against the S&P 500.
+> 2026. With only weeks of data, statistics like the Sharpe ratio, alpha and the
+> probabilistic Sharpe ratio (PSR) are not reliable, and they won't be until we have
+> several years of returns. For now they are only a comparison against the S&P 500.
 
 ## About
 

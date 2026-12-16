@@ -28,7 +28,7 @@ from shared import significance as sig
 ROOT = Path(__file__).resolve().parents[1]
 KEYS = {'weights_file', 'returns_file', 'state_file', 'purchase_date', 'initial_value', 'cash_buffer',
         'retention', 'parking', 'benchmark', 'risk_free_annual', 'fee_bps', 'slippage_bps', 'initial_risk_off',
-        'max_stale_days', 'geometry', 'rebalance', 'statistics', 'output_dir'}
+        'max_stale_days', 'quote_fallback', 'geometry', 'rebalance', 'statistics', 'output_dir'}
 GEOMETRY_KEYS = {'window', 'reference_windows', 'enter_quantile', 'exit_quantile', 'eigenvalue_floor'}
 REBALANCE_KEYS = {'month_day', 'sector_config', 'asset_config', 'sector_lookback_years', 'dir'}
 STATISTICS_KEYS = {'hac_lags', 'psr_benchmark_sharpe', 'blume_raw_weight', 'vasicek_prior_mean', 'vasicek_prior_sd',
@@ -70,6 +70,36 @@ def fetch_closes(tickers, start, end):
     return raw.reindex(columns=list(tickers))
 
 
+def fetch_quote_closes(tickers, day):
+    """Official closes for `day` from Yahoo's quotes, which update at the close; the daily history can lag by hours."""
+    import yfinance as yf
+    out = {}
+    for t in tickers:
+        try:
+            info = yf.Ticker(t).info
+            stamp = pd.Timestamp(info['regularMarketTime'], unit='s', tz='UTC').tz_convert('America/New_York')
+            if stamp.date() == day:
+                out[t] = float(info['regularMarketPrice'])
+        except Exception as e:  # one failed quote leaves only that ticker missing
+            print(f'QUOTE {t} failed: {e!r}', flush=True)
+    return pd.Series(out, dtype=float)
+
+
+def fill_latest(closes, latest, fetch=fetch_quote_closes):
+    """Fill the latest day's missing closes from quotes. On its own date a quote equals the adjusted close,
+    since dividend adjustments only rescale earlier days. Tickers still missing follow the stale-price rule."""
+    day = pd.Timestamp(latest)
+    gaps = list(closes.columns) if day not in closes.index else list(closes.columns[closes.loc[day].isna()])
+    if not gaps:
+        return closes
+    quotes = fetch(gaps, day.date())
+    closes = closes.reindex(closes.index.union([day]))
+    closes.loc[day, quotes.index] = quotes
+    print(f'QUOTE fallback for {day.date()}: filled {len(quotes)} of {len(gaps)} missing closes; '
+          f'still missing {sorted(set(gaps) - set(quotes.index))}', flush=True)
+    return closes
+
+
 def append_returns(cfg, latest):
     path = ROOT / cfg['returns_file']
     ledger = pd.read_csv(path, index_col='date', parse_dates=['date'])
@@ -78,6 +108,8 @@ def append_returns(cfg, latest):
         print(f'LEDGER already through {last.date()}', flush=True)
         return
     closes = fetch_closes(ledger.columns, (last - pd.Timedelta(days=14)).date(), latest)
+    if cfg['quote_fallback']:
+        closes = fill_latest(closes, latest)
     closes = closes[closes[cfg['benchmark']].notna()]
     if last not in closes.index:
         raise ValueError(f'Yahoo has no {cfg["benchmark"]} bar for {last.date()}, the last ledger date')

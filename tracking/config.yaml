@@ -14,6 +14,7 @@ fee_bps: 5.0
 slippage_bps: 5.0
 initial_risk_off: false
 max_stale_days: 5
+quote_fallback: true  # fill the latest day's closes from Yahoo quotes when the daily history lags
 geometry:
   window: 60
   reference_windows: 252

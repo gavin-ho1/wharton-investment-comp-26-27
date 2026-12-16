@@ -5,7 +5,7 @@ import pandas as pd
 import pytest
 import yaml
 
-from tracking.track import ROOT, initial_state, is_month_change, load_config, run, sleeve_returns, step
+from tracking.track import ROOT, fill_latest, initial_state, is_month_change, load_config, run, sleeve_returns, step
 
 CONFIG = 'tracking/config.yaml'
 
@@ -70,3 +70,21 @@ def test_holding_without_prices_becomes_cash_after_max_stale_days(tmp_path):
     assert state['events'][0]['date'] == str(days[6].date())
     assert state['strategy']['cash'] == pytest.approx(start['cash'] + start['positions']['B'])
     assert state['strategy']['positions']['A'] == pytest.approx(start['positions']['A'] * 1.01 ** 7)
+
+
+def test_quotes_fill_the_latest_close_and_a_failed_quote_stays_missing():
+    days = pd.to_datetime(['2026-12-08', '2026-12-09', '2026-12-10'])
+    closes = pd.DataFrame({'SPY': [100., 101., np.nan], 'AAA': [10., 11., np.nan], 'BBB': [5., 5., np.nan]}, index=days)
+    asked = []
+
+    def quotes(tickers, day):
+        asked.append((sorted(tickers), day))
+        return pd.Series({'SPY': 99., 'AAA': 12.})  # BBB's quote failed
+
+    filled = fill_latest(closes, '2026-12-10', quotes)
+    assert asked == [(['AAA', 'BBB', 'SPY'], days[-1].date())]
+    assert filled.loc[days[-1], 'SPY'] == 99. and filled.loc[days[-1], 'AAA'] == 12.
+    assert np.isnan(filled.loc[days[-1], 'BBB'])
+    pd.testing.assert_frame_equal(filled.iloc[:2], closes.iloc[:2], check_freq=False)
+    missing_row = fill_latest(closes.iloc[:2], '2026-12-10', quotes)
+    assert list(missing_row.index) == list(days) and missing_row.loc[days[-1], 'SPY'] == 99.
