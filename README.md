@@ -1,5 +1,7 @@
 # 2026–2027 Wharton Investment Competition Codebase 
 
+**Looking for last year's Hotchkiss semifinalist codebase? That repo is available [here](https://github.com/gavin-ho1/wharton-investment-comp-25-26).**
+
 <a href="tracking/results/performance.svg?raw=true">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="tracking/results/performance-dark.svg">
@@ -11,10 +13,11 @@ Click the chart to open the interactive version, then hover over it to see each 
 and portfolio values.
 
 > [!NOTE]
-> The chart updates after every trading day, starting from our purchase on November 6,
+> The chart updates after every trading day starting from our purchase on November 6,
 > 2026. With only weeks of data, statistics like the Sharpe ratio, alpha and the
 > probabilistic Sharpe ratio (PSR) are not reliable, and they won't be until we have
 > several years of returns. For now they are only a comparison against the S&P 500.
+
 
 ## About
 
