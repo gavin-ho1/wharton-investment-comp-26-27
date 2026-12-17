@@ -2,7 +2,7 @@ name: Daily tracking
 
 on:
   schedule:
-    - cron: '17 11 * * 2-6'  # 6:17-7:17am New York, Tuesday to Saturday: the previous weekday's close
+    - cron: '0 5 * * 2-6'  # midnight EST (1am EDT), Tuesday to Saturday: the previous weekday's close
   workflow_dispatch:
 
 permissions:
