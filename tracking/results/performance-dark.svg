@@ -37,7 +37,7 @@ g[id^="fade-"] { opacity: 0; animation: fade 0.8s ease-out 1.2s forwards; }
     <path d="M 20.5 260.96844  L 639.7 260.96844  L 639.7 122.047798  L 20.5 122.047798  L 20.5 260.96844  z " style="fill: none" />
    </g>
    <g id="fade-risk-off-2026-12-01">
-    <path d="M 407.5 260.96844  L 639.7 260.96844  L 639.7 122.047798  L 407.5 122.047798  z " clip-path="url(#p2c8ddb8892)" style="fill: #2d1a1f" />
+    <path d="M 398.060976 260.96844  L 639.7 260.96844  L 639.7 122.047798  L 398.060976 122.047798  z " clip-path="url(#p2c8ddb8892)" style="fill: #2d1a1f" />
    </g>
    <g id="matplotlib.axis_1">
     <g id="xtick_1">
@@ -46,42 +46,42 @@ g[id^="fade-"] { opacity: 0; animation: fade 0.8s ease-out 1.2s forwards; }
        <path id="m59dc6d4b2e" d="M 0 0  L 0 3.5  " style="stroke: #f0f6fc; stroke-width: 0.8" />
       </defs>
       <g>
-       <use xlink:href="#m59dc6d4b2e" x="51.46" y="260.96844" style="fill: #f0f6fc; stroke: #f0f6fc; stroke-width: 0.8" />
+       <use xlink:href="#m59dc6d4b2e" x="50.704878" y="260.96844" style="fill: #f0f6fc; stroke: #f0f6fc; stroke-width: 0.8" />
       </g>
      </g>
     </g>
     <g id="xtick_2">
      <g id="line2d_2">
       <g>
-       <use xlink:href="#m59dc6d4b2e" x="159.82" y="260.96844" style="fill: #f0f6fc; stroke: #f0f6fc; stroke-width: 0.8" />
+       <use xlink:href="#m59dc6d4b2e" x="156.421951" y="260.96844" style="fill: #f0f6fc; stroke: #f0f6fc; stroke-width: 0.8" />
       </g>
      </g>
     </g>
     <g id="xtick_3">
      <g id="line2d_3">
       <g>
-       <use xlink:href="#m59dc6d4b2e" x="268.18" y="260.96844" style="fill: #f0f6fc; stroke: #f0f6fc; stroke-width: 0.8" />
+       <use xlink:href="#m59dc6d4b2e" x="262.139024" y="260.96844" style="fill: #f0f6fc; stroke: #f0f6fc; stroke-width: 0.8" />
       </g>
      </g>
     </g>
     <g id="xtick_4">
      <g id="line2d_4">
       <g>
-       <use xlink:href="#m59dc6d4b2e" x="407.5" y="260.96844" style="fill: #f0f6fc; stroke: #f0f6fc; stroke-width: 0.8" />
+       <use xlink:href="#m59dc6d4b2e" x="398.060976" y="260.96844" style="fill: #f0f6fc; stroke: #f0f6fc; stroke-width: 0.8" />
       </g>
      </g>
     </g>
     <g id="xtick_5">
      <g id="line2d_5">
       <g>
-       <use xlink:href="#m59dc6d4b2e" x="515.86" y="260.96844" style="fill: #f0f6fc; stroke: #f0f6fc; stroke-width: 0.8" />
+       <use xlink:href="#m59dc6d4b2e" x="503.778049" y="260.96844" style="fill: #f0f6fc; stroke: #f0f6fc; stroke-width: 0.8" />
       </g>
      </g>
     </g>
     <g id="xtick_6">
      <g id="line2d_6">
       <g>
-       <use xlink:href="#m59dc6d4b2e" x="624.22" y="260.96844" style="fill: #f0f6fc; stroke: #f0f6fc; stroke-width: 0.8" />
+       <use xlink:href="#m59dc6d4b2e" x="609.495122" y="260.96844" style="fill: #f0f6fc; stroke: #f0f6fc; stroke-width: 0.8" />
       </g>
      </g>
     </g>
@@ -161,10 +161,10 @@ g[id^="fade-"] { opacity: 0; animation: fade 0.8s ease-out 1.2s forwards; }
     </g>
    </g>
    <g id="draw-spy">
-    <path d="M 20.5 181.585216  L 66.94 158.103494  L 82.42 161.841697  L 97.9 148.494901  L 113.38 152.125119  L 128.86 155.836306  L 175.3 175.296396  L 190.78 185.431322  L 206.26 188.454239  L 221.74 207.792918  L 237.22 242.961469  L 283.66 199.129008  L 299.14 203.865762  L 314.62 206.672792  L 345.58 190.991348  L 392.02 184.783578  L 407.5 176.510999  L 422.98 176.767411  L 438.46 176.335554  L 453.94 191.31522  L 500.38 200.680909  L 515.86 196.335486  L 531.34 195.809153  L 546.82 224.486504  L 562.3 222.070888  L 608.74 232.678115  L 624.22 244.634864  L 639.7 234.405461  " clip-path="url(#p2c8ddb8892)" style="fill: none; stroke: #9198a1; stroke-width: 1.6; stroke-linecap: square" />
+    <path d="M 20.5 181.585216  L 65.807317 158.103494  L 80.909756 161.841697  L 96.012195 148.494901  L 111.114634 152.125119  L 126.217073 155.836306  L 171.52439 175.296396  L 186.626829 185.431322  L 201.729268 188.454239  L 216.831707 207.792918  L 231.934146 242.961469  L 277.241463 199.129008  L 292.343902 203.865762  L 307.446341 206.672792  L 337.65122 190.991348  L 382.958537 184.783578  L 398.060976 176.510999  L 413.163415 176.767411  L 428.265854 176.335554  L 443.368293 191.31522  L 488.67561 200.680909  L 503.778049 196.335486  L 518.880488 195.809153  L 533.982927 224.486504  L 549.085366 222.070888  L 594.392683 232.678115  L 609.495122 244.634864  L 624.597561 234.405461  L 639.7 203.379954  " clip-path="url(#p2c8ddb8892)" style="fill: none; stroke: #9198a1; stroke-width: 1.6; stroke-linecap: square" />
    </g>
    <g id="draw-strategy">
-    <path d="M 20.5 182.557661  L 66.94 155.436314  L 82.42 158.293208  L 97.9 141.574795  L 113.38 148.276012  L 128.86 152.145011  L 175.3 171.066679  L 190.78 180.608886  L 206.26 180.688171  L 221.74 201.747891  L 237.22 235.429788  L 283.66 201.370433  L 299.14 203.093409  L 314.62 200.071641  L 345.58 185.009085  L 392.02 181.114433  L 407.5 172.861178  L 422.98 167.253011  L 438.46 158.711054  L 453.94 156.527333  L 500.38 161.395275  L 515.86 162.835593  L 531.34 153.906709  L 546.82 177.997141  L 562.3 174.299926  L 608.74 181.711241  L 624.22 182.453091  L 639.7 181.863765  " clip-path="url(#p2c8ddb8892)" style="fill: none; stroke: #4493f8; stroke-width: 1.6; stroke-linecap: square" />
+    <path d="M 20.5 182.557661  L 65.807317 155.436314  L 80.909756 158.293208  L 96.012195 141.574795  L 111.114634 148.276012  L 126.217073 152.145011  L 171.52439 171.066679  L 186.626829 180.608886  L 201.729268 180.688171  L 216.831707 201.747891  L 231.934146 235.429788  L 277.241463 201.370433  L 292.343902 203.093409  L 307.446341 200.071641  L 337.65122 185.009085  L 382.958537 181.114433  L 398.060976 172.861178  L 413.163415 167.253011  L 428.265854 158.711054  L 443.368293 156.527333  L 488.67561 161.395275  L 503.778049 162.835593  L 518.880488 153.906709  L 533.982927 177.997141  L 549.085366 174.299926  L 594.392683 181.711241  L 609.495122 182.453091  L 624.597561 181.863765  L 639.7 170.337272  " clip-path="url(#p2c8ddb8892)" style="fill: none; stroke: #4493f8; stroke-width: 1.6; stroke-linecap: square" />
    </g>
    <g id="patch_3">
     <path d="M 20.5 260.96844  L 639.7 260.96844  " style="fill: none; stroke: #3d444d; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square" />
@@ -173,10 +173,10 @@ g[id^="fade-"] { opacity: 0; animation: fade 0.8s ease-out 1.2s forwards; }
     <text style="font-weight: 700; font-size: 13.090909px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #f0f6fc" x="20.5" y="112.747372" transform="rotate(-0 20.5 112.747372)">Equity Curve</text>
    </g>
    <g id="text_10">
-    <text style="font-size: 13.090909px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #9198a1" x="20.5" y="52.856463" transform="rotate(-0 20.5 52.856463)">Our strategy and the S&amp;P 500 since purchase on November 6, 2026 (27 trading days)</text>
+    <text style="font-size: 13.090909px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #9198a1" x="20.5" y="52.856463" transform="rotate(-0 20.5 52.856463)">Our strategy and the S&amp;P 500 since purchase on November 6, 2026 (28 trading days)</text>
    </g>
    <g id="text_11">
-    <text style="font-weight: 700; font-size: 16.363636px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #f0f6fc" x="20.5" y="29.913175" transform="rotate(-0 20.5 29.913175)">Live performance, updated December 16, 2026</text>
+    <text style="font-weight: 700; font-size: 16.363636px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #f0f6fc" x="20.5" y="29.913175" transform="rotate(-0 20.5 29.913175)">Live performance, updated December 17, 2026</text>
    </g>
    <g id="legend_1">
     <g id="line2d_23">
@@ -204,67 +204,67 @@ g[id^="fade-"] { opacity: 0; animation: fade 0.8s ease-out 1.2s forwards; }
     <path d="M 20.5 383.527318  L 639.7 383.527318  L 639.7 306.349183  L 20.5 306.349183  L 20.5 383.527318  z " style="fill: none" />
    </g>
    <g id="fade-risk-off-2026-12-01">
-    <path d="M 407.5 383.527318  L 639.7 383.527318  L 639.7 306.349183  L 407.5 306.349183  z " clip-path="url(#p1f0262ccd1)" style="fill: #2d1a1f" />
+    <path d="M 398.060976 383.527318  L 639.7 383.527318  L 639.7 306.349183  L 398.060976 306.349183  z " clip-path="url(#p1f0262ccd1)" style="fill: #2d1a1f" />
    </g>
    <g id="matplotlib.axis_3">
     <g id="xtick_7">
      <g id="line2d_25">
       <g>
-       <use xlink:href="#m59dc6d4b2e" x="51.46" y="383.527318" style="fill: #f0f6fc; stroke: #f0f6fc; stroke-width: 0.8" />
+       <use xlink:href="#m59dc6d4b2e" x="50.704878" y="383.527318" style="fill: #f0f6fc; stroke: #f0f6fc; stroke-width: 0.8" />
       </g>
      </g>
      <g id="text_15">
-      <text style="font-size: 10.636364px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: middle; fill: #f0f6fc" x="51.46" y="398.270881" transform="rotate(-0 51.46 398.270881)">Nov 8</text>
+      <text style="font-size: 10.636364px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: middle; fill: #f0f6fc" x="50.704878" y="398.270881" transform="rotate(-0 50.704878 398.270881)">Nov 8</text>
      </g>
     </g>
     <g id="xtick_8">
      <g id="line2d_26">
       <g>
-       <use xlink:href="#m59dc6d4b2e" x="159.82" y="383.527318" style="fill: #f0f6fc; stroke: #f0f6fc; stroke-width: 0.8" />
+       <use xlink:href="#m59dc6d4b2e" x="156.421951" y="383.527318" style="fill: #f0f6fc; stroke: #f0f6fc; stroke-width: 0.8" />
       </g>
      </g>
      <g id="text_16">
-      <text style="font-size: 10.636364px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: middle; fill: #f0f6fc" x="159.82" y="398.270881" transform="rotate(-0 159.82 398.270881)">Nov 15</text>
+      <text style="font-size: 10.636364px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: middle; fill: #f0f6fc" x="156.421951" y="398.270881" transform="rotate(-0 156.421951 398.270881)">Nov 15</text>
      </g>
     </g>
     <g id="xtick_9">
      <g id="line2d_27">
       <g>
-       <use xlink:href="#m59dc6d4b2e" x="268.18" y="383.527318" style="fill: #f0f6fc; stroke: #f0f6fc; stroke-width: 0.8" />
+       <use xlink:href="#m59dc6d4b2e" x="262.139024" y="383.527318" style="fill: #f0f6fc; stroke: #f0f6fc; stroke-width: 0.8" />
       </g>
      </g>
      <g id="text_17">
-      <text style="font-size: 10.636364px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: middle; fill: #f0f6fc" x="268.18" y="398.270881" transform="rotate(-0 268.18 398.270881)">Nov 22</text>
+      <text style="font-size: 10.636364px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: middle; fill: #f0f6fc" x="262.139024" y="398.270881" transform="rotate(-0 262.139024 398.270881)">Nov 22</text>
      </g>
     </g>
     <g id="xtick_10">
      <g id="line2d_28">
       <g>
-       <use xlink:href="#m59dc6d4b2e" x="407.5" y="383.527318" style="fill: #f0f6fc; stroke: #f0f6fc; stroke-width: 0.8" />
+       <use xlink:href="#m59dc6d4b2e" x="398.060976" y="383.527318" style="fill: #f0f6fc; stroke: #f0f6fc; stroke-width: 0.8" />
       </g>
      </g>
      <g id="text_18">
-      <text style="font-size: 10.636364px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: middle; fill: #f0f6fc" x="407.5" y="398.270881" transform="rotate(-0 407.5 398.270881)">Dec 1</text>
+      <text style="font-size: 10.636364px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: middle; fill: #f0f6fc" x="398.060976" y="398.270881" transform="rotate(-0 398.060976 398.270881)">Dec 1</text>
      </g>
     </g>
     <g id="xtick_11">
      <g id="line2d_29">
       <g>
-       <use xlink:href="#m59dc6d4b2e" x="515.86" y="383.527318" style="fill: #f0f6fc; stroke: #f0f6fc; stroke-width: 0.8" />
+       <use xlink:href="#m59dc6d4b2e" x="503.778049" y="383.527318" style="fill: #f0f6fc; stroke: #f0f6fc; stroke-width: 0.8" />
       </g>
      </g>
      <g id="text_19">
-      <text style="font-size: 10.636364px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: middle; fill: #f0f6fc" x="515.86" y="398.270881" transform="rotate(-0 515.86 398.270881)">Dec 8</text>
+      <text style="font-size: 10.636364px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: middle; fill: #f0f6fc" x="503.778049" y="398.270881" transform="rotate(-0 503.778049 398.270881)">Dec 8</text>
      </g>
     </g>
     <g id="xtick_12">
      <g id="line2d_30">
       <g>
-       <use xlink:href="#m59dc6d4b2e" x="624.22" y="383.527318" style="fill: #f0f6fc; stroke: #f0f6fc; stroke-width: 0.8" />
+       <use xlink:href="#m59dc6d4b2e" x="609.495122" y="383.527318" style="fill: #f0f6fc; stroke: #f0f6fc; stroke-width: 0.8" />
       </g>
      </g>
      <g id="text_20">
-      <text style="font-size: 10.636364px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: middle; fill: #f0f6fc" x="624.22" y="398.270881" transform="rotate(-0 624.22 398.270881)">Dec 15</text>
+      <text style="font-size: 10.636364px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: middle; fill: #f0f6fc" x="609.495122" y="398.270881" transform="rotate(-0 609.495122 398.270881)">Dec 15</text>
      </g>
     </g>
    </g>
@@ -298,10 +298,10 @@ g[id^="fade-"] { opacity: 0; animation: fade 0.8s ease-out 1.2s forwards; }
     </g>
    </g>
    <g id="draw-dd-spy">
-    <path d="M 20.5 306.349183  L 66.94 306.349183  L 82.42 309.189462  L 97.9 306.349183  L 113.38 309.081569  L 128.86 311.874897  L 175.3 326.522077  L 190.78 334.150412  L 206.26 336.425695  L 221.74 350.981492  L 237.22 377.452083  L 283.66 344.460358  L 299.14 348.025608  L 314.62 350.138397  L 345.58 338.335321  L 392.02 333.662869  L 407.5 327.436282  L 422.98 327.629278  L 438.46 327.304229  L 453.94 338.579092  L 500.38 345.62844  L 515.86 342.357736  L 531.34 341.961576  L 546.82 363.546385  L 562.3 361.728205  L 608.74 369.71203  L 624.22 378.71161  L 639.7 371.012165  " clip-path="url(#p1f0262ccd1)" style="fill: none; stroke: #9198a1; stroke-width: 1.6; stroke-linecap: square" />
+    <path d="M 20.5 306.349183  L 65.807317 306.349183  L 80.909756 309.189462  L 96.012195 306.349183  L 111.114634 309.081569  L 126.217073 311.874897  L 171.52439 326.522077  L 186.626829 334.150412  L 201.729268 336.425695  L 216.831707 350.981492  L 231.934146 377.452083  L 277.241463 344.460358  L 292.343902 348.025608  L 307.446341 350.138397  L 337.65122 338.335321  L 382.958537 333.662869  L 398.060976 327.436282  L 413.163415 327.629278  L 428.265854 327.304229  L 443.368293 338.579092  L 488.67561 345.62844  L 503.778049 342.357736  L 518.880488 341.961576  L 533.982927 363.546385  L 549.085366 361.728205  L 594.392683 369.71203  L 609.495122 378.71161  L 624.597561 371.012165  L 639.7 347.659951  " clip-path="url(#p1f0262ccd1)" style="fill: none; stroke: #9198a1; stroke-width: 1.6; stroke-linecap: square" />
    </g>
    <g id="draw-dd-strategy">
-    <path d="M 20.5 306.349183  L 66.94 306.349183  L 82.42 308.51416  L 97.9 306.349183  L 113.38 311.359229  L 128.86 314.251818  L 175.3 328.398268  L 190.78 335.53233  L 206.26 335.591606  L 221.74 351.336532  L 237.22 376.518206  L 283.66 351.054332  L 299.14 352.342485  L 314.62 350.083314  L 345.58 338.82206  L 392.02 335.910293  L 407.5 329.739893  L 422.98 325.547047  L 438.46 319.160803  L 453.94 317.528184  L 500.38 321.167614  L 515.86 322.244442  L 531.34 315.56892  L 546.82 333.579705  L 562.3 330.815547  L 608.74 336.356486  L 624.22 336.911117  L 639.7 336.470518  " clip-path="url(#p1f0262ccd1)" style="fill: none; stroke: #4493f8; stroke-width: 1.6; stroke-linecap: square" />
+    <path d="M 20.5 306.349183  L 65.807317 306.349183  L 80.909756 308.51416  L 96.012195 306.349183  L 111.114634 311.359229  L 126.217073 314.251818  L 171.52439 328.398268  L 186.626829 335.53233  L 201.729268 335.591606  L 216.831707 351.336532  L 231.934146 376.518206  L 277.241463 351.054332  L 292.343902 352.342485  L 307.446341 350.083314  L 337.65122 338.82206  L 382.958537 335.910293  L 398.060976 329.739893  L 413.163415 325.547047  L 428.265854 319.160803  L 443.368293 317.528184  L 488.67561 321.167614  L 503.778049 322.244442  L 518.880488 315.56892  L 533.982927 333.579705  L 549.085366 330.815547  L 594.392683 336.356486  L 609.495122 336.911117  L 624.597561 336.470518  L 639.7 327.852939  " clip-path="url(#p1f0262ccd1)" style="fill: none; stroke: #4493f8; stroke-width: 1.6; stroke-linecap: square" />
    </g>
    <g id="line2d_37">
     <path d="M 20.5 306.349183  L 639.7 306.349183  " clip-path="url(#p1f0262ccd1)" style="fill: none; stroke: #9198a1; stroke-width: 0.7; stroke-linecap: square" />
@@ -348,31 +348,31 @@ g[id^="fade-"] { opacity: 0; animation: fade 0.8s ease-out 1.2s forwards; }
     <text style="font-size: 11.454545px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #f0f6fc" x="20.5" y="471.129281" transform="rotate(-0 20.5 471.129281)">Our strategy</text>
    </g>
    <g id="fade-stat-0.5-1">
-    <text style="font-size: 11.454545px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: end; fill: #f0f6fc" x="216.46" y="471.129281" transform="rotate(-0 216.46 471.129281)">−0.0%</text>
+    <text style="font-size: 11.454545px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: end; fill: #f0f6fc" x="216.46" y="471.129281" transform="rotate(-0 216.46 471.129281)">+1.1%</text>
    </g>
    <g id="fade-stat-0.5-2">
-    <text style="font-size: 11.454545px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: end; fill: #f0f6fc" x="307.908" y="471.129281" transform="rotate(-0 307.908 471.129281)">−0.03</text>
+    <text style="font-size: 11.454545px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: end; fill: #f0f6fc" x="307.908" y="471.129281" transform="rotate(-0 307.908 471.129281)">0.41</text>
    </g>
    <g id="fade-stat-0.5-3">
-    <text style="font-size: 11.454545px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: end; fill: #f0f6fc" x="399.356" y="471.129281" transform="rotate(-0 399.356 471.129281)">0.83</text>
+    <text style="font-size: 11.454545px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: end; fill: #f0f6fc" x="399.356" y="471.129281" transform="rotate(-0 399.356 471.129281)">0.76</text>
    </g>
    <g id="fade-stat-0.5-4">
-    <text style="font-size: 11.454545px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: end; fill: #f0f6fc" x="490.804" y="471.129281" transform="rotate(-0 490.804 471.129281)">+4.5%</text>
+    <text style="font-size: 11.454545px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: end; fill: #f0f6fc" x="490.804" y="471.129281" transform="rotate(-0 490.804 471.129281)">+2.8%</text>
    </g>
    <g id="fade-stat-0.5-5">
     <text style="font-size: 11.454545px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: end; fill: #f0f6fc" x="582.252" y="471.129281" transform="rotate(-0 582.252 471.129281)">−9.1%</text>
    </g>
    <g id="fade-stat-0.5-6">
-    <text style="font-size: 11.454545px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: end; fill: #f0f6fc" x="673.7" y="471.199641" transform="rotate(-0 673.7 471.199641)">$299,916</text>
+    <text style="font-size: 11.454545px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: end; fill: #f0f6fc" x="673.7" y="471.199641" transform="rotate(-0 673.7 471.199641)">$303,401</text>
    </g>
    <g id="fade-stat-0.16-0">
     <text style="font-size: 11.454545px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #f0f6fc" x="20.5" y="488.354244" transform="rotate(-0 20.5 488.354244)">S&amp;P 500</text>
    </g>
    <g id="fade-stat-0.16-1">
-    <text style="font-size: 11.454545px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: end; fill: #f0f6fc" x="216.46" y="488.354244" transform="rotate(-0 216.46 488.354244)">−5.3%</text>
+    <text style="font-size: 11.454545px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: end; fill: #f0f6fc" x="216.46" y="488.354244" transform="rotate(-0 216.46 488.354244)">−2.2%</text>
    </g>
    <g id="fade-stat-0.16-2">
-    <text style="font-size: 11.454545px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: end; fill: #f0f6fc" x="307.908" y="488.354244" transform="rotate(-0 307.908 488.354244)">−1.97</text>
+    <text style="font-size: 11.454545px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: end; fill: #f0f6fc" x="307.908" y="488.354244" transform="rotate(-0 307.908 488.354244)">−0.73</text>
    </g>
    <g id="fade-stat-0.16-3">
     <text style="font-size: 11.454545px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: end; fill: #f0f6fc" x="399.356" y="488.354244" transform="rotate(-0 399.356 488.354244)">—</text>
@@ -384,10 +384,10 @@ g[id^="fade-"] { opacity: 0; animation: fade 0.8s ease-out 1.2s forwards; }
     <text style="font-size: 11.454545px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: end; fill: #f0f6fc" x="582.252" y="488.354244" transform="rotate(-0 582.252 488.354244)">−9.4%</text>
    </g>
    <g id="fade-stat-0.16-6">
-    <text style="font-size: 11.454545px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: end; fill: #f0f6fc" x="673.7" y="488.424605" transform="rotate(-0 673.7 488.424605)">$284,031</text>
+    <text style="font-size: 11.454545px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: end; fill: #f0f6fc" x="673.7" y="488.424605" transform="rotate(-0 673.7 488.424605)">$293,411</text>
    </g>
   </g>
-  <g class="hover-day"><rect x="20.500" y="122.048" width="23.220" height="261.480" fill="#000" fill-opacity="0" pointer-events="all" /><g id="hover-line-0">
+  <g class="hover-day"><rect x="20.500" y="122.048" width="22.654" height="261.480" fill="#000" fill-opacity="0" pointer-events="all" /><g id="hover-line-0">
    <path d="M 20.5 383.527318  L 20.5 122.047798  " style="fill: none; stroke: #9198a1; stroke-width: 0.8; stroke-linecap: square" />
   </g>
   <g id="hover-tip-0">
@@ -416,625 +416,648 @@ g[id^="fade-"] { opacity: 0; animation: fade 0.8s ease-out 1.2s forwards; }
     <use xlink:href="#m9ab874835d" x="20.5" y="181.585216" style="fill: #9198a1; stroke: #0d1117" />
    </g>
   </g>
-  </g><g class="hover-day"><rect x="43.720" y="122.048" width="30.960" height="261.480" fill="#000" fill-opacity="0" pointer-events="all" /><g id="hover-line-1">
-   <path d="M 66.94 383.527318  L 66.94 122.047798  " style="fill: none; stroke: #9198a1; stroke-width: 0.8; stroke-linecap: square" />
+  </g><g class="hover-day"><rect x="43.154" y="122.048" width="30.205" height="261.480" fill="#000" fill-opacity="0" pointer-events="all" /><g id="hover-line-1">
+   <path d="M 65.807317 383.527318  L 65.807317 122.047798  " style="fill: none; stroke: #9198a1; stroke-width: 0.8; stroke-linecap: square" />
   </g>
   <g id="hover-tip-1">
    <g id="patch_8">
-    <path d="M 72.7 176.189945  L 206.684432 176.189945  Q 214.538977 176.189945 214.538977 168.335399  L 214.538977 126.871798  Q 214.538977 119.017253 206.684432 119.017253  L 72.7 119.017253  Q 64.845455 119.017253 64.845455 126.871798  L 64.845455 168.335399  Q 64.845455 176.189945 72.7 176.189945  z " style="fill: #0d1117; stroke: #3d444d; stroke-width: 0.8; stroke-linejoin: miter" />
+    <path d="M 71.567317 176.189945  L 205.551749 176.189945  Q 213.406294 176.189945 213.406294 168.335399  L 213.406294 126.871798  Q 213.406294 119.017253 205.551749 119.017253  L 71.567317 119.017253  Q 63.712772 119.017253 63.712772 126.871798  L 63.712772 168.335399  Q 63.712772 176.189945 71.567317 176.189945  z " style="fill: #0d1117; stroke: #3d444d; stroke-width: 0.8; stroke-linejoin: miter" />
    </g>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(72.7 136.582114)">Nov 9, 2026</text>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(72.7 150.219224)">Our strategy  +2.6%  $307,906</text>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(72.7 164.43085)">S&amp;P 500  +2.4%  $307,099</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(71.567317 136.582114)">Nov 9, 2026</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(71.567317 150.219224)">Our strategy  +2.6%  $307,906</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(71.567317 164.43085)">S&amp;P 500  +2.4%  $307,099</text>
   </g>
   <g id="hover-dot-strategy-1">
-   <path d="M 66.94 155.436314  " style="fill: none; stroke: #4493f8; stroke-width: 1.5; stroke-linecap: square" />
+   <path d="M 65.807317 155.436314  " style="fill: none; stroke: #4493f8; stroke-width: 1.5; stroke-linecap: square" />
    <g>
-    <use xlink:href="#mc7ec57b3f5" x="66.94" y="155.436314" style="fill: #4493f8; stroke: #0d1117" />
+    <use xlink:href="#mc7ec57b3f5" x="65.807317" y="155.436314" style="fill: #4493f8; stroke: #0d1117" />
    </g>
   </g>
   <g id="hover-dot-spy-1">
-   <path d="M 66.94 158.103494  " style="fill: none; stroke: #9198a1; stroke-width: 1.5; stroke-linecap: square" />
+   <path d="M 65.807317 158.103494  " style="fill: none; stroke: #9198a1; stroke-width: 1.5; stroke-linecap: square" />
    <g>
-    <use xlink:href="#m9ab874835d" x="66.94" y="158.103494" style="fill: #9198a1; stroke: #0d1117" />
+    <use xlink:href="#m9ab874835d" x="65.807317" y="158.103494" style="fill: #9198a1; stroke: #0d1117" />
    </g>
   </g>
-  </g><g class="hover-day"><rect x="74.680" y="122.048" width="15.480" height="261.480" fill="#000" fill-opacity="0" pointer-events="all" /><g id="hover-line-2">
-   <path d="M 82.42 383.527318  L 82.42 122.047798  " style="fill: none; stroke: #9198a1; stroke-width: 0.8; stroke-linecap: square" />
+  </g><g class="hover-day"><rect x="73.359" y="122.048" width="15.102" height="261.480" fill="#000" fill-opacity="0" pointer-events="all" /><g id="hover-line-2">
+   <path d="M 80.909756 383.527318  L 80.909756 122.047798  " style="fill: none; stroke: #9198a1; stroke-width: 0.8; stroke-linecap: square" />
   </g>
   <g id="hover-tip-2">
    <g id="patch_9">
-    <path d="M 88.18 176.189945  L 222.164432 176.189945  Q 230.018977 176.189945 230.018977 168.335399  L 230.018977 126.871798  Q 230.018977 119.017253 222.164432 119.017253  L 88.18 119.017253  Q 80.325455 119.017253 80.325455 126.871798  L 80.325455 168.335399  Q 80.325455 176.189945 88.18 176.189945  z " style="fill: #0d1117; stroke: #3d444d; stroke-width: 0.8; stroke-linejoin: miter" />
+    <path d="M 86.669756 176.189945  L 220.654188 176.189945  Q 228.508733 176.189945 228.508733 168.335399  L 228.508733 126.871798  Q 228.508733 119.017253 220.654188 119.017253  L 86.669756 119.017253  Q 78.815211 119.017253 78.815211 126.871798  L 78.815211 168.335399  Q 78.815211 176.189945 86.669756 176.189945  z " style="fill: #0d1117; stroke: #3d444d; stroke-width: 0.8; stroke-linejoin: miter" />
    </g>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(88.18 136.582114)">Nov 10, 2026</text>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(88.18 150.219224)">Our strategy  +2.3%  $307,042</text>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(88.18 164.43085)">S&amp;P 500  +2.0%  $305,969</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(86.669756 136.582114)">Nov 10, 2026</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(86.669756 150.219224)">Our strategy  +2.3%  $307,042</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(86.669756 164.43085)">S&amp;P 500  +2.0%  $305,969</text>
   </g>
   <g id="hover-dot-strategy-2">
-   <path d="M 82.42 158.293208  " style="fill: none; stroke: #4493f8; stroke-width: 1.5; stroke-linecap: square" />
+   <path d="M 80.909756 158.293208  " style="fill: none; stroke: #4493f8; stroke-width: 1.5; stroke-linecap: square" />
    <g>
-    <use xlink:href="#mc7ec57b3f5" x="82.42" y="158.293208" style="fill: #4493f8; stroke: #0d1117" />
+    <use xlink:href="#mc7ec57b3f5" x="80.909756" y="158.293208" style="fill: #4493f8; stroke: #0d1117" />
    </g>
   </g>
   <g id="hover-dot-spy-2">
-   <path d="M 82.42 161.841697  " style="fill: none; stroke: #9198a1; stroke-width: 1.5; stroke-linecap: square" />
+   <path d="M 80.909756 161.841697  " style="fill: none; stroke: #9198a1; stroke-width: 1.5; stroke-linecap: square" />
    <g>
-    <use xlink:href="#m9ab874835d" x="82.42" y="161.841697" style="fill: #9198a1; stroke: #0d1117" />
+    <use xlink:href="#m9ab874835d" x="80.909756" y="161.841697" style="fill: #9198a1; stroke: #0d1117" />
    </g>
   </g>
-  </g><g class="hover-day"><rect x="90.160" y="122.048" width="15.480" height="261.480" fill="#000" fill-opacity="0" pointer-events="all" /><g id="hover-line-3">
-   <path d="M 97.9 383.527318  L 97.9 122.047798  " style="fill: none; stroke: #9198a1; stroke-width: 0.8; stroke-linecap: square" />
+  </g><g class="hover-day"><rect x="88.461" y="122.048" width="15.102" height="261.480" fill="#000" fill-opacity="0" pointer-events="all" /><g id="hover-line-3">
+   <path d="M 96.012195 383.527318  L 96.012195 122.047798  " style="fill: none; stroke: #9198a1; stroke-width: 0.8; stroke-linecap: square" />
   </g>
   <g id="hover-tip-3">
    <g id="patch_10">
-    <path d="M 103.66 176.189945  L 237.644432 176.189945  Q 245.498977 176.189945 245.498977 168.335399  L 245.498977 126.871798  Q 245.498977 119.017253 237.644432 119.017253  L 103.66 119.017253  Q 95.805455 119.017253 95.805455 126.871798  L 95.805455 168.335399  Q 95.805455 176.189945 103.66 176.189945  z " style="fill: #0d1117; stroke: #3d444d; stroke-width: 0.8; stroke-linejoin: miter" />
+    <path d="M 101.772195 176.189945  L 235.756627 176.189945  Q 243.611172 176.189945 243.611172 168.335399  L 243.611172 126.871798  Q 243.611172 119.017253 235.756627 119.017253  L 101.772195 119.017253  Q 93.91765 119.017253 93.91765 126.871798  L 93.91765 168.335399  Q 93.91765 176.189945 101.772195 176.189945  z " style="fill: #0d1117; stroke: #3d444d; stroke-width: 0.8; stroke-linejoin: miter" />
    </g>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(103.66 136.582114)">Nov 11, 2026</text>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(103.66 150.219224)">Our strategy  +4.0%  $312,096</text>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(103.66 164.43085)">S&amp;P 500  +3.3%  $310,004</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(101.772195 136.582114)">Nov 11, 2026</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(101.772195 150.219224)">Our strategy  +4.0%  $312,096</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(101.772195 164.43085)">S&amp;P 500  +3.3%  $310,004</text>
   </g>
   <g id="hover-dot-strategy-3">
-   <path d="M 97.9 141.574795  " style="fill: none; stroke: #4493f8; stroke-width: 1.5; stroke-linecap: square" />
+   <path d="M 96.012195 141.574795  " style="fill: none; stroke: #4493f8; stroke-width: 1.5; stroke-linecap: square" />
    <g>
-    <use xlink:href="#mc7ec57b3f5" x="97.9" y="141.574795" style="fill: #4493f8; stroke: #0d1117" />
+    <use xlink:href="#mc7ec57b3f5" x="96.012195" y="141.574795" style="fill: #4493f8; stroke: #0d1117" />
    </g>
   </g>
   <g id="hover-dot-spy-3">
-   <path d="M 97.9 148.494901  " style="fill: none; stroke: #9198a1; stroke-width: 1.5; stroke-linecap: square" />
+   <path d="M 96.012195 148.494901  " style="fill: none; stroke: #9198a1; stroke-width: 1.5; stroke-linecap: square" />
    <g>
-    <use xlink:href="#m9ab874835d" x="97.9" y="148.494901" style="fill: #9198a1; stroke: #0d1117" />
+    <use xlink:href="#m9ab874835d" x="96.012195" y="148.494901" style="fill: #9198a1; stroke: #0d1117" />
    </g>
   </g>
-  </g><g class="hover-day"><rect x="105.640" y="122.048" width="15.480" height="261.480" fill="#000" fill-opacity="0" pointer-events="all" /><g id="hover-line-4">
-   <path d="M 113.38 383.527318  L 113.38 122.047798  " style="fill: none; stroke: #9198a1; stroke-width: 0.8; stroke-linecap: square" />
+  </g><g class="hover-day"><rect x="103.563" y="122.048" width="15.102" height="261.480" fill="#000" fill-opacity="0" pointer-events="all" /><g id="hover-line-4">
+   <path d="M 111.114634 383.527318  L 111.114634 122.047798  " style="fill: none; stroke: #9198a1; stroke-width: 0.8; stroke-linecap: square" />
   </g>
   <g id="hover-tip-4">
    <g id="patch_11">
-    <path d="M 119.14 176.189945  L 253.124432 176.189945  Q 260.978977 176.189945 260.978977 168.335399  L 260.978977 126.871798  Q 260.978977 119.017253 253.124432 119.017253  L 119.14 119.017253  Q 111.285455 119.017253 111.285455 126.871798  L 111.285455 168.335399  Q 111.285455 176.189945 119.14 176.189945  z " style="fill: #0d1117; stroke: #3d444d; stroke-width: 0.8; stroke-linejoin: miter" />
+    <path d="M 116.874634 176.189945  L 250.859066 176.189945  Q 258.713611 176.189945 258.713611 168.335399  L 258.713611 126.871798  Q 258.713611 119.017253 250.859066 119.017253  L 116.874634 119.017253  Q 109.020089 119.017253 109.020089 126.871798  L 109.020089 168.335399  Q 109.020089 176.189945 116.874634 176.189945  z " style="fill: #0d1117; stroke: #3d444d; stroke-width: 0.8; stroke-linejoin: miter" />
    </g>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(119.14 136.582114)">Nov 12, 2026</text>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(119.14 150.219224)">Our strategy  +3.4%  $310,070</text>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(119.14 164.43085)">S&amp;P 500  +3.0%  $308,907</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(116.874634 136.582114)">Nov 12, 2026</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(116.874634 150.219224)">Our strategy  +3.4%  $310,070</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(116.874634 164.43085)">S&amp;P 500  +3.0%  $308,907</text>
   </g>
   <g id="hover-dot-strategy-4">
-   <path d="M 113.38 148.276012  " style="fill: none; stroke: #4493f8; stroke-width: 1.5; stroke-linecap: square" />
+   <path d="M 111.114634 148.276012  " style="fill: none; stroke: #4493f8; stroke-width: 1.5; stroke-linecap: square" />
    <g>
-    <use xlink:href="#mc7ec57b3f5" x="113.38" y="148.276012" style="fill: #4493f8; stroke: #0d1117" />
+    <use xlink:href="#mc7ec57b3f5" x="111.114634" y="148.276012" style="fill: #4493f8; stroke: #0d1117" />
    </g>
   </g>
   <g id="hover-dot-spy-4">
-   <path d="M 113.38 152.125119  " style="fill: none; stroke: #9198a1; stroke-width: 1.5; stroke-linecap: square" />
+   <path d="M 111.114634 152.125119  " style="fill: none; stroke: #9198a1; stroke-width: 1.5; stroke-linecap: square" />
    <g>
-    <use xlink:href="#m9ab874835d" x="113.38" y="152.125119" style="fill: #9198a1; stroke: #0d1117" />
+    <use xlink:href="#m9ab874835d" x="111.114634" y="152.125119" style="fill: #9198a1; stroke: #0d1117" />
    </g>
   </g>
-  </g><g class="hover-day"><rect x="121.120" y="122.048" width="30.960" height="261.480" fill="#000" fill-opacity="0" pointer-events="all" /><g id="hover-line-5">
-   <path d="M 128.86 383.527318  L 128.86 122.047798  " style="fill: none; stroke: #9198a1; stroke-width: 0.8; stroke-linecap: square" />
+  </g><g class="hover-day"><rect x="118.666" y="122.048" width="30.205" height="261.480" fill="#000" fill-opacity="0" pointer-events="all" /><g id="hover-line-5">
+   <path d="M 126.217073 383.527318  L 126.217073 122.047798  " style="fill: none; stroke: #9198a1; stroke-width: 0.8; stroke-linecap: square" />
   </g>
   <g id="hover-tip-5">
    <g id="patch_12">
-    <path d="M 134.62 176.189945  L 268.604432 176.189945  Q 276.458977 176.189945 276.458977 168.335399  L 276.458977 126.871798  Q 276.458977 119.017253 268.604432 119.017253  L 134.62 119.017253  Q 126.765455 119.017253 126.765455 126.871798  L 126.765455 168.335399  Q 126.765455 176.189945 134.62 176.189945  z " style="fill: #0d1117; stroke: #3d444d; stroke-width: 0.8; stroke-linejoin: miter" />
+    <path d="M 131.977073 176.189945  L 265.961505 176.189945  Q 273.81605 176.189945 273.81605 168.335399  L 273.81605 126.871798  Q 273.81605 119.017253 265.961505 119.017253  L 131.977073 119.017253  Q 124.122528 119.017253 124.122528 126.871798  L 124.122528 168.335399  Q 124.122528 176.189945 131.977073 176.189945  z " style="fill: #0d1117; stroke: #3d444d; stroke-width: 0.8; stroke-linejoin: miter" />
    </g>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(134.62 136.582114)">Nov 13, 2026</text>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(134.62 150.219224)">Our strategy  +3.0%  $308,901</text>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(134.62 164.43085)">S&amp;P 500  +2.6%  $307,785</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(131.977073 136.582114)">Nov 13, 2026</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(131.977073 150.219224)">Our strategy  +3.0%  $308,901</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(131.977073 164.43085)">S&amp;P 500  +2.6%  $307,785</text>
   </g>
   <g id="hover-dot-strategy-5">
-   <path d="M 128.86 152.145011  " style="fill: none; stroke: #4493f8; stroke-width: 1.5; stroke-linecap: square" />
+   <path d="M 126.217073 152.145011  " style="fill: none; stroke: #4493f8; stroke-width: 1.5; stroke-linecap: square" />
    <g>
-    <use xlink:href="#mc7ec57b3f5" x="128.86" y="152.145011" style="fill: #4493f8; stroke: #0d1117" />
+    <use xlink:href="#mc7ec57b3f5" x="126.217073" y="152.145011" style="fill: #4493f8; stroke: #0d1117" />
    </g>
   </g>
   <g id="hover-dot-spy-5">
-   <path d="M 128.86 155.836306  " style="fill: none; stroke: #9198a1; stroke-width: 1.5; stroke-linecap: square" />
+   <path d="M 126.217073 155.836306  " style="fill: none; stroke: #9198a1; stroke-width: 1.5; stroke-linecap: square" />
    <g>
-    <use xlink:href="#m9ab874835d" x="128.86" y="155.836306" style="fill: #9198a1; stroke: #0d1117" />
+    <use xlink:href="#m9ab874835d" x="126.217073" y="155.836306" style="fill: #9198a1; stroke: #0d1117" />
    </g>
   </g>
-  </g><g class="hover-day"><rect x="152.080" y="122.048" width="30.960" height="261.480" fill="#000" fill-opacity="0" pointer-events="all" /><g id="hover-line-6">
-   <path d="M 175.3 383.527318  L 175.3 122.047798  " style="fill: none; stroke: #9198a1; stroke-width: 0.8; stroke-linecap: square" />
+  </g><g class="hover-day"><rect x="148.871" y="122.048" width="30.205" height="261.480" fill="#000" fill-opacity="0" pointer-events="all" /><g id="hover-line-6">
+   <path d="M 171.52439 383.527318  L 171.52439 122.047798  " style="fill: none; stroke: #9198a1; stroke-width: 0.8; stroke-linecap: square" />
   </g>
   <g id="hover-tip-6">
    <g id="patch_13">
-    <path d="M 181.06 176.189945  L 315.044432 176.189945  Q 322.898977 176.189945 322.898977 168.335399  L 322.898977 126.871798  Q 322.898977 119.017253 315.044432 119.017253  L 181.06 119.017253  Q 173.205455 119.017253 173.205455 126.871798  L 173.205455 168.335399  Q 173.205455 176.189945 181.06 176.189945  z " style="fill: #0d1117; stroke: #3d444d; stroke-width: 0.8; stroke-linejoin: miter" />
+    <path d="M 177.28439 176.189945  L 311.268822 176.189945  Q 319.123368 176.189945 319.123368 168.335399  L 319.123368 126.871798  Q 319.123368 119.017253 311.268822 119.017253  L 177.28439 119.017253  Q 169.429845 119.017253 169.429845 126.871798  L 169.429845 168.335399  Q 169.429845 176.189945 177.28439 176.189945  z " style="fill: #0d1117; stroke: #3d444d; stroke-width: 0.8; stroke-linejoin: miter" />
    </g>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(181.06 136.582114)">Nov 16, 2026</text>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(181.06 150.219224)">Our strategy  +1.1%  $303,180</text>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(181.06 164.43085)">S&amp;P 500  +0.6%  $301,901</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(177.28439 136.582114)">Nov 16, 2026</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(177.28439 150.219224)">Our strategy  +1.1%  $303,180</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(177.28439 164.43085)">S&amp;P 500  +0.6%  $301,901</text>
   </g>
   <g id="hover-dot-strategy-6">
-   <path d="M 175.3 171.066679  " style="fill: none; stroke: #4493f8; stroke-width: 1.5; stroke-linecap: square" />
+   <path d="M 171.52439 171.066679  " style="fill: none; stroke: #4493f8; stroke-width: 1.5; stroke-linecap: square" />
    <g>
-    <use xlink:href="#mc7ec57b3f5" x="175.3" y="171.066679" style="fill: #4493f8; stroke: #0d1117" />
+    <use xlink:href="#mc7ec57b3f5" x="171.52439" y="171.066679" style="fill: #4493f8; stroke: #0d1117" />
    </g>
   </g>
   <g id="hover-dot-spy-6">
-   <path d="M 175.3 175.296396  " style="fill: none; stroke: #9198a1; stroke-width: 1.5; stroke-linecap: square" />
+   <path d="M 171.52439 175.296396  " style="fill: none; stroke: #9198a1; stroke-width: 1.5; stroke-linecap: square" />
    <g>
-    <use xlink:href="#m9ab874835d" x="175.3" y="175.296396" style="fill: #9198a1; stroke: #0d1117" />
+    <use xlink:href="#m9ab874835d" x="171.52439" y="175.296396" style="fill: #9198a1; stroke: #0d1117" />
    </g>
   </g>
-  </g><g class="hover-day"><rect x="183.040" y="122.048" width="15.480" height="261.480" fill="#000" fill-opacity="0" pointer-events="all" /><g id="hover-line-7">
-   <path d="M 190.78 383.527318  L 190.78 122.047798  " style="fill: none; stroke: #9198a1; stroke-width: 0.8; stroke-linecap: square" />
+  </g><g class="hover-day"><rect x="179.076" y="122.048" width="15.102" height="261.480" fill="#000" fill-opacity="0" pointer-events="all" /><g id="hover-line-7">
+   <path d="M 186.626829 383.527318  L 186.626829 122.047798  " style="fill: none; stroke: #9198a1; stroke-width: 0.8; stroke-linecap: square" />
   </g>
   <g id="hover-tip-7">
    <g id="patch_14">
-    <path d="M 196.54 176.189945  L 330.524432 176.189945  Q 338.378977 176.189945 338.378977 168.335399  L 338.378977 126.871798  Q 338.378977 119.017253 330.524432 119.017253  L 196.54 119.017253  Q 188.685455 119.017253 188.685455 126.871798  L 188.685455 168.335399  Q 188.685455 176.189945 196.54 176.189945  z " style="fill: #0d1117; stroke: #3d444d; stroke-width: 0.8; stroke-linejoin: miter" />
+    <path d="M 192.386829 176.189945  L 326.371261 176.189945  Q 334.225807 176.189945 334.225807 168.335399  L 334.225807 126.871798  Q 334.225807 119.017253 326.371261 119.017253  L 192.386829 119.017253  Q 184.532284 119.017253 184.532284 126.871798  L 184.532284 168.335399  Q 184.532284 176.189945 192.386829 176.189945  z " style="fill: #0d1117; stroke: #3d444d; stroke-width: 0.8; stroke-linejoin: miter" />
    </g>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(196.54 136.582114)">Nov 17, 2026</text>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(196.54 150.219224)">Our strategy  +0.1%  $300,295</text>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(196.54 164.43085)">S&amp;P 500  −0.4%  $298,837</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(192.386829 136.582114)">Nov 17, 2026</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(192.386829 150.219224)">Our strategy  +0.1%  $300,295</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(192.386829 164.43085)">S&amp;P 500  −0.4%  $298,837</text>
   </g>
   <g id="hover-dot-strategy-7">
-   <path d="M 190.78 180.608886  " style="fill: none; stroke: #4493f8; stroke-width: 1.5; stroke-linecap: square" />
+   <path d="M 186.626829 180.608886  " style="fill: none; stroke: #4493f8; stroke-width: 1.5; stroke-linecap: square" />
    <g>
-    <use xlink:href="#mc7ec57b3f5" x="190.78" y="180.608886" style="fill: #4493f8; stroke: #0d1117" />
+    <use xlink:href="#mc7ec57b3f5" x="186.626829" y="180.608886" style="fill: #4493f8; stroke: #0d1117" />
    </g>
   </g>
   <g id="hover-dot-spy-7">
-   <path d="M 190.78 185.431322  " style="fill: none; stroke: #9198a1; stroke-width: 1.5; stroke-linecap: square" />
+   <path d="M 186.626829 185.431322  " style="fill: none; stroke: #9198a1; stroke-width: 1.5; stroke-linecap: square" />
    <g>
-    <use xlink:href="#m9ab874835d" x="190.78" y="185.431322" style="fill: #9198a1; stroke: #0d1117" />
+    <use xlink:href="#m9ab874835d" x="186.626829" y="185.431322" style="fill: #9198a1; stroke: #0d1117" />
    </g>
   </g>
-  </g><g class="hover-day"><rect x="198.520" y="122.048" width="15.480" height="261.480" fill="#000" fill-opacity="0" pointer-events="all" /><g id="hover-line-8">
-   <path d="M 206.26 383.527318  L 206.26 122.047798  " style="fill: none; stroke: #9198a1; stroke-width: 0.8; stroke-linecap: square" />
+  </g><g class="hover-day"><rect x="194.178" y="122.048" width="15.102" height="261.480" fill="#000" fill-opacity="0" pointer-events="all" /><g id="hover-line-8">
+   <path d="M 201.729268 383.527318  L 201.729268 122.047798  " style="fill: none; stroke: #9198a1; stroke-width: 0.8; stroke-linecap: square" />
   </g>
   <g id="hover-tip-8">
    <g id="patch_15">
-    <path d="M 212.02 176.189945  L 346.004432 176.189945  Q 353.858977 176.189945 353.858977 168.335399  L 353.858977 126.871798  Q 353.858977 119.017253 346.004432 119.017253  L 212.02 119.017253  Q 204.165455 119.017253 204.165455 126.871798  L 204.165455 168.335399  Q 204.165455 176.189945 212.02 176.189945  z " style="fill: #0d1117; stroke: #3d444d; stroke-width: 0.8; stroke-linejoin: miter" />
+    <path d="M 207.489268 176.189945  L 341.4737 176.189945  Q 349.328246 176.189945 349.328246 168.335399  L 349.328246 126.871798  Q 349.328246 119.017253 341.4737 119.017253  L 207.489268 119.017253  Q 199.634723 119.017253 199.634723 126.871798  L 199.634723 168.335399  Q 199.634723 176.189945 207.489268 176.189945  z " style="fill: #0d1117; stroke: #3d444d; stroke-width: 0.8; stroke-linejoin: miter" />
    </g>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(212.02 136.582114)">Nov 18, 2026</text>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(212.02 150.219224)">Our strategy  +0.1%  $300,271</text>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(212.02 164.43085)">S&amp;P 500  −0.7%  $297,923</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(207.489268 136.582114)">Nov 18, 2026</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(207.489268 150.219224)">Our strategy  +0.1%  $300,271</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(207.489268 164.43085)">S&amp;P 500  −0.7%  $297,923</text>
   </g>
   <g id="hover-dot-strategy-8">
-   <path d="M 206.26 180.688171  " style="fill: none; stroke: #4493f8; stroke-width: 1.5; stroke-linecap: square" />
+   <path d="M 201.729268 180.688171  " style="fill: none; stroke: #4493f8; stroke-width: 1.5; stroke-linecap: square" />
    <g>
-    <use xlink:href="#mc7ec57b3f5" x="206.26" y="180.688171" style="fill: #4493f8; stroke: #0d1117" />
+    <use xlink:href="#mc7ec57b3f5" x="201.729268" y="180.688171" style="fill: #4493f8; stroke: #0d1117" />
    </g>
   </g>
   <g id="hover-dot-spy-8">
-   <path d="M 206.26 188.454239  " style="fill: none; stroke: #9198a1; stroke-width: 1.5; stroke-linecap: square" />
+   <path d="M 201.729268 188.454239  " style="fill: none; stroke: #9198a1; stroke-width: 1.5; stroke-linecap: square" />
    <g>
-    <use xlink:href="#m9ab874835d" x="206.26" y="188.454239" style="fill: #9198a1; stroke: #0d1117" />
+    <use xlink:href="#m9ab874835d" x="201.729268" y="188.454239" style="fill: #9198a1; stroke: #0d1117" />
    </g>
   </g>
-  </g><g class="hover-day"><rect x="214.000" y="122.048" width="15.480" height="261.480" fill="#000" fill-opacity="0" pointer-events="all" /><g id="hover-line-9">
-   <path d="M 221.74 383.527318  L 221.74 122.047798  " style="fill: none; stroke: #9198a1; stroke-width: 0.8; stroke-linecap: square" />
+  </g><g class="hover-day"><rect x="209.280" y="122.048" width="15.102" height="261.480" fill="#000" fill-opacity="0" pointer-events="all" /><g id="hover-line-9">
+   <path d="M 216.831707 383.527318  L 216.831707 122.047798  " style="fill: none; stroke: #9198a1; stroke-width: 0.8; stroke-linecap: square" />
   </g>
   <g id="hover-tip-9">
    <g id="patch_16">
-    <path d="M 227.5 176.189945  L 361.484432 176.189945  Q 369.338977 176.189945 369.338977 168.335399  L 369.338977 126.871798  Q 369.338977 119.017253 361.484432 119.017253  L 227.5 119.017253  Q 219.645455 119.017253 219.645455 126.871798  L 219.645455 168.335399  Q 219.645455 176.189945 227.5 176.189945  z " style="fill: #0d1117; stroke: #3d444d; stroke-width: 0.8; stroke-linejoin: miter" />
+    <path d="M 222.591707 176.189945  L 356.576139 176.189945  Q 364.430685 176.189945 364.430685 168.335399  L 364.430685 126.871798  Q 364.430685 119.017253 356.576139 119.017253  L 222.591707 119.017253  Q 214.737162 119.017253 214.737162 126.871798  L 214.737162 168.335399  Q 214.737162 176.189945 222.591707 176.189945  z " style="fill: #0d1117; stroke: #3d444d; stroke-width: 0.8; stroke-linejoin: miter" />
    </g>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(227.5 136.582114)">Nov 19, 2026</text>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(227.5 150.219224)">Our strategy  −2.0%  $293,904</text>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(227.5 164.43085)">S&amp;P 500  −2.6%  $292,077</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(222.591707 136.582114)">Nov 19, 2026</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(222.591707 150.219224)">Our strategy  −2.0%  $293,904</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(222.591707 164.43085)">S&amp;P 500  −2.6%  $292,077</text>
   </g>
   <g id="hover-dot-strategy-9">
-   <path d="M 221.74 201.747891  " style="fill: none; stroke: #4493f8; stroke-width: 1.5; stroke-linecap: square" />
+   <path d="M 216.831707 201.747891  " style="fill: none; stroke: #4493f8; stroke-width: 1.5; stroke-linecap: square" />
    <g>
-    <use xlink:href="#mc7ec57b3f5" x="221.74" y="201.747891" style="fill: #4493f8; stroke: #0d1117" />
+    <use xlink:href="#mc7ec57b3f5" x="216.831707" y="201.747891" style="fill: #4493f8; stroke: #0d1117" />
    </g>
   </g>
   <g id="hover-dot-spy-9">
-   <path d="M 221.74 207.792918  " style="fill: none; stroke: #9198a1; stroke-width: 1.5; stroke-linecap: square" />
+   <path d="M 216.831707 207.792918  " style="fill: none; stroke: #9198a1; stroke-width: 1.5; stroke-linecap: square" />
    <g>
-    <use xlink:href="#m9ab874835d" x="221.74" y="207.792918" style="fill: #9198a1; stroke: #0d1117" />
+    <use xlink:href="#m9ab874835d" x="216.831707" y="207.792918" style="fill: #9198a1; stroke: #0d1117" />
    </g>
   </g>
-  </g><g class="hover-day"><rect x="229.480" y="122.048" width="30.960" height="261.480" fill="#000" fill-opacity="0" pointer-events="all" /><g id="hover-line-10">
-   <path d="M 237.22 383.527318  L 237.22 122.047798  " style="fill: none; stroke: #9198a1; stroke-width: 0.8; stroke-linecap: square" />
+  </g><g class="hover-day"><rect x="224.383" y="122.048" width="30.205" height="261.480" fill="#000" fill-opacity="0" pointer-events="all" /><g id="hover-line-10">
+   <path d="M 231.934146 383.527318  L 231.934146 122.047798  " style="fill: none; stroke: #9198a1; stroke-width: 0.8; stroke-linecap: square" />
   </g>
   <g id="hover-tip-10">
    <g id="patch_17">
-    <path d="M 242.98 176.189945  L 376.964432 176.189945  Q 384.818977 176.189945 384.818977 168.335399  L 384.818977 126.871798  Q 384.818977 119.017253 376.964432 119.017253  L 242.98 119.017253  Q 235.125455 119.017253 235.125455 126.871798  L 235.125455 168.335399  Q 235.125455 176.189945 242.98 176.189945  z " style="fill: #0d1117; stroke: #3d444d; stroke-width: 0.8; stroke-linejoin: miter" />
+    <path d="M 237.694146 176.189945  L 371.678578 176.189945  Q 379.533124 176.189945 379.533124 168.335399  L 379.533124 126.871798  Q 379.533124 119.017253 371.678578 119.017253  L 237.694146 119.017253  Q 229.839601 119.017253 229.839601 126.871798  L 229.839601 168.335399  Q 229.839601 176.189945 237.694146 176.189945  z " style="fill: #0d1117; stroke: #3d444d; stroke-width: 0.8; stroke-linejoin: miter" />
    </g>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(242.98 136.582114)">Nov 20, 2026</text>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(242.98 150.219224)">Our strategy  −5.4%  $283,721</text>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(242.98 164.43085)">S&amp;P 500  −6.2%  $281,444</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(237.694146 136.582114)">Nov 20, 2026</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(237.694146 150.219224)">Our strategy  −5.4%  $283,721</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(237.694146 164.43085)">S&amp;P 500  −6.2%  $281,444</text>
   </g>
   <g id="hover-dot-strategy-10">
-   <path d="M 237.22 235.429788  " style="fill: none; stroke: #4493f8; stroke-width: 1.5; stroke-linecap: square" />
+   <path d="M 231.934146 235.429788  " style="fill: none; stroke: #4493f8; stroke-width: 1.5; stroke-linecap: square" />
    <g>
-    <use xlink:href="#mc7ec57b3f5" x="237.22" y="235.429788" style="fill: #4493f8; stroke: #0d1117" />
+    <use xlink:href="#mc7ec57b3f5" x="231.934146" y="235.429788" style="fill: #4493f8; stroke: #0d1117" />
    </g>
   </g>
   <g id="hover-dot-spy-10">
-   <path d="M 237.22 242.961469  " style="fill: none; stroke: #9198a1; stroke-width: 1.5; stroke-linecap: square" />
+   <path d="M 231.934146 242.961469  " style="fill: none; stroke: #9198a1; stroke-width: 1.5; stroke-linecap: square" />
    <g>
-    <use xlink:href="#m9ab874835d" x="237.22" y="242.961469" style="fill: #9198a1; stroke: #0d1117" />
+    <use xlink:href="#m9ab874835d" x="231.934146" y="242.961469" style="fill: #9198a1; stroke: #0d1117" />
    </g>
   </g>
-  </g><g class="hover-day"><rect x="260.440" y="122.048" width="30.960" height="261.480" fill="#000" fill-opacity="0" pointer-events="all" /><g id="hover-line-11">
-   <path d="M 283.66 383.527318  L 283.66 122.047798  " style="fill: none; stroke: #9198a1; stroke-width: 0.8; stroke-linecap: square" />
+  </g><g class="hover-day"><rect x="254.588" y="122.048" width="30.205" height="261.480" fill="#000" fill-opacity="0" pointer-events="all" /><g id="hover-line-11">
+   <path d="M 277.241463 383.527318  L 277.241463 122.047798  " style="fill: none; stroke: #9198a1; stroke-width: 0.8; stroke-linecap: square" />
   </g>
   <g id="hover-tip-11">
    <g id="patch_18">
-    <path d="M 289.42 176.189945  L 423.404432 176.189945  Q 431.258977 176.189945 431.258977 168.335399  L 431.258977 126.871798  Q 431.258977 119.017253 423.404432 119.017253  L 289.42 119.017253  Q 281.565455 119.017253 281.565455 126.871798  L 281.565455 168.335399  Q 281.565455 176.189945 289.42 176.189945  z " style="fill: #0d1117; stroke: #3d444d; stroke-width: 0.8; stroke-linejoin: miter" />
+    <path d="M 283.001463 176.189945  L 416.985895 176.189945  Q 424.840441 176.189945 424.840441 168.335399  L 424.840441 126.871798  Q 424.840441 119.017253 416.985895 119.017253  L 283.001463 119.017253  Q 275.146918 119.017253 275.146918 126.871798  L 275.146918 168.335399  Q 275.146918 176.189945 283.001463 176.189945  z " style="fill: #0d1117; stroke: #3d444d; stroke-width: 0.8; stroke-linejoin: miter" />
    </g>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(289.42 136.582114)">Nov 23, 2026</text>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(289.42 150.219224)">Our strategy  −2.0%  $294,018</text>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(289.42 164.43085)">S&amp;P 500  −1.8%  $294,696</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(283.001463 136.582114)">Nov 23, 2026</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(283.001463 150.219224)">Our strategy  −2.0%  $294,018</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(283.001463 164.43085)">S&amp;P 500  −1.8%  $294,696</text>
   </g>
   <g id="hover-dot-strategy-11">
-   <path d="M 283.66 201.370433  " style="fill: none; stroke: #4493f8; stroke-width: 1.5; stroke-linecap: square" />
+   <path d="M 277.241463 201.370433  " style="fill: none; stroke: #4493f8; stroke-width: 1.5; stroke-linecap: square" />
    <g>
-    <use xlink:href="#mc7ec57b3f5" x="283.66" y="201.370433" style="fill: #4493f8; stroke: #0d1117" />
+    <use xlink:href="#mc7ec57b3f5" x="277.241463" y="201.370433" style="fill: #4493f8; stroke: #0d1117" />
    </g>
   </g>
   <g id="hover-dot-spy-11">
-   <path d="M 283.66 199.129008  " style="fill: none; stroke: #9198a1; stroke-width: 1.5; stroke-linecap: square" />
+   <path d="M 277.241463 199.129008  " style="fill: none; stroke: #9198a1; stroke-width: 1.5; stroke-linecap: square" />
    <g>
-    <use xlink:href="#m9ab874835d" x="283.66" y="199.129008" style="fill: #9198a1; stroke: #0d1117" />
+    <use xlink:href="#m9ab874835d" x="277.241463" y="199.129008" style="fill: #9198a1; stroke: #0d1117" />
    </g>
   </g>
-  </g><g class="hover-day"><rect x="291.400" y="122.048" width="15.480" height="261.480" fill="#000" fill-opacity="0" pointer-events="all" /><g id="hover-line-12">
-   <path d="M 299.14 383.527318  L 299.14 122.047798  " style="fill: none; stroke: #9198a1; stroke-width: 0.8; stroke-linecap: square" />
+  </g><g class="hover-day"><rect x="284.793" y="122.048" width="15.102" height="261.480" fill="#000" fill-opacity="0" pointer-events="all" /><g id="hover-line-12">
+   <path d="M 292.343902 383.527318  L 292.343902 122.047798  " style="fill: none; stroke: #9198a1; stroke-width: 0.8; stroke-linecap: square" />
   </g>
   <g id="hover-tip-12">
    <g id="patch_19">
-    <path d="M 304.9 176.189945  L 438.884432 176.189945  Q 446.738977 176.189945 446.738977 168.335399  L 446.738977 126.871798  Q 446.738977 119.017253 438.884432 119.017253  L 304.9 119.017253  Q 297.045455 119.017253 297.045455 126.871798  L 297.045455 168.335399  Q 297.045455 176.189945 304.9 176.189945  z " style="fill: #0d1117; stroke: #3d444d; stroke-width: 0.8; stroke-linejoin: miter" />
+    <path d="M 298.103902 176.189945  L 432.088334 176.189945  Q 439.94288 176.189945 439.94288 168.335399  L 439.94288 126.871798  Q 439.94288 119.017253 432.088334 119.017253  L 298.103902 119.017253  Q 290.249357 119.017253 290.249357 126.871798  L 290.249357 168.335399  Q 290.249357 176.189945 298.103902 176.189945  z " style="fill: #0d1117; stroke: #3d444d; stroke-width: 0.8; stroke-linejoin: miter" />
    </g>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(304.9 136.582114)">Nov 24, 2026</text>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(304.9 150.219224)">Our strategy  −2.2%  $293,497</text>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(304.9 164.43085)">S&amp;P 500  −2.2%  $293,264</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(298.103902 136.582114)">Nov 24, 2026</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(298.103902 150.219224)">Our strategy  −2.2%  $293,497</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(298.103902 164.43085)">S&amp;P 500  −2.2%  $293,264</text>
   </g>
   <g id="hover-dot-strategy-12">
-   <path d="M 299.14 203.093409  " style="fill: none; stroke: #4493f8; stroke-width: 1.5; stroke-linecap: square" />
+   <path d="M 292.343902 203.093409  " style="fill: none; stroke: #4493f8; stroke-width: 1.5; stroke-linecap: square" />
    <g>
-    <use xlink:href="#mc7ec57b3f5" x="299.14" y="203.093409" style="fill: #4493f8; stroke: #0d1117" />
+    <use xlink:href="#mc7ec57b3f5" x="292.343902" y="203.093409" style="fill: #4493f8; stroke: #0d1117" />
    </g>
   </g>
   <g id="hover-dot-spy-12">
-   <path d="M 299.14 203.865762  " style="fill: none; stroke: #9198a1; stroke-width: 1.5; stroke-linecap: square" />
+   <path d="M 292.343902 203.865762  " style="fill: none; stroke: #9198a1; stroke-width: 1.5; stroke-linecap: square" />
    <g>
-    <use xlink:href="#m9ab874835d" x="299.14" y="203.865762" style="fill: #9198a1; stroke: #0d1117" />
+    <use xlink:href="#m9ab874835d" x="292.343902" y="203.865762" style="fill: #9198a1; stroke: #0d1117" />
    </g>
   </g>
-  </g><g class="hover-day"><rect x="306.880" y="122.048" width="23.220" height="261.480" fill="#000" fill-opacity="0" pointer-events="all" /><g id="hover-line-13">
-   <path d="M 314.62 383.527318  L 314.62 122.047798  " style="fill: none; stroke: #9198a1; stroke-width: 0.8; stroke-linecap: square" />
+  </g><g class="hover-day"><rect x="299.895" y="122.048" width="22.654" height="261.480" fill="#000" fill-opacity="0" pointer-events="all" /><g id="hover-line-13">
+   <path d="M 307.446341 383.527318  L 307.446341 122.047798  " style="fill: none; stroke: #9198a1; stroke-width: 0.8; stroke-linecap: square" />
   </g>
   <g id="hover-tip-13">
    <g id="patch_20">
-    <path d="M 320.38 176.189945  L 453.635739 176.189945  Q 461.490284 176.189945 461.490284 168.335399  L 461.490284 126.871798  Q 461.490284 119.017253 453.635739 119.017253  L 320.38 119.017253  Q 312.525455 119.017253 312.525455 126.871798  L 312.525455 168.335399  Q 312.525455 176.189945 320.38 176.189945  z " style="fill: #0d1117; stroke: #3d444d; stroke-width: 0.8; stroke-linejoin: miter" />
+    <path d="M 313.206341 176.189945  L 446.46208 176.189945  Q 454.316626 176.189945 454.316626 168.335399  L 454.316626 126.871798  Q 454.316626 119.017253 446.46208 119.017253  L 313.206341 119.017253  Q 305.351796 119.017253 305.351796 126.871798  L 305.351796 168.335399  Q 305.351796 176.189945 313.206341 176.189945  z " style="fill: #0d1117; stroke: #3d444d; stroke-width: 0.8; stroke-linejoin: miter" />
    </g>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(320.38 136.582114)">Nov 25, 2026</text>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(320.38 150.219224)">Our strategy  −1.9%  $294,411</text>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(320.38 164.43085)">S&amp;P 500  −2.5%  $292,415</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(313.206341 136.582114)">Nov 25, 2026</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(313.206341 150.219224)">Our strategy  −1.9%  $294,411</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(313.206341 164.43085)">S&amp;P 500  −2.5%  $292,415</text>
   </g>
   <g id="hover-dot-strategy-13">
-   <path d="M 314.62 200.071641  " style="fill: none; stroke: #4493f8; stroke-width: 1.5; stroke-linecap: square" />
+   <path d="M 307.446341 200.071641  " style="fill: none; stroke: #4493f8; stroke-width: 1.5; stroke-linecap: square" />
    <g>
-    <use xlink:href="#mc7ec57b3f5" x="314.62" y="200.071641" style="fill: #4493f8; stroke: #0d1117" />
+    <use xlink:href="#mc7ec57b3f5" x="307.446341" y="200.071641" style="fill: #4493f8; stroke: #0d1117" />
    </g>
   </g>
   <g id="hover-dot-spy-13">
-   <path d="M 314.62 206.672792  " style="fill: none; stroke: #9198a1; stroke-width: 1.5; stroke-linecap: square" />
+   <path d="M 307.446341 206.672792  " style="fill: none; stroke: #9198a1; stroke-width: 1.5; stroke-linecap: square" />
    <g>
-    <use xlink:href="#m9ab874835d" x="314.62" y="206.672792" style="fill: #9198a1; stroke: #0d1117" />
+    <use xlink:href="#m9ab874835d" x="307.446341" y="206.672792" style="fill: #9198a1; stroke: #0d1117" />
    </g>
   </g>
-  </g><g class="hover-day"><rect x="330.100" y="122.048" width="38.700" height="261.480" fill="#000" fill-opacity="0" pointer-events="all" /><g id="hover-line-14">
-   <path d="M 345.58 383.527318  L 345.58 122.047798  " style="fill: none; stroke: #9198a1; stroke-width: 0.8; stroke-linecap: square" />
+  </g><g class="hover-day"><rect x="322.549" y="122.048" width="37.756" height="261.480" fill="#000" fill-opacity="0" pointer-events="all" /><g id="hover-line-14">
+   <path d="M 337.65122 383.527318  L 337.65122 122.047798  " style="fill: none; stroke: #9198a1; stroke-width: 0.8; stroke-linecap: square" />
   </g>
   <g id="hover-tip-14">
    <g id="patch_21">
-    <path d="M 351.34 176.189945  L 485.324432 176.189945  Q 493.178977 176.189945 493.178977 168.335399  L 493.178977 126.871798  Q 493.178977 119.017253 485.324432 119.017253  L 351.34 119.017253  Q 343.485455 119.017253 343.485455 126.871798  L 343.485455 168.335399  Q 343.485455 176.189945 351.34 176.189945  z " style="fill: #0d1117; stroke: #3d444d; stroke-width: 0.8; stroke-linejoin: miter" />
+    <path d="M 343.41122 176.189945  L 477.395651 176.189945  Q 485.250197 176.189945 485.250197 168.335399  L 485.250197 126.871798  Q 485.250197 119.017253 477.395651 119.017253  L 343.41122 119.017253  Q 335.556674 119.017253 335.556674 126.871798  L 335.556674 168.335399  Q 335.556674 176.189945 343.41122 176.189945  z " style="fill: #0d1117; stroke: #3d444d; stroke-width: 0.8; stroke-linejoin: miter" />
    </g>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(351.34 136.582114)">Nov 27, 2026</text>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(351.34 150.219224)">Our strategy  −0.3%  $298,965</text>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(351.34 164.43085)">S&amp;P 500  −0.9%  $297,156</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(343.41122 136.582114)">Nov 27, 2026</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(343.41122 150.219224)">Our strategy  −0.3%  $298,965</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(343.41122 164.43085)">S&amp;P 500  −0.9%  $297,156</text>
   </g>
   <g id="hover-dot-strategy-14">
-   <path d="M 345.58 185.009085  " style="fill: none; stroke: #4493f8; stroke-width: 1.5; stroke-linecap: square" />
+   <path d="M 337.65122 185.009085  " style="fill: none; stroke: #4493f8; stroke-width: 1.5; stroke-linecap: square" />
    <g>
-    <use xlink:href="#mc7ec57b3f5" x="345.58" y="185.009085" style="fill: #4493f8; stroke: #0d1117" />
+    <use xlink:href="#mc7ec57b3f5" x="337.65122" y="185.009085" style="fill: #4493f8; stroke: #0d1117" />
    </g>
   </g>
   <g id="hover-dot-spy-14">
-   <path d="M 345.58 190.991348  " style="fill: none; stroke: #9198a1; stroke-width: 1.5; stroke-linecap: square" />
+   <path d="M 337.65122 190.991348  " style="fill: none; stroke: #9198a1; stroke-width: 1.5; stroke-linecap: square" />
    <g>
-    <use xlink:href="#m9ab874835d" x="345.58" y="190.991348" style="fill: #9198a1; stroke: #0d1117" />
+    <use xlink:href="#m9ab874835d" x="337.65122" y="190.991348" style="fill: #9198a1; stroke: #0d1117" />
    </g>
   </g>
-  </g><g class="hover-day"><rect x="368.800" y="122.048" width="30.960" height="261.480" fill="#000" fill-opacity="0" pointer-events="all" /><g id="hover-line-15">
-   <path d="M 392.02 383.527318  L 392.02 122.047798  " style="fill: none; stroke: #9198a1; stroke-width: 0.8; stroke-linecap: square" />
+  </g><g class="hover-day"><rect x="360.305" y="122.048" width="30.205" height="261.480" fill="#000" fill-opacity="0" pointer-events="all" /><g id="hover-line-15">
+   <path d="M 382.958537 383.527318  L 382.958537 122.047798  " style="fill: none; stroke: #9198a1; stroke-width: 0.8; stroke-linecap: square" />
   </g>
   <g id="hover-tip-15">
    <g id="patch_22">
-    <path d="M 397.78 176.189945  L 531.764432 176.189945  Q 539.618977 176.189945 539.618977 168.335399  L 539.618977 126.871798  Q 539.618977 119.017253 531.764432 119.017253  L 397.78 119.017253  Q 389.925455 119.017253 389.925455 126.871798  L 389.925455 168.335399  Q 389.925455 176.189945 397.78 176.189945  z " style="fill: #0d1117; stroke: #3d444d; stroke-width: 0.8; stroke-linejoin: miter" />
+    <path d="M 388.718537 176.189945  L 522.702968 176.189945  Q 530.557514 176.189945 530.557514 168.335399  L 530.557514 126.871798  Q 530.557514 119.017253 522.702968 119.017253  L 388.718537 119.017253  Q 380.863991 119.017253 380.863991 126.871798  L 380.863991 168.335399  Q 380.863991 176.189945 388.718537 176.189945  z " style="fill: #0d1117; stroke: #3d444d; stroke-width: 0.8; stroke-linejoin: miter" />
    </g>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(397.78 136.582114)">Nov 30, 2026</text>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(397.78 150.219224)">Our strategy  +0.0%  $300,142</text>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(397.78 164.43085)">S&amp;P 500  −0.3%  $299,033</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(388.718537 136.582114)">Nov 30, 2026</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(388.718537 150.219224)">Our strategy  +0.0%  $300,142</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(388.718537 164.43085)">S&amp;P 500  −0.3%  $299,033</text>
   </g>
   <g id="hover-dot-strategy-15">
-   <path d="M 392.02 181.114433  " style="fill: none; stroke: #4493f8; stroke-width: 1.5; stroke-linecap: square" />
+   <path d="M 382.958537 181.114433  " style="fill: none; stroke: #4493f8; stroke-width: 1.5; stroke-linecap: square" />
    <g>
-    <use xlink:href="#mc7ec57b3f5" x="392.02" y="181.114433" style="fill: #4493f8; stroke: #0d1117" />
+    <use xlink:href="#mc7ec57b3f5" x="382.958537" y="181.114433" style="fill: #4493f8; stroke: #0d1117" />
    </g>
   </g>
   <g id="hover-dot-spy-15">
-   <path d="M 392.02 184.783578  " style="fill: none; stroke: #9198a1; stroke-width: 1.5; stroke-linecap: square" />
+   <path d="M 382.958537 184.783578  " style="fill: none; stroke: #9198a1; stroke-width: 1.5; stroke-linecap: square" />
    <g>
-    <use xlink:href="#m9ab874835d" x="392.02" y="184.783578" style="fill: #9198a1; stroke: #0d1117" />
+    <use xlink:href="#m9ab874835d" x="382.958537" y="184.783578" style="fill: #9198a1; stroke: #0d1117" />
    </g>
   </g>
-  </g><g class="hover-day"><rect x="399.760" y="122.048" width="15.480" height="261.480" fill="#000" fill-opacity="0" pointer-events="all" /><g id="hover-line-16">
-   <path d="M 407.5 383.527318  L 407.5 122.047798  " style="fill: none; stroke: #9198a1; stroke-width: 0.8; stroke-linecap: square" />
+  </g><g class="hover-day"><rect x="390.510" y="122.048" width="15.102" height="261.480" fill="#000" fill-opacity="0" pointer-events="all" /><g id="hover-line-16">
+   <path d="M 398.060976 383.527318  L 398.060976 122.047798  " style="fill: none; stroke: #9198a1; stroke-width: 0.8; stroke-linecap: square" />
   </g>
   <g id="hover-tip-16">
    <g id="patch_23">
-    <path d="M 413.26 176.189945  L 547.244432 176.189945  Q 555.098977 176.189945 555.098977 168.335399  L 555.098977 126.871798  Q 555.098977 119.017253 547.244432 119.017253  L 413.26 119.017253  Q 405.405455 119.017253 405.405455 126.871798  L 405.405455 168.335399  Q 405.405455 176.189945 413.26 176.189945  z " style="fill: #0d1117; stroke: #3d444d; stroke-width: 0.8; stroke-linejoin: miter" />
+    <path d="M 403.820976 176.189945  L 537.805407 176.189945  Q 545.659953 176.189945 545.659953 168.335399  L 545.659953 126.871798  Q 545.659953 119.017253 537.805407 119.017253  L 403.820976 119.017253  Q 395.96643 119.017253 395.96643 126.871798  L 395.96643 168.335399  Q 395.96643 176.189945 403.820976 176.189945  z " style="fill: #0d1117; stroke: #3d444d; stroke-width: 0.8; stroke-linejoin: miter" />
    </g>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(413.26 136.582114)">Dec 1, 2026</text>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(413.26 150.219224)">Our strategy  +0.9%  $302,638</text>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(413.26 164.43085)">S&amp;P 500  +0.5%  $301,534</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(403.820976 136.582114)">Dec 1, 2026</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(403.820976 150.219224)">Our strategy  +0.9%  $302,638</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(403.820976 164.43085)">S&amp;P 500  +0.5%  $301,534</text>
   </g>
   <g id="hover-dot-strategy-16">
-   <path d="M 407.5 172.861178  " style="fill: none; stroke: #4493f8; stroke-width: 1.5; stroke-linecap: square" />
+   <path d="M 398.060976 172.861178  " style="fill: none; stroke: #4493f8; stroke-width: 1.5; stroke-linecap: square" />
    <g>
-    <use xlink:href="#mc7ec57b3f5" x="407.5" y="172.861178" style="fill: #4493f8; stroke: #0d1117" />
+    <use xlink:href="#mc7ec57b3f5" x="398.060976" y="172.861178" style="fill: #4493f8; stroke: #0d1117" />
    </g>
   </g>
   <g id="hover-dot-spy-16">
-   <path d="M 407.5 176.510999  " style="fill: none; stroke: #9198a1; stroke-width: 1.5; stroke-linecap: square" />
+   <path d="M 398.060976 176.510999  " style="fill: none; stroke: #9198a1; stroke-width: 1.5; stroke-linecap: square" />
    <g>
-    <use xlink:href="#m9ab874835d" x="407.5" y="176.510999" style="fill: #9198a1; stroke: #0d1117" />
+    <use xlink:href="#m9ab874835d" x="398.060976" y="176.510999" style="fill: #9198a1; stroke: #0d1117" />
    </g>
   </g>
-  </g><g class="hover-day"><rect x="415.240" y="122.048" width="15.480" height="261.480" fill="#000" fill-opacity="0" pointer-events="all" /><g id="hover-line-17">
-   <path d="M 422.98 383.527318  L 422.98 122.047798  " style="fill: none; stroke: #9198a1; stroke-width: 0.8; stroke-linecap: square" />
+  </g><g class="hover-day"><rect x="405.612" y="122.048" width="15.102" height="261.480" fill="#000" fill-opacity="0" pointer-events="all" /><g id="hover-line-17">
+   <path d="M 413.163415 383.527318  L 413.163415 122.047798  " style="fill: none; stroke: #9198a1; stroke-width: 0.8; stroke-linecap: square" />
   </g>
   <g id="hover-tip-17">
    <g id="patch_24">
-    <path d="M 428.74 176.189945  L 562.724432 176.189945  Q 570.578977 176.189945 570.578977 168.335399  L 570.578977 126.871798  Q 570.578977 119.017253 562.724432 119.017253  L 428.74 119.017253  Q 420.885455 119.017253 420.885455 126.871798  L 420.885455 168.335399  Q 420.885455 176.189945 428.74 176.189945  z " style="fill: #0d1117; stroke: #3d444d; stroke-width: 0.8; stroke-linejoin: miter" />
+    <path d="M 418.923415 176.189945  L 552.907846 176.189945  Q 560.762392 176.189945 560.762392 168.335399  L 560.762392 126.871798  Q 560.762392 119.017253 552.907846 119.017253  L 418.923415 119.017253  Q 411.068869 119.017253 411.068869 126.871798  L 411.068869 168.335399  Q 411.068869 176.189945 418.923415 176.189945  z " style="fill: #0d1117; stroke: #3d444d; stroke-width: 0.8; stroke-linejoin: miter" />
    </g>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(428.74 136.582114)">Dec 2, 2026</text>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(428.74 150.219224)">Our strategy  +1.4%  $304,333</text>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(428.74 164.43085)">S&amp;P 500  +0.5%  $301,457</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(418.923415 136.582114)">Dec 2, 2026</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(418.923415 150.219224)">Our strategy  +1.4%  $304,333</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(418.923415 164.43085)">S&amp;P 500  +0.5%  $301,457</text>
   </g>
   <g id="hover-dot-strategy-17">
-   <path d="M 422.98 167.253011  " style="fill: none; stroke: #4493f8; stroke-width: 1.5; stroke-linecap: square" />
+   <path d="M 413.163415 167.253011  " style="fill: none; stroke: #4493f8; stroke-width: 1.5; stroke-linecap: square" />
    <g>
-    <use xlink:href="#mc7ec57b3f5" x="422.98" y="167.253011" style="fill: #4493f8; stroke: #0d1117" />
+    <use xlink:href="#mc7ec57b3f5" x="413.163415" y="167.253011" style="fill: #4493f8; stroke: #0d1117" />
    </g>
   </g>
   <g id="hover-dot-spy-17">
-   <path d="M 422.98 176.767411  " style="fill: none; stroke: #9198a1; stroke-width: 1.5; stroke-linecap: square" />
+   <path d="M 413.163415 176.767411  " style="fill: none; stroke: #9198a1; stroke-width: 1.5; stroke-linecap: square" />
    <g>
-    <use xlink:href="#m9ab874835d" x="422.98" y="176.767411" style="fill: #9198a1; stroke: #0d1117" />
+    <use xlink:href="#m9ab874835d" x="413.163415" y="176.767411" style="fill: #9198a1; stroke: #0d1117" />
    </g>
   </g>
-  </g><g class="hover-day"><rect x="430.720" y="122.048" width="15.480" height="261.480" fill="#000" fill-opacity="0" pointer-events="all" /><g id="hover-line-18">
-   <path d="M 438.46 383.527318  L 438.46 122.047798  " style="fill: none; stroke: #9198a1; stroke-width: 0.8; stroke-linecap: square" />
+  </g><g class="hover-day"><rect x="420.715" y="122.048" width="15.102" height="261.480" fill="#000" fill-opacity="0" pointer-events="all" /><g id="hover-line-18">
+   <path d="M 428.265854 383.527318  L 428.265854 122.047798  " style="fill: none; stroke: #9198a1; stroke-width: 0.8; stroke-linecap: square" />
   </g>
   <g id="hover-tip-18">
    <g id="patch_25">
-    <path d="M 298.715568 176.189945  L 432.7 176.189945  Q 440.554545 176.189945 440.554545 168.335399  L 440.554545 126.871798  Q 440.554545 119.017253 432.7 119.017253  L 298.715568 119.017253  Q 290.861023 119.017253 290.861023 126.871798  L 290.861023 168.335399  Q 290.861023 176.189945 298.715568 176.189945  z " style="fill: #0d1117; stroke: #3d444d; stroke-width: 0.8; stroke-linejoin: miter" />
+    <path d="M 288.521422 176.189945  L 422.505854 176.189945  Q 430.360399 176.189945 430.360399 168.335399  L 430.360399 126.871798  Q 430.360399 119.017253 422.505854 119.017253  L 288.521422 119.017253  Q 280.666876 119.017253 280.666876 126.871798  L 280.666876 168.335399  Q 280.666876 176.189945 288.521422 176.189945  z " style="fill: #0d1117; stroke: #3d444d; stroke-width: 0.8; stroke-linejoin: miter" />
    </g>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(298.715568 136.582114)">Dec 3, 2026</text>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(298.715568 150.219224)">Our strategy  +2.3%  $306,916</text>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(298.715568 164.43085)">S&amp;P 500  +0.5%  $301,587</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(288.521422 136.582114)">Dec 3, 2026</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(288.521422 150.219224)">Our strategy  +2.3%  $306,916</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(288.521422 164.43085)">S&amp;P 500  +0.5%  $301,587</text>
   </g>
   <g id="hover-dot-strategy-18">
-   <path d="M 438.46 158.711054  " style="fill: none; stroke: #4493f8; stroke-width: 1.5; stroke-linecap: square" />
+   <path d="M 428.265854 158.711054  " style="fill: none; stroke: #4493f8; stroke-width: 1.5; stroke-linecap: square" />
    <g>
-    <use xlink:href="#mc7ec57b3f5" x="438.46" y="158.711054" style="fill: #4493f8; stroke: #0d1117" />
+    <use xlink:href="#mc7ec57b3f5" x="428.265854" y="158.711054" style="fill: #4493f8; stroke: #0d1117" />
    </g>
   </g>
   <g id="hover-dot-spy-18">
-   <path d="M 438.46 176.335554  " style="fill: none; stroke: #9198a1; stroke-width: 1.5; stroke-linecap: square" />
+   <path d="M 428.265854 176.335554  " style="fill: none; stroke: #9198a1; stroke-width: 1.5; stroke-linecap: square" />
    <g>
-    <use xlink:href="#m9ab874835d" x="438.46" y="176.335554" style="fill: #9198a1; stroke: #0d1117" />
+    <use xlink:href="#m9ab874835d" x="428.265854" y="176.335554" style="fill: #9198a1; stroke: #0d1117" />
    </g>
   </g>
-  </g><g class="hover-day"><rect x="446.200" y="122.048" width="30.960" height="261.480" fill="#000" fill-opacity="0" pointer-events="all" /><g id="hover-line-19">
-   <path d="M 453.94 383.527318  L 453.94 122.047798  " style="fill: none; stroke: #9198a1; stroke-width: 0.8; stroke-linecap: square" />
+  </g><g class="hover-day"><rect x="435.817" y="122.048" width="30.205" height="261.480" fill="#000" fill-opacity="0" pointer-events="all" /><g id="hover-line-19">
+   <path d="M 443.368293 383.527318  L 443.368293 122.047798  " style="fill: none; stroke: #9198a1; stroke-width: 0.8; stroke-linecap: square" />
   </g>
   <g id="hover-tip-19">
    <g id="patch_26">
-    <path d="M 314.195568 176.189945  L 448.18 176.189945  Q 456.034545 176.189945 456.034545 168.335399  L 456.034545 126.871798  Q 456.034545 119.017253 448.18 119.017253  L 314.195568 119.017253  Q 306.341023 119.017253 306.341023 126.871798  L 306.341023 168.335399  Q 306.341023 176.189945 314.195568 176.189945  z " style="fill: #0d1117; stroke: #3d444d; stroke-width: 0.8; stroke-linejoin: miter" />
+    <path d="M 303.623861 176.189945  L 437.608293 176.189945  Q 445.462838 176.189945 445.462838 168.335399  L 445.462838 126.871798  Q 445.462838 119.017253 437.608293 119.017253  L 303.623861 119.017253  Q 295.769315 119.017253 295.769315 126.871798  L 295.769315 168.335399  Q 295.769315 176.189945 303.623861 176.189945  z " style="fill: #0d1117; stroke: #3d444d; stroke-width: 0.8; stroke-linejoin: miter" />
    </g>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(314.195568 136.582114)">Dec 4, 2026</text>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(314.195568 150.219224)">Our strategy  +2.5%  $307,576</text>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(314.195568 164.43085)">S&amp;P 500  −1.0%  $297,058</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(303.623861 136.582114)">Dec 4, 2026</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(303.623861 150.219224)">Our strategy  +2.5%  $307,576</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(303.623861 164.43085)">S&amp;P 500  −1.0%  $297,058</text>
   </g>
   <g id="hover-dot-strategy-19">
-   <path d="M 453.94 156.527333  " style="fill: none; stroke: #4493f8; stroke-width: 1.5; stroke-linecap: square" />
+   <path d="M 443.368293 156.527333  " style="fill: none; stroke: #4493f8; stroke-width: 1.5; stroke-linecap: square" />
    <g>
-    <use xlink:href="#mc7ec57b3f5" x="453.94" y="156.527333" style="fill: #4493f8; stroke: #0d1117" />
+    <use xlink:href="#mc7ec57b3f5" x="443.368293" y="156.527333" style="fill: #4493f8; stroke: #0d1117" />
    </g>
   </g>
   <g id="hover-dot-spy-19">
-   <path d="M 453.94 191.31522  " style="fill: none; stroke: #9198a1; stroke-width: 1.5; stroke-linecap: square" />
+   <path d="M 443.368293 191.31522  " style="fill: none; stroke: #9198a1; stroke-width: 1.5; stroke-linecap: square" />
    <g>
-    <use xlink:href="#m9ab874835d" x="453.94" y="191.31522" style="fill: #9198a1; stroke: #0d1117" />
+    <use xlink:href="#m9ab874835d" x="443.368293" y="191.31522" style="fill: #9198a1; stroke: #0d1117" />
    </g>
   </g>
-  </g><g class="hover-day"><rect x="477.160" y="122.048" width="30.960" height="261.480" fill="#000" fill-opacity="0" pointer-events="all" /><g id="hover-line-20">
-   <path d="M 500.38 383.527318  L 500.38 122.047798  " style="fill: none; stroke: #9198a1; stroke-width: 0.8; stroke-linecap: square" />
+  </g><g class="hover-day"><rect x="466.022" y="122.048" width="30.205" height="261.480" fill="#000" fill-opacity="0" pointer-events="all" /><g id="hover-line-20">
+   <path d="M 488.67561 383.527318  L 488.67561 122.047798  " style="fill: none; stroke: #9198a1; stroke-width: 0.8; stroke-linecap: square" />
   </g>
   <g id="hover-tip-20">
    <g id="patch_27">
-    <path d="M 360.635568 176.189945  L 494.62 176.189945  Q 502.474545 176.189945 502.474545 168.335399  L 502.474545 126.871798  Q 502.474545 119.017253 494.62 119.017253  L 360.635568 119.017253  Q 352.781023 119.017253 352.781023 126.871798  L 352.781023 168.335399  Q 352.781023 176.189945 360.635568 176.189945  z " style="fill: #0d1117; stroke: #3d444d; stroke-width: 0.8; stroke-linejoin: miter" />
+    <path d="M 348.931178 176.189945  L 482.91561 176.189945  Q 490.770155 176.189945 490.770155 168.335399  L 490.770155 126.871798  Q 490.770155 119.017253 482.91561 119.017253  L 348.931178 119.017253  Q 341.076632 119.017253 341.076632 126.871798  L 341.076632 168.335399  Q 341.076632 176.189945 348.931178 176.189945  z " style="fill: #0d1117; stroke: #3d444d; stroke-width: 0.8; stroke-linejoin: miter" />
    </g>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(360.635568 136.582114)">Dec 7, 2026</text>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(360.635568 150.219224)">Our strategy  +2.0%  $306,104</text>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(360.635568 164.43085)">S&amp;P 500  −1.9%  $294,227</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(348.931178 136.582114)">Dec 7, 2026</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(348.931178 150.219224)">Our strategy  +2.0%  $306,104</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(348.931178 164.43085)">S&amp;P 500  −1.9%  $294,227</text>
   </g>
   <g id="hover-dot-strategy-20">
-   <path d="M 500.38 161.395275  " style="fill: none; stroke: #4493f8; stroke-width: 1.5; stroke-linecap: square" />
+   <path d="M 488.67561 161.395275  " style="fill: none; stroke: #4493f8; stroke-width: 1.5; stroke-linecap: square" />
    <g>
-    <use xlink:href="#mc7ec57b3f5" x="500.38" y="161.395275" style="fill: #4493f8; stroke: #0d1117" />
+    <use xlink:href="#mc7ec57b3f5" x="488.67561" y="161.395275" style="fill: #4493f8; stroke: #0d1117" />
    </g>
   </g>
   <g id="hover-dot-spy-20">
-   <path d="M 500.38 200.680909  " style="fill: none; stroke: #9198a1; stroke-width: 1.5; stroke-linecap: square" />
+   <path d="M 488.67561 200.680909  " style="fill: none; stroke: #9198a1; stroke-width: 1.5; stroke-linecap: square" />
    <g>
-    <use xlink:href="#m9ab874835d" x="500.38" y="200.680909" style="fill: #9198a1; stroke: #0d1117" />
+    <use xlink:href="#m9ab874835d" x="488.67561" y="200.680909" style="fill: #9198a1; stroke: #0d1117" />
    </g>
   </g>
-  </g><g class="hover-day"><rect x="508.120" y="122.048" width="15.480" height="261.480" fill="#000" fill-opacity="0" pointer-events="all" /><g id="hover-line-21">
-   <path d="M 515.86 383.527318  L 515.86 122.047798  " style="fill: none; stroke: #9198a1; stroke-width: 0.8; stroke-linecap: square" />
+  </g><g class="hover-day"><rect x="496.227" y="122.048" width="15.102" height="261.480" fill="#000" fill-opacity="0" pointer-events="all" /><g id="hover-line-21">
+   <path d="M 503.778049 383.527318  L 503.778049 122.047798  " style="fill: none; stroke: #9198a1; stroke-width: 0.8; stroke-linecap: square" />
   </g>
   <g id="hover-tip-21">
    <g id="patch_28">
-    <path d="M 376.115568 176.189945  L 510.1 176.189945  Q 517.954545 176.189945 517.954545 168.335399  L 517.954545 126.871798  Q 517.954545 119.017253 510.1 119.017253  L 376.115568 119.017253  Q 368.261023 119.017253 368.261023 126.871798  L 368.261023 168.335399  Q 368.261023 176.189945 376.115568 176.189945  z " style="fill: #0d1117; stroke: #3d444d; stroke-width: 0.8; stroke-linejoin: miter" />
+    <path d="M 364.033617 176.189945  L 498.018049 176.189945  Q 505.872594 176.189945 505.872594 168.335399  L 505.872594 126.871798  Q 505.872594 119.017253 498.018049 119.017253  L 364.033617 119.017253  Q 356.179072 119.017253 356.179072 126.871798  L 356.179072 168.335399  Q 356.179072 176.189945 364.033617 176.189945  z " style="fill: #0d1117; stroke: #3d444d; stroke-width: 0.8; stroke-linejoin: miter" />
    </g>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(376.115568 136.582114)">Dec 8, 2026</text>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(376.115568 150.219224)">Our strategy  +1.9%  $305,669</text>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(376.115568 164.43085)">S&amp;P 500  −1.5%  $295,541</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(364.033617 136.582114)">Dec 8, 2026</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(364.033617 150.219224)">Our strategy  +1.9%  $305,669</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(364.033617 164.43085)">S&amp;P 500  −1.5%  $295,541</text>
   </g>
   <g id="hover-dot-strategy-21">
-   <path d="M 515.86 162.835593  " style="fill: none; stroke: #4493f8; stroke-width: 1.5; stroke-linecap: square" />
+   <path d="M 503.778049 162.835593  " style="fill: none; stroke: #4493f8; stroke-width: 1.5; stroke-linecap: square" />
    <g>
-    <use xlink:href="#mc7ec57b3f5" x="515.86" y="162.835593" style="fill: #4493f8; stroke: #0d1117" />
+    <use xlink:href="#mc7ec57b3f5" x="503.778049" y="162.835593" style="fill: #4493f8; stroke: #0d1117" />
    </g>
   </g>
   <g id="hover-dot-spy-21">
-   <path d="M 515.86 196.335486  " style="fill: none; stroke: #9198a1; stroke-width: 1.5; stroke-linecap: square" />
+   <path d="M 503.778049 196.335486  " style="fill: none; stroke: #9198a1; stroke-width: 1.5; stroke-linecap: square" />
    <g>
-    <use xlink:href="#m9ab874835d" x="515.86" y="196.335486" style="fill: #9198a1; stroke: #0d1117" />
+    <use xlink:href="#m9ab874835d" x="503.778049" y="196.335486" style="fill: #9198a1; stroke: #0d1117" />
    </g>
   </g>
-  </g><g class="hover-day"><rect x="523.600" y="122.048" width="15.480" height="261.480" fill="#000" fill-opacity="0" pointer-events="all" /><g id="hover-line-22">
-   <path d="M 531.34 383.527318  L 531.34 122.047798  " style="fill: none; stroke: #9198a1; stroke-width: 0.8; stroke-linecap: square" />
+  </g><g class="hover-day"><rect x="511.329" y="122.048" width="15.102" height="261.480" fill="#000" fill-opacity="0" pointer-events="all" /><g id="hover-line-22">
+   <path d="M 518.880488 383.527318  L 518.880488 122.047798  " style="fill: none; stroke: #9198a1; stroke-width: 0.8; stroke-linecap: square" />
   </g>
   <g id="hover-tip-22">
    <g id="patch_29">
-    <path d="M 391.595568 176.189945  L 525.58 176.189945  Q 533.434545 176.189945 533.434545 168.335399  L 533.434545 126.871798  Q 533.434545 119.017253 525.58 119.017253  L 391.595568 119.017253  Q 383.741023 119.017253 383.741023 126.871798  L 383.741023 168.335399  Q 383.741023 176.189945 391.595568 176.189945  z " style="fill: #0d1117; stroke: #3d444d; stroke-width: 0.8; stroke-linejoin: miter" />
+    <path d="M 379.136056 176.189945  L 513.120488 176.189945  Q 520.975033 176.189945 520.975033 168.335399  L 520.975033 126.871798  Q 520.975033 119.017253 513.120488 119.017253  L 379.136056 119.017253  Q 371.281511 119.017253 371.281511 126.871798  L 371.281511 168.335399  Q 371.281511 176.189945 379.136056 176.189945  z " style="fill: #0d1117; stroke: #3d444d; stroke-width: 0.8; stroke-linejoin: miter" />
    </g>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(391.595568 136.582114)">Dec 9, 2026</text>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(391.595568 150.219224)">Our strategy  +2.8%  $308,368</text>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(391.595568 164.43085)">S&amp;P 500  −1.4%  $295,700</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(379.136056 136.582114)">Dec 9, 2026</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(379.136056 150.219224)">Our strategy  +2.8%  $308,368</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(379.136056 164.43085)">S&amp;P 500  −1.4%  $295,700</text>
   </g>
   <g id="hover-dot-strategy-22">
-   <path d="M 531.34 153.906709  " style="fill: none; stroke: #4493f8; stroke-width: 1.5; stroke-linecap: square" />
+   <path d="M 518.880488 153.906709  " style="fill: none; stroke: #4493f8; stroke-width: 1.5; stroke-linecap: square" />
    <g>
-    <use xlink:href="#mc7ec57b3f5" x="531.34" y="153.906709" style="fill: #4493f8; stroke: #0d1117" />
+    <use xlink:href="#mc7ec57b3f5" x="518.880488" y="153.906709" style="fill: #4493f8; stroke: #0d1117" />
    </g>
   </g>
   <g id="hover-dot-spy-22">
-   <path d="M 531.34 195.809153  " style="fill: none; stroke: #9198a1; stroke-width: 1.5; stroke-linecap: square" />
+   <path d="M 518.880488 195.809153  " style="fill: none; stroke: #9198a1; stroke-width: 1.5; stroke-linecap: square" />
    <g>
-    <use xlink:href="#m9ab874835d" x="531.34" y="195.809153" style="fill: #9198a1; stroke: #0d1117" />
+    <use xlink:href="#m9ab874835d" x="518.880488" y="195.809153" style="fill: #9198a1; stroke: #0d1117" />
    </g>
   </g>
-  </g><g class="hover-day"><rect x="539.080" y="122.048" width="15.480" height="261.480" fill="#000" fill-opacity="0" pointer-events="all" /><g id="hover-line-23">
-   <path d="M 546.82 383.527318  L 546.82 122.047798  " style="fill: none; stroke: #9198a1; stroke-width: 0.8; stroke-linecap: square" />
+  </g><g class="hover-day"><rect x="526.432" y="122.048" width="15.102" height="261.480" fill="#000" fill-opacity="0" pointer-events="all" /><g id="hover-line-23">
+   <path d="M 533.982927 383.527318  L 533.982927 122.047798  " style="fill: none; stroke: #9198a1; stroke-width: 0.8; stroke-linecap: square" />
   </g>
   <g id="hover-tip-23">
    <g id="patch_30">
-    <path d="M 407.075568 176.189945  L 541.06 176.189945  Q 548.914545 176.189945 548.914545 168.335399  L 548.914545 126.871798  Q 548.914545 119.017253 541.06 119.017253  L 407.075568 119.017253  Q 399.221023 119.017253 399.221023 126.871798  L 399.221023 168.335399  Q 399.221023 176.189945 407.075568 176.189945  z " style="fill: #0d1117; stroke: #3d444d; stroke-width: 0.8; stroke-linejoin: miter" />
+    <path d="M 394.238495 176.189945  L 528.222927 176.189945  Q 536.077472 176.189945 536.077472 168.335399  L 536.077472 126.871798  Q 536.077472 119.017253 528.222927 119.017253  L 394.238495 119.017253  Q 386.38395 119.017253 386.38395 126.871798  L 386.38395 168.335399  Q 386.38395 176.189945 394.238495 176.189945  z " style="fill: #0d1117; stroke: #3d444d; stroke-width: 0.8; stroke-linejoin: miter" />
    </g>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(407.075568 136.582114)">Dec 10, 2026</text>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(407.075568 150.219224)">Our strategy  +0.4%  $301,085</text>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(407.075568 164.43085)">S&amp;P 500  −4.3%  $287,030</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(394.238495 136.582114)">Dec 10, 2026</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(394.238495 150.219224)">Our strategy  +0.4%  $301,085</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(394.238495 164.43085)">S&amp;P 500  −4.3%  $287,030</text>
   </g>
   <g id="hover-dot-strategy-23">
-   <path d="M 546.82 177.997141  " style="fill: none; stroke: #4493f8; stroke-width: 1.5; stroke-linecap: square" />
+   <path d="M 533.982927 177.997141  " style="fill: none; stroke: #4493f8; stroke-width: 1.5; stroke-linecap: square" />
    <g>
-    <use xlink:href="#mc7ec57b3f5" x="546.82" y="177.997141" style="fill: #4493f8; stroke: #0d1117" />
+    <use xlink:href="#mc7ec57b3f5" x="533.982927" y="177.997141" style="fill: #4493f8; stroke: #0d1117" />
    </g>
   </g>
   <g id="hover-dot-spy-23">
-   <path d="M 546.82 224.486504  " style="fill: none; stroke: #9198a1; stroke-width: 1.5; stroke-linecap: square" />
+   <path d="M 533.982927 224.486504  " style="fill: none; stroke: #9198a1; stroke-width: 1.5; stroke-linecap: square" />
    <g>
-    <use xlink:href="#m9ab874835d" x="546.82" y="224.486504" style="fill: #9198a1; stroke: #0d1117" />
+    <use xlink:href="#m9ab874835d" x="533.982927" y="224.486504" style="fill: #9198a1; stroke: #0d1117" />
    </g>
   </g>
-  </g><g class="hover-day"><rect x="554.560" y="122.048" width="30.960" height="261.480" fill="#000" fill-opacity="0" pointer-events="all" /><g id="hover-line-24">
-   <path d="M 562.3 383.527318  L 562.3 122.047798  " style="fill: none; stroke: #9198a1; stroke-width: 0.8; stroke-linecap: square" />
+  </g><g class="hover-day"><rect x="541.534" y="122.048" width="30.205" height="261.480" fill="#000" fill-opacity="0" pointer-events="all" /><g id="hover-line-24">
+   <path d="M 549.085366 383.527318  L 549.085366 122.047798  " style="fill: none; stroke: #9198a1; stroke-width: 0.8; stroke-linecap: square" />
   </g>
   <g id="hover-tip-24">
    <g id="patch_31">
-    <path d="M 422.555568 176.189945  L 556.54 176.189945  Q 564.394545 176.189945 564.394545 168.335399  L 564.394545 126.871798  Q 564.394545 119.017253 556.54 119.017253  L 422.555568 119.017253  Q 414.701023 119.017253 414.701023 126.871798  L 414.701023 168.335399  Q 414.701023 176.189945 422.555568 176.189945  z " style="fill: #0d1117; stroke: #3d444d; stroke-width: 0.8; stroke-linejoin: miter" />
+    <path d="M 409.340934 176.189945  L 543.325366 176.189945  Q 551.179911 176.189945 551.179911 168.335399  L 551.179911 126.871798  Q 551.179911 119.017253 543.325366 119.017253  L 409.340934 119.017253  Q 401.486389 119.017253 401.486389 126.871798  L 401.486389 168.335399  Q 401.486389 176.189945 409.340934 176.189945  z " style="fill: #0d1117; stroke: #3d444d; stroke-width: 0.8; stroke-linejoin: miter" />
    </g>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(422.555568 136.582114)">Dec 11, 2026</text>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(422.555568 150.219224)">Our strategy  +0.7%  $302,203</text>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(422.555568 164.43085)">S&amp;P 500  −4.1%  $287,760</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(409.340934 136.582114)">Dec 11, 2026</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(409.340934 150.219224)">Our strategy  +0.7%  $302,203</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(409.340934 164.43085)">S&amp;P 500  −4.1%  $287,760</text>
   </g>
   <g id="hover-dot-strategy-24">
-   <path d="M 562.3 174.299926  " style="fill: none; stroke: #4493f8; stroke-width: 1.5; stroke-linecap: square" />
+   <path d="M 549.085366 174.299926  " style="fill: none; stroke: #4493f8; stroke-width: 1.5; stroke-linecap: square" />
    <g>
-    <use xlink:href="#mc7ec57b3f5" x="562.3" y="174.299926" style="fill: #4493f8; stroke: #0d1117" />
+    <use xlink:href="#mc7ec57b3f5" x="549.085366" y="174.299926" style="fill: #4493f8; stroke: #0d1117" />
    </g>
   </g>
   <g id="hover-dot-spy-24">
-   <path d="M 562.3 222.070888  " style="fill: none; stroke: #9198a1; stroke-width: 1.5; stroke-linecap: square" />
+   <path d="M 549.085366 222.070888  " style="fill: none; stroke: #9198a1; stroke-width: 1.5; stroke-linecap: square" />
    <g>
-    <use xlink:href="#m9ab874835d" x="562.3" y="222.070888" style="fill: #9198a1; stroke: #0d1117" />
+    <use xlink:href="#m9ab874835d" x="549.085366" y="222.070888" style="fill: #9198a1; stroke: #0d1117" />
    </g>
   </g>
-  </g><g class="hover-day"><rect x="585.520" y="122.048" width="30.960" height="261.480" fill="#000" fill-opacity="0" pointer-events="all" /><g id="hover-line-25">
-   <path d="M 608.74 383.527318  L 608.74 122.047798  " style="fill: none; stroke: #9198a1; stroke-width: 0.8; stroke-linecap: square" />
+  </g><g class="hover-day"><rect x="571.739" y="122.048" width="30.205" height="261.480" fill="#000" fill-opacity="0" pointer-events="all" /><g id="hover-line-25">
+   <path d="M 594.392683 383.527318  L 594.392683 122.047798  " style="fill: none; stroke: #9198a1; stroke-width: 0.8; stroke-linecap: square" />
   </g>
   <g id="hover-tip-25">
    <g id="patch_32">
-    <path d="M 468.995568 176.189945  L 602.98 176.189945  Q 610.834545 176.189945 610.834545 168.335399  L 610.834545 126.871798  Q 610.834545 119.017253 602.98 119.017253  L 468.995568 119.017253  Q 461.141023 119.017253 461.141023 126.871798  L 461.141023 168.335399  Q 461.141023 176.189945 468.995568 176.189945  z " style="fill: #0d1117; stroke: #3d444d; stroke-width: 0.8; stroke-linejoin: miter" />
+    <path d="M 454.648251 176.189945  L 588.632683 176.189945  Q 596.487228 176.189945 596.487228 168.335399  L 596.487228 126.871798  Q 596.487228 119.017253 588.632683 119.017253  L 454.648251 119.017253  Q 446.793706 119.017253 446.793706 126.871798  L 446.793706 168.335399  Q 446.793706 176.189945 454.648251 176.189945  z " style="fill: #0d1117; stroke: #3d444d; stroke-width: 0.8; stroke-linejoin: miter" />
    </g>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(468.995568 136.582114)">Dec 14, 2026</text>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(468.995568 150.219224)">Our strategy  −0.0%  $299,962</text>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(468.995568 164.43085)">S&amp;P 500  −5.1%  $284,553</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(454.648251 136.582114)">Dec 14, 2026</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(454.648251 150.219224)">Our strategy  −0.0%  $299,962</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(454.648251 164.43085)">S&amp;P 500  −5.1%  $284,553</text>
   </g>
   <g id="hover-dot-strategy-25">
-   <path d="M 608.74 181.711241  " style="fill: none; stroke: #4493f8; stroke-width: 1.5; stroke-linecap: square" />
+   <path d="M 594.392683 181.711241  " style="fill: none; stroke: #4493f8; stroke-width: 1.5; stroke-linecap: square" />
    <g>
-    <use xlink:href="#mc7ec57b3f5" x="608.74" y="181.711241" style="fill: #4493f8; stroke: #0d1117" />
+    <use xlink:href="#mc7ec57b3f5" x="594.392683" y="181.711241" style="fill: #4493f8; stroke: #0d1117" />
    </g>
   </g>
   <g id="hover-dot-spy-25">
-   <path d="M 608.74 232.678115  " style="fill: none; stroke: #9198a1; stroke-width: 1.5; stroke-linecap: square" />
+   <path d="M 594.392683 232.678115  " style="fill: none; stroke: #9198a1; stroke-width: 1.5; stroke-linecap: square" />
    <g>
-    <use xlink:href="#m9ab874835d" x="608.74" y="232.678115" style="fill: #9198a1; stroke: #0d1117" />
+    <use xlink:href="#m9ab874835d" x="594.392683" y="232.678115" style="fill: #9198a1; stroke: #0d1117" />
    </g>
   </g>
-  </g><g class="hover-day"><rect x="616.480" y="122.048" width="15.480" height="261.480" fill="#000" fill-opacity="0" pointer-events="all" /><g id="hover-line-26">
-   <path d="M 624.22 383.527318  L 624.22 122.047798  " style="fill: none; stroke: #9198a1; stroke-width: 0.8; stroke-linecap: square" />
+  </g><g class="hover-day"><rect x="601.944" y="122.048" width="15.102" height="261.480" fill="#000" fill-opacity="0" pointer-events="all" /><g id="hover-line-26">
+   <path d="M 609.495122 383.527318  L 609.495122 122.047798  " style="fill: none; stroke: #9198a1; stroke-width: 0.8; stroke-linecap: square" />
   </g>
   <g id="hover-tip-26">
    <g id="patch_33">
-    <path d="M 484.475568 176.189945  L 618.46 176.189945  Q 626.314545 176.189945 626.314545 168.335399  L 626.314545 126.871798  Q 626.314545 119.017253 618.46 119.017253  L 484.475568 119.017253  Q 476.621023 119.017253 476.621023 126.871798  L 476.621023 168.335399  Q 476.621023 176.189945 484.475568 176.189945  z " style="fill: #0d1117; stroke: #3d444d; stroke-width: 0.8; stroke-linejoin: miter" />
+    <path d="M 469.75069 176.189945  L 603.735122 176.189945  Q 611.589667 176.189945 611.589667 168.335399  L 611.589667 126.871798  Q 611.589667 119.017253 603.735122 119.017253  L 469.75069 119.017253  Q 461.896145 119.017253 461.896145 126.871798  L 461.896145 168.335399  Q 461.896145 176.189945 469.75069 176.189945  z " style="fill: #0d1117; stroke: #3d444d; stroke-width: 0.8; stroke-linejoin: miter" />
    </g>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(484.475568 136.582114)">Dec 15, 2026</text>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(484.475568 150.219224)">Our strategy  −0.1%  $299,738</text>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(484.475568 164.43085)">S&amp;P 500  −6.4%  $280,938</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(469.75069 136.582114)">Dec 15, 2026</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(469.75069 150.219224)">Our strategy  −0.1%  $299,738</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(469.75069 164.43085)">S&amp;P 500  −6.4%  $280,938</text>
   </g>
   <g id="hover-dot-strategy-26">
-   <path d="M 624.22 182.453091  " style="fill: none; stroke: #4493f8; stroke-width: 1.5; stroke-linecap: square" />
+   <path d="M 609.495122 182.453091  " style="fill: none; stroke: #4493f8; stroke-width: 1.5; stroke-linecap: square" />
    <g>
-    <use xlink:href="#mc7ec57b3f5" x="624.22" y="182.453091" style="fill: #4493f8; stroke: #0d1117" />
+    <use xlink:href="#mc7ec57b3f5" x="609.495122" y="182.453091" style="fill: #4493f8; stroke: #0d1117" />
    </g>
   </g>
   <g id="hover-dot-spy-26">
-   <path d="M 624.22 244.634864  " style="fill: none; stroke: #9198a1; stroke-width: 1.5; stroke-linecap: square" />
+   <path d="M 609.495122 244.634864  " style="fill: none; stroke: #9198a1; stroke-width: 1.5; stroke-linecap: square" />
    <g>
-    <use xlink:href="#m9ab874835d" x="624.22" y="244.634864" style="fill: #9198a1; stroke: #0d1117" />
+    <use xlink:href="#m9ab874835d" x="609.495122" y="244.634864" style="fill: #9198a1; stroke: #0d1117" />
    </g>
   </g>
-  </g><g class="hover-day"><rect x="631.960" y="122.048" width="7.740" height="261.480" fill="#000" fill-opacity="0" pointer-events="all" /><g id="hover-line-27">
-   <path d="M 639.7 383.527318  L 639.7 122.047798  " style="fill: none; stroke: #9198a1; stroke-width: 0.8; stroke-linecap: square" />
+  </g><g class="hover-day"><rect x="617.046" y="122.048" width="15.102" height="261.480" fill="#000" fill-opacity="0" pointer-events="all" /><g id="hover-line-27">
+   <path d="M 624.597561 383.527318  L 624.597561 122.047798  " style="fill: none; stroke: #9198a1; stroke-width: 0.8; stroke-linecap: square" />
   </g>
   <g id="hover-tip-27">
    <g id="patch_34">
-    <path d="M 499.955568 176.189945  L 633.94 176.189945  Q 641.794545 176.189945 641.794545 168.335399  L 641.794545 126.871798  Q 641.794545 119.017253 633.94 119.017253  L 499.955568 119.017253  Q 492.101023 119.017253 492.101023 126.871798  L 492.101023 168.335399  Q 492.101023 176.189945 499.955568 176.189945  z " style="fill: #0d1117; stroke: #3d444d; stroke-width: 0.8; stroke-linejoin: miter" />
+    <path d="M 484.853129 176.189945  L 618.837561 176.189945  Q 626.692106 176.189945 626.692106 168.335399  L 626.692106 126.871798  Q 626.692106 119.017253 618.837561 119.017253  L 484.853129 119.017253  Q 476.998584 119.017253 476.998584 126.871798  L 476.998584 168.335399  Q 476.998584 176.189945 484.853129 176.189945  z " style="fill: #0d1117; stroke: #3d444d; stroke-width: 0.8; stroke-linejoin: miter" />
    </g>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(499.955568 136.582114)">Dec 16, 2026</text>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(499.955568 150.219224)">Our strategy  −0.0%  $299,916</text>
-   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(499.955568 164.43085)">S&amp;P 500  −5.3%  $284,031</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(484.853129 136.582114)">Dec 16, 2026</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(484.853129 150.219224)">Our strategy  −0.0%  $299,916</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(484.853129 164.43085)">S&amp;P 500  −5.3%  $284,031</text>
   </g>
   <g id="hover-dot-strategy-27">
-   <path d="M 639.7 181.863765  " style="fill: none; stroke: #4493f8; stroke-width: 1.5; stroke-linecap: square" />
+   <path d="M 624.597561 181.863765  " style="fill: none; stroke: #4493f8; stroke-width: 1.5; stroke-linecap: square" />
    <g>
-    <use xlink:href="#mc7ec57b3f5" x="639.7" y="181.863765" style="fill: #4493f8; stroke: #0d1117" />
+    <use xlink:href="#mc7ec57b3f5" x="624.597561" y="181.863765" style="fill: #4493f8; stroke: #0d1117" />
    </g>
   </g>
   <g id="hover-dot-spy-27">
-   <path d="M 639.7 234.405461  " style="fill: none; stroke: #9198a1; stroke-width: 1.5; stroke-linecap: square" />
+   <path d="M 624.597561 234.405461  " style="fill: none; stroke: #9198a1; stroke-width: 1.5; stroke-linecap: square" />
    <g>
-    <use xlink:href="#m9ab874835d" x="639.7" y="234.405461" style="fill: #9198a1; stroke: #0d1117" />
+    <use xlink:href="#m9ab874835d" x="624.597561" y="234.405461" style="fill: #9198a1; stroke: #0d1117" />
+   </g>
+  </g>
+  </g><g class="hover-day"><rect x="632.149" y="122.048" width="7.551" height="261.480" fill="#000" fill-opacity="0" pointer-events="all" /><g id="hover-line-28">
+   <path d="M 639.7 383.527318  L 639.7 122.047798  " style="fill: none; stroke: #9198a1; stroke-width: 0.8; stroke-linecap: square" />
+  </g>
+  <g id="hover-tip-28">
+   <g id="patch_35">
+    <path d="M 499.955568 176.189945  L 633.94 176.189945  Q 641.794545 176.189945 641.794545 168.335399  L 641.794545 126.871798  Q 641.794545 119.017253 633.94 119.017253  L 499.955568 119.017253  Q 492.101023 119.017253 492.101023 126.871798  L 492.101023 168.335399  Q 492.101023 176.189945 499.955568 176.189945  z " style="fill: #0d1117; stroke: #3d444d; stroke-width: 0.8; stroke-linejoin: miter" />
+   </g>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(499.955568 136.582114)">Dec 17, 2026</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(499.955568 150.219224)">Our strategy  +1.1%  $303,401</text>
+   <text style="font-size: 9.818182px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc" transform="translate(499.955568 164.43085)">S&amp;P 500  −2.2%  $293,411</text>
+  </g>
+  <g id="hover-dot-strategy-28">
+   <path d="M 639.7 170.337272  " style="fill: none; stroke: #4493f8; stroke-width: 1.5; stroke-linecap: square" />
+   <g>
+    <use xlink:href="#mc7ec57b3f5" x="639.7" y="170.337272" style="fill: #4493f8; stroke: #0d1117" />
+   </g>
+  </g>
+  <g id="hover-dot-spy-28">
+   <path d="M 639.7 203.379954  " style="fill: none; stroke: #9198a1; stroke-width: 1.5; stroke-linecap: square" />
+   <g>
+    <use xlink:href="#m9ab874835d" x="639.7" y="203.379954" style="fill: #9198a1; stroke: #0d1117" />
    </g>
   </g>
  </g></g>
